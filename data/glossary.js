@@ -1,4 +1,4 @@
-// Textos propios: resumen de habilidades de arma, claves y recordatorio de partida, según las reglas
+// Textos propios: resumen de habilidades de arma y recordatorio de partida, según las reglas
 // básicas y la referencia de Spearhead. [nombre EN, nombre ES, resumen EN, resumen ES]
 window.SH_WEAPON = {
   'anti-charge': ['Anti-charge (+1 Rend)', 'Anti Carga (+1 Perforar)', '+1 Rend if the target charged this turn. Different Anti abilities add up.', '+1 a Perforar si el blanco ha cargado este turno. Varias Anti distintas se acumulan.'],
@@ -14,14 +14,6 @@ window.SH_WEAPON = {
   'crit-wound': ['Crit (Auto-wound)', 'Crít. (herida automática)', 'A critical hit wounds automatically; the target still makes its save roll.', 'Un impacto crítico hiere automáticamente; el blanco sigue haciendo su salvación.'],
   'crit-mortal': ['Crit (Mortal)', 'Crít. (mortal)', 'A critical hit inflicts mortal damage equal to the weapon’s Damage and that attack ends.', 'Un impacto crítico inflige tantos daños mortales como el Daño del arma y ese ataque termina.'],
   'shoot': ['Shoot in Combat', 'A bocajarro', 'Can be used for shooting attacks even while the unit is in combat.', 'Puede usarse en ataques de disparo aunque la unidad esté trabada.'],
-};
-window.SH_KEYWORDS = {
-  ward: ['Ward (X+)', 'Salvaguarda (X+)', 'Roll a D6 for each damage point the unit is about to suffer, mortal damage included: on X+ it is ignored. If it has several, use only the best.', 'Tira 1D6 por cada punto de daño que vaya a sufrir la unidad, incluido el mortal: con X+ se ignora. Si tiene varias, usa solo la mejor.'],
-  reinforcements: ['Reinforcements', 'Refuerzos', 'When destroyed, the unit can be replaced once with “Call for Reinforcements”.', 'Si es eliminada, la unidad puede sustituirse una vez con «Solicitar refuerzos».'],
-  fly: ['Fly', 'Volar', 'Ignores models, terrain, vertical distance and enemy combat ranges as it moves, but cannot end in combat unless the ability used allows it.', 'Al moverse ignora miniaturas, terreno, distancia vertical y zonas de combate enemigas, pero no puede acabar trabada salvo que la habilidad usada lo permita.'],
-  first: ['Strike-first', 'Atacar primero', 'Fights before units without it. Cancels out with Strike-last.', 'Combate antes que las unidades que no lo tengan. Se anula con Atacar último.'],
-  last: ['Strike-last', 'Atacar último', 'Cannot fight until every other unit in combat has done so. Cancels out with Strike-first.', 'No puede combatir hasta que lo hayan hecho las demás unidades trabadas. Se anula con Atacar primero.'],
-  crit: ['Critical hit', 'Impacto crítico', 'An unmodified hit roll of 6, unless a rule says otherwise.', 'Un 6 sin modificar en la tirada para impactar, salvo que una regla diga otra cosa.'],
 };
 window.SH_REMINDER = {
   score: ['Scoring', 'Puntuación', 'At the end of your turn: 1 point for controlling one objective or more, 1 for two or more, 1 for controlling more than your opponent, and 1 for each battle tactic completed.', 'Al final de tu turno: 1 punto por controlar al menos un objetivo, 1 por dos o más, 1 por controlar más que tu oponente y 1 por cada táctica de batalla completada.'],

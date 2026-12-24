@@ -11,9 +11,9 @@ La franja de color de cada habilidad indica cuándo se usa: dorado, héroe; gris
 ## Estructura
 
 - `js/sheet.js`: maquetación. Calcula la hoja una vez y la pinta igual en la vista previa y en el PDF; ajusta el tamaño del texto para que quepa en una página.
-- `js/app.js`: interfaz y buscador de habilidades.
+- `js/app.js`: interfaz.
 - `data/generated.js`: ejércitos en los dos idiomas. Generado, no editar.
-- `data/glossary.js`: resúmenes propios de habilidades de arma, claves y recordatorio de partida, y colores de cada facción.
+- `data/glossary.js`: resúmenes propios de habilidades de arma y recordatorio de partida, y colores de cada facción.
 
 ## Actualizar los datos
 

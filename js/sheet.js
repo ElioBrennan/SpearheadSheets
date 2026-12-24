@@ -45,7 +45,6 @@ window.SHSheet = (() => {
     return (PHASES.find(p => p[2].test(when)) || PHASES[9])[0];
   }
   const phaseColor = id => PHASES.find(p => p[0] === id)[1];
-  const armyName = (a, lang) => a[lang].name;
   const weaponAbility = (id, lang) => SH_WEAPON[id][idx(lang)];
   const wardOf = u => u.stats[4] || (u.kw.match(/(?:Ward|Salvaguarda) \((\d\+)\)/) || [])[1] || '';
   /** «10», «2×5» o «2+2+4». */
@@ -287,5 +286,5 @@ window.SHSheet = (() => {
     }
     return doc;
   }
-  return { build, toSVG, toPDF, L, armyName, phase, phaseColor, PHASES, FAMS };
+  return { build, toSVG, toPDF, L, FAMS };
 })();

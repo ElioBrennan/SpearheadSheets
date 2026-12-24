@@ -10,17 +10,13 @@
 <body>
 <header>
   <h1 data-t="app"></h1>
-  <nav>
-    <button type="button" id="tab-sheet" aria-pressed="true" data-t="tabSheet"></button>
-    <button type="button" id="tab-abilities" aria-pressed="false" data-t="tabAbilities"></button>
-  </nav>
   <div class="lang" role="group" aria-label="Idioma / Language">
     <button type="button" data-lang="es" lang="es">Español</button>
     <button type="button" data-lang="en" lang="en">English</button>
   </div>
 </header>
 
-<main id="view-sheet">
+<main>
   <form id="controls" autocomplete="off">
     <label class="field"><span data-t="army"></span><select id="army"></select></label>
     <label class="field"><span data-t="name"></span><input id="name" type="text" maxlength="60"></label>
@@ -57,16 +53,6 @@
     </fieldset>
   </form>
   <div id="preview"></div>
-</main>
-
-<main id="view-abilities" hidden>
-  <div class="filters">
-    <label class="field"><span data-t="search"></span><input id="q" type="search"></label>
-    <label class="field"><span data-t="category"></span><select id="cat"></select></label>
-    <label class="field"><span data-t="phase"></span><select id="phase"></select></label>
-  </div>
-  <p id="count" role="status"></p>
-  <div id="abilities"></div>
 </main>
 
 <script src="vendor/jspdf.umd.min.js"></script>
