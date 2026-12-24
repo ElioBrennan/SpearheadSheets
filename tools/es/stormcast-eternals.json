@@ -1,0 +1,742 @@
+{
+ "names": {
+  "retribution from on high": "Castigo de las Alturas",
+  "cometstrike sceptre": "Cetro Cometa",
+  "battle damaged": "Dañado en Batalla",
+  "extremis chamber": "Cámara Extremis",
+  "monstrous challenge": "Desafío Monstruoso",
+  "aura of purity": "Aura de Pureza",
+  "saintly assault": "Asalto Sagrado",
+  "spirit-scouring flames": "Llamas Purgaespíritus",
+  "soulburned": "Alma Abrasada",
+  "lightning tempest": "Tempestad de Relámpagos",
+  "ruination chamber": "Cámara de Perdición",
+  "prayer of the witness": "Plegaria del Testigo",
+  "dark flight": "Vuelo Oscuro",
+  "fires of retribution": "Fuegos de Represalia",
+  "calamitous tail sweep": "Coletazo Calamitoso",
+  "ancient master of war": "Antiguo Maestro de la Guerra",
+  "indomitable loreseekers": "Buscadores de Saber Indómitos",
+  "the light of sigmar": "La Luz de Sigmar",
+  "light in the dark": "Luz en la Oscuridad",
+  "arcane heritage": "Legado Arcano",
+  "wrath of the draconith": "Ira del Draconita",
+  "faithful gryph-hounds": "Grifomastines Fieles",
+  "hunting hounds": "Sabuesos de Caza",
+  "ordained quest": "Misión Encomendada",
+  "heroic retribution": "Represalia Heroica",
+  "his will be done": "Hágase Su Voluntad",
+  "relic censer": "Incensario Reliquia",
+  "the banner of the reforged": "El Estandarte de los Reforjados",
+  "atavistic tempest": "Tempestad Atávica",
+  "thunderstruck": "Aturdidos por el Trueno",
+  "regalia fulmentarus": "Regalia Fulmentarus",
+  "aquatic illusions": "Ilusiones Acuáticas",
+  "nebulous sea-fog": "Bruma Marina Nebulosa",
+  "vanguard chamber": "Cámara de Vanguardia",
+  "ride the winds aetheric": "Cabalgar los Vientos Aetéricos",
+  "furious retribution": "Represalia Furiosa",
+  "righteous avengers": "Vengadores Justicieros",
+  "cavernous jaws": "Fauces Cavernosas",
+  "lord of the host": "Señor de la Hueste",
+  "voice of thunder": "Voz del Trueno",
+  "castellan of azyr": "Castellano de Azyr",
+  "mantle of the first storm": "Manto de la Primera Tormenta",
+  "loyal gryph-hound": "Grifomastín Leal",
+  "guided by lightning": "Guiados por el Relámpago",
+  "mortis priest": "Sacerdote de Mortis",
+  "earn an honourable death": "Ganarse una Muerte Honorable",
+  "memorian": "Memoriano",
+  "staff of abjuration": "Báculo de Abjuración",
+  "sense unholy sorcery": "Sentir Hechicería Impía",
+  "deliver judgement": "Impartir Juicio",
+  "direct the assault": "Dirigir el Asalto",
+  "vice-like grip": "Presa Implacable",
+  "justice from azyr": "Justicia de Azyr",
+  "windrider": "Jinete del Viento",
+  "herald of redemption": "Heraldo de la Redención",
+  "lord of the hammerhands": "Señor de los Manomartillo",
+  "vengeance unleashed": "Venganza Desatada",
+  "the prime huntress": "La Cazadora Suprema",
+  "dazzling radiance": "Resplandor Deslumbrante",
+  "heralds of righteousness": "Heraldos de la Rectitud",
+  "the flames of hope": "Las Llamas de la Esperanza",
+  "on wings of death": "Sobre Alas de Muerte",
+  "demands of the witness": "Demandas de Iridan",
+  "guardian of the final threshold": "Guardián del Umbral Último",
+  "beast": "Bestia",
+  "marked for destruction": "Marcados para la Destrucción",
+  "blazing impact": "Impacto Llameante",
+  "brace for impact": "Prepararse para el Impacto",
+  "force of a falling star": "Fuerza de un Meteorito",
+  "cleaving blow": "Golpe Hendidor",
+  "impaling strikes": "Golpes Empaladores",
+  "overwhelming volleystorm": "Tormenta de Andanadas",
+  "warning cry": "Grito de Aviso",
+  "stalwart defenders": "Defensores Aguerridos",
+  "shield of azyr": "Escudo de Azyr",
+  "soul-bonded": "Vínculo de Almas",
+  "soul-forged guardians": "Guardianes Almaforjados",
+  "dispersed formation": "Formación Dispersa",
+  "relictor soulguide": "Guía de Almas Relictor",
+  "memorian descendants": "Descendientes Memorianos",
+  "gather the aether": "Reunir el Aéter",
+  "aethershock": "Choque Aetérico",
+  "draconic onslaught": "Embestida Dracónica",
+  "celestial blaze": "Llamarada Celestial",
+  "azyr unleashed": "Azyr Desatado",
+  "ride for vengeance": "Cabalgar por Venganza",
+  "star-marked": "Marca Estelar",
+  "astral compass": "Brújula Astral",
+  "shocking strikes": "Golpes de Choque",
+  "charging volley": "Andanada a la Carga",
+  "coordinated strike": "Golpe Coordinado",
+  "headshot": "Tiro a la Cabeza",
+  "lightning strikes": "Golpes de Relámpago",
+  "navigators of the storm": "Navegantes de la Tormenta",
+  "hold the shieldwall": "Mantener el Muro de Escudos",
+  "lightning quick": "Rápidos cual Centella",
+  "shock cavalry": "Caballería de Choque",
+  "pennant of azyrite majesty": "Pendón de Majestad Azyrita",
+  "null pendant": "Colgante Nulificador",
+  "quicksilver draught": "Bebedizo de Mercurio",
+  "blade of the six smiths": "Hoja de los Seis Herreros",
+  "fractured astral jewel": "Joya Astral Fracturada",
+  "mirrorshield": "Escudo Espejo",
+  "oncoming storm": "La Tormenta que se Avecina",
+  "synchronised strikes": "Golpes Sincronizados",
+  "ancient aura": "Aura Ancestral",
+  "peerless manoeuvres": "Maniobras sin Par",
+  "the celestial realm": "El Reino Celestial",
+  "scions of the storm": "Vástagos de la Tormenta",
+  "heavens-sent": "Enviados del Cielo",
+  "their finest hour": "Su Mejor Hora",
+  "shock and awe": "Conmoción y Pavor",
+  "envoy of the heavens": "Enviado del Cielo",
+  "staunch defender": "Defensa a Ultranza",
+  "summon celestian vortex": "Invocar Vórtice Celestial",
+  "summon everblaze comet": "Invocar Cometa Flamaeterna",
+  "healing storm": "Tormenta Sanadora",
+  "bless weapons": "Bendecir Armas",
+  "translocation": "Translocación",
+  "uncaged lightning": "Rayo Liberado",
+  "veterans of amberstone watch": "Veteranos del Fuerte Piedrámbar",
+  "pyrotechnic souls": "Almas Pirotécnicas",
+  "lightning blast": "Descarga de Relámpagos",
+  "thundershock": "Choque del Trueno",
+  "starfall": "Lluvia de Estrellas",
+  "soul-shaking roar": "Rugido Estremecedor",
+  "on wings of brilliance": "Sobre Alas de Resplandor",
+  "summon dais arcanum": "Invocar Estrado Arcano"
+ },
+ "abilities": {
+  "d2e5c8a693": [
+   "**Declara:** Designa a esta unidad si está **en el Reino Celestial**.",
+   "**Efecto:** Resta a 10 el número de la ronda de batalla actual para determinar la zona de impacto de esta unidad. Sitúa esta unidad en el campo de batalla a un número de pulgadas de toda unidad enemiga superior a su zona de impacto."
+  ],
+  "b6d6328152": [
+   "**Efecto:** Cada vez que esta unidad ataque con su **Cetro cometa**, si el ataque impacta, inflige 1D3 daños mortales al blanco."
+  ],
+  "c6854a1f43": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de sus **Fauces cavernosas de Dracoestelar** es 4."
+  ],
+  "94fd5641ed": [
+   "**Efecto:** Cada vez que saques un 6 sin modificar en una tirada de salvación para un ataque de combate que tome como blanco a esta unidad, inflige 1 daño mortal a la unidad atacante tras resolver la habilidad de **Combatir**."
+  ],
+  "c6acb36ce0": [
+   "**Declara:** Toma como blanco un **Monstruo** enemigo trabado con esta unidad.",
+   "**Efecto:** Tira un dado. Con 2+, durante el resto del turno:",
+   "• Suma 1 al atributo Daño de las **Fauces cavernosas de Dracoestelar** de esta unidad en los ataques que tomen como blanco a ese **Monstruo** enemigo.",
+   "• Si ese **Monstruo** enemigo también es un **Héroe**, suma 1 al atributo Daño del **Arma de templario** de esta unidad en los ataques que tomen como blanco a esa unidad."
+  ],
+  "badc8a264b": [
+   "**Efecto:** Si esta unidad ha cargado este turno, durante el resto del turno las unidades **Forjados en la Tormenta** amigas tienen **Salvaguarda (5+)** mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "7f4d318533": [
+   "**Declara:** Toma como blanco hasta 3 unidades de **Infantería Forjados en la Tormenta** amigas visibles y completamente a 6\" o menos de esta unidad.",
+   "**Efecto:** Durante el resto del turno:",
+   "• Suma 1 a las tiradas de carga de los blancos.",
+   "• Suma 1 al atributo Ataques de las armas de combate de los blancos."
+  ],
+  "b8491c3fba": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de las **Garras ancestrales de Cthorak** es 4."
+  ],
+  "6da42d6538": [
+   "**Declara:** Toma como blanco una unidad enemiga a la que se hayan asignado puntos de daño este turno por ataques realizados con las **Llamas purgaespíritus** de esta unidad.",
+   "**Efecto:** El blanco tiene la clave **Alma Abrasada** durante el resto de la batalla."
+  ],
+  "212b5ef657": [
+   "**Declara:** Esta unidad puede usar esta habilidad aunque haya sido eliminada. Toma como blanco cualquier número de unidades enemigas con **Alma Abrasada**.",
+   "**Efecto:** Tira 1D3 por cada blanco. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "ab344adee2": [
+   "**Declara:** Designa una unidad enemiga visible a 12\" o menos de esta unidad para que le caiga un rayo y haz una tirada de cántico de 1D6.",
+   "**Efecto:** Inflige 1D3 daños mortales a esa unidad y tira un dado. Con 1-2, la secuencia termina. Con 3+, designa otra unidad enemiga a 3\" o menos de esa unidad para que le caiga un rayo e inflígele 1D3 daños mortales. Si la tirada de cántico fue 10+, puedes designar otra unidad enemiga a 6\" o menos de esa unidad en lugar de a 3\". Sigue tirando dados de este modo hasta que termine la secuencia o no queden otras unidades enemigas a las que pueda caerles un rayo. A una unidad no puede caerle un rayo más de una vez por turno."
+  ],
+  "7781fc2702": [
+   "**Efecto:** Haz una tirada de resistencia de 1D6. Con 4+, esa habilidad no afecta a esta unidad."
+  ],
+  "7ca71515d3": [
+   "**Declara:** Haz una tirada de cántico de 1D6.",
+   "**Efecto:** Durante el resto del turno, cada vez que una unidad **Cámara de Perdición** amiga use una habilidad de **Combatir** mientras esté completamente a 18\" o menos de esta unidad, tras resolver esa habilidad:",
+   "• **Cura (1D3)** a esa unidad. Si la tirada de cántico fue 8+, en su lugar **Cura (3)** a esa unidad.",
+   "• Esa unidad tiene **Salvaguarda (6+)** durante el resto del turno."
+  ],
+  "b75ea6efeb": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Si el resultado supera el atributo Salud del blanco:",
+   "• Muere 1 miniatura de la unidad blanco.",
+   "• Esta unidad puede usar de inmediato la habilidad ‘Retirarse’ sin que se le inflija ningún daño mortal."
+  ],
+  "0770a03052": [
+   "**Efecto:** Mientras esta unidad tenga 5-9 puntos de daño, suma 1 al atributo Ataques de sus armas de combate.",
+   "Mientras esta unidad tenga 10 o más puntos de daño, en su lugar suma 2 al atributo Ataques de sus armas de combate."
+  ],
+  "8a4a6efdd5": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado por cada miniatura de la unidad blanco. Por cada 5+, inflige 1 daño mortal al blanco."
+  ],
+  "e9417b76a9": [
+   "**Declara:** Toma como blanco una unidad enemiga dentro de la zona de combate de esta unidad.",
+   "**Efecto:** Resta 1 al atributo Ataques de las armas de combate del blanco durante el resto del turno."
+  ],
+  "c072a7ba71": [
+   "**Efecto:** Suma 1 a las tiradas de lanzamiento de esta unidad cuando use una habilidad de **Invocar** y suma 1 a las tiradas de destierro de esta unidad.",
+   "Las **Manifestaciones** enemigas no pueden atravesar la zona de combate de esta unidad ni terminar en ella ningún movimiento, salvo que lo hayan empezado dentro de la zona de combate de esta unidad.",
+   "Esta unidad tiene **Salvaguarda (4+)** contra los daños mortales infligidos por **Manifestaciones**."
+  ],
+  "336e6af56b": [
+   "**Efecto:** Tira un dado. Con 3+, elige 1 de los efectos siguientes:",
+   "• Durante el resto del turno, resta 1 a las tiradas para impactar de los ataques realizados por unidades enemigas mientras estén trabadas con esta unidad.",
+   "• **Cura (1D3)** a cada unidad **Forjados en la Tormenta** amiga dentro de la zona de combate de esta unidad."
+  ],
+  "0e71d6e3a9": [
+   "**Declara:** Toma como blanco una unidad de **Inculpadores** amiga completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, elige 1 de los efectos siguientes:",
+   "• Si el blanco está trabado, puede usar de inmediato la habilidad ‘Retirarse’ como si fuera tu fase de movimiento y sin que se le inflija ningún daño mortal.",
+   "• Si el blanco no está trabado, puede usar de inmediato la habilidad ‘Movimiento normal’ como si fuera tu fase de movimiento."
+  ],
+  "2e736f5401": [
+   "**Efecto:** Si esta unidad o una unidad de **Guardia Dracotormenta** amiga completamente a 12\" o menos de esta unidad ha sido designada blanco de ese hechizo, tira un dado. Con 4+, ignora el efecto de ese hechizo sobre esta unidad o sobre esa unidad amiga. Esta unidad puede usar esta habilidad más de una vez por fase, pero solo una vez por habilidad de **Hechizo**."
+  ],
+  "5b212f90fa": [
+   "**Declara:** Toma como blanco una unidad de **Guardia Dracotormenta** amiga dentro de la zona de combate de esta unidad.",
+   "**Efecto:** Tira un dado. Con 2+, suma 1 al atributo Ataques de los **Colmillos y garras de draconita** tanto de esta unidad como del blanco durante el resto del turno."
+  ],
+  "69be80c558": [
+   "**Efecto:** Los **Grifomastines** de esta unidad son marcadores. Tras situar esta unidad en el campo de batalla por primera vez, sitúa ambos **Grifomastines** junto a ella."
+  ],
+  "611004604e": [
+   "**Declara:** Si esta unidad no ha sido situada este turno y alguno de sus Grifomastines está en el campo de batalla, toma como blanco una unidad enemiga a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 1, retira del campo de batalla 1 de los **Grifomastines** de esta unidad. Con 2+, elige 1 de los **Grifomastines** de esta unidad que esté junto a ella o junto a una unidad enemiga y sitúalo junto al blanco.",
+   "Mientras alguno de los **Grifomastines** de esta unidad esté junto a una unidad enemiga, suma 1 a las tiradas para impactar y a las tiradas para herir de los ataques de disparo de esta unidad que tomen como blanco a esa unidad.",
+   "Si una unidad enemiga es eliminada o retirada del campo de batalla mientras alguno de los **Grifomastines** de esta unidad está junto a ella, sitúa esos **Grifomastines** junto a esta unidad."
+  ],
+  "7b318ce461": [
+   "**Efecto:** Designa un objetivo completamente fuera de territorio amigo. Consideras que ese objetivo está marcado como misión."
+  ],
+  "411f719ede": [
+   "**Efecto:** Toma como blanco una unidad de **Hidalgos Almaligados** amiga que no haya usado una habilidad de **Combatir** este turno y esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad."
+  ],
+  "a806b9cfc7": [
+   "**Efecto:** Mientras esta unidad esté disputando un objetivo marcado como misión:",
+   "• Suma 3 a la puntuación de control de esta unidad.",
+   "• Esta unidad tiene **Salvaguarda (5+)**."
+  ],
+  "cc8a2bb1b2": [
+   "**Declara:** Toma como blanco una unidad enemiga a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 2+, resta 1 a las tiradas de salvaguarda del blanco durante el resto del turno."
+  ],
+  "4754926358": [
+   "**Declara:** Toma como blanco hasta 1D3 unidades **Forjados en la Tormenta** amigas completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Suma 3 a la puntuación de control de cada blanco durante el resto del turno. Además, **Cura (1D3)** a cada blanco."
+  ],
+  "ba6c8ee4d3": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de sus **Fauces supremas** es 2."
+  ],
+  "06ce3aee95": [
+   "**Declara:** Toma como blanco una unidad enemiga visible a 18\" o menos del lanzador y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Elige 1 de los efectos siguientes y aplícalo al blanco hasta el inicio de tu siguiente turno:",
+   "**Vendavales cegadores:** Resta 1 a las tiradas para impactar de los ataques del blanco.",
+   "**Granizo de meteoritos:** Resta 1 al atributo Perforar de las armas del blanco.",
+   "**Ventisca glacial:** Resta 1 a las tiradas de salvación del blanco."
+  ],
+  "c016fdf3a5": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, el blanco no puede usar órdenes durante el resto del turno."
+  ],
+  "4ee2b80c7b": [
+   "**Efecto:** Suma 2 a las tiradas de lanzamiento de esta unidad."
+  ],
+  "e9bca7f18b": [
+   "**Efecto:** Resta 1 a las tiradas para impactar de los ataques que tomen como blanco a esta unidad."
+  ],
+  "8768d98b2c": [
+   "**Declara:** Haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, mientras una unidad **Los Garranegras** amiga esté completamente a 6\" o menos de esta unidad, si la tirada para impactar sin modificar de un ataque de disparo que tome como blanco a esa unidad es 1-5, el ataque falla y la secuencia de ataque termina."
+  ],
+  "74c7dd1127": [
+   "**Efecto:** Durante el resto del turno, esta unidad puede usar habilidades de **Disparar** y/o de **Carga** aunque haya usado una habilidad de **Correr** o de **Retirarse** en el mismo turno."
+  ],
+  "594977e030": [
+   "**Declara:** Si esta unidad no está trabada, puedes tomar como blanco hasta 2 unidades de **Espoleadores de Vanguardia** amigas que no estén trabadas.",
+   "**Efecto:** Retira del campo de batalla esta unidad y los blancos (si los hay). Sitúa de nuevo esta unidad en el campo de batalla a más de 9\" de toda unidad enemiga. A continuación, sitúa cada blanco completamente a 12\" o menos de esta unidad y a más de 9\" de toda unidad enemiga."
+  ],
+  "5567f5085c": [
+   "**Efecto:** Toma como blanco una unidad de **Infantería Cámara Guerrera** amiga que no sea **Héroe**, que no haya usado una habilidad de **Combatir** este turno y que esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad. Si es elegido para ello, suma 1 a las tiradas para herir de los ataques del blanco durante el resto del turno."
+  ],
+  "ca1eed8091": [
+   "**Efecto:** Toma como blanco una unidad de **Caballería Cámara Extremis** amiga que no sea **Héroe**, que no haya usado una habilidad de **Combatir** este turno y que esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad."
+  ],
+  "5fef6a6011": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira 3 dados. Por cada resultado que iguale o supere el atributo Salud del blanco, muere 1 miniatura de la unidad blanco."
+  ],
+  "7e8fbf143f": [
+   "**Efecto:** Suma 1 al atributo Ataques de las demás unidades **Cámara Extremis** amigas completamente a 12\" o menos de esta unidad durante el resto del turno."
+  ],
+  "7011b67e7d": [
+   "**Efecto:** Cada vez que una unidad **Forjados en la Tormenta** amiga completamente a 12\" o menos de esta unidad use la orden ‘Ataque total’, no se gastan puntos de mando."
+  ],
+  "53f18ebc9b": [
+   "**Declara:** Toma como blanco hasta 3 unidades de **Infantería Forjados en la Tormenta** amigas.",
+   "**Efecto:** Cada blanco puede usar la habilidad ‘Movimiento normal’ como si fuera tu fase de movimiento."
+  ],
+  "d58ba524b1": [
+   "**Efecto:** Si los ataques de esta unidad han matado alguna miniatura enemiga este turno, **Cura (4)** a esta unidad."
+  ],
+  "d4925540e5": [
+   "**Efecto:** El **Grifomastín** de esta unidad es un marcador. Esta unidad tiene **Salvaguarda (5+)** mientras su **Grifomastín** esté en el campo de batalla.",
+   "Si sacas un 1 sin modificar en una tirada de salvación para esta unidad, retira su **Grifomastín** del campo de batalla tras resolver la habilidad de **Ataque** (el punto de daño se inflige igualmente)."
+  ],
+  "c3eec05a2e": [
+   "**Declara:** Toma como blanco hasta 3 unidades **Forjados en la Tormenta** amigas completamente a 12\" o menos de esta unidad que hayan sido situadas este turno mediante la habilidad ‘Vástagos de la Tormenta’.",
+   "**Efecto:** Cada blanco puede mover de inmediato 1D3\". Los blancos no pueden trabarse durante ninguna parte de ese movimiento."
+  ],
+  "16c0287209": [
+   "**Efecto:** Suma 1 a las tiradas de cántico de esta unidad."
+  ],
+  "807797e5be": [
+   "**Efecto:** Toma como blanco una unidad de **Infantería Cámara de Perdición** amiga que no sea **Héroe**, que no haya usado una habilidad de **Combatir** este turno y que esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad. Si es elegido para ello, suma 1 a las tiradas para impactar de los ataques del blanco durante el resto del turno."
+  ],
+  "b3a96a2d2e": [
+   "**Efecto:** El **Memoriano** de esta unidad es un marcador. Suma 3 a la puntuación de control de las unidades **Cámara de Perdición** amigas completamente a 12\" o menos de esta unidad mientras su **Memoriano** esté en el campo de batalla.",
+   "Si sacas un 1 sin modificar en una tirada de salvación para esta unidad, retira su **Memoriano** del campo de batalla tras resolver la habilidad de Ataque (el punto de daño se inflige igualmente)."
+  ],
+  "79dbcbca65": [
+   "**Efecto:** Esta unidad puede usar habilidades de Disipar como si tuviera **Mago (1)**."
+  ],
+  "4dc721bce0": [
+   "**Efecto:** El **Grifocórvido** de esta unidad es un marcador. Resta 1 a las tiradas de lanzamiento y a las tiradas de cántico de las unidades enemigas a 12\" o menos de esta unidad mientras su **Grifocórvido** esté en el campo de batalla.",
+   "Si sacas un 1 sin modificar en una tirada de salvación para esta unidad, retira su **Grifocórvido** del campo de batalla tras resolver la habilidad de **Ataque** (el punto de daño se inflige igualmente)."
+  ],
+  "0f5b6a1bf2": [
+   "**Declara:** Toma como blanco una unidad **Cámara de Perdición** amiga que no sea **Héroe** completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** El blanco puede usar 2 habilidades de **Combatir** esta fase. Sin embargo, tras usar la primera, el blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "8430051a72": [
+   "**Declara:** Toma como blanco una unidad **Cámara de Perdición** amiga que no sea **Héroe** completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Durante el resto del turno, mientras el blanco esté completamente a 12\" o menos de esta unidad, suma 5 a la puntuación de control del blanco."
+  ],
+  "35101acb21": [
+   "**Declara:** Toma como blanco un **Héroe** enemigo que no sea **Monstruo** trabado con esta unidad.",
+   "**Efecto:** Tira 2D6. Si el resultado supera el atributo Salud del blanco, durante el resto del turno:",
+   "• El blanco tiene **Atacar último**.",
+   "• El blanco no puede usar órdenes."
+  ],
+  "995a10dc78": [
+   "**Efecto:** Suma 1 al atributo Daño de las **Hachas torbellino** de esta unidad en los ataques que tomen como blanco a un **Héroe**."
+  ],
+  "bfb6db8ebb": [
+   "**Declara:** Si esta unidad está trabada o ha cargado este turno, puede llevar a cabo un movimiento de agruparse. A continuación, si esta unidad está trabada, debes designar 1 o más unidades enemigas como blanco(s) de los ataques de esta unidad.",
+   "**Efecto:** Resuelve los ataques de combate contra la(s) unidad(es) blanco. A continuación, tira un dado. Con 3+, retira esta unidad del campo de batalla y sitúala de nuevo en él a más de 3\" de toda unidad enemiga y completamente dentro de la zona de combate de otra unidad **Los Garranegras** amiga que no esté trabada."
+  ],
+  "96c767c48f": [
+   "**Efecto:** Si una unidad **Cámara de Perdición** amiga completamente a 12\" o menos de esta unidad usa la orden ‘Reagruparse’, recibes 3 puntos de reagrupamiento adicionales."
+  ],
+  "40fb02a97e": [
+   "**Efecto:** Tira un dado. Con 3+, elige 1 de los efectos siguientes:",
+   "• Durante el resto del turno, resta 1 a las tiradas para impactar de los ataques realizados por unidades enemigas mientras estén trabadas con esta unidad.",
+   "• **Cura (1D3)** a cada unidad **Forjados en la Tormenta** amiga dentro de la zona de combate de esta unidad."
+  ],
+  "3cd0a50912": [
+   "**Efecto:** Suma 3 a la puntuación de control de las unidades **Cámara Guerrera** amigas mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "a953293b0e": [
+   "**Efecto:** Toma como blanco una unidad **Cámara Guerrera** amiga que no sea **Héroe**, que no haya usado una habilidad de **Combatir** este turno y que esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad. Si es elegido para ello, suma 1 a las tiradas para impactar de los ataques del blanco durante el resto del turno."
+  ],
+  "08266b5293": [
+   "**Efecto:** Duplica el atributo Daño de **Thengavar** en los ataques de esta unidad que tomen como blanco **Monstruos**."
+  ],
+  "6a5e2ba099": [
+   "**Efecto:** Ignora los modificadores negativos a la puntuación de control de las unidades **Forjados en la Tormenta** amigas mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "83158d3f6a": [
+   "**Efecto:** Suma 1 al número de dados que se tiran al hacer tiradas de carga para esta unidad, hasta un máximo de 3."
+  ],
+  "0edb00ea80": [
+   "**Efecto:** Puedes repetir las tiradas de resistencia de las unidades **Cámara de Perdición** amigas mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "e72a0af0d5": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Si el blanco ha cargado este turno, aplica los efectos siguientes. Si no, tira un dado. Con 3+, aplica los efectos siguientes:",
+   "• Puedes retirar esta unidad del campo de batalla y situarla de nuevo a 1\" o menos del blanco.",
+   "• Resta 1 a las tiradas para impactar de los ataques del blanco durante el resto del turno."
+  ],
+  "9bd2814966": [
+   "**Declara:** Toma como blanco una unidad **Cámara de Perdición** amiga visible y completamente a 12\" o menos de esta unidad, y a continuación haz una tirada de cántico de 1D6.",
+   "**Efecto:** Si la tirada de cántico fue 7+, puedes tomar como segundo blanco otra unidad que pueda ser elegida. Hasta el inicio de tu siguiente turno, suma 1 al atributo Perforar de las armas de combate de cada blanco."
+  ],
+  "24fbe3be3c": [
+   "**Efecto:** Haz una tirada de resistencia de 1D6. Con 3+, esa habilidad no afecta a esta unidad."
+  ],
+  "7cb3f7f419": [
+   "**Efecto:** Esta unidad tiene una puntuación de control máxima de 1."
+  ],
+  "76f7cb27a0": [
+   "**Efecto:** Suma 1 a las tiradas para impactar de los ataques de disparo realizados por unidades **Cámara de Vanguardia** amigas si el blanco está a 9\" o menos de esta unidad."
+  ],
+  "6801a1ec24": [
+   "**Declara:** Si esta unidad ha sido situada este turno mediante la habilidad ‘Vástagos de la Tormenta’, toma como blanco hasta 3 unidades enemigas a 10\" o menos de ella.",
+   "**Efecto:** Tira 1D3 por cada blanco. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "306cd6a516": [
+   "**Declara:** Toma como blanco una unidad enemiga que haya cargado este turno y esté trabada con esta unidad.",
+   "**Efecto:** Tira un dado por cada miniatura de esta unidad. Si algún resultado es un 6, el blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "55cc17904c": [
+   "**Declara:** Si esta unidad ha cargado durante esta fase y la tirada de carga ha sido un 8+ sin modificar, toma como blanco una unidad enemiga a 1\" o menos de ella.",
+   "**Efecto:** El blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "0e685772b4": [
+   "**Efecto:** Suma 1 al atributo Daño de las **Hachas del trueno** de esta unidad si la unidad blanco tiene 10 o más miniaturas."
+  ],
+  "39c6ccd299": [
+   "**Declara:** Si esta unidad ha cargado durante esta fase, toma como blanco una unidad enemiga a 1\" o menos de ella.",
+   "**Efecto:** Tira 1D3. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "e67f180543": [
+   "**Declara:** Toma como blanco una unidad enemiga a la que se hayan asignado puntos de daño este turno por ataques realizados con las **Ballestas de andanada tormentosa** de esta unidad.",
+   "**Efecto:** Tira un dado. Con 2+, el blanco no puede usar la orden ‘Defensa total’ en la siguiente fase de combate."
+  ],
+  "fa8eca975c": [
+   "**Declara:** Designa una unidad enemiga a 12\" o menos de esta unidad que haya sido situada este turno. A continuación, toma como blanco hasta 3 unidades **Forjados en la Tormenta** amigas armadas con armas de disparo que estén a 12\" o menos de esa unidad enemiga.",
+   "**Efecto:** Tira 1D3 por cada blanco. Con 2+, inflige a esa unidad enemiga tantos daños mortales como el resultado."
+  ],
+  "ff86efa8dd": [
+   "**Efecto:** Suma 3 a la puntuación de control de esta unidad mientras esté disputando un objetivo completamente dentro de territorio amigo."
+  ],
+  "f92fd2a27b": [
+   "**Efecto:** Mientras algún **Héroe Los Garranegras** amigo esté completamente dentro de la zona de combate de esta unidad, tanto esta unidad como esas unidades amigas tienen **Salvaguarda (5+)**."
+  ],
+  "11a7973ea8": [
+   "**Efecto:** Designa un **Héroe Forjados en la Tormenta** amigo como protegido vinculado de esta unidad durante el resto de la batalla. Esta unidad puede usar esta habilidad mientras está en la reserva."
+  ],
+  "aac698fce3": [
+   "**Efecto:** Mientras el protegido vinculado de esta unidad esté dentro de la zona de combate de esta unidad, tanto esta unidad como ese protegido vinculado tienen **Salvaguarda (5+)**."
+  ],
+  "884947e4fe": [
+   "**Efecto:** Esta unidad tiene un alcance de coherencia de 2\"."
+  ],
+  "56b9e1a546": [
+   "**Declara:** Puedes tomar como blanco un **Caballero Hidalgo** amigo dentro de la zona de combate de esta unidad.",
+   "**Efecto:** Retira esta unidad del campo de batalla y sitúala de nuevo en él a más de 9\" de toda unidad enemiga. A continuación, si has designado un blanco, retíralo del campo de batalla y sitúalo de nuevo dentro de la zona de combate de esta unidad y a más de 9\" de toda unidad enemiga."
+  ],
+  "5ddf400855": [
+   "**Efecto:** Los **Memorianos** de esta unidad son marcadores. Hay 2 **Memorianos** por cada 3 miniaturas de esta unidad. Mientras alguno de los **Memorianos** de esta unidad esté en el campo de batalla, suma 1 a las tiradas de resistencia de esta unidad al usar la habilidad ‘Cámara de Perdición’.",
+   "Cada vez que saques un 1 sin modificar en una tirada de salvación para esta unidad, retira 1 de sus **Memorianos** del campo de batalla tras resolver la habilidad de **Ataque** (el punto de daño se inflige igualmente)."
+  ],
+  "9b3ce81088": [
+   "**Efecto:** Suma 1 al nivel de poder de esta unidad mientras esté disputando un objetivo."
+  ],
+  "14cebf25ee": [
+   "**Declara:** Toma como blanco una unidad visible a 12\" o menos del lanzador y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Si el blanco es una unidad amiga, tiene **Atacar primero** durante el resto del turno. Si el blanco es una unidad enemiga, tiene **Atacar último** durante el resto del turno."
+  ],
+  "e6a03680e2": [
+   "**Efecto:** Si esta unidad ha cargado este turno, tira un dado. Con 3+, esta unidad puede mover 2D6\". Puede atravesar las zonas de combate de unidades enemigas y terminar ese movimiento trabada. A continuación, designa una unidad enemiga sobre la que haya pasado esta unidad durante ese movimiento. Inflige 1D3 daños mortales a esa unidad enemiga."
+  ],
+  "0a8ee2825f": [
+   "**Efecto:** Cuando esta unidad use la orden ‘Arrollar’, inflige 1D3 daños mortales adicionales al blanco y suma 1D6\" a la distancia que esta unidad puede mover como parte de esa habilidad."
+  ],
+  "61cfc86fd5": [
+   "**Declara:** Si esta unidad ha cargado durante esta fase, toma como blanco una unidad enemiga a 1\" o menos de ella.",
+   "**Efecto:** Tira 1D3. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "9b369018cd": [
+   "**Efecto:** Si alguna unidad **Cámara Guerrera** amiga ha sido eliminada en esta batalla:",
+   "• Puedes repetir las tiradas de carga de esta unidad.",
+   "• Esta unidad tiene **Atacar primero** si ha cargado en el mismo turno."
+  ],
+  "a2d3fd99b4": [
+   "**Efecto:** Suma 2\" al atributo Movimiento de esta unidad mientras haya una unidad enemiga **Presa** en el campo de batalla. Además, suma 1 a las tiradas para impactar de los ataques de esta unidad que tomen como blanco a una unidad enemiga **Presa**."
+  ],
+  "d9de8934a7": [
+   "**Declara:** Toma como blanco una unidad enemiga.",
+   "**Efecto:** El blanco tiene la clave **Presa** durante el resto de la batalla."
+  ],
+  "7594d696c7": [
+   "**Efecto:** Si los ataques realizados con las **Hachas de choque** de esta unidad asignan algún punto de daño a una unidad enemiga, resta 1 a las tiradas para herir de los ataques de combate de esa unidad enemiga durante el resto del turno."
+  ],
+  "c994a790e2": [
+   "**Declara:** Si esta unidad ha cargado durante esta fase, toma como blanco una unidad enemiga trabada con ella.",
+   "**Efecto:** Esta unidad puede usar de inmediato una habilidad de **Disparar** como si fuera tu fase de disparo, pero todos sus ataques deben tomar como blanco a esa unidad enemiga. Las **Jabalinas golpeestelar** de esta unidad tienen A bocajarro durante esta fase."
+  ],
+  "ec55859dff": [
+   "**Declara:** Toma como blanco una unidad enemiga a la que se hayan asignado puntos de daño este turno por ataques realizados con las **Ballestas huracán** de esta unidad.",
+   "**Efecto:** Suma 1 a las tiradas para herir de los ataques de combate realizados por unidades **Cámara de Vanguardia** amigas que tomen como blanco a esa unidad enemiga durante el resto del turno."
+  ],
+  "522b4ca668": [
+   "**Efecto:** Si esta unidad no ha usado una habilidad de **Movimiento** este turno ni ha sido situada este turno, durante el resto del turno puede ignorar los efectos de la habilidad ‘Héroe protegido’ al designar los blancos de sus ataques de disparo."
+  ],
+  "4851d2b1ed": [
+   "**Efecto:** Suma 1 al atributo Daño de los **Mandobles celestiales** de esta unidad en los ataques que tomen como blanco una unidad enemiga con 5 o más miniaturas."
+  ],
+  "fd81e70147": [
+   "**Efecto:** Si los ataques de disparo de esta unidad han asignado algún punto de daño a una unidad enemiga este turno, suma 1 a las tiradas para impactar de los ataques realizados por unidades **Forjados en la Tormenta** amigas que tomen como blanco a esa unidad durante el resto del turno."
+  ],
+  "9c609a8fb5": [
+   "**Efecto:** Si esta unidad no ha cargado este turno y está trabada con una unidad enemiga que haya cargado este turno, tira un dado. Con 4+, esta unidad tiene **Atacar primero** durante el resto del turno."
+  ],
+  "3f14d486af": [
+   "**Efecto:** Esta unidad no sufre daño mortal por habilidades de **Retirarse**."
+  ],
+  "a2b00c500d": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco una unidad enemiga trabada con las dos unidades siguientes:",
+   "• Esta unidad.",
+   "• Una unidad amiga que no haya cargado este turno.",
+   "**Efecto:** Durante el resto del turno, suma 1 al atributo Daño de las armas de combate de esta unidad en los ataques que tomen como blanco a esa unidad enemiga."
+  ],
+  "046fa18212": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Resta 5 a la puntuación de control del blanco durante el resto del turno."
+  ],
+  "d1e163ab36": [
+   "**Efecto:** Esta unidad tiene **Atacar primero** durante el resto del turno."
+  ],
+  "8bde52025f": [
+   "**Declara:** Toma como blanco 1 de las armas de combate de esta unidad que no sea **Acompañante**.",
+   "**Efecto:** Durante el resto del turno:",
+   "• Divide a la mitad el atributo Ataques del arma blanco (redondeando al alza).",
+   "• Dobla el atributo Daño del arma blanco.",
+   "• Los ataques con el arma blanco logran impactos críticos con toda tirada para impactar de 3+ sin modificar."
+  ],
+  "26ca2cf0f7": [
+   "**Efecto:** Si una habilidad curaría o devolvería miniaturas muertas a una unidad enemiga mientras esté a 6\" o menos de esta unidad, esa habilidad no le cura ningún punto de daño ni le devuelve ninguna miniatura muerta."
+  ],
+  "88684837f9": [
+   "**Efecto:** Esta unidad no puede ser blanco de ataques de disparo salvo que la miniatura atacante esté a 9\" o menos de ella."
+  ],
+  "1e0fa0c5cc": [
+   "**Declara:** Designa una unidad **Cámara Extremis** amiga que haya cargado este turno.",
+   "**Efecto:** Tira un dado. Con 3+, esa unidad tiene **Atacar primero** durante el resto del turno."
+  ],
+  "d9d53a9cb9": [
+   "**Efecto:** Suma 1 a las tiradas para impactar de los ataques de combate realizados por unidades **Cámara Guerrera** amigas mientras estén completamente a 12\" o menos de alguna unidad **Forjados en la Tormenta** amiga que no sea **Héroe** ni **Bestia** y que no tenga la clave **Cámara Guerrera**."
+  ],
+  "09bd1edd66": [
+   "**Declara:** Designa una unidad **Cámara de Perdición** amiga.",
+   "**Efecto:** Esa unidad tiene **Salvaguarda (5+)** durante el resto del turno."
+  ],
+  "4992ba6249": [
+   "**Declara:** Designa una unidad **Cámara de Vanguardia** amiga que no haya usado una habilidad de **Movimiento** este turno y no esté trabada.",
+   "**Efecto:** Tira un dado. Con 3+, retira esa unidad del campo de batalla y sitúala de nuevo en cualquier punto del campo de batalla a más de 9\" de toda unidad enemiga."
+  ],
+  "f45a32ba9d": [
+   "**Declara:** Si hay más unidades **Forjados en la Tormenta** amigas en el campo de batalla que situadas en la reserva, designa una unidad **Forjados en la Tormenta** amiga que no haya sido desplegada.",
+   "**Efecto:** Sitúa esa unidad en la reserva, **en el Reino Celestial**. Ya ha sido desplegada."
+  ],
+  "8982cdb306": [
+   "**Declara:** Designa una unidad **Forjados en la Tormenta** amiga que esté **en el Reino Celestial**.",
+   "**Efecto:** Sitúa esa unidad en cualquier punto del campo de batalla a más de 9\" de toda unidad enemiga."
+  ],
+  "dc7e87ea36": [
+   "**Declara:** Toma como blanco una unidad de **Infantería** o **Caballería Forjados en la Tormenta** amiga que no sea **Única**, que empezara la batalla con 2 o más miniaturas y que haya sido eliminada.",
+   "**Efecto:** Sitúa a más de 9\" de toda unidad enemiga una unidad sustituta con la mitad de miniaturas de la unidad blanco (redondeando al alza)."
+  ],
+  "b1b569a528": [
+   "**Declara:** Designa una unidad **Forjados en la Tormenta** amiga que no haya usado esta habilidad en esta batalla para que la use.",
+   "**Efecto:** Durante el resto del turno, suma 1 a las tiradas para herir de los ataques de combate de esa unidad y suma 1 a las tiradas de salvación de esa unidad."
+  ],
+  "dc921c6f81": [
+   "**Efecto:** Cada vez que esta unidad sea situada mediante la habilidad ‘Vástagos de la Tormenta’, resta 1 a las tiradas para impactar de los ataques que tomen como blanco a esta unidad durante el resto de la ronda de batalla.",
+   "Además, cada vez que una unidad **Forjados en la Tormenta** amiga sea situada completamente a 12\" o menos de esta unidad mediante la habilidad ‘Vástagos de la Tormenta’, resta 1 a las tiradas para impactar de los ataques que tomen como blanco a esa unidad durante el resto de la ronda de batalla."
+  ],
+  "c602301c3b": [
+   "**Declara:** Si una unidad **Forjados en la Tormenta** amiga fue eliminada en el turno anterior, toma como blanco una unidad **Forjados en la Tormenta** amiga visible y completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** El blanco tiene **Salvaguarda (5+)** hasta el inicio de tu siguiente turno."
+  ],
+  "530863360f": [
+   "**Efecto:** Mientras esta unidad esté disputando un objetivo en territorio amigo, suma 3 a la puntuación de control de las unidades **Forjados en la Tormenta** amigas que disputen ese objetivo."
+  ],
+  "d2f432e6ab": [
+   "**Declara:** Si no hay un **Vórtice Celestial** amigo en el campo de batalla, designa un **Mago Forjados en la Tormenta** amigo para que lance este hechizo y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa un **Vórtice Celestial** completamente a 18\" o menos del lanzador y a más de 9\" de toda unidad enemiga."
+  ],
+  "2248216910": [
+   "**Declara:** Si no hay un **Cometa Flamaeterna** amigo en el campo de batalla, designa un **Mago Forjados en la Tormenta** amigo para que lance este hechizo y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa un **Cometa Flamaeterna** completamente a 18\" o menos del lanzador."
+  ],
+  "c0fcb50d9e": [
+   "**Declara:** Designa un **Sacerdote Forjados en la Tormenta** amigo para que entone esta plegaria, toma como blanco una unidad **Forjados en la Tormenta** amiga visible y completamente a 12\" o menos de él y haz una tirada de cántico de 1D6.",
+   "**Efecto:** **Cura (1D3)** al blanco. Si la tirada de cántico fue 8+, en su lugar **Cura (1D3)** a cada unidad Forjados en la Tormenta amiga visible y completamente a 12\" o menos de quien entona la plegaria."
+  ],
+  "1acca1140d": [
+   "**Declara:** Designa un **Sacerdote Forjados en la Tormenta** amigo para que entone esta plegaria, toma como blanco una unidad de **Infantería Forjados en la Tormenta** amiga visible y completamente a 12\" o menos de él y haz una tirada de cántico de 1D6.",
+   "**Efecto:** Suma 1 al atributo Ataques de las armas de combate del blanco hasta el inicio de tu siguiente turno. Si la tirada de cántico fue 12+, esta habilidad afecta a todas las unidades **Forjados en la Tormenta** amigas visibles y completamente a 12\" o menos de quien entona la plegaria."
+  ],
+  "e7cbdf0cb8": [
+   "**Declara:** Designa un **Sacerdote Forjados en la Tormenta** amigo para que entone esta plegaria, toma como blanco una unidad **Forjados en la Tormenta** amiga visible y completamente a 12\" o menos de él y haz una tirada de cántico de 1D6.",
+   "**Efecto:** Retira el blanco del campo de batalla y sitúalo de nuevo en él a más de 9\" de toda unidad enemiga. Además, si la tirada de cántico fue 8+, resta 1 a las tiradas para impactar de los ataques que tomen como blanco a esa unidad durante el resto de la ronda de batalla."
+  ],
+  "6851c47bad": [
+   "**Efecto:** Siempre que una unidad enemiga trabada con esta unidad se mueva o sea retirada del campo de batalla, tras resolver esa habilidad, si esa unidad enemiga está en el campo de batalla y no está trabada con esta unidad, inflígele 1D3 daños mortales."
+  ],
+  "30ed12ca3d": [
+   "**Efecto:** Las unidades enemigas no tienen la clave **Atacar primero** mientras estén trabadas con esta unidad.",
+   "**Nota de diseño:** Las unidades enemigas con **Atacar último** seguirían teniendo **Atacar último**; no se las trataría como si no tuvieran ni **Atacar primero** ni **Atacar último**."
+  ],
+  "065c4601ac": [
+   "**Efecto:** Cuando esta unidad es eliminada, recibes 3 **dados de rabia**."
+  ],
+  "0e6bef901b": [
+   "**Declara:** Designa un **Mago Forjados en la Tormenta** amigo para que lance este hechizo y toma como blanco la unidad enemiga visible más cercana a él que no haya sido blanco de esta habilidad este turno. Si 2 o más unidades enemigas visibles están empatadas como la más cercana, puedes elegir cuál es el blanco. A continuación, haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Inflige 1D3 daños mortales al blanco."
+  ],
+  "88a6b3b810": [
+   "**Declara:** Designa un **Mago Forjados en la Tormenta** amigo para que lance este hechizo, toma como blanco una unidad enemiga visible a 12\" o menos de él y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Resta 1 a las tiradas para herir de los ataques del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "cca19d1789": [
+   "**Declara:** Designa un **Mago Forjados en la Tormenta** amigo para que lance este hechizo, toma como blanco una unidad enemiga de **Infantería** o **Caballería** visible a 18\" o menos de él y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, resta 1 al número de dados que se tiran al hacer tiradas de carga para el blanco, hasta un mínimo de 1."
+  ],
+  "9591cf050e": [
+   "**Declara:** Toma como blanco enemigo una unidad enemiga visible a 18\" o menos de esta unidad. A continuación, puedes tomar como blanco amigo una unidad **Forjados en la Tormenta** amiga completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Gasta 1 **dado de rabia**. Si el **nivel de furia** de tu oponente es menor que el tuyo, debe incrementar en 1 su **nivel de furia**, hasta un máximo de 7.",
+   "A continuación, durante el resto del turno, mientras sea visible para esta unidad:",
+   "• Resta 1 a las tiradas de lanzamiento y a las tiradas de cántico del blanco enemigo.",
+   "• Suma 1 a las tiradas de lanzamiento y a las tiradas de cántico del blanco amigo."
+  ],
+  "f5ddde0ad5": [
+   "**Declara:** Si no hay un **Estrado Arcano** amigo en el campo de batalla, designa un **Mago Forjados en la Tormenta** amigo para que lance este hechizo, toma como blanco un **Héroe de Infantería Forjados en la Tormenta** amigo que no tenga **Volar** y esté completamente a 12\" o menos de él y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa un **Estrado Arcano** a ½\" o menos del blanco, visible para el lanzador y sin quedar trabado. A continuación, retira el blanco del campo de batalla y sitúalo sobre la plataforma de ese **Estrado Arcano**."
+  ]
+ },
+ "weapons": {
+  "Cometstrike Sceptre": "Cetro cometa",
+  "Ghal Maraz": "Ghal Maraz",
+  "Rain of Stars": "Lluvia de estrellas",
+  "Skybolt Bow": "Arco celestial",
+  "Stardrake’s Cavernous Jaws": "Fauces cavernosas de Dracoestelar",
+  "Templar Weapon": "Arma de templario",
+  "Sigmarite Runeblade and Warhammer": "Hoja rúnica y martillo de guerra de sigmarita",
+  "Spirit-scouring Flames": "Llamas purgaespíritus",
+  "Soulbreaker": "Rompealmas",
+  "Cthorak’s Ancient Claws": "Garras ancestrales de Cthorak",
+  "Axe of the Final Threshold": "Hacha del Umbral Último",
+  "Ariax’s Talons": "Garras de Ariax",
+  "Blazing Tempest": "Tempestad llameante",
+  "Drake-lord’s Talons": "Garras de señor dragón",
+  "Annihilating Jaws": "Fauces aniquiladoras",
+  "Valedictor’s Stave": "Bastón de valedictor",
+  "Star-blessed Weapon": "Arma bendecida por las estrellas",
+  "Draconic Flamestream": "Torrente de llamas dracónico",
+  "Aeonfire Blade": "Filo fuegoeterno",
+  "Draconith’s Fangs and Talons": "Colmillos y garras de draconita",
+  "Terminus Greatbow": "Gran arco Terminus",
+  "Judicator’s Warblade": "Hoja de guerra de ajusticiador",
+  "Questor Warblade": "Hoja de guerra de hidalgo",
+  "Relic Maul": "Maza reliquia",
+  "Sigmarite Warblade": "Hoja de guerra sigmarita",
+  "Apex Maw": "Fauces supremas",
+  "Abyssal Touch": "Toque abisal",
+  "Heavy Boltstorm Pistol": "Pistola tormentosa pesada",
+  "Starbound Blade and Shock Handaxe": "Filo estelar y hacha de choque",
+  "Gryph-charger’s Razor Beak": "Pico afilado de Grifocorcel",
+  "Weapons of Legend": "Armas de leyenda",
+  "Stormblast": "Estallido tormentoso",
+  "Dracoth’s Claws and Fangs": "Garras y colmillos de Dracoth",
+  "Thunderbolts of Azyr": "Rayos de Azyr",
+  "Uskavar, the Sunderer": "Uskavar, el Quebrantador",
+  "Blessed Warhammer": "Martillo de guerra bendito",
+  "Relic Hammer": "Martillo reliquia",
+  "The Blade Terminos": "El Filo Terminos",
+  "Staff of Abjuration": "Báculo de abjuración",
+  "Judgement Blade": "Espada del juicio",
+  "Hallowed Greataxe": "Gran hacha consagrada",
+  "Gryph-stalker’s Beak and Talons": "Pico y zarpas de Grifoacechante",
+  "Hallowed Glaive": "Guja consagrada",
+  "Morrgryph’s Talons": "Garras de Morrgrifo",
+  "Relic Boltstorm Pistol": "Pistola tormentosa reliquia",
+  "Whirlwind Axes": "Hachas torbellino",
+  "Hallowed Greatspear": "Gran lanza consagrada",
+  "Heldensen": "Heldensen",
+  "Calanax’s Claws and Fangs": "Garras y colmillos de Calanax",
+  "Thengavar": "Thengavar",
+  "Blade of the High Heavens": "Filo de los Cielos",
+  "Ariax’s Plunging Talons": "Garras en picado de Ariax",
+  "Beak and Claws": "Pico y garras",
+  "Meteoric Hammer": "Martillo meteórico",
+  "Meteoric Grandhammer": "Gran martillo meteórico",
+  "Lightning Hammer": "Martillo relámpago",
+  "Thunderaxe": "Hacha del trueno",
+  "Stormstrike Glaive": "Guja azotatormentas",
+  "Volleystorm Crossbow": "Ballesta de andanada tormentosa",
+  "Warblade": "Hoja de guerra",
+  "Vicious Beak and Claws": "Pico y garras feroces",
+  "Warhammer": "Martillo de guerra",
+  "Grandhammer": "Gran martillo",
+  "Typhoon Crossbow": "Ballesta tifón",
+  "Cyclone Sword and Axe": "Espada y hacha ciclón",
+  "Stormcharged Warhammer": "Martillo de guerra cargado de tormenta",
+  "Anda’s Celestial Talons": "Garras celestiales de Anda",
+  "Soulguard’s Halberd": "Alabarda de guardián de almas",
+  "Stormcall Javelin": "Jabalina llamatormentas",
+  "Questor Weapons": "Armas de hidalgo",
+  "Rune-blessed Weapons": "Armas con runas benditas",
+  "Azyrite Bolts": "Rayos azyritas",
+  "Valedictor Weapons": "Armas de valedictor",
+  "Drakerider’s Lance": "Lanza de jinete de draco",
+  "Drakerider’s Warblade": "Hoja de guerra de jinete de draco",
+  "Great Stormbow": "Arco largo tormentoso",
+  "Stormstrike Axe": "Hacha golpetormenta",
+  "Gryph-chargers’ Razor Beaks": "Pico y zarpas de Grifocorcel",
+  "Tempestuous Spear": "Lanza tempestuosa",
+  "Stormstrike Lance or Blade": "Lanza azotatormentas o filo",
+  "Gryph-charger’s Talons": "Espolones de Grifocorcel",
+  "Boltstorm Pistol": "Pistola tormentosa",
+  "Stormwrought Weapon": "Arma forjada en la tormenta",
+  "Shock Handaxe": "Hacha de choque",
+  "Starstrike Javelin": "Jabalina golpeestelar",
+  "Hurricane Crossbow": "Ballesta huracán",
+  "Heavy Stock": "Culata pesada",
+  "Longstrike Crossbow": "Ballesta tirolargo",
+  "Celestial Greatsword": "Mandoble celestial",
+  "Stormcaller Bow": "Arco invocatormentas",
+  "Stormblade": "Filo tormentoso",
+  "Stormspear": "Lanza tormentosa"
+ },
+ "gear": {
+  "3d18f145db": [
+   "Cada miniatura de esta unidad está armada con un Martillo de guerra.",
+   "• 1/5 de las miniaturas pueden sustituir su Martillo de guerra por un Gran martillo.",
+   "• El campeón no puede sustituir su arma."
+  ],
+  "6b58aeb6d1": [
+   "• Hendrick, el Lobo Plateado, está armado con una Espada y hacha ciclón.",
+   "• Rostus Martillobuey está armado con un Martillo de guerra cargado de tormenta.",
+   "• Shakana Filodorado está armada con una Ballesta tifón, y su águila estelar Anda está armada con Garras celestiales."
+  ],
+  "26dbe101ce": [
+   "Cada miniatura de esta unidad está armada con un Torrente de llamas dracónico, Colmillos y garras de draconita y 1 de las opciones siguientes:",
+   "• Lanza de jinete de draco",
+   "• Hoja de guerra de jinete de draco"
+  ],
+  "38f80f98ce": [
+   "Esta unidad está armada con un Hacha golpetormenta, Pico y zarpas de Grifocorcel y 1 de las opciones siguientes:",
+   "• Lanza tempestuosa",
+   "• Arco largo tormentoso"
+  ]
+ }
+}

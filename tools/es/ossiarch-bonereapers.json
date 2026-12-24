@@ -1,0 +1,454 @@
+{
+ "names": {
+  "unstoppable charge": "Carga Imparable",
+  "still their breath!": "¡Detened su Aliento!",
+  "the staff of spirits": "El Báculo de los Espíritus",
+  "the doom of traitors": "La Perdición de los Traidores",
+  "mortarch of sacrament": "Mortarca del Sacramento",
+  "curse of years": "Maldición de los Años",
+  "fractured command": "Mando Fracturado",
+  "mortarch of the necropolis": "Mortarca de la Necrópolis",
+  "supreme lord of the bonereaper legions": "Señor Supremo de las Legiones Cosechahuesos",
+  "you dare?!": "¡¿Os Atrevéis?!",
+  "aviarch spymaster": "Maestro de Espías Aviarca",
+  "master of cavalry": "Maestro de Caballería",
+  "deathrider commander": "Comandante de Jinetes de la Muerte",
+  "grind them to dust": "Reducidlos a Polvo",
+  "masterful charioteer": "Auriga Magistral",
+  "clinical efficiency": "Eficiencia Clínica",
+  "boneshaper": "Esculpehuesos",
+  "legion quartermaster": "Intendente de la Legión",
+  "refined creations": "Creaciones Refinadas",
+  "soul-guide": "Guía de Almas",
+  "soulreaper": "Siegaalmas",
+  "necrotic blast": "Explosión Necrótica",
+  "the staff of power": "El Báculo de Poder",
+  "hand of dust": "Mano de Polvo",
+  "invocation of nagash": "Invocación de Nagash",
+  "supreme lord of the undead": "Señor Supremo de los No Muertos",
+  "voice of nagash": "Voz de Nagash",
+  "mortal contract": "Contrato Mortal",
+  "master of the bone-tithe": "Maestro del Diezmo de Huesos",
+  "cowed into inaction": "Acobardada",
+  "bone cage": "Jaula de Huesos",
+  "bone harvest": "Cosecha de Huesos",
+  "repair construct": "Reparar Constructo",
+  "immortal bulwark": "Baluarte Inmortal",
+  "deathrider wedge": "Cuña de Jinetes de la Muerte",
+  "scything assault": "Asalto Segador",
+  "pinning attacks": "Ataques Inmovilizadores",
+  "ebon-wrought armour": "Armadura Forjada en Ébano",
+  "discharge armour": "Descargar Armadura",
+  "harbingers of death": "Heraldos de la Muerte",
+  "deathly barrage": "Andanada Mortífera",
+  "cursed stele": "Estela Maldita",
+  "shields of the legion": "Escudos de la Legión",
+  "necrocaches": "Necroalijos",
+  "no escaping the tithe": "Nadie Escapa del Diezmo",
+  "balefire braziers": "Braseros de Fuego Aciago",
+  "cursed flames": "Llamas Malditas",
+  "atavistic nightmares": "Pesadillas Atávicas",
+  "fourfold slayers": "Cuádruples Matadores",
+  "hunters unleashed": "Cazadores Desatados",
+  "bone-deep savagery": "Salvajismo en los Huesos",
+  "terminate their command": "Acabar con su Mando",
+  "the coldness of death": "La Frialdad de la Muerte",
+  "immortal elite": "Élite Inmortal",
+  "remorseless march": "Marcha Implacable",
+  "impassive retreat": "Retirada Impasible",
+  "ruthless extermination": "Exterminio Despiadado",
+  "pitiless assault": "Asalto Inmisericorde",
+  "inviolate legions": "Legiones Inviolables",
+  "grim sentinels": "Centinelas Sombríos",
+  "nadirite wedge": "Cuña de Nadirita",
+  "silent empire": "Imperio Silencioso",
+  "unfaltering pace": "Paso Firme",
+  "banner of old ossia": "Estandarte de la Vieja Osia",
+  "scarabaean cloak": "Capa escarabea",
+  "soulweb gem": "Gema redanímica",
+  "manufactured mind": "Mente manufacturada",
+  "immaculate defender": "Defensor inmaculado",
+  "imperious will": "Voluntad imperiosa",
+  "shard of the necris": "Fragmento de la Necris",
+  "blade of the nadir": "Filo del Nadir",
+  "amulet of gnosis": "Amuleto de gnosis",
+  "empower nadirite weapons": "Potenciar Armas de Nadirita",
+  "immolating flames": "Llamas Inmoladoras",
+  "drain vitality": "Drenar Vitalidad",
+  "perpetually empowered weapons": "Armas potenciadas a perpetuidad",
+  "elongated tibias": "Tibias alargadas",
+  "utterly unquestioning": "Completamente sumisos",
+  "summon nightmare predator": "Invocar Depredador de Pesadilla",
+  "summon bone-tithe shrieker": "Invocar Aullador del Diezmo de Huesos",
+  "summon soulstealer carrion": "Invocar Carroñero Robaalmas"
+ },
+ "abilities": {
+  "5b7d81ea77": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco cada unidad enemiga trabada con ella.",
+   "**Efecto:** Los blancos tienen **Atacar último** durante el resto del turno."
+  ],
+  "297005b5a0": [
+   "**Declara:** Designa como blanco una unidad amiga que no sea **Héroe de Caballería Osiarcas Cosechahuesos** completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Gasta 1 punto de **disciplina implacable**. Si esta unidad está trabada, no se gastan puntos de **disciplina implacable**. Las armas de combate del blanco tienen **Carga (+1 Daño)** durante el resto del turno."
+  ],
+  "aed38e7a08": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de las **Garras de Ébano de Razarak** es 3."
+  ],
+  "2e1db1a910": [
+   "**Efecto:** Suma 1 a las tiradas de lanzamiento de esta unidad. Cada vez que esta unidad lance con éxito un hechizo, **Cura (1)** a esta unidad después de que se haya resuelto esa habilidad de **Hechizo**."
+  ],
+  "36ef33d82b": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco una unidad enemiga trabada con ella.",
+   "**Efecto:** Tira 1D3. Suma 1 a la tirada si el blanco es un **Mago** o **Sacerdote**. Con 2+, suma una cantidad igual al resultado al atributo Ataques de las **Garras de Ébano de Razarak** de esta unidad durante el resto de la fase, pero mientras esta unidad esté trabada con el blanco, todos los ataques efectuados con esa arma esta fase deben tomar como blanco a esa unidad enemiga.",
+   "**Nota de los diseñadores:** Si el blanco es un **Mago** o **Sacerdote**, esta habilidad no puede fallar; sin embargo, igualmente debes hacer la tirada para determinar el número de ataques adicionales que genera."
+  ],
+  "fc11f5038b": [
+   "**Efecto:** Tira 2D6. Si el resultado supera la tirada de lanzamiento del hechizo, el hechizo es disipado, su efecto no se resuelve y esa habilidad de **Hechizo** no puede ser usada por unidades enemigas hasta el inicio de tu siguiente turno."
+  ],
+  "946c6e7d21": [
+   "**Declara:** Designa como blanco una unidad enemiga a 12\" o menos de esta unidad y visible para ella, y a continuación haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Tira 10 dados. Por cada 6:",
+   "• Da al blanco 1 punto de **marchitamiento necrótico**.",
+   "• Tira un dado adicional.",
+   "Por cada 5+ en esos dados adicionales, repite los puntos anteriores. Después, haz lo mismo por cada 4+ y luego por cada 3+. Por último, por cada 2+, da al blanco 1 punto de **marchitamiento necrótico** (no tires ningún dado adicional).",
+   "Después de una tirada, si el blanco tiene 8 o más puntos de **marchitamiento necrótico**, es eliminado automáticamente. En caso contrario, después de la última tirada, inflige al blanco una cantidad de daños mortales igual al número de puntos de **marchitamiento necrótico** que tenga. Después, esos puntos de **marchitamiento necrótico** se pierden."
+  ],
+  "609e0ba793": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el número que sigue a su clave **disciplina implacable** es 4."
+  ],
+  "ce5deeeab5": [
+   "**Efecto:** Suma 3 a las puntuaciones de control de las unidades de **Osiarcas Cosechahuesos** amigas visibles que hayan usado alguna habilidad de **disciplina implacable** este turno."
+  ],
+  "eadd2c475b": [
+   "**Declara:** Si esta unidad no está trabada, toma como blanco una unidad de **Osiarcas Cosechahuesos** amiga visible completamente a 12\" o menos de esta unidad que esté trabada y no haya usado una habilidad de **disciplina implacable** esta fase.",
+   "**Efecto:** Gasta una cantidad de puntos de **disciplina implacable** igual al atributo Salud del blanco. El blanco puede usar 2 habilidades de **Combatir** esta fase. Sin embargo, tras usar la primera, el blanco tiene **Atacar último** durante el resto del turno. Además, el blanco no puede usar habilidades de **disciplina implacable** durante el resto de la fase."
+  ],
+  "bdbf247528": [
+   "**Declara:** Esta unidad solo puede usar esta habilidad si al menos la mitad de las unidades de tu ejército inicial han sido eliminadas.",
+   "**Efecto:** Durante el resto de la ronda de batalla:",
+   "• Suma 5 al atributo Ataques de la **Inda-Khaat** de esta unidad.",
+   "• Suma 3 al atributo Ataques de **El Escudo Immortis** de esta unidad.",
+   "• Esta unidad no puede usar la habilidad ‘Señor Supremo de las Legiones Cosechahuesos’."
+  ],
+  "2ae2fe0387": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 18\" o menos de ella.",
+   "**Efecto:** Tira un dado. Con 3+, el blanco no puede usar órdenes durante el resto del turno."
+  ],
+  "72c36d9e69": [
+   "**Efecto:** Toma como blanco una unidad de **Jinetes de la Muerte Kavalos** amiga que no haya usado una habilidad de **Combatir** este turno y esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad. Si es elegido para ello, suma 1 a las tiradas para impactar de los ataques de combate del blanco durante el resto del turno."
+  ],
+  "da2075b6e2": [
+   "**Efecto:** Esta unidad y las unidades de **Jinetes de la Muerte Kavalos** amigas visibles completamente a 12\" o menos de esta unidad pueden mover 12\" en vez de 10\" cuando usen la habilidad ‘Cuña de Jinetes de la Muerte’."
+  ],
+  "d3041231fa": [
+   "**Declara:** Si esta unidad está trabada, toma como blanco a esta unidad y hasta 2 **Carruajes Kavalos** amigos visibles completamente a 12\" o menos de esta unidad y trabados.",
+   "**Efecto:** Por cada blanco:",
+   "• Haz un movimiento de agruparse.",
+   "• Después, elige una unidad enemiga trabada con el blanco y haz una tirada de 1D3. Con 2+, inflige a esa unidad enemiga tantos daños mortales como el resultado."
+  ],
+  "f1b650a1db": [
+   "**Declara:** Si esta unidad está trabada y ha cargado este turno, toma como blanco a esta unidad y hasta 2 **Carruajes Kavalos** amigos visibles que hayan cargado este turno, que estén completamente a 12\" o menos de esta unidad y que estén trabados.",
+   "**Efecto:** Cada blanco tiene **Salvaguarda** (5+) durante el resto del turno."
+  ],
+  "164aeed4b0": [
+   "**Efecto:** Toma como blanco una unidad de **Guardia Mortek**, **Triaxes Mortek** o **Trepador Mortek** amiga visible que no haya usado una habilidad de **Ataque** esta fase y esté completamente a 12\" o menos de esta unidad. Inmediatamente después de que se haya resuelto la habilidad de **Combatir** usada por esta unidad, el blanco puede ser elegido para usar una habilidad de **Disparo** como si fuera tu fase de disparo o bien una habilidad de **Combatir**. Si es elegido para ello:",
+   "• Suma 1 a las tiradas para impactar de los ataques del blanco durante el resto del turno.",
+   "• Las armas a distancia del blanco (si las tiene) tienen **A bocajarro** durante el resto del turno.",
+   "• Si el blanco usa una habilidad de **Disparo** y no está trabado, todos sus ataques de disparo deben tomar como blanco a unidades trabadas con esta unidad."
+  ],
+  "75fc460068": [
+   "**Declara:** Si esta unidad no está trabada, toma como blanco una unidad de **Guardia Mortek** o **Triaxes Mortek** amiga que haya sido eliminada.",
+   "**Efecto:** Sitúa una unidad sustituta con la mitad de las miniaturas de la unidad elegida como blanco (redondeando hacia arriba) completamente a 12\" o menos de esta unidad y no trabada."
+  ],
+  "be45c82b16": [
+   "**Efecto:** Cada vez que una unidad de **Osiarcas Cosechahuesos no Héroe** amiga completamente a 12\" o menos de esta unidad use la orden ‘Reagruparse’, puedes hacer 3 tiradas de reagrupamiento de 1D6 adicionales."
+  ],
+  "9c784dd252": [
+   "**Declara:** Toma como blanco una unidad de **Trepador Mortek**, **Cosechador Gothizzar**, **Propiciadores Morghast** o **Heraldos Morghast** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, suma 1 al atributo Perforar de las armas del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "e3d3b65b27": [
+   "**Declara:** Toma como blanco una unidad de **Osiarcas Cosechahuesos** amiga visible completamente a 12\" o menos del lanzador y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** El blanco tiene **Atacar primero** durante el resto del turno."
+  ],
+  "89dfa87b8f": [
+   "**Efecto:** Resta 1 a las tiradas para herir de los ataques de combate efectuados por unidades enemigas mientras estén trabadas con esta unidad."
+  ],
+  "bd783fc537": [
+   "**Declara:** Toma como blanco cada unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira 1D3 por cada blanco. Con 2+, inflige al blanco tantos daños mortales como el resultado. Después de que se haya resuelto esta habilidad, obtienes una cantidad de puntos de **disciplina implacable** igual al total de puntos de daño asignados por esta habilidad este turno."
+  ],
+  "e2bfcaec67": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, resta 3 a su nivel de poder."
+  ],
+  "4b5c978ef6": [
+   "**Efecto:** Suma 2 a las tiradas de lanzamiento de esta unidad mientras no haya fallado estrepitosamente el lanzamiento de ningún hechizo este turno. Si esta unidad falla estrepitosamente el lanzamiento de un hechizo, ignora la restricción que le impediría lanzar más hechizos este turno."
+  ],
+  "5f7e44a808": [
+   "**Declara:** Toma como blanco un **Héroe** o **Monstruo** enemigo visible trabada con esta unidad.",
+   "**Efecto:** Esconde un dado en una de tus manos o debajo de uno de dos recipientes adecuados. Tu oponente debe elegir una de tus manos o recipientes. Si elige el que esconde el dado, esta habilidad no tiene efecto. Si elige el que está vacío, el blanco es eliminado automáticamente."
+  ],
+  "bc767fa00e": [
+   "**Declara:** Esta unidad puede lanzar este hechizo más de una vez por fase. Toma como blanco una unidad visible completamente a 18\" o menos de esta unidad que no haya sido ya blanco de este hechizo este turno y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Si el blanco es una unidad enemiga, inflígele 1D3 daños mortales. Si el blanco es una unidad de **Muerte** amiga, elige 1 de los siguientes efectos:",
+   "• Devuelve a la unidad elegida como blanco una cantidad de miniaturas muertas con un atributo Salud combinado de hasta 3.",
+   "• El blanco tiene **Salvaguarda** (5+) hasta el inicio de tu siguiente turno."
+  ],
+  "b1fd6b93a6": [
+   "**Declara:** Toma como blanco una unidad de **Muerte** amiga que no sea **Héroe** ni **Única** y que haya sido eliminada.",
+   "**Efecto:** Sitúa una unidad sustituta idéntica al blanco completamente a 12\" o menos de esta unidad y a más de 9\" de todas las unidades enemigas."
+  ],
+  "bc850a0662": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 12\" o menos de ella.",
+   "**Efecto:** El blanco no puede ser elegido como blanco de habilidades que no sean **Básicas** usadas por otras unidades enemigas ni verse afectado por ellas durante el resto del turno."
+  ],
+  "8bb2291d82": [
+   "**Declara:** Designa como blanco una unidad enemiga a 18\" o menos de esta unidad y visible para ella, y a continuación haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, cada vez que el blanco sea elegido para usar una habilidad **Básica**, haz una tirada de 1D3 como reacción. Con 2+, inflige al blanco tantos daños mortales como el resultado. Si el blanco es eliminado por esta habilidad, no resuelvas el efecto de esa habilidad de **Básica**."
+  ],
+  "d3d8c93f9a": [
+   "**Efecto:** Tu oponente debe elegir 1 de los siguientes efectos:",
+   "**Pagar el Diezmo:** Tu oponente debe elegir una unidad de su ejército del campo de batalla como blanco. No puede elegir una **Manifestación** ni un elemento de terreno. Después:",
+   "• Inflige 1D6 daños mortales al blanco.",
+   "• Hasta el inicio de tu siguiente turno, el blanco no puede ser curado, ni recibir miniaturas muertas, ni ser sustituido.",
+   "**Negar a los Osiarcas lo que les Corresponde:** Elige 1 de los siguientes efectos:",
+   "• Obtienes 4 puntos de **disciplina implacable**.",
+   "• Designa un objetivo que no controles. Durante el resto del turno, suma 5 a las puntuaciones de control de las unidades de **Osiarcas Cosechahuesos** amigas mientras estén disputando ese objetivo.",
+   "• Durante el resto del turno, suma 2 al atributo Ataques y 6\" al atributo Alcance de la **Mirada de la muerte** de esta unidad."
+  ],
+  "877e5a311c": [
+   "**Declara:** Toma como blanco un **Héroe** enemigo visible a 18\" o menos de esta unidad y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, cada vez que una unidad enemiga dentro de la zona de combate del blanco use una orden, a menos que tu oponente gaste 1 **dado de rabia** para usar esa orden, la orden no tiene efecto, sigue contando como usada y los puntos de mando gastados para usarla se pierden."
+  ],
+  "94c2726203": [
+   "**Efecto:** Esta unidad está **llena** o **vacía**. Empieza la batalla **llena**."
+  ],
+  "4b3976f453": [
+   "**Efecto:** Tira un dado por cada unidad enemiga que haya sido eliminada esta batalla. Suma 1 a cada tirada si esta unidad ha usado una habilidad de **Combatir** este turno. Si alguno de los resultados es de 4+, esta unidad está **llena**."
+  ],
+  "a60c75832e": [
+   "**Declara:** Si esta unidad está **llena**, toma como blanco una unidad de **Osiarcas Cosechahuesos** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Devuelve 1 miniatura muerta a la unidad elegida como blanco. Si el blanco tiene un atributo Salud de 1, devuélvele 3 miniaturas muertas en su lugar. Después, esta unidad pasa a estar **vacía**."
+  ],
+  "2c443742f6": [
+   "**Declara:** Toma como blanco una unidad enemiga que haya cargado este turno y esté trabada con esta unidad.",
+   "**Efecto:** Salvo la habilidad de arma **Acompañante**, las habilidades de arma de los ataques de combate del blanco no tienen efecto durante el resto del turno."
+  ],
+  "53bca37ffc": [
+   "**Declara:** Si esta unidad ha cargado este turno, elige una unidad enemiga trabada con ella como blanco enemigo. Después, puedes elegir un **Soberano Kavalos** amigo dentro de la zona de combate de esta unidad como blanco amigo.",
+   "**Efecto:** Inflige 1D3 daños mortales al blanco enemigo. Inflige otros 1D3 daños mortales al blanco enemigo si elegiste un blanco amigo. Después, esta unidad y el blanco amigo (si lo hay) pueden mover 10\". Pueden mover a través de la zona de combate de unidades enemigas, pero no pueden terminar ese movimiento trabados."
+  ],
+  "f9cd35f44f": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco una unidad enemiga trabada con ella.",
+   "**Efecto:** Inflige 1D3 daños mortales al blanco. Después, puedes retirar esta unidad del campo de batalla y situarla de nuevo a 1\" o menos del blanco."
+  ],
+  "30495a7673": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 18\" o menos de ella.",
+   "**Efecto:** Si esta unidad está completamente a 12\" o menos de un **Soberano Kavalos en Carruaje** amigo, aplica el efecto de abajo. Si no, tira un dado. Con 3+, aplica el efecto de abajo.",
+   "• Inflige 1 daño mortal al blanco.",
+   "• El blanco no puede hacer movimientos de agruparse durante el resto del turno."
+  ],
+  "01935b32b1": [
+   "**Efecto:** Esta unidad tiene **Salvaguarda** (3+) contra los puntos de daño infligidos por habilidades de **Hechizo**, habilidades de **Plegaria** y habilidades usadas por **Manifestaciones**."
+  ],
+  "cd504b6446": [
+   "**Declara:** Toma como blanco un **Mago Osiarcas Cosechahuesos** amigo visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, suma 1 a las tiradas de lanzamiento del blanco durante el resto del turno."
+  ],
+  "cf05a82a10": [
+   "**Efecto:** Después de que se haya resuelto esa habilidad de **Disparo**, si todos los ataques de esta unidad tomaron como blanco a la misma unidad enemiga, tira un dado. Suma 1 a la tirada si esta unidad está completamente a 12\" o menos de un **Mortesano Formahuesos** amigo, y suma 1 a la tirada si algún otro **Trepador Mortek** amigo eligió a esa unidad enemiga como blanco de todos sus ataques de disparo este turno. Con 4+, el blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "f1c2b536a6": [
+   "**Efecto:** Durante el resto del turno:",
+   "• Las armas a distancia de esta unidad tienen **Anti Terreno de facción** **(+1 Perforar)**.",
+   "• Suma 1 al atributo Daño de las armas a distancia de esta unidad en los ataques que tomen como blanco a elementos de terreno de facción."
+  ],
+  "c45c023132": [
+   "**Efecto:** Resta 1 al atributo Perforar de las armas usadas en ataques efectuados como parte de esa habilidad de Ataque que tomen como blanco a alguna unidad de **Osiarcas Cosechahuesos** amiga dentro de la zona de combate de esta unidad."
+  ],
+  "29a7fcfcf5": [
+   "**Declara:** Toma como blanco cada unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira 1D3 por cada blanco. Con 2+, inflige al blanco tantos daños mortales como el resultado. Después, esta unidad puede mover 6\". Puede atravesar las zonas de combate de unidades enemigas, pero no puede acabar ese movimiento trabada."
+  ],
+  "fba14dcf71": [
+   "**Declara:** Si no hay unidades enemigas a 6\" o menos de esta unidad, toma como blanco un elemento de terreno a 3\" o menos de esta unidad.",
+   "**Efecto:** Retira esta unidad del campo de batalla y sitúala de nuevo completamente a 3\" o menos del blanco y a más de 9\" de todas las unidades enemigas."
+  ],
+  "483e651c29": [
+   "**Efecto:** Los **Braseros de Fuego Aciago** de esta unidad son marcadores. Hay 2 **Braseros de Fuego Aciago** por cada 10 miniaturas de esta unidad. Después de situar esta unidad en el campo de batalla por primera vez, sitúa su **Braseros de Fuego Aciago** junto a ella."
+  ],
+  "8a6900bc2b": [
+   "**Efecto:** Después de que se haya resuelto esa habilidad de **Disparo**, si todos los ataques de esta unidad tomaron como blanco a la misma unidad enemiga y esta unidad tiene algún **Brasero de Fuego Aciago** junto a ella, sitúa 1 de esos **Braseros de Fuego Aciago** junto a esa unidad enemiga."
+  ],
+  "df3c8c59a2": [
+   "**Efecto:** Mientras alguno de los **Braseros de Fuego Aciago** de esta unidad esté junto a una unidad enemiga, resta 3 a las puntuaciones de control de las unidades enemigas dentro de la zona de combate de esa unidad enemiga.",
+   "Si una habilidad fuera a curar a una unidad enemiga o devolverle miniaturas muertas mientras alguno de los **Braseros de Fuego Aciago** de esta unidad esté junto a ella, esa habilidad no la cura ni le devuelve ninguna miniatura muerta. En su lugar, sitúa esos **Braseros de Fuego Aciago** junto a esta unidad."
+  ],
+  "84b9f203bc": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira una cantidad de dados igual al número de miniaturas de la unidad elegida como blanco. Inflige 1 daño mortal al blanco por cada 6. Si esta unidad tiene 3 o más miniaturas, en su lugar inflige 1 daño mortal al blanco por cada 5+."
+  ],
+  "4e0f1e7291": [
+   "**Efecto:** Esta unidad puede usar la habilidad ‘Movimiento normal’ como si fuera tu fase de movimiento."
+  ],
+  "42bc86fc9f": [
+   "**Efecto:** Esta unidad puede moverse 3\". Si puede pasar a estar trabada, debe hacerlo. Si estaba trabada al inicio del movimiento, debe acabar ese movimiento trabada."
+  ],
+  "af85ca75f8": [
+   "**Declara:** Si esta unidad está trabada, toma como blanco un **Héroe** enemigo visible a 12\" o menos de esta unidad.",
+   "**Efecto:** Si el blanco está a más de 3\" de todas las demás unidades enemigas, aplica el efecto de abajo. Si no, tira un dado. Con 3+, aplica el efecto de abajo.",
+   "Retira esta unidad del campo de batalla y sitúala de nuevo a 1\" o menos del blanco."
+  ],
+  "6d4a6b2072": [
+   "**Efecto:** Si los ataques de combate de esta unidad han eliminado a un Héroe enemigo este turno, tu oponente debe reducir su **nivel de furia** a 0."
+  ],
+  "9bf07f84ab": [
+   "**Declara:** Debes usar esta habilidad si hay algún **Héroe Osiarcas Cosechahuesos** amigo en el campo de batalla. Toma como blanco una unidad **Héroe Osiarcas Cosechahuesos** amiga.",
+   "**Efecto:** Obtienes una cantidad de puntos de **disciplina implacable** igual al número que sigue a la clave **disciplina implacable** del blanco. Al final de la ronda de batalla, los puntos de **disciplina implacable** no gastados se pierden."
+  ],
+  "d8b11e87db": [
+   "**Declara:** Elige una unidad de **Osiarcas Cosechahuesos** amiga que no haya usado una habilidad de **disciplina implacable** esta fase para usar esta habilidad.",
+   "**Efecto:** Gasta 1 punto de **disciplina implacable**. Suma 3\" al atributo Movimiento de esa unidad durante el resto de la fase. Esa unidad no puede usar habilidades de **Correr** durante el resto del turno."
+  ],
+  "800ee27d8b": [
+   "**Declara:** Elige una unidad de **Osiarcas Cosechahuesos** amiga que no haya usado una habilidad de **disciplina implacable** esta fase para usar esta habilidad.",
+   "**Efecto:** Gasta 1 punto de **disciplina implacable**. Durante el resto del turno, esa unidad puede usar habilidades de **Carga** aunque haya usado una habilidad de **Retirarse** en el mismo turno."
+  ],
+  "1dba7d1b30": [
+   "**Usada por:** La unidad que usa esa habilidad de **Disparo**.",
+   "**Efecto:** Gasta 1 punto de **disciplina implacable**. Resta 1 a las tiradas de salvaguarda contra los puntos de daño infligidos por ataques efectuados como parte de esa habilidad de **Disparo**."
+  ],
+  "5a5d25d4b4": [
+   "**Usada por:** La unidad que usa esa habilidad de **Combatir**.",
+   "**Efecto:** Gasta 1 punto de **disciplina implacable**. Suma 1 a las tiradas para herir de los ataques efectuados como parte de esa habilidad de **Combatir**."
+  ],
+  "d5fb6eb70f": [
+   "**Usada por:** Una unidad de **Osiarcas Cosechahuesos** amiga que sea blanco de esa habilidad de **Ataque**. Las unidades de **Osiarcas Cosechahuesos** amigas pueden usar esta habilidad más de una vez por fase.",
+   "**Efecto:** Gasta 1 punto de **disciplina implacable**. Esa unidad tiene **Salvaguarda** (5+) contra los puntos de daño infligidos por ataques efectuados como parte de esa habilidad de **Ataque**."
+  ],
+  "e9ef2ba436": [
+   "**Efecto:** Las armas de combate usadas por unidades de **Osiarcas Cosechahuesos** amigas tienen **Anti Carga (+1 Perforar)** mientras estén completamente dentro de territorio neutral o completamente a 6\" o menos tanto de territorio enemigo como de territorio amigo."
+  ],
+  "05cf1c47d6": [
+   "**Declara:** Elige una unidad de **Osiarcas Cosechahuesos** amiga que haya cargado este turno para usar esta habilidad.",
+   "**Efecto:** Tira un dado. Con 3+, las armas de combate de esta unidad, incluidas las armas de **Acompañante**, tienen **Crít. (2 Impactos)** durante el resto del turno."
+  ],
+  "5b4d133dc5": [
+   "**Declara:** Toma como blanco una unidad enemiga.",
+   "**Efecto:** Tira un dado. Con 3+, hasta el inicio de tu siguiente turno, el blanco tiene una puntuación de control máxima de 1 mientras esté dentro de territorio neutral o de tu territorio."
+  ],
+  "f0d8db3e51": [
+   "**Usada por:** La unidad que usa esa habilidad de **Correr**",
+   "**Efecto:** Si sacas 1-3 al determinar la distancia que puede mover esa unidad, puedes usar un valor de 4 en su lugar."
+  ],
+  "769caee5bf": [
+   "**Efecto:** Al resolver esa orden, puedes gastar puntos de reagrupamiento de las siguientes maneras adicionales:",
+   "• Por cada punto de reagrupamiento gastado, **Cura (1)** a otra unidad de **Osiarcas Cosechahuesos no Héroe** amiga visible completamente a 12\" o menos de esta unidad.",
+   "• Puedes gastar una cantidad de puntos de reagrupamiento igual al atributo Salud de esa unidad para devolver una miniatura muerta a una unidad de **Osiarcas Cosechahuesos** amiga visible completamente a 12\" o menos de esta unidad."
+  ],
+  "8e0e5f49c5": [
+   "**Efecto:** Retira esta unidad del campo de batalla y sitúala de nuevo en el campo de batalla a más de 9\" de toda unidad enemiga."
+  ],
+  "809ca446b6": [
+   "**Declara:** Esta unidad solo puede usar esta habilidad si ha sido eliminada este turno.",
+   "**Efecto:** Sitúa en el campo de batalla una unidad sustituta idéntica a esta unidad completamente dentro de territorio amigo y no trabada. Después, asigna a la unidad sustituta una cantidad de puntos de daño igual a su atributo Salud menos 1 (no se pueden hacer tiradas de salvaguarda contra esos puntos de daño)."
+  ],
+  "07ce97e193": [
+   "**Efecto:** Al elegir un **Héroe Osiarcas Cosechahuesos** amigo como blanco de la habilidad ‘Élite Inmortal’ en esta ronda de batalla, puedes elegir un **Héroe Osiarcas Cosechahuesos** amigo que haya sido eliminado."
+  ],
+  "d711d15485": [
+   "**Efecto:** Ignora el primer punto de daño asignado a cada unidad de **Infantería Osiarcas Cosechahuesos** amiga en la fase de combate mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "384ff38bd0": [
+   "**Efecto:** Toma como blanco una unidad enemiga trabada con esa unidad que no es **Héroe** y que no haya cargado este turno. Tira 1D3. Con 2+, inflige al blanco tantos daños mortales como el resultado. Esta unidad puede usar esta habilidad más de una vez por fase, pero solo una vez por habilidad de **Combatir**."
+  ],
+  "fb136ee4f0": [
+   "**Efecto:** Si la tirada para impactar sin modificar de un ataque que tome como blanco a esta unidad es de 1-4 y esta unidad no ha cargado en el mismo turno, el ataque falla y la secuencia de ataque termina."
+  ],
+  "1a62394edd": [
+   "**Efecto:** Elige 1 de las armas de combate de esta unidad que no sea de **Acompañante**. Durante el resto de la batalla, cada vez que hagas una tirada para herir sin modificar de 6 en un ataque de combate efectuado con esa arma, inflige 1D3 daños mortales al blanco del ataque después de que se haya resuelto la habilidad de **Combatir**."
+  ],
+  "1eb728eeb0": [
+   "**Efecto:** Las habilidades de **Retirarse** no infligen daños mortales a las unidades de **Osiarcas Cosechahuesos** amigas mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "31f95aa4a0": [
+   "**Declara:** Elige un **Mago Osiarcas Cosechahuesos** amigo para lanzar este hechizo, toma como blanco una unidad de **Osiarcas Cosechahuesos** amiga visible completamente a 12\" o menos de él y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Las armas de combate del blanco tienen **Crít. (2 Impactos)** hasta el inicio de tu siguiente turno. Si todas las armas de combate del blanco que no sean de **Acompañante** tenían **Crít. (2 Impactos)** cuando fue elegido como blanco de esta habilidad, en su lugar los ataques de combate del blanco logran impactos críticos con tiradas para impactar sin modificar de 5+ hasta el inicio de tu siguiente turno.",
+   "Las unidades de **Osiarcas Cosechahuesos** amigas pueden verse afectadas por esta habilidad varias veces."
+  ],
+  "bdb6f8167d": [
+   "**Declara:** Elige un **Mago Osiarcas Cosechahuesos** amigo para lanzar este hechizo, toma como blanco una unidad de **Osiarcas Cosechahuesos** amiga visible completamente a 12\" o menos de él y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, cada vez que un ataque de combate mate una miniatura de la unidad elegida como blanco y esa miniatura estuviera trabada con la unidad atacante, tira una cantidad de dados igual al atributo Salud del blanco. Por cada 5+, inflige 1 daño mortal a la unidad atacante tras resolver la habilidad **Combatir**."
+  ],
+  "419d0a60c5": [
+   "**Declara:** Designa un **Mago Osiarcas Cosechahuesos** amigo para que lance este hechizo, toma como blanco una unidad enemiga visible a 12\" o menos de él y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, resta 1 a las tiradas para impactar de los ataques del blanco y resta 1 a las tiradas de salvación del blanco."
+  ],
+  "4b1924e750": [
+   "**Efecto:** Las armas de combate de esta unidad, incluidas las armas de **Acompañante**, tienen **Crít. (2 Impactos)**."
+  ],
+  "fb9db77dec": [
+   "**Efecto:** Puedes repetir las tiradas de carga de esta unidad."
+  ],
+  "c52567b392": [
+   "**Efecto:** La primera vez en cada ronda de batalla que esta unidad use una habilidad de **disciplina implacable**, no se gastan puntos de disciplina implacable."
+  ],
+  "0def32a723": [
+   "**Declara:** Si no hay ningún **Depredador de Pesadilla** amigo en el campo de batalla, elige un **Mago Osiarcas Cosechahuesos** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa un **Depredador de Pesadilla** completamente a 12\" o menos del lanzador, visible para él y a más de 9\" de todas las unidades enemigas."
+  ],
+  "b230c304ba": [
+   "**Declara:** Si no hay ningún **Aullador del Diezmo de Huesos** amigo en el campo de batalla, elige un **Mago Osiarcas Cosechahuesos** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa un **Aullador del Diezmo de Huesos** completamente a 12\" o menos del lanzador, visible para él y a más de 9\" de todas las unidades enemigas."
+  ],
+  "4ca5038ea6": [
+   "**Declara:** Si no hay ningún **Carroñero Robaalmas** amigo en el campo de batalla, elige un **Mago Osiarcas Cosechahuesos** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa un **Carroñero Robaalmas** completamente a 12\" o menos del lanzador, visible para él y a más de 9\" de todas las unidades enemigas."
+  ]
+ },
+ "weapons": {
+  "The Dark Lance": "La Lanza Oscura",
+  "Kavalos Steed’s Hooves, Teeth and Barbed Tails": "Cascos, dientes y colas hirientes de corcel Kavalos",
+  "Zefet-kar and Khenash-an": "Zefet-kar y Khenash-an",
+  "Razarak’s Ebon Claws": "Garras de ébano de Razarak",
+  "Inda-Khaat": "Inda-Khaat",
+  "The Shield Immortis": "El Escudo Immortis",
+  "Retinue Blades": "Hojas del séquito",
+  "Commander’s Blade": "Espada de comandante",
+  "Chariot Steeds’ Fangs and Claws": "Colmillos y garras de los corceles del carruaje",
+  "Commander’s Weapon": "Arma de comandante",
+  "Ossified Talons": "Garras osificadas",
+  "Soulmason’s Staff": "Báculo de Formaalmas",
+  "Soulreaper Scythe": "Guadaña de Siegaalmas",
+  "Alakanash, the Staff of Power": "Alakanash, el Báculo de Poder",
+  "Zefet-nebtar, the Mortis Blade": "Zefet-nebtar, la Hoja Mortis",
+  "Gaze of Death": "Mirada de la muerte",
+  "Staff of Retribution": "Báculo del castigo",
+  "Soulcrusher Weapons": "Armas aplastaalmas",
+  "Dread Halberd": "Alabarda pavorosa",
+  "Kavalos Blades": "Hojas Kavalos",
+  "Kavalos Steed’s Hooves and Teeth": "Cascos y dientes de corcel Kavalos",
+  "Charioteers’ Weapons": "Armas de los aurigas",
+  "Spirit Weapons": "Armas espirituales",
+  "Dread Catapult": "Catapulta del pavor",
+  "Attendants’ Crawler Tools": "Herramientas de los asistentes del Trepador",
+  "Nadirite Blades": "Hojas de nadirita",
+  "Reaper’s Blades": "Hojas de segador",
+  "Osseous Bow": "Arco óseo",
+  "Nadirite Dagger": "Daga de nadirita",
+  "Stalker Blades": "Filos acechantes",
+  "Cohort Weapons": "Armas de la cohorte"
+ },
+ "gear": {},
+ "when": {
+  "Once Per Turn, Reaction: Opponent declared a SPELL ability for a unit within 18\" of this unit": "Una vez por turno, Reacción: El oponente ha declarado una habilidad de Hechizo con una unidad a 18\" o menos de esta unidad",
+  "Once Per Turn (Army), Reaction: You declared a SHOOT ability for this unit": "Una vez por turno (ejército), Reacción: Has declarado una habilidad de Disparo con esta unidad",
+  "Once Per Phase (Army), Reaction: Opponent declared an ATTACK ability that targeted a visible OSSIARCH BONEREAPERS unit within this unit’s combat range": "Una vez por fase (ejército), Reacción: El oponente ha declarado una habilidad de Ataque que toma como blanco a una unidad de Osiarcas Cosechahuesos visible dentro de la zona de combate de esta unidad",
+  "Once Per Turn (Army), Reaction: You declared a Shoot ability for a unit that has not used a RELENTLESS DISCIPLINE ability this phase": "Una vez por turno (ejército), Reacción: Has declarado una habilidad de Disparo con una unidad que no haya usado una habilidad de Disciplina implacable esta fase",
+  "Reaction: You declared a FIGHT ability for a unit that has not used a RELENTLESS DISCIPLINE ability this phase": "Reacción: Has declarado una habilidad de Combatir con una unidad que no haya usado una habilidad de Disciplina implacable esta fase",
+  "Reaction: Opponent declared an ATTACK ability": "Reacción: El oponente ha declarado una habilidad de Ataque",
+  "Reaction: You declared a RUN ability for a friendly OSSIARCH BONEREAPERS unit": "Reacción: Has declarado una habilidad de Correr con una unidad de Osiarcas Cosechahuesos amiga",
+  "Reaction: You declared the ‘Rally’ command for a visible Ossiarch Bonereapers unit wholly within 12\" of this unit": "Reacción: Has declarado la orden ‘Reagruparse’ con una unidad de Osiarcas Cosechahuesos visible completamente a 12\" o menos de esta unidad",
+  "Reaction: You declared a FIGHT ability for a non-HERO OSSIARCH BONEREAPERS unit wholly within 12\" of this unit": "Reacción: Has declarado una habilidad de Combatir con una unidad de Osiarcas Cosechahuesos no Héroe completamente a 12\" o menos de esta unidad"
+ }
+}

@@ -1,0 +1,330 @@
+{
+ "names": {
+  "extract power": "Extraer Poder",
+  "stoked fanaticism": "Fanatismo Avivado",
+  "molten mending": "Reparación Fundida",
+  "unholy stampede": "Estampida Impía",
+  "daemonic resilience": "Resiliencia Daemónica",
+  "immolating presence": "Presencia Inmoladora",
+  "peerless among daemonsmiths": "Sin Par entre los Herreros Daemónicos",
+  "the curse of stone": "La Maldición de Piedra",
+  "pitiless trampling": "Pisoteo Despiadado",
+  "master of daemonic power": "Amo del Poder Daemónico",
+  "black-hearted conqueror": "Conquistador de Negro Corazón",
+  "’fight, you scum!\"": "¡Luchad, Escoria!",
+  "leech realm-magic": "Absorber Magia del Reino",
+  "calamitous shockwave": "Onda de Choque Calamitosa",
+  "zealous counter-attack": "Contraataque Fervoroso",
+  "crush the unworthy": "Aplastar a los Indignos",
+  "bull-charge": "Carga de Toro",
+  "hungering flames": "Llamas Hambrientas",
+  "watch them burn": "Vedlos Arder",
+  "engine of domination": "Ingenio de Dominación",
+  "daemonic strength": "Fuerza Daemónica",
+  "all must burn!": "¡Que Todo Arda!",
+  "disposable lackeys": "Lacayos Prescindibles",
+  "sacred gongs": "Gongs Sagrados",
+  "disciplined march": "Marcha Disciplinada",
+  "conquered lands": "Tierras Conquistadas",
+  "hateful hail": "Andanada de Odio",
+  "manglers of metal": "Destrozametales",
+  "scorched remains": "Restos Calcinados",
+  "calculated trajectory": "Trayectoria Calculada",
+  "ruinous bombardment": "Bombardeo Ruinoso",
+  "zealous acolytes": "Acólitos Fervorosos",
+  "harness daemonic power": "Recabar Poder Daemónico",
+  "reserves of daemonic power": "Reservas de Poder Daemónico",
+  "leave the land in ruin": "Dejar la Tierra en Ruinas",
+  "amassed legions": "Legiones Congregadas",
+  "experimental munitions": "Municiones Experimentales",
+  "bulls of the ziggurat": "Toros del Zigurat",
+  "arcane dominance": "Dominio Arcano",
+  "servile automaton": "Autómata servil",
+  "’fire, you worms!’": "¡Fuego, Gusanos!",
+  "an eye for weakness": "Saber ver la debilidad",
+  "scroll of petrification": "Pergamino de Petrificación",
+  "gauntlets of punishment": "Guanteletes de castigo",
+  "crucible of spite": "Crisol del rencor",
+  "gem of utorak": "Gema de Utorak",
+  "casque of belittlement": "Casquete del vilipendio",
+  "horn of the bullfather": "Cuerno del Padre Toro",
+  "infernal motivators": "Motivadores infernales",
+  "earthwrack stabilisers": "Estabilizadores rompetierra",
+  "bullfather’s scorn": "Desprecio del Padre Toro",
+  "hateful fractures": "Fracturas de Odio",
+  "ashen smog": "Niebla de Ceniza",
+  "molten metal": "Metal Fundido",
+  "black flames of hashut": "Llamas Negras de Hashut",
+  "furnace blessing": "Bendición del Horno",
+  "storm of obsidian shards": "Tormenta de Esquirlas de Obsidiana"
+ },
+ "abilities": {
+  "68b9baa267": [
+   "**Efecto:** Si esta unidad está disputando un objetivo, un Lugar de poder o un elemento de terreno y ese objetivo, **Lugar de poder** o elemento de terreno tiene una ficha de desolación amiga, da a esta unidad 1 punto de ritual."
+  ],
+  "144a2dea5c": [
+   "**Efecto:** Ignora el primer punto de daño asignado a cada unidad de **Herreros Infernales de Hashut no Hobgrot** amiga en cada fase mientras esté completamente a 6\" o menos de esta unidad. Suma 6\" al alcance de esta habilidad por cada **punto de poder daemónico** que tenga esta unidad."
+  ],
+  "be1b6fe0b9": [
+   "**Declara:** Toma como blanco una **Máquina de Guerra Herreros Infernales de Hashut** amiga completamente a 6\" o menos de esta unidad. Suma 6\" al alcance de esta habilidad por cada **punto de poder daemónico** que tenga esta unidad.",
+   "**Efecto:** **Cura (1D3+X)** al blanco, donde **X** es el número de **puntos de poder daemónicos** que tenga esta unidad."
+  ],
+  "4540c073c4": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Cuernos y pezuñas** es 4."
+  ],
+  "6ce7a0691e": [
+   "**Efecto:** Mientras una unidad de **Caballería Herreros Infernales de Hashut** amiga esté completamente a 12\" o menos de esta unidad:",
+   "• Esa unidad puede usar una habilidad de **Retirarse** y aun así usar habilidades de **Carga** más adelante en el turno.",
+   "• Las habilidades de **Retirarse** no infligen daños mortales a esa unidad."
+  ],
+  "79133f91cd": [
+   "**Efecto:** Aplica el efecto siguiente que corresponda al número de **puntos de poder daemónicos** (PPD) que tenga esta unidad:",
+   "• **PPD / Efecto**",
+   "• **1**: Esta unidad tiene **Salvaguarda** (6+).",
+   "• **2**: Esta unidad tiene **Salvaguarda** (5+).",
+   "• **3**: Esta unidad tiene **Salvaguarda** (4+) contra el daño infligido por **Hechizos**, **Plegarias** y habilidades usadas por **Manifestaciones**. En caso contrario, tiene **Salvaguarda** (5+)."
+  ],
+  "8ded428112": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Si el resultado supera el atributo Salud del blanco, 1 miniatura de la unidad elegida como blanco muere."
+  ],
+  "fd1a832b9f": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de las **Cuernos y Pezuñas de Ghorrakos** es 4."
+  ],
+  "d3e3150dd1": [
+   "**Efecto:** Aplica el efecto de abajo que corresponda al número de puntos de poder daemónicos (PPD) que tenga esta unidad:",
+   "• **PPD / Efecto**",
+   "• **1**: Esta unidad tiene **Salvaguarda** (6+).",
+   "• **2**: Suma 1 a las tiradas de lanzamiento de esta unidad. Además, esta unidad tiene **Salvaguarda** (5+).",
+   "• **3**: Suma 2 a las tiradas de lanzamiento de esta unidad. Además, esta unidad tiene **Salvaguarda** (4+) contra el daño infligido por **Hechizos**, **Plegarias** y habilidades usadas por **Manifestaciones**. En caso contrario, tiene **Salvaguarda** (5+)."
+  ],
+  "3c59e1b64e": [
+   "**Declara:** Elige un punto del campo de batalla a 9\" o menos de esta unidad y luego elige un segundo punto del campo de batalla a 9\" o menos del primer punto. Traza una línea entre el lanzador y el primer punto, y otra entre el primer y el segundo punto. Cada unidad enemiga por la que pasen las líneas es un blanco. A continuación, haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Tira 1D3 por cada blanco. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "d98a377801": [
+   "**Declara:** Si esta unidad ha cargado durante esta fase, toma como blanco una unidad enemiga a 1\" o menos de ella.",
+   "**Efecto:** Inflige 1D3 daños mortales al blanco. Después, tira 2D6. Esta unidad puede mover una distancia de hasta el valor de la tirada. Durante ese movimiento, esta unidad puede pasar a través de miniaturas de la unidad elegida como blanco, pero debe terminar ese movimiento trabada."
+  ],
+  "0050a469f8": [
+   "**Efecto:** Retira hasta un total de 3 puntos de poder daemónicos de cualquier combinación de unidades amigas completamente a 18\" o menos de esta unidad. Después, asígnalos a una unidad de **Herreros Infernales de Hashut no Hobgrot** amiga distinta completamente a 18\" o menos de esta unidad."
+  ],
+  "4a961aade1": [
+   "**Efecto:** Suma 3 a la puntuación de control de las unidades **Infantería Herreros Infernales de Hashut** amigas mientras estén completamente a 6\" o menos de esta unidad. Suma 6\" al alcance de esta habilidad por cada **punto de poder daemónico** que tenga esta unidad."
+  ],
+  "24b6a31d7f": [
+   "**Efecto:** Toma como blanco una unidad de **Infantería Herreros Infernales de Hashut no Héroe** amiga que no haya usado una habilidad de **Combatir** este turno y que esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad. Si es elegida para ello, suma 1 al atributo Ataques de sus armas de combate durante el resto del turno."
+  ],
+  "352fa662f5": [
+   "**Efecto:**",
+   "• Suma 1 a las tiradas de lanzamiento y a las tiradas de disipación de esta unidad hasta el inicio de tu siguiente turno.",
+   "• Puedes elegir un objetivo o elemento de terreno que tenga una **ficha de desolación** amiga y que esta unidad esté disputando. Si lo haces, suma 1 al nivel de poder de esta unidad durante el resto de la batalla y luego retira esa **ficha de desolación** del campo de batalla. Esta unidad puede verse afectada por esta habilidad varias veces y los efectos son acumulativos."
+  ],
+  "5f5926f28b": [
+   "**Declara:** Toma como blanco hasta 3 unidades enemigas trabadas con esta unidad.",
+   "**Efecto:** Tira 1D6 por cada blanco. Si el resultado es inferior a tu **nivel de furia**, durante el resto del turno:",
+   "• El blanco no puede usar la habilidad ‘Erupción de furia’.",
+   "• Al resolver la secuencia de daño del blanco, tu oponente no puede gastar **dados de rabia** como parte de la habilidad ‘Luchar pese al dolor’.",
+   "• Suma 1 al atributo Perforar de las armas usadas en ataques que tomen como blanco a esa unidad enemiga."
+  ],
+  "aeacfd27ec": [
+   "**Efecto:** Suma 1 a las tiradas de carga de esta unidad por cada **punto de poder daemónico** que tenga."
+  ],
+  "2118aaabc8": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco una unidad enemiga visible a 1\" o menos de ella.",
+   "**Efecto:** Tira un dado por cada miniatura de esta unidad. Suma a cada tirada el número de **puntos de poder daemónicos** que tenga esta unidad. Inflige 1 daño mortal al blanco por cada 6+."
+  ],
+  "9ac493f4fd": [
+   "**Efecto:** Durante el resto del turno, el atributo Daño de los **Cohetes Hashu-Zharr** de esta unidad es 5 si el blanco es un **Monstruo** o una **Máquina de Guerra**."
+  ],
+  "7f4140eb8c": [
+   "**Efecto:** Tira una cantidad de dados igual al número de **puntos de poder daemónicos** que tenga esta unidad por cada otra unidad enemiga dentro de la zona de combate del blanco de los ataques de disparo de esta unidad. Por cada 3+, inflige 1 daño mortal a la unidad enemiga por la que se hace la tirada."
+  ],
+  "747620a68c": [
+   "**Efecto:** Si esta unidad está trabada con algún **Héroe** enemigo, puede usar 2 habilidades de **Combatir** esta fase. Sin embargo, después de usar la primera, esta unidad tiene **Atacar último** durante el resto de la fase y solo puede ser elegida para usar una segunda habilidad de **Combatir** si sigue trabada con algún **Héroe** enemigo."
+  ],
+  "fc154d1346": [
+   "**Efecto:** Por cada **punto de poder daemónico** que tenga esta unidad:",
+   "• Suma 1\" a su atributo Movimiento.",
+   "• Suma 1 al atributo Ataques de sus armas."
+  ],
+  "62ef41afe2": [
+   "**Declara:** Toma como blanco 2 o más unidades enemigas visibles a 8\" o menos de esta unidad.",
+   "**Efecto:** Durante el resto del turno, suma 2 al atributo Ataques de los **Cañones Inmoladores** de esta unidad por cada unidad elegida como blanco de esta habilidad, pero cada vez que esta unidad use una habilidad de **Disparo**, debe tomar como blanco a cada una de esas unidades con al menos 3 de sus ataques."
+  ],
+  "82cb74f878": [
+   "**Efecto:** Esta unidad puede usar inmediatamente la habilidad ‘Movimiento normal’ como si fuera tu fase de movimiento."
+  ],
+  "3743bc7a48": [
+   "**Efecto:** Los **Portagongs** de esta unidad son marcadores. Hay 1 **Portador de gong** por cada **Músico** de esta unidad. Si esta unidad usa la orden ‘Reagruparse’, como reacción puedes retirar un **Portador de gong** para hacer una tirada de reagrupamiento de 1D6 adicional."
+  ],
+  "edf2922c66": [
+   "**Efecto:** Al hacer tiradas de correr por esta unidad, si sacas 1-3, puedes usar un valor de 4 en su lugar."
+  ],
+  "6a73118870": [
+   "**Declara:** Si esta unidad está disputando un objetivo que controles, toma como blanco una unidad de **Herreros Infernales de Hashut no Hobgrot** amiga completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, da al blanco 1 **punto de poder daemónico**.",
+   "**Nota de los diseñadores:** No puedes hacer más de una tirada por cada objetivo en cada turno, sin importar cuántas unidades amigas con esta habilidad estén disputando ese objetivo."
+  ],
+  "346582d3c8": [
+   "**Declara:** Si esta unidad usó una habilidad **Disparo** en este turno y todos sus ataques tomaron como blanco la misma unidad enemiga, esa unidad enemiga es el blanco.",
+   "**Efecto:** Tira un dado y suma el número de miniaturas enemigas de la unidad elegida como blanco muertas por los ataques de esta unidad este turno. Si el resultado es de 6+, el blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "e18ffa3b77": [
+   "**Efecto:** Suma 1 al atributo Perforar de las armas a distancia de esta unidad por cada **punto de poder daemónico** que tenga esta unidad."
+  ],
+  "d2775121e4": [
+   "**Declara:** Si esta unidad ha usado una habilidad de **Disparo** este turno y todos sus ataques tomaron como blanco a la misma unidad de **Infantería** enemiga, esa unidad enemiga es el blanco.",
+   "**Efecto:** Tira un dado. Con 3+, resta una cantidad igual al resultado a la puntuación de control del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "4d46a5e0ee": [
+   "**Efecto:** Suma 1 a las tiradas para impactar de los ataques de disparo de esta unidad que tomen como blanco unidades enemigas de 5 o más miniaturas y que estén a más de 12\" de esta unidad."
+  ],
+  "4b00f9f30b": [
+   "**Declara:** Si esta unidad usó una habilidad **Disparo** en este turno y todos sus ataques tomaron como blanco la misma unidad enemiga, esa unidad enemiga es el blanco.",
+   "A continuación, puedes tomar como blancos adicionales tantas unidades enemigas a 6\" o menos del blanco como **puntos de poder daemónicos** tenga esta unidad.",
+   "**Efecto:** Tira 1D6 por cada blanco. Con 3+, esa unidad no puede usar órdenes hasta el inicio de tu siguiente turno."
+  ],
+  "08651f1d68": [
+   "**Efecto:**",
+   "• Suma 1 al atributo Ataques de las armas de combate de esta unidad mientras esté disputando un objetivo que no controles.",
+   "• Suma 10 a la puntuación de control de esta unidad mientras esté disputando un objetivo que controles."
+  ],
+  "8992b82aaf": [
+   "**Efecto:** Debes usar esta habilidad al inicio de cada uno de tus turnos. Retira todos los **puntos de poder daemónicos** de cada unidad amiga. Después, obtienes 1 **punto de poder daemónico** por cada **ficha de desolación** amiga del campo de batalla.",
+   "Después, asigna tus **puntos de poder daemónicos** a unidades de **Herreros Infernales de Hashut no Hobgrot** amigas. Cada unidad puede tener un máximo de 3 **puntos de poder daemónicos**. Los **puntos de poder daemónicos** sin asignar se pierden.",
+   "**Nota de los diseñadores:** Las unidades que no son **Hobgrot** tienen habilidades que se vuelven más potentes según cuántos puntos de poder daemónicos tengan. Recomendamos usar dados de colores para llevar la cuenta del número de puntos que tiene cada unidad."
+  ],
+  "1bcdb90554": [
+   "**Declara:** Toma como blanco una unidad de **Herreros Infernales de Hashut no Hobgrot** amiga que no tenga **puntos de poder daemónicos**.",
+   "**Efecto:** Da 2 **puntos de poder daemónicos** al blanco."
+  ],
+  "3f6f118f5c": [
+   "**Declara:** Toma como blanco un elemento de terreno u objetivo que no tenga una **ficha de desolación** amiga y esté disputado por una unidad de **Herreros Infernales de Hashut** amiga que no esté trabada.",
+   "**Efecto:** Da al blanco una **ficha de desolación**."
+  ],
+  "637caa0437": [
+   "**Efecto:** Cada vez que una unidad de **Herreros Infernales de Hashut** amiga dentro de la zona de combate de una unidad de **Infantería Herreros Infernales de Hashut** amiga con 1 o más **puntos de poder daemónicos** use la orden ‘Reagruparse’, puedes hacer 3 tiradas de reagrupamiento de 1D6 adicionales."
+  ],
+  "9ac3694067": [
+   "**Efecto:** Las armas a distancia usadas por unidades de **Herreros Infernales de Hashut** amigas tienen **Crít. (2 Impactos)** mientras tengan 2 o más **puntos de poder daemónicos**."
+  ],
+  "56c248512e": [
+   "**Efecto:** Suma 1\" al atributo Movimiento de las unidades de **Herreros Infernales de Hashut** amigas por cada **punto de poder daemónico** que tenga esa unidad."
+  ],
+  "0ef669e796": [
+   "**Efecto:** Suma 1 a las tiradas de lanzamiento, a las tiradas de cántico, a las tiradas de disipación y a las tiradas de destierro de los **Magos Herreros Infernales de Hashut** y **Sacerdotes** amigos mientras estén completamente a 12\" o menos de otro **Mago Herreros Infernales de Hashut** o **Sacerdote** amigo con 1 o más **puntos de poder daemónicos**."
+  ],
+  "90d0e6fac0": [
+   "**Declara:** Toma como blanco una unidad de **Autómata Herreros Infernales de Hashut** amiga dentro de la zona de combate de esta unidad.",
+   "**Efecto:** Durante el resto de la batalla, el blanco es el guardaespaldas de esta unidad y se aplican los siguientes efectos:",
+   "• Mientras esta unidad esté trabada y su guardaespaldas esté dentro de su zona de combate, su guardaespaldas tiene **Atacar primero**.",
+   "• Si esta unidad es **Infantería**, tiene **Salvaguarda** (5+) mientras su guardaespaldas esté dentro de su zona de combate."
+  ],
+  "870aa5c4ab": [
+   "**Declara:** Toma como blanco una unidad de **Infantería Herreros Infernales de Hashut** amiga que no esté trabada y que esté completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** El blanco puede usar inmediatamente la habilidad ‘Disparo’ como si fuera tu fase de disparo. Todos los ataques deben tomar como blanco a la misma unidad enemiga, y la unidad enemiga elegida como blanco de los ataques debe haber cargado esta fase. Si la tirada para impactar sin modificar de cualquiera de esos ataques es de 1-5, el ataque falla y la secuencia de ataque termina."
+  ],
+  "dc818136c0": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 18\" o menos de ella.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, suma 1 a las tiradas para herir de los ataques de combate efectuados por unidades de **Herreros Infernales de Hashut** amigas que tomen como blanco a esa unidad enemiga."
+  ],
+  "f935257509": [
+   "**Declara:** Designa como blanco una unidad **Herreros Infernales de Hashut** amiga completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Durante el resto del turno:",
+   "• El blanco tiene **Salvaguarda** (2+).",
+   "• El blanco no puede usar habilidades que no sean pasivas ni ser elegido como blanco de habilidades amigas",
+   "• Las unidades enemigas pueden ignorar la zona de combate del blanco a efectos de movimiento y carga.",
+   "• Las unidades enemigas pueden ignorar al blanco a efectos de situarse en el campo de batalla, pero no pueden situarse sobre el blanco."
+  ],
+  "6bc0dda231": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 12\" o menos de ella.",
+   "**Efecto:** Tira 1D3. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "8d4be08def": [
+   "**Efecto:** Da hasta 3 **puntos de poder daemónicos** a esta unidad. Sin embargo, no puedes asignar ni dar más **puntos de poder daemónicos** a esta unidad durante el resto de la batalla."
+  ],
+  "fb578fc8f8": [
+   "**Efecto:** Si esta unidad no es un Mago, tiene **Mago** (2) hasta el inicio de tu siguiente turno.",
+   "Si esta unidad es un **Mago**, hasta el inicio de tu siguiente turno:",
+   "• Suma 1 al nivel de poder de esta unidad.",
+   "• Suma 1D3 a las tiradas de lanzamiento de esta unidad."
+  ],
+  "5961f50943": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira una cantidad de dados igual a tu **nivel de furia**. Si esta unidad ha cargado este turno, suma 1 a cada tirada. Inflige 1 daño mortal al blanco por cada 3+."
+  ],
+  "7e602fa7ae": [
+   "**Declara:** Toma como blanco una unidad de **Herreros Infernales de Hashut** amiga visible. Después, puedes elegir una unidad de **Hobgrotz Vándaloz** amiga visible como segundo blanco.",
+   "**Efecto:** Retira cada blanco del campo de batalla y sitúalos de nuevo completamente a 7\" o menos del borde del campo de batalla y a más de 9\" de todas las unidades enemigas."
+  ],
+  "a1c3e2411d": [
+   "**Efecto:** Suma 2\" al atributo Movimiento de esta unidad."
+  ],
+  "44c1821c97": [
+   "Efecto: Suma 1 al atributo Perforar de las armas de combate de esta unidad si no ha cargado en el mismo turno."
+  ],
+  "ea98d703a9": [
+   "**Efecto:** Puedes gastar 1 **dado de rabia**. Si lo haces:",
+   "• Aplica el efecto de abajo.",
+   "• Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7.",
+   "Si no, tira un dado. Con 3+, aplica el efecto de abajo.",
+   "Las armas a distancia de esta unidad tienen **Crít. (2 Impactos)** hasta el inicio de tu siguiente turno. Si todas las armas a distancia de esta unidad ya tienen **Crít. (2 Impactos)**, en su lugar los ataques de disparo de esta unidad logran impactos críticos con tiradas para impactar sin modificar de 5+ hasta el inicio de tu siguiente turno."
+  ],
+  "7bf0d2ea33": [
+   "**Declara:** Designa un **Mago Herreros Infernales de Hashut** amigo para que lance este hechizo, toma como blanco una unidad enemiga visible a 18\" o menos de él y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Reduce a la mitad el atributo Movimiento del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "a4c9f925a1": [
+   "**Declara:** Elige un **Mago Herreros Infernales de Hashut** amigo para lanzar este hechizo, toma como blanco un elemento de terreno visible a 18\" o menos de él que tenga una ficha de desolación amiga y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Ese elemento de terreno tiene la habilidad ‘Oscurecedor’ (Terreno, 1.2) hasta el inicio de tu siguiente turno. Después, haz una tirada de 1D3 por cada unidad enemiga que dispute el elemento de terreno elegido. Con 2+, inflige a esa unidad una cantidad de daño igual al resultado."
+  ],
+  "f396a8513b": [
+   "**Declara:** Designa un **Mago Herreros Infernales de Hashut** amigo para que lance este hechizo, toma como blanco una unidad enemiga visible a 18\" o menos de él y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Tira una cantidad de dados igual a la tirada de lanzamiento sin modificar. Inflige 1 daño mortal al blanco por cada resultado que iguale o supere el atributo Salvación del blanco."
+  ],
+  "fc4645fe11": [
+   "**Declara:** Elige un **Sacerdote Herreros Infernales de Hashut** amigo para entonar esta plegaria, toma como blanco una unidad enemiga visible a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Tira una cantidad de dados igual al número de miniaturas de la unidad elegida como blanco. Inflige 1 daño mortal al blanco por cada 5+. Si la tirada de cántico fue de 8+, en su lugar inflige 1 daño mortal al blanco por cada 4+."
+  ],
+  "8be7e7b6f4": [
+   "**Declara:** Elige un **Sacerdote Herreros Infernales de Hashut** amigo para entonar esta plegaria, toma como blanco una unidad de **Herreros Infernales de Hashut** amiga visible completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Suma 1 al atributo Perforar de las armas de combate del blanco durante el resto del turno. Si la tirada de cántico fue de 8+, las armas de combate de esa unidad tienen además Crít. (mortal) durante el resto del turno."
+  ],
+  "f4f8e7fe4f": [
+   "**Declara:** Elige un **Sacerdote Herreros Infernales de Hashut** amigo para entonar esta plegaria, toma como blanco una unidad enemiga visible a 18\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Inflige 1D3 daños mortales al blanco y resta 3 a la puntuación de control del blanco durante el resto del turno. Si la tirada de cántico fue 10+, puedes tomar como segundo blanco otra unidad que pueda ser elegida."
+  ]
+ },
+ "weapons": {
+  "Black Hammer of Hashut": "Martillo Negro de Hashut",
+  "Hurled Daemonfire": "Fuego daemónico arrojado",
+  "Darkiron Talon": "Garra de hierro oscuro",
+  "Infernal Staff": "Báculo infernal",
+  "Horns and Hooves": "Cuernos y pezuñas",
+  "Ruinous Torrents": "Torrentes ruinosos",
+  "Dumakaz": "Dumakaz",
+  "Ghorrakos’s Horns and Hooves": "Cuernos y pezuñas de Ghorrakos",
+  "Daemonflame Glaive": "Guja de llama daemónica",
+  "Thrice-cursed Glaive": "Guja tres veces maldita",
+  "Brazen Mauls": "Mazas de bronce",
+  "Hashu-Zharr Rockets": "Cohetes Hashu-Zharr",
+  "Artillerist Weapons": "Armas de artillero",
+  "Bane Maces": "Mazas de perdición",
+  "Immolation Cannons": "Cañones inmoladores",
+  "Horns and Pummelling Strikes": "Cuernos y golpes brutales",
+  "Scavenged Weapons": "Armas de rapiña",
+  "Hashutite Blade": "Hoja hashutita",
+  "Hashutite Spear": "Lanza de Hashut",
+  "Grizmalok Blunderbusses": "Trabucos Grizmalok",
+  "Weapon Butt": "Golpe de culata",
+  "Karagthrun Flamehurlers": "Arrojallamas Karagthrun",
+  "Torrent of Ruinous Energy": "Ráfaga de energía ruinosa"
+ },
+ "gear": {},
+ "when": {
+  "Reaction: You declared the ‘Counter-charge’ command for this unit": "Reacción: Has declarado la orden ‘Contracarga’ con esta unidad",
+  "Reaction: You declared a SHOOT ability for this unit and all of its attacks targeted the same enemy unit": "Reacción: Has declarado una habilidad de Disparo con esta unidad y todos sus ataques toman como blanco a la misma unidad enemiga",
+  "Once Per Turn (Army), Start of Your Turn": "Una vez por turno (ejército), Inicio de tu turno"
+ }
+}

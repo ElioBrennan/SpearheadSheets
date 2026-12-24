@@ -1,0 +1,819 @@
+{
+ "names": {
+  "runic crucible": "Crisol Rúnico",
+  "deathly candlelight": "Luz de Vela Mortecina",
+  "ominous presence": "Presencia Ominosa",
+  "incandescent incineration": "Incineración Incandescente",
+  "the flames of aqshy": "Las Llamas de Aqshy",
+  "in for the kill": "Directos a la Yugular",
+  "hidden murderer": "Asesino Oculto",
+  "protective focus": "Foco Protector",
+  "portents of battle": "Presagios de Batalla",
+  "storm of shemtek": "Tormenta de Shemtek",
+  "ghurish ferocity": "Ferocidad Ghurita",
+  "aura of protection": "Aura de Protección",
+  "searing beam of light": "Haz de luz abrasador",
+  "’at them, you curs!’": "¡A por ellos, chuchos!",
+  "relentless hunters": "Cazadores Implacables",
+  "right tools for the job": "Las Herramientas Adecuadas",
+  "full power!": "¡A Plena Potencia!",
+  "overheating": "Sobrecalentamiento",
+  "special ammunition": "Munición Especial",
+  "direct the gyrocorps": "Dirigir los Girocuerpos",
+  "all aboard!": "¡Todos a Bordo!",
+  "full charge!": "¡Carga Total!",
+  "sally forth": "Salida Audaz",
+  "under the shadow of black wings": "Bajo la Sombra de las Alas Negras",
+  "indiscriminate slaughter": "Matanza Indiscriminada",
+  "lantern of all-knowledge": "Farol de la Omnisciencia",
+  "realmsphere mastery": "Dominio de las Esferas de los Reinos",
+  "the four corners of the realms": "Los Cuatro Confines de los Reinos",
+  "’for sigmar! for glory!’": "¡Por Sigmar! ¡Por la Gloria!",
+  "run down the foe": "Arrollar al Enemigo",
+  "attendant relic envoy": "Emisario Reliquia Acompañante",
+  "front-line commander": "Comandante de Primera Línea",
+  "piercing bloodroar": "Rugido Sangriento Penetrante",
+  "tactical acumen": "Perspicacia Táctica",
+  "coordinate attacks": "Ataques Coordinados",
+  "guardian and mentor": "Guardián y Mentor",
+  "weapons of banishment": "Armas de Destierro",
+  "prowling ash panther": "Pantera de Ceniza al Acecho",
+  "harrying attacks": "Ataques de Hostigamiento",
+  "fluid combat style": "Estilo de Combate Fluido",
+  "consecrate the land": "Consagrar la Tierra",
+  "the great wheel turns": "La Gran Rueda Gira",
+  "vessel of sigmar": "Recipiente de Sigmar",
+  "runes of spellbreaking": "Runas Rompehechizos",
+  "forgefire": "Fuego de Forja",
+  "cruel sacrifice": "Sacrificio Cruel",
+  "word of pain": "Palabra de Dolor",
+  "dark sorcery": "Hechicería Oscura",
+  "feed on life force": "Alimentarse de la Fuerza Vital",
+  "command underlings": "Mandar a los Subordinados",
+  "division commander": "Comandante de División",
+  "more pressure!": "¡Más Presión!",
+  "lead from the front": "Liderar desde el Frente",
+  "paralysing venom": "Veneno Paralizante",
+  "combat tactician": "Estratega de Combate",
+  "ancestral grudgebearer": "Portador de Agravios Ancestrales",
+  "fearless leader": "Líder Audaz",
+  "unquenchable faith": "Fe Inextinguible",
+  "sigmar’s blessing": "Bendición de Sigmar",
+  "crucible of rage": "Crisol de Rabia",
+  "swift shots": "Disparos Veloces",
+  "steel and sorcery": "Acero y Hechicería",
+  "merciless conquerors": "Conquistadores Despiadados",
+  "sow havoc": "Sembrar el Caos",
+  "storm of iron-tipped bolts": "Tormenta de Virotes de Punta de Hierro",
+  "scythed runners": "Cuchillas Segadoras",
+  "bestial instincts": "Instintos Bestiales",
+  "coven guard": "Guardia del Aquelarre",
+  "severing strike": "Golpe Cercenador",
+  "glorious martyrs": "Mártires Gloriosos",
+  "storm of steel": "Tormenta de Acero",
+  "freeguild adjutants": "Ayudantes del Gremio Libre",
+  "seize the souls": "Apresar las Almas",
+  "field surgery": "Cirugía de Campaña",
+  "lurking spymaster": "Maestro de Espías Acechante",
+  "fortified position": "Posición Fortificada",
+  "blackpowder squire": "Escuderos Polvoranegra",
+  "not one step back": "Ni un Paso Atrás",
+  "break them upon the walls": "Que se Estrellen contra los Muros",
+  "cinders and ashes": "Ascuas y Cenizas",
+  "steel of helm and heart": "Acero en el Yelmo y el Corazón",
+  "aggressive defenders": "Defensores Agresivos",
+  "open the gates": "Abrid las Puertas",
+  "grudgebuster bombs": "Bombas Rompeagravios",
+  "guild bombs": "Bombas del Gremio",
+  "oathsworn": "Juramentados",
+  "gromril shieldwall": "Muro de Escudos de Gromril",
+  "cinderblast bomb": "Bomba Estallaascuas",
+  "relentless bombardment": "Bombardeo Implacable",
+  "goaded and whipped": "Azuzados a Latigazos",
+  "abyssal howl": "Aullido Abisal",
+  "’i thought duardin were made of sterner stuff!’": "¡Creía que los Duardin Eran más Duros!",
+  "prize specimens": "Ejemplares Preciados",
+  "hidden agents": "Agentes Ocultos",
+  "emerge from the shadows": "Emerger de las Sombras",
+  "saviours of cinderfall": "Salvadores de Cinderfall",
+  "impossible to destroy": "Imposible de Destruir",
+  "six-headed strike": "Golpe de Seis Cabezas",
+  "expert pathfinders": "Rastreadores Expertos",
+  "prepared arrival": "Llegada Preparada",
+  "form up!": "¡A Formar!",
+  "take aim!": "¡Apunten!",
+  "sound the attack!": "¡Toque de Ataque!",
+  "into them, you dogs!": "¡A por ellos, Perros!",
+  "hurl them back!": "¡Rechazadlos!",
+  "to the last": "Hasta el Último",
+  "throngs of the faithful": "Multitudes de Fieles",
+  "masters of the arcane": "Maestros de lo Arcano",
+  "dawnbringer crusade": "Cruzada Portadora del Alba",
+  "pious veteran": "Veterano pío",
+  "bristling attitude": "Actitud enfurecida",
+  "cosmopolitan leader": "Líder cosmopolita",
+  "stentorian general": "General estentóreo",
+  "grizzled drillmaster": "Instructor veterano",
+  "beloved leader": "Líder amado",
+  "twin-tailed comet of honour": "Honor del Cometa de dos colas",
+  "the living city cross": "Cruz de la Ciudad Viviente",
+  "aqshian order of merit": "Orden del mérito aqshiano",
+  "the last blade of embergard": "El último filo de Embergard",
+  "bones of saint ignifus": "Huesos de San Ignifus",
+  "the sphere celestial": "La Esfera Celestial",
+  "speed of the twin-tailed comet": "Velocidad del Cometa de Dos Colas",
+  "curse of scorched metal": "Maldición del Metal Abrasado",
+  "high star’s light": "Luz de la Estrella Alta",
+  "holy aegis": "Égida Sagrada",
+  "reckoning of sinners": "Castigo de los Pecadores",
+  "benediction of the high heavens": "Bendición de los Altos Cielos",
+  "prototype arco-combustor uninhibitor": "Prototipo arcocombustor Desinhibidor",
+  "emergency bellows": "Fuelle de emergencia",
+  "grapple-net launcher": "Lanzador de redes"
+ },
+ "abilities": {
+  "6dce46a00d": [
+   "**Declara:** Toma como blanco una unidad de **Sigmarita** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Haz una tirada de manipulación arcana de 1D6. Hasta el inicio de tu siguiente turno, con 3+ las armas de combate del blanco tienen **Crít. (mortal)**."
+  ],
+  "d2f02af760": [
+   "**Declara:** Designa como blanco una unidad enemiga a 12\" o menos de esta unidad y visible para ella, y a continuación haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** El blanco no puede usar órdenes durante el resto del turno."
+  ],
+  "17e65e748e": [
+   "**Efecto:** Haz una tirada de manipulación arcana de 1D6. Con 3+, durante el resto del turno, cuando elijas un blanco para la habilidad ‘Luz de Vela Mortecina’, puedes elegir una unidad enemiga visible a 18\" o menos de esta unidad en vez de a 12\" o menos."
+  ],
+  "07af402caa": [
+   "**Declara:** Designa como blanco una unidad enemiga a 12\" o menos de esta unidad y visible para ella, y a continuación haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Si el blanco no estaba **incandescente** cuando fue elegido como blanco de este hechizo:",
+   "• Inflige 1D3 daños mortales al blanco.",
+   "• El blanco está **incandescente** durante el resto de la batalla.",
+   "Si el blanco estaba **incandescente** cuando fue elegido como blanco de este hechizo:",
+   "• Asigna 3 puntos de daño al blanco (no se pueden hacer tiradas de salvaguarda contra esos puntos de daño).",
+   "• El blanco deja de estar **incandescente**."
+  ],
+  "ec87c9bc7a": [
+   "**Efecto:** Haz una tirada de manipulación arcana de 1D6. Con 3+, durante el resto del turno, cuando elijas un blanco para la habilidad ‘Incineración Incandescente’, puedes elegir una unidad enemiga visible a 18\" o menos de esta unidad en vez de a 12\" o menos."
+  ],
+  "311087106d": [
+   "**Efecto:** Esta unidad tiene **Atacar primero** si cargó en el mismo turno."
+  ],
+  "a35a098fc3": [
+   "**Efecto:** Mientras esta unidad esté dentro de la zona de combate de una unidad de **Infantería** amiga que tenga 5 o más miniaturas y no haya unidades enemigas dentro de la zona de combate de esta unidad, esta unidad no es visible para las unidades enemigas."
+  ],
+  "e1097e0c73": [
+   "**Efecto:** Elige una habilidad de **Hechizo** que esta unidad pueda usar. Durante el resto de la batalla, esta unidad no sufre daños mortales si falla el lanzamiento de ese hechizo."
+  ],
+  "fa418fd413": [
+   "**Declara:** Toma como blanco una unidad de **Ciudades de Sigmar** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, suma 1 a las tiradas para impactar de los ataques de combate del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "c5e0be24c1": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 12\" o menos de ella.",
+   "**Efecto:** Haz una cantidad de tiradas de 1D3 igual al número de la ronda de batalla actual. Por cada 2+, inflige al blanco una cantidad de daños mortales igual al resultado."
+  ],
+  "2a5f8ce219": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Garras Afiladas y Picos Gemelos de Grifo** es 4."
+  ],
+  "887155c2f2": [
+   "**Efecto:** Tira un dado. Con 2+, suma 1 al atributo Daño de las **Garras Afiladas y Picos Gemelos de Grifo** de esta unidad en los ataques que tomen como blanco a **Monstruos** enemigos durante el resto del turno."
+  ],
+  "4a4a164da0": [
+   "**Declara:** Toma como blanco una unidad de **Ciudades de Sigmar** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, hasta el inicio de tu siguiente turno, el blanco tiene **Salvaguarda** (6+) mientras esté completamente a 12\" o menos de esta unidad y sea visible para ella."
+  ],
+  "d0d45586a6": [
+   "**Efecto:** Cada vez que esta unidad ataque con su **Haz de luz abrasador**, toma como blanco un punto del campo de batalla dentro del alcance. Si el ataque impacta, traza una línea recta entre ese punto y el punto más cercano de la peana de esta unidad. Inflige 1D3 daños mortales a cada unidad visible (amiga y enemiga) por la que pase la línea."
+  ],
+  "92d51a60d4": [
+   "**Efecto:** Toma como blanco una unidad de **Corsarios del Arca Negra** amiga que no haya usado una habilidad de **Combatir** este turno y esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad. Si es elegida para ello, suma 1 al atributo Ataques de las armas de combate del blanco durante el resto del turno."
+  ],
+  "0981c6f7a1": [
+   "**Declara:** Esta unidad puede usar esta habilidad aunque esté **en las sombras**. Si no hay ningún **objetivo marcado** enemigo, toma como blanco un **Héroe** enemigo del campo de batalla. Si no hay **Héroes** enemigos en el campo de batalla, toma como blanco en su lugar una unidad enemiga que no sea **Héroe** del campo de batalla.",
+   "**Efecto:** El blanco es el **objetivo marcado** por el resto de la batalla."
+  ],
+  "641ede5d92": [
+   "**Efecto:** Duplica el atributo Daño de las armas de combate de esta unidad en los ataques que tomen como blanco al **objetivo marcado** enemigo."
+  ],
+  "0fbfbf798f": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño:",
+   "• El atributo Ataques de sus Pies de hierro aplastantes es 3.",
+   "• Tiene un atributo Control de 5."
+  ],
+  "a486e2f74e": [
+   "**Efecto:** Elige 1 o más de los siguientes efectos. Por cada efecto que elijas, da a esta unidad una cantidad de **fichas de calor** igual al número que aparece a su lado.",
+   "**1 ¡Lanzad Contramedidas!:** Hasta el inicio de tu siguiente turno, resta 1 a las tiradas para impactar de los ataques de disparo que tomen como blanco a otras unidades **Sigmarita** amigas mientras estén completamente a 12\" o menos de esta unidad y bajo órdenes.",
+   "**2 ¡A Toda Máquina!:** Durante el resto del turno, el atributo Movimiento de esta unidad es de 10\".",
+   "**3 ¡Calculad la Solución de Tiro!:** Durante el resto del turno, cada vez que esta unidad use una habilidad de **Disparo**, puedes repetir 1 tirada para impactar y 1 tirada para herir de los ataques de disparo efectuados con el **Cañón Rompedioses** de esta unidad.",
+   "**6 ¡Sacadnos de Aquí!**: Durante el resto del turno, esta unidad puede usar habilidades de **Disparo** aunque haya usado una habilidad de **Retirarse** en el mismo turno."
+  ],
+  "bdad3f3eb8": [
+   "**Efecto:** Inmediatamente después de resolver la habilidad ‘¡A Plena Potencia!’ de esta unidad, debes tirar una cantidad de dados igual al número de **fichas de calor** que tenga esta unidad. Por cada 5+, asigna 1 punto de daño a esta unidad (no se pueden hacer tiradas de salvaguarda contra esos puntos de daño) y luego retira 1 de las **fichas de calor** de esta unidad."
+  ],
+  "558610f4e4": [
+   "**Efecto:** Si esta unidad está **bajo órdenes**, tira un dado. Con 3+, elige 1 de los siguientes efectos.",
+   "**Proyectil Anulador:** Resta 1 a las tiradas de salvaguarda contra los puntos de daño infligidos por ataques efectuados con el **Cañón Rompedioses** de esta unidad esta fase.",
+   "**Proyectil Pesado:** Suma 1 al atributo Perforar del **Cañón Rompedioses** de esta unidad esta fase.",
+   "**Metralla:** Después de que se haya resuelto esa habilidad de **Disparo**, si todos los ataques efectuados con el **Cañón Rompedioses** de esta unidad tomaron como blanco a la misma unidad enemiga, inflige 1D3 daños mortales a cada otra unidad enemiga dentro de la zona de combate de esa unidad enemiga."
+  ],
+  "ae1279da5f": [
+   "**Declara:** Toma como blanco hasta 3 unidades de **Girocóptero** o **Girobombardero** amigas visibles completamente a 18\" o menos de esta unidad.",
+   "**Efecto:** Tira 1D6 por cada blanco. Con 3+, hasta el inicio de tu siguiente turno:",
+   "• Suma 1 a las tiradas para impactar de los ataques del blanco.",
+   "• Suma 2\" al atributo Movimiento del blanco."
+  ],
+  "7ecb1d4138": [
+   "**Declara:** Elige hasta 1 **Héroe de Infantería Sigmarita** amigo y hasta 1 unidad de **Infantería Sigmarita no Héroe** amiga que no hayan sido desplegados.",
+   "**Efecto:** Sitúa esas unidades en la reserva como **pasajeros** de esta unidad. Ahora se consideran desplegadas."
+  ],
+  "e0c5ac916b": [
+   "**Efecto:** Inmediatamente después de resolver la habilidad ‘¡Carga Total!’ de esta unidad, debes tirar una cantidad de dados igual al número de **fichas de calor** que tenga esta unidad. Por cada 5+, asigna 1 punto de daño a esta unidad (no se pueden hacer tiradas de salvaguarda contra esos puntos de daño) y luego retira 1 de las **fichas de calor** de esta unidad."
+  ],
+  "b6306dd94e": [
+   "**Efecto:** Elige 1 o más de los siguientes efectos. Por cada efecto que elijas, da a esta unidad una cantidad de **fichas de calor** igual al número que aparece a su lado.",
+   "**1 ¡Asistencia de Brecha!:** Si esta unidad usa la habilidad ‘Salida Audaz’ este turno, las armas de combate usadas por los blancos de esa habilidad tienen **Carga (+1 Daño)** durante el resto del turno.",
+   "**2 ¡A Toda Máquina!:** Durante el resto del turno, el atributo Movimiento de esta unidad es de 10\".",
+   "**3 ¡Repeled a los Asaltantes!:** Durante el resto del turno, suma 2 al atributo Ataques de los **Lanzaplomos de la Tripulación** y los **Pies de hierro aplastantes** de esta unidad.",
+   "**4 ¡Quitad los Seguros!:** Durante el resto del turno, el atributo Ataques del **Cañón de llamas Abrasarreinos** de esta unidad es 22.",
+   "**6 ¡Sacadnos de Aquí!:** Durante el resto del turno, esta unidad puede usar habilidades de **Disparo** aunque haya usado una habilidad de **Retirarse** en el mismo turno."
+  ],
+  "cb950ad078": [
+   "**Declara:** Si esta unidad no ha usado una habilidad de **Correr** este turno, toma como blanco a los **pasajeros** de esta unidad.",
+   "**Efecto:** Sitúa cada blanco completamente a 6\" o menos de esta unidad y o bien no trabado o bien a ½\" o menos de una unidad enemiga. Si un blanco se sitúa trabado, ha cargado. Después, si esta unidad no está **bajo órdenes**, esta unidad y los blancos están **bajo órdenes** durante el resto de la ronda de batalla."
+  ],
+  "f2b186b4d1": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Garras de Dragón Negro** es 4."
+  ],
+  "07925edea9": [
+   "**Efecto:** Suma 1 a las tiradas de carga de las unidades de **Caballería Aelf Ciudades de Sigmar** amigas mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "80e3455b70": [
+   "**Declara:** Toma como blanco cada otra unidad (amiga y enemiga) dentro de la zona de combate de esta unidad.",
+   "**Efecto:** Tira 1D3 por cada blanco. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "1a6a45a0c7": [
+   "**Efecto:** Si esta unidad está completamente a 9\" o menos de una esquina del campo de batalla, elige 1 de los siguientes efectos para que se aplique hasta el inicio de tu siguiente turno:",
+   "**Fulgor Abrasador:** Las unidades **Sigmarita** amigas no son visibles para las unidades enemigas que estén a más de 6\" de ellas mientras esas unidades amigas estén completamente a 6\" o menos de esta unidad y sean visibles para ella.",
+   "**Aura Resplandeciente:** Suma 1 al nivel de poder de esta unidad.",
+   "**Autoridad Luminosa:** Suma 2 a las tiradas de manipulación arcana de esta unidad.",
+   "**Difusión Prismática:** Suma 3 al atributo Ataques de la **Vara del Resplandor** de esta unidad y su atributo Daño pasa a ser 3."
+  ],
+  "259dad9e80": [
+   "**Declara:** Toma como blanco una **Manifestación** enemiga visible a 12\" o menos de esta unidad que no haya sido situada este turno.",
+   "**Efecto:** Haz una tirada de manipulación arcana de 2D6. Si el resultado iguala o supera el valor de destierro del blanco, sitúa un **Hechizo Permanente** que pueda ser invocado mediante un hechizo de **Invocar** que esta unidad pueda lanzar a 1\" o menos del blanco y a más de 3\" de todas las unidades enemigas y otras **Manifestaciones** enemigas. Si ese **Hechizo Permanente** tiene varias partes, ambas partes deben situarse a 1\" o menos del blanco. Se considera que esta unidad ha invocado ese **Hechizo Permanente**. Si ya hay un **Hechizo Permanente** amigo del mismo tipo en el campo de batalla, es desterrado inmediatamente y retirado del juego antes de ser situado como se ha descrito. Después, el blanco es desterrado y retirado del juego."
+  ],
+  "d50fb61d3a": [
+   "**Declara:** Haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Retira esta unidad del campo de batalla y sitúala de nuevo completamente a 9\" o menos de una esquina del campo de batalla y a más de 3\" de todas las unidades enemigas."
+  ],
+  "41afca3b34": [
+   "**Efecto:** Toma como blanco una unidad de **Caballería Sigmarita no Héroe** amiga visible que esté completamente a 12\" o menos de esta unidad, que no esté trabada y que no haya usado una habilidad de **Correr** este turno. Después de que se haya resuelto la orden ‘Contracarga’ de esta unidad, si esta unidad está trabada, el blanco puede usar inmediatamente la habilidad ‘Carga’ como si fuera tu fase de carga. Además, puedes repetir las tiradas de carga del blanco durante el resto de la fase."
+  ],
+  "c7cb87fd9d": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco a esta unidad y hasta 2 unidades de **Caballería Sigmarita no Héroe** amigas visibles que hayan cargado este turno y estén completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Por cada blanco:",
+   "• Haz un movimiento de agruparse.",
+   "• Después, elige una unidad enemiga trabada con el blanco y haz una tirada de 1D3. Con 2+, inflige a esa unidad enemiga tantos daños mortales como el resultado."
+  ],
+  "7fe2391888": [
+   "**Declara:** El **Emisario Reliquia** de esta unidad es un marcador. Toma como blanco una unidad **Sigmarita** amiga visible completamente a 18\" o menos de esta unidad que no esté **bajo órdenes**.",
+   "**Efecto:** Sitúa al **Emisario Reliquia** de esta unidad junto al blanco. Mientras esta unidad esté **bajo órdenes** y en el campo de batalla y el **Emisario Reliquia** de esta unidad esté junto al blanco, el blanco está **bajo órdenes**."
+  ],
+  "fab9c37ba0": [
+   "**Efecto:** Si esta unidad está **bajo órdenes**, toma como blanco una unidad de **Infantería Sigmarita** o **Monstruo** amiga que esté completamente a 12\" o menos de esta unidad o que tenga junto a ella al **Emisario Reliquia** de esta unidad y que no haya usado una habilidad de **Combatir** este turno. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad. Si es elegido para ello, el blanco puede usar 2 habilidades de **Combatir** esta fase. Sin embargo, tras usar la primera, el blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "d588e5d742": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Garras Afiladas y Pico Letal de Grifo** es 4."
+  ],
+  "dd4ae4f8d7": [
+   "**Declara:** Toma como blanco hasta 3 unidades enemigas trabadas con esta unidad.",
+   "**Efecto:** Tira 1D6 por cada blanco. Con 4+, el blanco no puede usar órdenes durante el resto del turno."
+  ],
+  "423be18a53": [
+   "**Efecto:** Si sacas 1-3 al determinar la distancia que puede mover esa unidad, puedes usar un valor de 4 en su lugar."
+  ],
+  "3e2e0937bf": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 24\" o menos de ella.",
+   "**Efecto:** Durante el resto del turno, suma 1 a las tiradas para impactar de los ataques efectuados por unidades **Sigmarita** amigas que estén **bajo órdenes** y que tomen como blanco a esa unidad enemiga."
+  ],
+  "f9ec5a92cd": [
+   "**Efecto:** Mientras esta unidad contenga 2 miniaturas, tiene **Salvaguarda** (5+)."
+  ],
+  "f0be462d41": [
+   "**Declara:** Toma como blanco una unidad **Sigmarita** amiga visible completamente a 12\" o menos de esta unidad que esté **bajo órdenes**.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, mientras el blanco esté completamente a 12\" o menos de esta unidad y **bajo órdenes**, suma 1 al atributo Daño de las armas del blanco en los ataques de combate que tomen como blanco a **Magos**, **Sacerdotes** y **Manifestaciones** enemigos."
+  ],
+  "51b4e90103": [
+   "**Declara:** El **Thexa** de esta unidad es un marcador. Si **Thexa** de esta unidad no está en el campo de batalla, toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Sitúa a **Thexa** de esta unidad junto al blanco y luego haz una tirada de 1D3. Con 2+, inflige al blanco tantos daños mortales como el resultado. Si el blanco es eliminado mientras **Thexa** de esta unidad está junto a él, retira a **Thexa** de esta unidad del campo de batalla."
+  ],
+  "bb9c016437": [
+   "**Efecto:** Mientras **Thexa** de esta unidad esté junto a una unidad enemiga, los ataques de esa unidad enemiga no pueden lograr impactos críticos (trátalos como impactos normales)."
+  ],
+  "1132274661": [
+   "**Efecto:** Inmediatamente después de que se haya resuelto la habilidad de **Combatir** usada por esa unidad, elige un punto del campo de batalla a 6\" o menos de esta unidad y a más de 3\" de todas las unidades (amigas y enemigas) y elementos de terreno. Retira del campo de batalla la unidad que usó la habilidad de **Combatir** y sitúala de nuevo completamente a 6\" o menos de ese punto y no trabada."
+  ],
+  "71c8717564": [
+   "**Declara:** Elige como blanco un objetivo que controles y que esta unidad esté disputando.",
+   "**Efecto:** Si no hay unidades enemigas disputando el objetivo elegido, lo consideras **consagrado**. Si no, tira un dado. Con 3+, consideras el objetivo elegido **consagrado**.",
+   "Mientras estén completamente a 6\" o menos de un objetivo **consagrado** y **bajo órdenes**:",
+   "• Las unidades **Sigmaritas que no sean Máquinas de Guerra** amigas tienen **Salvaguarda** (5+).",
+   "• Las **Máquinas de Guerra Sigmarita** amigas tienen **Salvaguarda** (6+).",
+   "Si tu oponente obtiene el control de un objetivo **consagrado**, deja de estar **consagrado**."
+  ],
+  "571a36bf63": [
+   "**Efecto:** Cada vez que un ataque de combate mate una miniatura de una unidad **Sigmarita** amiga visible completamente a 12\" o menos de esta unidad y esa miniatura estuviera trabada con la unidad atacante, haz una cantidad de tiradas de fanatismo de 1D6 igual al atributo Salud de esa miniatura. Por cada 6+, inflige 1 daño mortal a la unidad atacante tras resolver la habilidad **Combatir**."
+  ],
+  "2a32fa5f95": [
+   "**Declara:** Haz una tirada de cántico de 1D6. Si el resultado es un 1 sin modificar, puedes repetir la tirada.",
+   "**Efecto:** Elige 1 de los siguientes efectos. Si la tirada de cántico fue de 10+, elige en su lugar hasta 2 efectos distintos.",
+   "**Terreno Santificado:** Hasta el inicio de tu siguiente turno, las unidades enemigas visibles que usen una habilidad de **Carga** mientras estén a 9\" o menos de esta unidad tienen **Atacar último** durante el resto del turno.",
+   "**Plegarias Fervientes:** Suma 1 a las tiradas de fanatismo de las unidades **Sigmarita** amigas hasta el inicio de tu siguiente turno.",
+   "**Expulsar el Mal:** Haz una tirada de 1D3 por cada **Mago** y **Sacerdote** enemigo visible del campo de batalla. Con 2+, inflige a esa unidad tantos daños mortales como el resultado."
+  ],
+  "eaf0656ec1": [
+   "**Efecto:** Esta unidad puede usar la habilidad ‘Disipar’ como si tuviera **Mago** (1)."
+  ],
+  "8b185b9e9e": [
+   "**Declara:** Toma como blanco una unidad **Duardin Ciudades de Sigmar** amiga completamente a 12\" o menos de esta unidad y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Si la tirada de cántico fue 10+, puedes tomar como segundo blanco otra unidad que pueda ser elegida. Hasta el inicio de tu siguiente turno, suma 1 al atributo Perforar de las armas de combate de cada blanco."
+  ],
+  "a37641e21d": [
+   "**Declara:** Toma como blanco una unidad de **Aelf Ciudades de Sigmar** amiga visible completamente a 6\" o menos de esta unidad.",
+   "**Efecto:** Suma 1 a las tiradas de lanzamiento de esta unidad durante el resto del turno. A continuación, tira un dado. Con 4+, 1 miniatura de la unidad elegida como blanco muere."
+  ],
+  "2d8b51506f": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, resta 1 a las tiradas para impactar y a las tiradas para herir de los ataques del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "329c8b71eb": [
+   "**Efecto:** Suma 1 a las tiradas de lanzamiento de esta unidad por cada **ficha de hechicería oscura** que tenga."
+  ],
+  "a0fe9014c0": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira 1D3. Con 2+, inflige al blanco tantos daños mortales como el resultado. Si esta habilidad mata alguna miniatura enemiga, sitúa una **ficha de hechicería oscura** junto a esta unidad durante el resto de la batalla, hasta un máximo de 3 fichas."
+  ],
+  "60e785e5f6": [
+   "**Declara:** Toma como blanco hasta 3 unidades de **Infantería Aelf Ciudades de Sigmar** amigas completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Suma 3\" al atributo Movimiento de cada blanco durante el resto del turno."
+  ],
+  "1570a16c0f": [
+   "**Declara:** Toma como blanco hasta 2 unidades **Tanque de Vapor** amigas.",
+   "**Efecto:** Durante el resto del turno, suma 1 a las tiradas para impactar de los ataques de disparo efectuados por esta unidad y por cada blanco."
+  ],
+  "047a1f9380": [
+   "**Efecto:** Tira 2D6. Si el resultado es inferior al número de puntos de daño que tiene esta unidad, inflige 1D3 daños mortales a esta unidad. En caso contrario, elige 1 de los siguientes efectos para que se aplique a esta unidad hasta el inicio de tu siguiente turno:",
+   "**Potencia a las Ruedas:** Esta unidad puede usar una habilidad de **Correr** y aun así usar habilidades de **Disparo** y/o **Carga** más adelante en el turno.",
+   "**Potencia a los Cañones:** Suma 3 al atributo Ataques del **Cañón de vapor** de esta unidad."
+  ],
+  "3930132b30": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de las **Fauces Leoninas de Infernadine** es 2."
+  ],
+  "a016800955": [
+   "**Declara:** Si esta unidad está trabada, toma como blanco cada unidad **Sigmarita** amiga visible completamente a 12\" o menos de ella.",
+   "**Efecto:** Suma 1 a las tiradas para impactar y a las tiradas para herir de los ataques de combate de los blancos durante el resto del turno."
+  ],
+  "5c82cc151e": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Si el resultado es igual o inferior al atributo Salud del blanco, resta 1 a las tiradas para herir de los ataques del blanco durante el resto del turno."
+  ],
+  "cdd15ea28e": [
+   "**Declara:** Si esta unidad no está trabada, toma como blanco una unidad de **Infantería Sigmarita** amiga visible completamente a 18\" o menos de ella que no esté trabada.",
+   "**Efecto:** El blanco puede usar inmediatamente la habilidad ‘Movimiento normal’ como si fuera tu fase de movimiento. Además, el blanco está **bajo órdenes** durante el resto de la ronda de batalla."
+  ],
+  "02f84b3b82": [
+   "**Declara:** Elige una unidad enemiga del ejército de tu oponente a la que guardar rencor. Puedes elegir una unidad enemiga que esté en la reserva.",
+   "**Efecto:** Durante el resto de la batalla, suma 1 a las tiradas para herir de los ataques de combate efectuados por unidades **Duardin Ciudades de Sigmar** amigas que tomen como blanco a esa unidad."
+  ],
+  "b8a9f754e9": [
+   "**Efecto:** Toma como blanco una unidad de **Duardin Ciudades de Sigmar** amiga que no haya usado una habilidad de **Combatir** este turno y esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad."
+  ],
+  "27bd04b863": [
+   "**Efecto:** Si esta unidad fuera a ser eliminada, antes de retirarla del juego, esta unidad puede usar inmediatamente la habilidad ‘Bendición de Sigmar’ de abajo como si fuera tu fase de héroe. Si lo hace:",
+   "• Esa plegaria no cuenta para el número de habilidades de **Plegaria** que esta unidad puede usar esta fase.",
+   "• En vez de hacer una tirada de cántico para esa plegaria, debes usar un valor de 10 para la tirada, que no se puede modificar.",
+   "• El efecto de esa plegaria se aplica durante el resto de la batalla en vez de hasta el inicio de tu siguiente turno."
+  ],
+  "64ee92e935": [
+   "**Declara:** Toma como blanco una unidad **Sigmarita** amiga visible y completamente a 12\" o menos de esta unidad, y a continuación haz una tirada de cántico de 1D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno:",
+   "• Las armas de combate del blanco tienen **Carga (+1 Daño)**.",
+   "• Si la tirada de cántico fue de 10+, el blanco tiene **Salvaguarda** (5+) si ha cargado en el mismo turno."
+  ],
+  "5169890a4e": [
+   "**Efecto:** Puedes gastar 1 **dado de rabia**. Si lo haces:",
+   "• Aplica el efecto de abajo.",
+   "• Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7.",
+   "Si no, tira un dado. Con 3+, aplica el efecto de abajo.",
+   "Hasta el inicio de tu siguiente turno, suma 1 a las tiradas de lanzamiento de las unidades de **Ciudades de Sigmar** amigas mientras estén completamente a 6\" o menos de esta unidad."
+  ],
+  "11900564d5": [
+   "**Efecto:** Si esta unidad está trabada, puede usar inmediatamente la habilidad ‘Disparo’ como si fuera tu fase de disparo. Todos los ataques deben tomar como blanco a la misma unidad enemiga, y la unidad enemiga elegida como blanco de los ataques debe estar trabada con esta unidad y haber cargado esta fase."
+  ],
+  "a26cae3da1": [
+   "**Efecto:** Mientras algún **Héroe de Infantería Aelf Ciudades de Sigmar** amigo esté completamente dentro de la zona de combate de esta unidad, tanto esta unidad como esas unidades amigas tienen **Salvaguarda** (5+)."
+  ],
+  "8e4bd8c0b9": [
+   "**Efecto:** Durante el resto del turno, suma 1 al atributo Ataques de las armas de combate de esta unidad mientras esté disputando un objetivo que no controles."
+  ],
+  "c897760cf8": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+:",
+   "• Inflige 1D3 daños mortales al blanco.",
+   "• Esta unidad puede usar inmediatamente la habilidad ‘Retirarse’ como si fuera tu fase de movimiento sin que se le inflija ningún daño mortal."
+  ],
+  "d57dad8916": [
+   "**Efecto:** Si esta unidad no ha usado una habilidad de **Movimiento** este turno y no ha sido situada este turno, suma 1 al atributo Ataques de las **Ballestas de Repetición Magistrales** de esta unidad durante el resto del turno."
+  ],
+  "fb8fae69bc": [
+   "**Efecto:** Durante el resto de la fase, suma 1 al atributo Ataques de las **Fauces Feroces de los Dracónidos** de esta unidad mientras esté trabada con alguna unidad enemiga a la que se le haya asignado algún punto de daño esta fase o que haya perdido alguna miniatura esta fase."
+  ],
+  "57f23b07cc": [
+   "**Efecto:** Si esta unidad no ha cargado este turno, suma 1 a las tiradas para herir de los ataques de esta unidad durante el resto del turno."
+  ],
+  "a7e4575d48": [
+   "**Efecto:** Si esta unidad ha cargado este turno, las armas de combate de esta unidad tienen **Crít. (mortal)**."
+  ],
+  "3fe1d80cea": [
+   "**Efecto:** Mientras un **Sacerdote Sigmarita** amigo esté completamente dentro de la zona de combate de esta unidad, suma 1 a las tiradas para herir de los ataques de combate de esta unidad."
+  ],
+  "efd7fd96b8": [
+   "**Declara:** Si esta unidad está trabada y no ha cargado este turno, toma como blanco una unidad enemiga con la que esté trabada y hasta 1 **Mariscal Adalid del Gremio Libre** amigo dentro de la zona de combate de esta unidad.",
+   "**Efecto:** Si esta unidad está **bajo órdenes**, aplica el efecto de abajo. Si no, tira un dado. Con 3+, aplica el efecto de abajo.",
+   "Esta unidad y el blanco amigo pueden usar la habilidad ‘Carga’ aunque no sea tu fase de carga e incluso si esas unidades están trabadas. Ambas unidades amigas deben terminar ese movimiento trabadas con el blanco enemigo."
+  ],
+  "fa8b43e45e": [
+   "**Declara:** Toma como blanco una unidad **Sigmarita** amiga completamente a 12\" o menos de esta unidad y bajo órdenes.",
+   "**Efecto:** Si esta unidad está trabada, aplica el efecto de abajo. Si no, tira un dado. Con 3+, aplica el efecto de abajo.",
+   "Suma 5 a la puntuación de control del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "2cdf9b9d95": [
+   "**Declara:** Si esta unidad contiene un **Pastor de Almas**, toma como blanco una unidad enemiga visible a 18\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, el blanco no puede ser curado ni se le pueden devolver miniaturas muertas hasta el inicio de tu siguiente turno."
+  ],
+  "8f2463f945": [
+   "**Declara:** Si esta unidad no está trabada y contiene un **Cirujano de Guerra**, toma como blanco una unidad **Sigmarita que no sea Máquina de Guerra** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+:",
+   "• Si el blanco es una unidad de **Infantería no Héroe**, devuélvele 1D3 miniaturas muertas.",
+   "• Si el blanco es una unidad de **Caballería no Héroe**, devuélvele 1 miniatura muerta.",
+   "• Si el blanco es un **Héroe** o **Monstruo**, **Cura (1D3)** al blanco."
+  ],
+  "23e04a0039": [
+   "**Efecto:** Esta unidad no puede usar la habilidad ‘¡A Formar!’ ni ser elegida como blanco de ella.",
+   "Mientras esta unidad esté dentro de la zona de combate de una unidad de **Infantería Sigmarita** amiga que tenga 3 o más miniaturas y no haya otros **Susurrahojas** amigos dentro de la zona de combate de esa unidad, esta unidad no puede ser elegida como blanco de ataques de disparo ni de ataques de combate."
+  ],
+  "e1214e0755": [
+   "**Efecto:** Mientras esta unidad esté **bajo órdenes**:",
+   "• Las armas a distancia de esta unidad tienen **A bocajarro**.",
+   "• Resta 1 al atributo Perforar de las armas usadas en ataques que tomen como blanco a esta unidad."
+  ],
+  "5f1fa08d2f": [
+   "**Efecto:** El **Escuderos Polvoranegra** de esta unidad es un marcador. Retira los **Escuderos Polvoranegra** de esta unidad del campo de batalla y luego suma 1 al atributo Perforar de las armas a distancia de esta unidad durante el resto del turno."
+  ],
+  "f03aec0d68": [
+   "**Efecto:** Si esta unidad no ha cargado este turno, suma 1 al atributo Ataques y al atributo Daño de las armas de combate de esta unidad."
+  ],
+  "da1fbae762": [
+   "**Efecto:** Mientras esta unidad esté **bajo órdenes**, las armas de combate de otras unidades **Sigmarita** amigas visibles, salvo las unidades de **Gallardos del Gremio Libre**, tienen **Anti Carga (+1 Perforar)** mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "6784933aef": [
+   "**Declara:** Si esta unidad contiene un **Escupeascuas**, elige un elemento de terreno u objetivo disputado por esta unidad y luego elige cualquier unidad enemiga que dispute ese elemento de terreno u objetivo como blancos.",
+   "**Efecto:** Tira 1D3 por cada blanco. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "e540989742": [
+   "**Declara:** Si esta unidad tiene 5 o más miniaturas, toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Si esta unidad está **bajo órdenes**, aplica el efecto de abajo. Si no, tira un dado. Resta 1 a la tirada si el blanco es un **Monstruo**. Con 4+, aplica el efecto de abajo.",
+   "Durante el resto del turno, si esta unidad está trabada con el blanco cuando el blanco es elegido para usar una habilidad de **Combatir**:",
+   "• Esta unidad debe ser elegida como blanco de los movimientos de agruparse que haga el blanco.",
+   "• Todos los ataques efectuados por miniaturas de la unidad elegida como blanco que estén dentro de la zona de combate de esta unidad deben tomar como blanco a esta unidad."
+  ],
+  "21d8cdffdb": [
+   "**Declara:** Toma como blanco hasta 3 otras unidades **Sigmarita** amigas visibles trabadas con alguna unidad enemiga que esté trabada con esta unidad.",
+   "**Efecto:** Cada blanco puede usar habilidades de **Disparo** y/o **Carga** aunque haya usado una habilidad de **Retirarse** en el mismo turno. Además, las habilidades de **Retirarse** no infligen daños mortales a los blancos durante el resto del turno."
+  ],
+  "b1e0acefe6": [
+   "**Declara:** Toma como blanco una unidad de **Ciudades de Sigmar que no sea Máquina de Guerra** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Suma 2 a las tiradas de carga del blanco durante el resto del turno."
+  ],
+  "817a1c6b7f": [
+   "**Declara:** Si esta unidad ha usado una habilidad de **Movimiento** esta fase, toma como blanco una unidad enemiga que no tenga VOLAR y sobre la que esta unidad haya pasado este turno.",
+   "**Efecto:** Elige 1 de los siguientes efectos:",
+   "**Bombardeo Táctico:** Haz una tirada de 1D3. Con 2+, inflige al blanco tantos daños mortales como el resultado.",
+   "**¡Soltadlo Todo!:** Haz 2 tiradas de 1D3. Por cada 2+, inflige al blanco una cantidad de daños mortales igual al resultado. Después, haz una tirada de 1D3 por cada unidad (amiga y enemiga) dentro de la zona de combate del blanco que no tenga **Volar**. Con 2+, inflige a esa unidad tantos daños mortales como el resultado. Una vez resuelto el efecto ‘¡Soltadlo Todo!’ de esta habilidad, esta unidad no puede volver a usar esta habilidad durante el resto de la batalla."
+  ],
+  "00649b3056": [
+   "**Declara:** Si esta unidad ha usado una habilidad de **Movimiento** esta fase, toma como blanco una unidad enemiga que no tenga VOLAR y sobre la que esta unidad haya pasado este turno.",
+   "**Efecto:** Tira 1D3. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "b17724d912": [
+   "**Efecto:** Mientras algún **Rey Protector** amigo esté completamente dentro de la zona de combate de esta unidad, tanto esta unidad como esos **Reyes Protectores** amigos tienen **Salvaguarda** (5+)."
+  ],
+  "ca17992270": [
+   "**Efecto:** Si esta unidad no ha usado una habilidad de **Movimiento** este turno y no ha sido situada este turno, los ataques que tomen como blanco a esta unidad no pueden lograr impactos críticos (trátalos como impactos normales)."
+  ],
+  "5fbb047a8e": [
+   "**Declara:** Si esta unidad no está trabada, toma como blanco una unidad enemiga visible a 6\" o menos de ella.",
+   "**Efecto:** Tira un dado. Con 3+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "b9ebe6fa32": [
+   "**Declara:** Toma como blanco una unidad enemiga que haya sido blanco de los ataques de disparo de esta unidad esta fase.",
+   "**Efecto:** Tira un dado. Suma 1 a la tirada si esta unidad está **bajo órdenes**. Con 3+, resta 2 a las tiradas de carga y a las tiradas de correr del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "fab76373dd": [
+   "**Efecto:** Duplica el atributo Ataques de las armas de combate de **Acompañante** de esta unidad durante el resto del turno."
+  ],
+  "795949cd32": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, el blanco tiene una puntuación de control máxima de 1 durante el resto del turno."
+  ],
+  "43948ee633": [
+   "**Declara:** Toma como blanco otra unidad **Duardin Ciudades de Sigmar** amiga completamente a 12\" o menos de esta unidad. No puedes elegir una unidad de Barbasluengas.",
+   "**Efecto:** Tira un dado. Con 3+, suma 1 a las tiradas para herir de los ataques de combate del blanco durante el resto del turno"
+  ],
+  "f076d819c3": [
+   "**Efecto:** Durante el resto del turno, suma 1 a las tiradas para impactar y a las tiradas para herir de los ataques de disparo de esta unidad que tomen como blanco a **Monstruos** enemigos."
+  ],
+  "72b677951b": [
+   "**Efecto:** Tira 2D6. Si el resultado es inferior al número de puntos de daño que tiene esta unidad, inflige 1D3 daños mortales a esta unidad. En caso contrario, elige 1 de los siguientes efectos para que se aplique a esta unidad hasta el inicio de tu siguiente turno:",
+   "**Potencia a las Ruedas:** Esta unidad puede usar una habilidad de **Correr** y aun así usar habilidades de **Disparo** y/o **Carga** más adelante en el turno.",
+   "**Potencia a los Cañones:** Suma 3 al atributo Ataques del Cañón de vapor de esta unidad."
+  ],
+  "ce55c07cd4": [
+   "**Declara:** Elige a esta unidad y a una unidad de **Callis y Toll** amiga si esas unidades no han sido desplegadas.",
+   "**Efecto:** Sitúa esas unidades en la reserva **en las sombras**. Ahora se consideran desplegadas."
+  ],
+  "28bfb639c3": [
+   "**Declara:** Designa a esta unidad si está **en las sombras**.",
+   "**Efecto:** Sitúa esta unidad en el campo de batalla a más de 6\" del objetivo marcado enemigo y a más de 9\" de todas las demás unidades enemigas. Después, sitúa la unidad de **Callis y Toll** amiga **en las sombras** completamente a 6\" o menos de esta unidad, a más de 6\" del **objetivo marcado** enemigo y a más de 9\" de todas las demás unidades enemigas."
+  ],
+  "047eb89f58": [
+   "**Efecto:** Mientras una unidad de **Callis y Toll** amiga esté dentro de la zona de combate de esta unidad, tanto esta unidad como esa unidad amiga tienen **Salvaguarda** (5+)."
+  ],
+  "121bdc82e4": [
+   "**Efecto:** **Cura (6)** a esta unidad."
+  ],
+  "9fb4b5b0a0": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira 6 dados. Inflige 1 daño mortal al blanco por cada 3+."
+  ],
+  "c47afa99d1": [
+   "Declara: Elige a esta unidad y hasta 2 unidades **Sigmaritas** amigas que no sean **Monstruo** ni **Máquina de Guerra** si ninguna de ellas ha sido desplegada.",
+   "Efecto: Sitúa esas unidades en la reserva **explorando el terreno**. Ahora se consideran desplegadas."
+  ],
+  "626998c8c7": [
+   "**Declara:** Designa a esta unidad si está **explorando el terreno**.",
+   "**Efecto:** Sitúa esta unidad en el campo de batalla completamente a 9\" o menos de un borde del campo de batalla y a más de 9\" de todas las unidades enemigas. Después, sitúa cada otra unidad amiga **explorando el terreno** completamente a 12\" o menos de esta unidad y a más de 9\" de todas las unidades enemigas."
+  ],
+  "b23b87844a": [
+   "**Declara:** Elige una unidad de **Ciudades de Sigmar** amiga para usar esta habilidad y luego elige otras 2 unidades de **Ciudades de Sigmar** amigas visibles completamente a 12\" o menos de ella como blancos.",
+   "La unidad que usa esta habilidad y los blancos:",
+   "• no pueden estar **bajo órdenes**.",
+   "• deben ser cada uno de un tipo de unidad distinto.",
+   "**Efecto:** Durante el resto de la ronda de batalla, la unidad que usa esta habilidad y los blancos están **bajo órdenes**.",
+   "**Nota de los diseñadores:** ‘Tipo de unidad’ se refiere al nombre de la hoja de unidad (Reglas básicas, 4.0), p. ej. ‘Mariscal Adalid del Gremio Libre’ o ‘Fuerte Mecanizado Cañonero’."
+  ],
+  "6810c8b337": [
+   "**Declara:** Designa una unidad amiga que esté **bajo órdenes** para usar esta habilidad.",
+   "**Efecto:** Elige 1 de las armas a distancia de esa unidad. Suma 1 a las tiradas para impactar de los ataques de disparo efectuados con esa arma durante el resto del turno."
+  ],
+  "2282a90719": [
+   "**Usada por:** La unidad que usa esa habilidad de **Carga**.",
+   "**Efecto:** Puedes cambiar el 1D6 más bajo de la tirada de carga para que iguale al 1D6 más alto."
+  ],
+  "babba4d3db": [
+   "**Declara:** Elige un **Héroe** amigo que esté **bajo órdenes** para usar esta habilidad. Esa unidad es el **oficial de campo** durante el resto del turno. Después, toma como blanco otras 2 unidades amigas visibles que no sean **Héroe**, que estén **bajo órdenes** y completamente a 12\" o menos del **oficial de campo**.",
+   "**Efecto:** Durante el resto del turno, la primera vez que el **oficial de campo** use una habilidad de **Combatir**, puedes elegir un blanco que no haya usado una habilidad de **Combatir** este turno. Ese blanco queda **inspirado** y el otro blanco queda **envalentonado**. El blanco **inspirado** puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de que se haya resuelto la habilidad de **Combatir** usada por el **oficial de campo**. Después, si el blanco **envalentonado** no ha usado una habilidad de **Combatir** este turno, puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de que se haya resuelto la habilidad de **Combatir** del blanco **inspirado**."
+  ],
+  "5537b7e516": [
+   "**Declara:** Elige una unidad amiga que esté **bajo órdenes** y trabada con una unidad enemiga que haya cargado este turno para usar esta habilidad.",
+   "**Efecto:** Durante el resto del turno, suma 1 al atributo Perforar de las armas de combate de esa unidad."
+  ],
+  "dea52e8e38": [
+   "**Efecto:** Cada vez que una unidad amiga que esté **bajo órdenes** use la orden ‘Reagruparse’, puedes hacer 3 tiradas de reagrupamiento de 1D6 adicionales."
+  ],
+  "b576418dee": [
+   "**Efecto:** Durante el resto del turno, suma 1 a las tiradas para herir de los ataques de combate efectuados por unidades **Sigmarita** amigas que tomen como blanco a la unidad enemiga que usa esa habilidad de **Combatir**."
+  ],
+  "794d561368": [
+   "**Efecto:** Suma 1 a las tiradas de manipulación arcana y a las tiradas de destierro de los **Magos** amigos que estén **bajo órdenes**.",
+   "**Nota de los diseñadores:** Los **Magos** de este tomo de batalla usan tiradas de manipulación arcana para diversos efectos poderosos."
+  ],
+  "c90ca33ed6": [
+   "**Declara:** Elige una unidad de **Infantería Ciudades de Sigmar no Héroe** amiga completamente dentro de territorio amigo para usar esta habilidad.",
+   "**Efecto:** Si esa unidad está trabada, puede mover 6\". Puede mover a través de la zona de combate de unidades enemigas, pero solo puede terminar ese movimiento trabada con unidades con las que estuviera trabada al inicio de ese movimiento. No es obligatorio que termine el movimiento trabada.",
+   "Si esa unidad no está trabada, puede mover 6\". No puede pasar a estar trabada durante ninguna parte de ese movimiento."
+  ],
+  "279831a160": [
+   "**Efecto:** Cada vez que elijas blancos al declarar una habilidad de **Plegaria** usada por un **Sacerdote Ciudades de Sigmar** amigo, si esta unidad cumple los requisitos para ser elegida, puedes elegirla como blanco adicional."
+  ],
+  "f2a2b0da00": [
+   "**Efecto:** Gasta cualquier cantidad de **dados de rabia**. Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7. Después, tira **X** dados, donde **X** es el número de **dados de rabia** gastados. Por cada 3+, resta 1 a la tirada de carga."
+  ],
+  "b6f3c7626e": [
+   "**Declara:** Toma como blanco hasta 3 unidades **Sigmaritas que no sean Máquinas de Guerra** amigas visibles completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Gasta 1 **dado de rabia** por cada blanco. Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7. Después, suma 1 a las tiradas para herir de los ataques de combate de cada blanco hasta el inicio de tu siguiente turno."
+  ],
+  "b78a779c3c": [
+   "**Efecto:** Resta 1 a las tiradas de salvaguarda de las unidades enemigas mientras estén trabadas con alguna unidad amiga visible que esté completamente a 12\" o menos de esta unidad y **bajo órdenes**."
+  ],
+  "8c538f218e": [
+   "**Efecto:** Las demás unidades amigas visibles tienen **Salvaguarda** (6+) mientras estén completamente a 12\" o menos de esta unidad y **bajo órdenes**."
+  ],
+  "6bb7f71ff6": [
+   "**Efecto:** Ignora los modificadores negativos a las tiradas para impactar y a las tiradas para herir aplicados por habilidades enemigas en los ataques efectuados por unidades amigas visibles que estén completamente a 12\" o menos de esta unidad y **bajo órdenes**."
+  ],
+  "0df002be1f": [
+   "**Efecto:** Mientras esta unidad tenga algún campeón, suma 5 a la puntuación de control de esta unidad."
+  ],
+  "4f4bdee26f": [
+   "**Efecto:** Mientras esta unidad tenga algún campeón, resta 1 a las tiradas para impactar de los ataques de disparo que tomen como blanco a esta unidad."
+  ],
+  "08aeb38117": [
+   "**Efecto:** Mientras esta unidad tenga algún campeón, si una unidad enemiga trabada con esta unidad usa la habilidad ‘Erupción de furia’, al resolver los ataques como parte de esa habilidad, con una tirada para impactar sin modificar de 6, no inflijas los 1D3 daños mortales adicionales a cada unidad trabada con esa unidad."
+  ],
+  "11143d9c08": [
+   "**Efecto:** Esta unidad puede usar esta habilidad mientras está en la reserva. Elige 1 de las armas de combate de esta unidad que no sea de **Acompañante**. Suma 2 al atributo Ataques y al atributo Perforar de esa arma durante el resto de la batalla."
+  ],
+  "3f2d6ea77f": [
+   "**Efecto:** Suma 1 a la tirada de lanzamiento o de cántico de esa habilidad."
+  ],
+  "419bb1d03d": [
+   "**Declara:** Si esta unidad no está trabada, elige un punto del campo de batalla a 1\" o menos de esta unidad y a más de 3\" de todas las demás unidades (amigas y enemigas) y elementos de terreno como punto de destino. Después, elige otra unidad amiga visible de **Infantería Ciudades de Sigmar** o **Héroe de Caballería** que esté completamente a 18\" o menos de esta unidad y no trabada como unidad objetivo.",
+   "**Efecto:** Retira esta unidad del campo de batalla y sitúala de nuevo a 1\" o menos de la unidad objetivo y no trabada. Después, retira la unidad objetivo del campo de batalla y sitúala de nuevo a 1\" o menos del punto de destino y no trabada. Esta unidad y la unidad objetivo pueden usar habilidades de **Movimiento** en la siguiente fase de movimiento (esto es una excepción a las Reglas básicas, 24.0)."
+  ],
+  "fc6b0d0697": [
+   "**Declara:** Elige un **Mago Ciudades de Sigmar** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Durante el resto del turno, suma 3\" al atributo Movimiento de las unidades de **Ciudades de Sigmar que no sean Máquinas de Guerra** amigas mientras estén completamente a 12\" o menos del lanzador y sean visibles para él."
+  ],
+  "7598762670": [
+   "**Declara:** Designa un **Mago Ciudades de Sigmar** amigo para que lance este hechizo, toma como blanco una unidad enemiga visible a 18\" o menos de él y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, la primera vez que el blanco use una habilidad de **Ataque**, por cada tirada para impactar sin modificar de 1 en un ataque efectuado por el blanco como parte de esa habilidad de **Ataque**, inflige 1 daño mortal al blanco después de que se haya resuelto la habilidad de **Ataque**."
+  ],
+  "812a9cfb8e": [
+   "**Declara:** Elige un **Mago Ciudades de Sigmar** amigo para lanzar este hechizo, toma como blanco una unidad de **Ciudades de Sigmar** amiga visible completamente a 12\" o menos de él y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Suma 1 al atributo Ataques de las armas de combate del blanco durante el resto del turno."
+  ],
+  "bf6fb80700": [
+   "**Declara:** Elige un **Sacerdote Ciudades de Sigmar** amigo para entonar esta plegaria, toma como blanco una unidad de **Ciudades de Sigmar** amiga visible completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Si la tirada de cántico fue 7+, puedes tomar como segundo blanco otra unidad que pueda ser elegida. Hasta el inicio de tu siguiente turno, ignora el primer punto de daño que se fuera a asignar a cada blanco en cada fase."
+  ],
+  "7d9a3bad0f": [
+   "**Declara:** Elige un **Sacerdote Ciudades de Sigmar** amigo para entonar esta plegaria, toma como blanco una unidad de **Ciudades de Sigmar** amiga visible completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Si la tirada de cántico fue 10+, puedes tomar como segundo blanco otra unidad que pueda ser elegida. Hasta el inicio de tu siguiente turno, las unidades enemigas tienen una puntuación de control máxima de 1 mientras estén trabadas con alguno de los blancos."
+  ],
+  "e1c1ba75d8": [
+   "**Declara:** Elige un **Sacerdote Ciudades de Sigmar** amigo para entonar esta plegaria, toma como blanco otra unidad de **Ciudades de Sigmar** amiga visible completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** **Cura (1D3)** al blanco y al orador. Si la tirada de cántico fue de 7+, en su lugar **Cura (1D3)** a cada unidad de **Ciudades de Sigmar** amiga visible completamente a 12\" o menos del orador."
+  ],
+  "3a38e1535e": [
+   "**Efecto:** Durante el resto del turno:",
+   "• Suma 3\" al atributo Movimiento de esta unidad.",
+   "• Esta unidad puede usar habilidades de **Disparo** aunque haya usado una habilidad de **Retirarse** en el mismo turno.",
+   "• Esta unidad no sufre daño mortal por habilidades de **Retirarse**."
+  ],
+  "65588f42cb": [
+   "**Efecto:** Retira 1 de las **fichas de calor** de esta unidad."
+  ],
+  "303184f829": [
+   "**Declara:** Si esta unidad no ha cargado este turno, toma como blanco una unidad enemiga trabada con esta unidad y que haya cargado este turno.",
+   "**Efecto:** Resta 1 al atributo Ataques de las armas de combate del blanco durante el resto del turno."
+  ]
+ },
+ "weapons": {
+  "Tongstaff": "Bastón tenaza",
+  "Amethyst Scythe": "Guadaña de amatista",
+  "Burning Fists": "Puños ardientes",
+  "Poison-coated Blades": "Hojas envenenadas",
+  "Wizard’s Staff": "Bastón de mago",
+  "Warhorses’ Steel‑shod Hooves": "Cascos herrados de los caballos de guerra",
+  "Amber Spear": "Lanza de ámbar",
+  "Beaststaff": "Báculo bestial",
+  "Griffon’s Razor Claws and Twin Beaks": "Garras afiladas y picos gemelos de grifo",
+  "Searing Beam of Light": "Haz de luz abrasador",
+  "Wicked Cutlass and Murder Hook": "Alfanje cruel y garfio asesino",
+  "Flintlock Pistols": "Pistolas de chispa",
+  "Azyrite Blades": "Hojas azyritas",
+  "Godbreaker Cannon": "Cañón Rompedioses",
+  "Breacher Cannon": "Cañón de brecha",
+  "Crew’s Leadshotters": "Lanzaplomos de la tripulación",
+  "Crushing Iron Feet": "Pies de hierro aplastantes",
+  "Cogsmith’s Firearms": "Armas de fuego de maquinista",
+  "Gun Butt and Cog Axe": "Culata y hacha dentada",
+  "Realmscorcher Flame Cannon": "Cañón de llamas Abrasarreinos",
+  "Black Dragon’s Noxious Breath": "Aliento nocivo de dragón negro",
+  "Dreadlord’s Weapons": "Armas de Príncipe Oscuro",
+  "Black Dragon’s Claws": "Garras de dragón negro",
+  "Black Dragon’s Jaws": "Fauces de dragón negro",
+  "Rod of Radiance": "Vara del Resplandor",
+  "Glyphwing’s Heads": "Cabezas de Glifoala",
+  "Dragoon Pistol": "Pistola Dragón",
+  "Master-forged Cavalier Sword": "Espada magistral de adalid",
+  "Warhorse’s Steel‑shod Hooves": "Cascos herrados del caballo de guerra",
+  "Duelling Pistols": "Pistolas de duelo",
+  "Master-forged Weapon": "Arma de forja magistral",
+  "Marshal’s Armaments": "Armamento de mariscal",
+  "Griffon’s Razor Claws and Deadly Beak": "Garras afiladas y pico letal de grifo",
+  "Long Fusil": "Fusil largo",
+  "Warhulk’s Mace": "Maza baluarte",
+  "Anti-thaumic Crossbow": "Ballesta antitáumica",
+  "Spell-banishing Pistol": "Pistola destierrahechizos",
+  "Consecrated Blade": "Hoja consagrada",
+  "Ranger Blades": "Filos de Explorador",
+  "Meteoric Warhammer": "Martillo de guerra meteórico",
+  "Sceptre of the Wheel": "Cetro de la Rueda",
+  "Acolytes’ Club and Axe": "Garrote y hacha de los acólitos",
+  "Rune Staff and Forgehammer": "Bastón rúnico y martillo de forja",
+  "Witchstaff": "Bastón de bruja",
+  "Cruel Weapons": "Armas crueles",
+  "Black Dragon’s Jaws": "Fauces de dragón negro",
+  "Steam Cannon": "Cañón a vapor",
+  "Steam Gun": "Cañón de vapor",
+  "Commander’s Rifle": "Rifle de comandante",
+  "Commander’s Sword": "Espada de comandante",
+  "Crushing Wheels": "Ruedas aplastantes",
+  "Weapon of Office": "Arma de mando",
+  "Infernadine’s Leonine Jaws": "Fauces leoninas de Infernadine",
+  "Infernadine’s Scorpid Stinger": "Aguijón de escorpión de Infernadine",
+  "Runic Hammer": "Martillo rúnico",
+  "Repeater Handbow": "Ballesta de mano de repetición",
+  "Vicious Blades": "Hojas despiadadas",
+  "Ebon Halberd": "Alabarda de ébano",
+  "Darkling Sword": "Espada Umbría",
+  "Repeater Crossbow": "Ballesta de repetición",
+  "Barbed Spear": "Lanza dentada",
+  "Dark Steed’s Vicious Bite": "Dentellada maligna de Corcel Oscuro",
+  "Master-crafted Repeater Crossbow": "Ballesta de repetición magistral",
+  "Cruel Dagger": "Daga cruel",
+  "Drakespawn’s Ferocious Jaws": "Fauces feroces de los dracónidos",
+  "Barbed Lance": "Lanza de caballería dentada",
+  "Darkling Spear": "Lanza Umbría",
+  "Executioner’s Draich": "Draich de verdugo",
+  "Castigating Flails and Clubs": "Mayales y garrotes de castigo",
+  "Cavalier Weapon": "Arma de Adalid",
+  "Adjutant Weapons": "Armas de ayudante",
+  "Assortment of Weapons": "Surtido de armas",
+  "Enchanted Rapier": "Estoque encantado",
+  "Fusil-cannon": "Fusil cañón",
+  "Bayonet": "Bayoneta",
+  "Weapons of Gallantry": "Armas de gallardía",
+  "Ruin-sweeper Arsenal": "Arsenal barrerruinas",
+  "Grenadier Bardiche": "Bardiche de Granadero",
+  "Freeguild Weapons": "Armas del Gremio",
+  "Scattershot Cannon": "Cañón de metralla",
+  "Massive Warmaul": "Mazo de guerra enorme",
+  "Clattergun": "Cañón traqueteante",
+  "Rotor Blades": "Palas del rotor",
+  "Gyrocopter Guns": "Cañones de girocóptero",
+  "Gromril Great Hammer": "Gran martillo de gromril",
+  "Ironbreaker Weapon": "Arma de Rompehierros",
+  "Drakegun": "Pistola draco",
+  "Plated Fists": "Puños blindados",
+  "Great Cannon": "Gran cañón",
+  "Crew’s Tools and Sidearms": "Herramientas y armas secundarias de la dotación",
+  "Fanged Tentacles and Spiked Tail": "Tentáculos colmilludos y cola de pinchos",
+  "Venerable Weapons": "Armas venerables",
+  "Ravager Harpoon": "Arpón devastador",
+  "Hook Spear": "Lanza de garfio",
+  "Dark Steeds’ Vicious Bites": "Mordiscos crueles de los corceles oscuros",
+  "Exotic Assortment of Weapons": "Surtido exótico de armas",
+  "Fiery Breath": "Aliento ígneo",
+  "Razor-sharp Fangs": "Colmillos afilados como cuchillas",
+  "Hunting Crossbow": "Ballesta de caza",
+  "Wildercorps Hunting Weapons": "Armas de caza Montaraces",
+  "Trailhound’s Ferocious Bite": "Mordisco feroz de Mastín Rastreador"
+ },
+ "gear": {
+  "9097a6d7c2": [
+   "Galen ven Denst está armado con una Pistola destierrahechizos y una Hoja consagrada. Doralia ven Denst está armada con una Ballesta antitáumica y una Hoja consagrada."
+  ],
+  "c4cc0746b9": [
+   "Esta unidad se compone de 1 Archicaballero, 1 Gran Heraldo y 1 Gargoliano Mascota."
+  ],
+  "38b4825dd5": [
+   "Esta unidad se compone de 1 Pastor de Almas y 1 Cirujano de Guerra."
+  ],
+  "c50bc6f44f": [
+   "1/10 de las miniaturas de esta unidad es un Escupeascuas. El campeón no puede ser un Escupeascuas."
+  ],
+  "5729bfb551": [
+   "El músico y el portaestandarte de esta unidad son la misma miniatura."
+  ],
+  "25fc849a6e": [
+   "• El campeón es un Guardián Montaraz y está armado con Ballesta de caza, Armas de caza Montaraces y Mordisco feroz de Mastín Rastreador.",
+   "• 6/11 de las miniaturas de esta unidad son Montaraces y están armadas con Ballesta de caza y Armas de caza Montaraces.",
+   "• 4/11 de las miniaturas son Mastines Rastreadores y están armadas con Mordisco feroz de Mastín Rastreador."
+  ]
+ },
+ "when": {
+  "Once Per Turn (Army), Reaction: You declared a SHOOT ability for this unit": "Una vez por turno (ejército), Reacción: Has declarado una habilidad de Disparo con esta unidad",
+  "Reaction: You declared the 'Counter-charge' command for this unit": "Reacción: Has declarado la orden ‘Contracarga’ con esta unidad",
+  "Reaction: You declared the ‘Redeploy’ command for a friendly CITIES OF SIGMAR unit wholly within 12\" of this unit": "Reacción: Has declarado la orden ‘Redespliegue’ con una unidad de Ciudades de Sigmar amiga completamente a 12\" o menos de esta unidad",
+  "Reaction: You declared a FIGHT ability for this unit or a non-HERO SIGMARITE INFANTRY unit wholly within 12\" of this unit": "Reacción: Has declarado una habilidad de Combatir con esta unidad o con una unidad de Infantería Sigmarita no Héroe completamente a 12\" o menos de esta unidad",
+  "Once Per Battle, Reaction: You declared a Shoot ability for this unit and this unit is in combat": "Una vez por batalla, Reacción: Has declarado una habilidad de Disparo con esta unidad y está trabada",
+  "Once Per Turn (Army), End of Any Turn": "Una vez por turno (ejército), Final de cualquier turno",
+  "Once Per Turn (Army), Reaction: You declared a CHARGE ability for a unit that is under orders": "Una vez por turno (ejército), Reacción: Has declarado una habilidad de Carga con una unidad que esté bajo órdenes",
+  "Once Per Turn (Army), Reaction: Your opponent declared a FIGHT ability": "Una vez por turno (ejército), Reacción: El oponente ha declarado una habilidad de Combatir",
+  "Reaction: Opponent declared a Charge ability for a visible unit within 12\" of this unit": "Reacción: El oponente ha declarado una habilidad de Carga con una unidad visible a 12\" o menos de esta unidad",
+  "Reaction: You declared a SPELL or PRAYER ability for a visible unit that is wholly within 12\" of this unit and under orders": "Reacción: Has declarado una habilidad de Hechizo o de Plegaria con una unidad visible que está completamente a 12\" o menos de esta unidad y bajo órdenes"
+ }
+}

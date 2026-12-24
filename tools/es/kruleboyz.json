@@ -1,0 +1,380 @@
+{
+ "names": {
+  "tear limb from limb": "Dezpedazar Miembro a Miembro",
+  "regeneration": "Regeneración",
+  "breaka-harness": "Arnés de Domador",
+  "strangle hex": "Maleficio Estrangulador",
+  "crush to death": "Aplastar hasta la Muerte",
+  "mork sez no!": "¡Morko Dize No!",
+  "screamin’ mandrakk": "Mandrakk Aullador",
+  "kompany taktikz": "Táktikaz de Kompañía",
+  "toxic stash": "Alijo Tóxico",
+  "vulcha dive": "Picado de Buitre",
+  "commanding view": "Vista Privilegiada",
+  "all part of da plan": "Eze Era el Plan",
+  "that’s ours, ya gitz!": "¡Ezo Ez Nueztro, Dezgraziadoz!",
+  "stab-grot": "Grot apuñalador",
+  "unleash the stab-grot!": "¡Zoltad al Grot Apuñalador!",
+  "keep ’em in line": "Mantenerloz a Raya",
+  "avatar of destruction": "Avatar de la Destrucción",
+  "the shield inviolate": "El Escudo Inviolado",
+  "rampaging destruction": "Destrucción Desenfrenada",
+  "the end of empires": "El Fin de los Imperios",
+  "power of kragnos": "Poder de Kragnos",
+  "breath of the mire-drakes": "Hálito de Draco de Lodazal",
+  "sludgeraker venom": "Veneno de Arraztrafangoz",
+  "festering wounds": "Heridas Purulentas",
+  "bet-master": "Maeztro de Apueztaz",
+  "kountin’ krew": "Kuadrilla de Kontablez",
+  "aggravate wounds": "Agravar Heridas",
+  "foul elixirs": "Elixires Inmundos",
+  "pot-grot": "Grotikario",
+  "prowling the flanks": "Merodear por los Flancos",
+  "dr ag ’em out": "Zakarloz a Raztraz",
+  "just keep stabbin’": "Zeguid Apuñalando",
+  "jump ’em, ladz, or else!": "¡A por Elloz, Chikoz, o Verez!",
+  "skewering bolts": "Virotes Ensartadores",
+  "pick ’em off": "Idloz Likidando",
+  "scare taktikz": "Táktikaz de Terror",
+  "scrap-bang": "Chatarra Bum",
+  "man-skewer crossbows": "Ballestas Enzartapeña",
+  "on da march": "En Marcha",
+  "dirty tricks": "Trucoz Zucioz",
+  "lethal surprise": "Sorpresa Letal",
+  "venom-encrusted weapons": "Armas Cubiertas de Veneno",
+  "sneaky sneakin’": "Zigilozoz y Ezkurridizoz",
+  "noisy racket": "Kilombo",
+  "swamp shroud": "Velo del Pantano",
+  "far-killa bolts": "Virotes Matalejos",
+  "ded sneaky": "Zigilo Mortal",
+  "meanest beasts": "Laz Beztiaz Máz Chungaz",
+  "tattermask": "Máscara de andrajos",
+  "spell in a rattle": "Hechizo en un sonajero",
+  "woggly bogstikk": "Palociénaga nudozo",
+  "backstabba": "Akuchillador",
+  "slippery skumbag": "Chuzma ezkurridiza",
+  "egomaniak": "Ególatra",
+  "mork’s eye pebble": "Guijarrojo de Morko",
+  "swamp staff": "Báculo del pantano",
+  "eye-biter ash": "Zeniza Muerdeojoz",
+  "spittin’ ’un": "Ezcupidora",
+  "sly ’un": "Aztuta",
+  "quick ’un": "Rapidízima",
+  "da black pit": "El Pozo Negro",
+  "choking mist": "Niebla Asfixiante",
+  "mork’s kunnin’": "Aztuzia de Morko",
+  "summon foot of gork": "Invocar Pie de Gorko",
+  "summon gork-roara": "Invocar Rugegorko",
+  "summon morkspit marsh": "Invocar Ciénaga Escupemorko"
+ },
+ "abilities": {
+  "deb88d6a60": [
+   "**Declara:** Toma como blanco una unidad de **Infantería** enemiga a 1\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Si el resultado supera el atributo Salud del blanco, 1 miniatura de la unidad elegida como blanco muere."
+  ],
+  "f809dcec8d": [
+   "**Efecto:** **Cura (1D3)** a esta unidad."
+  ],
+  "b408993611": [
+   "**Efecto:** Haz una tirada de rotura de 1D3.",
+   "• Inflige a esta unidad una cantidad de daños mortales igual a la tirada de rotura.",
+   "• Duplica la tirada de rotura y suma ese valor al atributo Ataques de los **Garrotes de Lodoso** de esta unidad durante el resto del turno."
+  ],
+  "a9ef61ac91": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de las **Garras y Pico de Pikoasesino** es 5."
+  ],
+  "d599d07586": [
+   "**Declara:** Designa como blanco una unidad enemiga a 18\" o menos de esta unidad y visible para ella, y a continuación haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Tira una cantidad de dados igual al atributo Salud del blanco, hasta un máximo de 10. Inflige 1 daño mortal al blanco por cada 4+."
+  ],
+  "8ded428112": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Si el resultado supera el atributo Salud del blanco, 1 miniatura de la unidad elegida como blanco muere."
+  ],
+  "2ab6971058": [
+   "**Efecto:** Cada vez que esta unidad disipe un hechizo, inflige 1D3 daños mortales al lanzador. Si la tirada de disipación fue de 10+, inflige 1D6 daños mortales al lanzador en su lugar."
+  ],
+  "34dcb060c7": [
+   "**Efecto:** Esta unidad usa la habilidad ‘Disipar’, pero la tirada de disipación es de 3D6 en vez de 2D6."
+  ],
+  "dae0ecd88b": [
+   "**Efecto:** Toma como blanco una unidad de **Hobgrotz Navajeroz** amiga que no haya usado una habilidad de **Combatir** este turno y esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad. Si es elegido para ello, suma 1 a las tiradas para herir de los ataques del blanco durante el resto del turno."
+  ],
+  "bc41a73880": [
+   "**Declara:** Toma como blanco un **Héroe de Infantería** enemigo trabado con esta unidad.",
+   "**Efecto:** Tira 2D6. Si el resultado supera el atributo Salud del blanco, este es eliminado automáticamente."
+  ],
+  "84f100e65b": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Garras y Pico de Buitre** es 5."
+  ],
+  "b6bdcf2c34": [
+   "**Declara:** Si esta unidad ha cargado durante esta fase, toma como blanco una unidad enemiga trabada con ella.",
+   "**Efecto:** Tira una cantidad de dados igual a la tirada de carga sin modificar. Inflige 1 daño mortal al blanco por cada 4+."
+  ],
+  "423be18a53": [
+   "**Efecto:** Si sacas 1-3 al determinar la distancia que puede mover esa unidad, puedes usar un valor de 4 en su lugar."
+  ],
+  "dfef6b2d0e": [
+   "**Declara:** Toma como blanco otra unidad **Mandamaloz** amiga completamente a 9\" o menos de esta unidad.",
+   "**Efecto:** Suma 3 a la puntuación de control del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "0acc394b40": [
+   "**Efecto:** Mientras esta unidad esté disputando un objetivo que no controles, suma 1 a las tiradas para impactar de los ataques de combate efectuados por unidades de **Mandamaloz** amigas completamente a 12\" o menos de esta unidad."
+  ],
+  "4de5fcf3ce": [
+   "**Efecto:** El **Grot apuñalador** de esta unidad es un marcador. Si el **Grot apuñalador** de esta unidad ha sido retirado, esta unidad ya no puede atacar con su **Pincho de Grot Apuñalador** ni puede usar la habilidad ‘¡Zoltad al Grot Apuñalador!’."
+  ],
+  "9ccdbc3218": [
+   "**Efecto:** Elige 1 de los siguientes efectos:",
+   "• Toma como blanco una unidad enemiga trabada con esta unidad. Inflige 1D3 daños mortales al blanco.",
+   "• Esta unidad tiene **Salvaguarda** (5+) durante el resto del turno.",
+   "Después de resolver cualquiera de los dos efectos, retira el **Grot apuñalador** de esta unidad del campo de batalla."
+  ],
+  "73e870c7ba": [
+   "**Efecto:** Si esta unidad está completamente a 12\" o menos de la unidad que usa la orden ‘Ataque total’, suma 1 a las tiradas para herir de los ataques de combate de esa unidad durante el resto de la fase."
+  ],
+  "eb89ae0e13": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de **La Maza del Pavor** es 4 y esta unidad tiene un atributo Control de 10."
+  ],
+  "b5750857f8": [
+   "**Efecto:** Si esta unidad fuera a ser eliminada automáticamente, no es eliminada automáticamente. En su lugar, asígnale 6 puntos de daño (no se pueden hacer tiradas de salvaguarda contra esos puntos de daño)."
+  ],
+  "e9085cdfbb": [
+   "**Efecto:** Si esta unidad fue elegida como blanco de ese hechizo, tira un dado. Con 3+, ignora el efecto de ese hechizo sobre esta unidad. Esta unidad puede usar esta habilidad más de una vez por fase, pero solo una vez por habilidad de **Hechizo**."
+  ],
+  "a9bf8dc05c": [
+   "**Efecto:** Si esta unidad ha cargado esta fase, elige 1 de los siguientes efectos:",
+   "• Tira un dado por cada unidad enemiga a 1\" o menos de esta unidad. Con 2+, inflige a esa unidad tantos daños mortales como el resultado.",
+   "• Elige un **Monstruo** enemigo trabado con esta unidad y tira 2D6. Con un 7, esta habilidad no tiene efecto. En caso contrario, inflige a esa unidad una cantidad de daños mortales igual a los resultados de los dados usados para la tirada de 2D6 multiplicados entre sí. Por ejemplo, una tirada de 2D6 de 2 y 6 infligiría 12 daños mortales (2 × 6)."
+  ],
+  "f5f66ce1d1": [
+   "**Efecto:** Durante el resto del turno, suma 1 al número de dados que se tiran al hacer tiradas de carga por unidades de **Destrucción** amigas mientras estén completamente a 12\" o menos de esta unidad, hasta un máximo de 3."
+  ],
+  "b275078af9": [
+   "**Efecto:** Las unidades de **Mandamaloz** amigas tienen **Salvaguarda** (6+) mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "c1ed0543cb": [
+   "**Declara:** Toma como blanco cada unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira 1D6 por cada blanco. Con un 1, esta habilidad no tiene efecto. Con 2-5, inflige 1 daño mortal al blanco. Con un 6, inflige 1D3 daños mortales al blanco."
+  ],
+  "8f497dc062": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Garras de Arraztrafangoz** es 4."
+  ],
+  "ca411e2e12": [
+   "**Declara:** Designa como blanco una unidad **Mandamaloz** amiga completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Esa unidad tiene la clave **Veneno de Arraztrafangoz** durante el resto del turno."
+  ],
+  "5eea912bb1": [
+   "**Declara:** Toma como blanco hasta 3 unidades enemigas a las que se haya asignado algún punto de daño este turno por ataques efectuados por esta unidad o por una unidad amiga con la clave **Veneno de Arraztrafangoz**.",
+   "**Efecto:** Tira 1D3 por cada blanco. Con 2+:",
+   "• Inflige al blanco una cantidad de daños mortales igual al resultado.",
+   "• Resta 1 a las tiradas para herir de los ataques del blanco hasta el final del siguiente turno."
+  ],
+  "45d7172156": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de las **Garras de Sloppklaw** es 4."
+  ],
+  "4cf7fe4dd4": [
+   "**Declara:** Elige una unidad enemiga del campo de batalla para que sea la apuesta.",
+   "**Efecto:** Suma 1 a las tiradas para herir de los ataques efectuados por esta unidad y por unidades de **Hobgrotz Navajeroz** amigas que tomen como blanco a la apuesta."
+  ],
+  "8f4f1fb1c9": [
+   "**Declara:** Toma como blanco una unidad de **Hobgrotz Navajeroz** amiga dentro de la zona de combate de esta unidad.",
+   "**Efecto:** Durante el resto de la batalla, las **Navajaz** del blanco tienen Crít. (mortal) mientras esté completamente a 12\" o menos de esta unidad."
+  ],
+  "1becbfaded": [
+   "**Declara:** Toma como blanco un **Monstruo** enemigo trabado con esta unidad.",
+   "**Efecto:** Tira una cantidad de dados igual al número de puntos de daño que tenga el blanco. Inflige 1 daño mortal al blanco por cada 5+."
+  ],
+  "5dfd1063c8": [
+   "**Declara:** Designa como blanco una unidad **Infantería Mandamaloz** amiga completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 2+, suma 1 a las tiradas de salvación del blanco durante el resto del turno. Con un 1, inflige 1D3 daños mortales al blanco."
+  ],
+  "c60c2edc07": [
+   "**Efecto:** El **Grotikario** de esta unidad es un marcador. Suma 1 a las tiradas de lanzamiento de esta unidad mientras su **Grotikario** esté en el campo de batalla. Si haces una tirada de lanzamiento sin modificar de 4 o menos por esta unidad, retira su **Grotikario** del campo de batalla."
+  ],
+  "b6532020cb": [
+   "**Efecto:** Si esta unidad está completamente a 6\" o menos del borde del campo de batalla, retírala del campo de batalla y sitúala de nuevo completamente a 6\" o menos del borde del campo de batalla y a más de 9\" de todas las unidades enemigas."
+  ],
+  "dfec3f9825": [
+   "**Declara:** Toma como blanco un **Héroe de Infantería** enemigo trabado con esta unidad.",
+   "**Efecto:** Tira 2D6. Esta unidad puede mover una distancia en pulgadas de hasta el valor de la tirada. Después, si es posible, tu oponente debe retirar el blanco del campo de batalla y situarlo de nuevo a 1\" o menos de esta unidad."
+  ],
+  "4b02dbf001": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira una cantidad de dados igual a tu **nivel de furia**. Puedes gastar 1 **dado de rabia**. Si lo haces:",
+   "• Suma 1 a cada tirada.",
+   "• Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7.",
+   "Después, por cada 3+, inflige 1 daño mortal al blanco."
+  ],
+  "531e5e3926": [
+   "**Efecto:** Toma como blanco una unidad de **Zakatripaz** o de **Hobgrotz Navajeroz** amiga que no haya usado una habilidad de **Combatir** este turno y que esté dentro de la zona de combate de esta unidad.",
+   "El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad. Si es elegida para ello, suma 1 al atributo Ataques de las armas de combate del blanco durante el resto del turno."
+  ],
+  "2ad32a144e": [
+   "**Efecto:** Durante el resto del turno, el atributo Daño de los **Virotes Enzartabeztiaz** de esta unidad es 6 si el blanco es un **Monstruo**."
+  ],
+  "aff752023e": [
+   "**Efecto:** Si esta unidad no ha usado una habilidad de **Movimiento** este turno y no ha sido situada este turno, suma 1 a las tiradas para impactar de los ataques de disparo de esta unidad durante el resto del turno."
+  ],
+  "24134535a4": [
+   "**Efecto:** Tira un dado. Con 3+, resta 1 a las tiradas para impactar de los ataques efectuados por unidades que no sean **Héroes** que tomen como blanco a esta unidad durante el resto del turno."
+  ],
+  "6037f4f9e8": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+:",
+   "• Inflige 1 daño mortal al blanco.",
+   "• Esta unidad puede usar inmediatamente la habilidad ‘Retirarse’ como si fuera tu fase de movimiento sin que se le inflija ningún daño mortal."
+  ],
+  "8daaa66535": [
+   "**Efecto:** Cada vez que esta unidad use una habilidad de **Disparo**, elige los atributos de arma de **Disparo Apresurado** o los de **Disparo Apuntado** para todos los ataques que haga con sus **Ballestas Enzartapeña**."
+  ],
+  "81f624a95e": [
+   "**Efecto:** Mientras estén completamente a 12\" o menos de esta unidad, las unidades de **Infantería Mandamaloz** amigas pueden usar habilidades de **Carga** aunque hayan usado una habilidad de **Correr** en el mismo turno."
+  ],
+  "3158763336": [
+   "**Efecto:** El efecto de una habilidad de **Truco Zucio** solo se aplica si superas una tirada de truco zucio. El éxito de una tirada de truco zucio depende del número de habilidades de **Truco Zucio** que tu ejército ya haya usado esta ronda de batalla.",
+   "• **Truco Zucio / Tirada de truco zucio**",
+   "• Primera: 2+",
+   "• Segunda: 3+",
+   "• Tercera: 4+",
+   "• Cuarta o posterior: 5+"
+  ],
+  "1bd5b828f6": [
+   "**Declara:** Toma como blanco una unidad enemiga que haya cargado este turno y esté trabada con alguna unidad de **Mandamaloz** amiga y luego haz una tirada de truco zucio.",
+   "**Efecto:** Inflige 1D3 daños mortales al blanco. Además, durante el resto del turno, las armas del blanco no pueden verse afectadas por la habilidad de arma Carga (+1 Daño)."
+  ],
+  "52145b490f": [
+   "**Declara:** Toma como blanco una unidad de **Infantería Mandamaloz** amiga y luego haz una tirada de truco zucio.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, los ataques del blanco logran impactos críticos con tiradas para impactar sin modificar de 5+."
+  ],
+  "4757156bbb": [
+   "**Declara:** Toma como blanco una unidad de **Infantería Mandamaloz** amiga que tenga 10 o menos miniaturas, que no esté trabada y que no haya sido blanco de una habilidad de **Truco Zucio** este turno y luego haz una tirada de truco zucio.",
+   "**Efecto:** Retira el blanco del campo de batalla y sitúalo de nuevo completamente a 3\" o menos de un elemento de terreno y a más de 9\" de todas las unidades enemigas."
+  ],
+  "70d8a0edbf": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con alguna unidad de **Mandamaloz** amiga y luego haz una tirada de truco zucio.",
+   "**Efecto:** El blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "ba76b12ec6": [
+   "**Efecto:** Las unidades de **Mandamaloz** amigas que estén completamente a 3\" o menos de un elemento de terreno no son visibles para las unidades enemigas que estén a más de 12\" de ellas."
+  ],
+  "4b6d83c823": [
+   "**Declara:** Toma como blanco hasta 3 unidades de **Tirapinchoz Enzartapeña** o de **Lanzavirotez Enzartabeztiaz** amigas.",
+   "**Efecto:** Durante el resto del turno, suma 3\" al atributo Alcance de las armas a distancia de los blancos."
+  ],
+  "778713244b": [
+   "**Efecto:** Puedes usar la habilidad de **Truco Zucio** ‘Zigilozoz y Ezkurridizoz’ dos veces por turno en vez de solo una."
+  ],
+  "695a98fc9f": [
+   "**Efecto:** Las armas de Acompañante usadas por unidades de **Mandamaloz** amigas tienen Crít. (2 Impactos)."
+  ],
+  "5f306f5dd3": [
+   "**Efecto:** Si la tirada para impactar sin modificar de un ataque que tome como blanco a esta unidad es de 1-3, ese ataque falla y la secuencia de ataque termina."
+  ],
+  "b84b0f4da8": [
+   "**Efecto:** Esta unidad puede usar una habilidad que no sea de **Invocar Hechizo** de un saber de hechizos que hayas elegido al componer tu ejército como si tuviera **Mago** (1). En vez de hacer una tirada de lanzamiento para ese hechizo, la tirada de lanzamiento es de 9 y no se puede modificar. Ese hechizo no puede ser disipado."
+  ],
+  "8415c4bfeb": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 12\" o menos de ella.",
+   "**Efecto:** Tira un dado. Si el resultado supera el atributo Control del blanco, inflige al blanco una cantidad de daños mortales igual al resultado."
+  ],
+  "a8f7cd97b3": [
+   "**Declara:** Toma como blanco un **Héroe** enemigo trabado tanto con esta unidad como con otra unidad de **Mandamaloz** amiga.",
+   "**Efecto:** Inflige 1D3 daños mortales al blanco. Suma 1 a los daños mortales infligidos por cada unidad de **Mandamaloz** amiga trabada con el blanco además de las dos primeras unidades de **Mandamaloz**."
+  ],
+  "46dd550776": [
+   "**Efecto:** Si esta unidad está trabada, tira un dado. Con 3+, puede usar inmediatamente la habilidad ‘Retirarse’ como si fuera tu fase de movimiento sin que se le inflija ningún daño mortal."
+  ],
+  "f6aa617e0f": [
+   "**Efecto:** Mientras esta unidad esté dentro de la zona de combate de una unidad de **Infantería Mandamaloz no Héroe** amiga:",
+   "• Esta unidad tiene **Salvaguarda** (4+).",
+   "• Cada vez que superes una tirada de salvaguarda por esta unidad, asigna 1 punto de daño a una unidad de **Infantería Mandamaloz no Héroe** amiga dentro de la zona de combate de esta unidad después de que se haya resuelto la secuencia de daño de esta unidad (no se pueden hacer tiradas de salvaguarda contra esos puntos de daño)."
+  ],
+  "6324ea21d1": [
+   "**Efecto:** Durante el resto del turno, las unidades de **Mandamaloz** amigas tienen **Salvaguarda** (5+) mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "98d672b6b2": [
+   "**Efecto:** Si esta unidad no es un **Mago**, puede usar la habilidad ‘Disipar’ como si tuviera **Mago** (1). En caso contrario, suma 1 al nivel de poder de esta unidad."
+  ],
+  "284c56c44e": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Resta 1 a las tiradas para impactar y a las tiradas para herir de los ataques del blanco durante el resto del turno."
+  ],
+  "458dfc92f6": [
+   "**Efecto:** Esta unidad está armada con el arma a distancia de abajo, donde **X** es igual a tu **nivel de furia**.",
+   "• **Saliva Cáustica**: Alc 12\", Atq X, Imp 4+, Her 3+, Perf 2, Daño 1D3.",
+   "• **Saliva Cáustica**: Alc 12\", Atq X, Imp 4+, Her 3+, Perf 2, Daño 1D3."
+  ],
+  "8e0e5f49c5": [
+   "**Efecto:** Retira esta unidad del campo de batalla y sitúala de nuevo en el campo de batalla a más de 9\" de toda unidad enemiga."
+  ],
+  "7df108e119": [
+   "**Efecto:** Suma la mitad de tu **nivel de furia** (redondeando hacia arriba) a las tiradas de correr y a las tiradas de carga de esta unidad."
+  ],
+  "b612aac049": [
+   "**Declara:** Designa un **Mago Mandamaloz** amigo para que lance este hechizo, toma como blanco una unidad enemiga visible a 18\" o menos de él y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Tira un dado por cada miniatura de la unidad blanco. Inflige 1 daño mortal al blanco por cada 6."
+  ],
+  "8f4131ecdd": [
+   "**Declara:** Designa un **Mago Mandamaloz** amigo para que lance este hechizo, toma como blanco una unidad enemiga visible a 12\" o menos de él y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Resta 1 al atributo Ataques de las armas del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "c39fc452eb": [
+   "**Declara:** Elige un **Mago Mandamaloz** amigo para lanzar este hechizo, toma como blanco una unidad de **Mandamaloz** amiga visible completamente a 12\" o menos de él y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, suma 1 a las tiradas de salvación del blanco."
+  ],
+  "ac402f79e0": [
+   "**Declara:** Si no hay ningún **Pie de Gorko** amigo en el campo de batalla, elige un **Mago Mandamaloz** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa un **Pie de Gorko** completamente a 12\" o menos del lanzador, visible para él y a más de 9\" de todas las unidades enemigas. Un Pie de Gorko tiene 2 partes que deben situarse a 9\" o menos de distancia la una de la otra."
+  ],
+  "f3a61cd937": [
+   "**Declara:** Si no hay ningún **Rugegorko** amigo en el campo de batalla, elige un **Mago Mandamaloz** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa un **Rugegorko** completamente a 12\" o menos del lanzador, visible para él y a más de 9\" de todas las unidades enemigas."
+  ],
+  "890eb10ba4": [
+   "**Declara:** Si no hay ninguna **Ciénaga Escupemorko** amiga en el campo de batalla, elige un **Mago Mandamaloz** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa una **Ciénaga Escupemorko** completamente a 18\" o menos del lanzador y visible para él."
+  ]
+ },
+ "weapons": {
+  "Bident-goad": "Aguijada bidente",
+  "Mirebrute’s Clubs": "Garrotes de lodoso",
+  "Killabeak’s Stinger": "Aguijón de pikoasesino",
+  "Bogbark Staff": "Báculo de corteza de ciénaga",
+  "Killabeak’s Talons and Beak": "Garras y pico de pikoasesino",
+  "Toxin-smeared Slitta-sword": "Ezpada navajera untada de toxinaz",
+  "Boss-stikka or Boss-hacka": "Pincho o tajadora de jefe",
+  "Vulcha’s Stinger": "Aguijón de buitre",
+  "Vulcha’s Talons and Beak": "Garras y pico de buitre",
+  "Great Gnashtoof’s Jaws": "Fauces de gran roedientes",
+  "Boss-stikka": "Pincho de jefe",
+  "Stab-grot’s Shiv": "Pincho de grot apuñalador",
+  "Boss-hacka": "Tajadora de jefe",
+  "Tuskbreaker": "Rompecolmillos",
+  "Hooves of Wrack and Ruin": "Pezuñas de la Ruina y la Destrucción",
+  "The Dread Mace": "La Maza del Pavor",
+  "Murknob Cleaver": "Cuchilla de Chungonoble",
+  "Sludgeraker’s Bite": "Mordisco de arraztrafangoz",
+  "Grappling Hook": "Gancho de agarre",
+  "Sludgeraker’s Talons": "Garras de arraztrafangoz",
+  "Sloppklaw’s Talons": "Garras de Sloppklaw",
+  "Snatcha-stikk": "Palo trinkador",
+  "Sloppklaw’s Bite": "Mordisco de Sloppklaw",
+  "Boss-skewa": "Enzartador de jefe",
+  "Beast-skewer Bolts": "Virotez enzartabeztiaz",
+  "Jaggedy Blades": "Filos mellados",
+  "Stikka or Hacka": "Pincho o tajadora",
+  "Scrap-grenades": "Granadaz de chatarra",
+  "Slitta-knives": "Navajaz",
+  "Man-skewer Crossbow: Aimed Shot": "Ballesta enzartapeña: Disparo apuntado",
+  "Man-skewer Crossbow: Hasty Shot": "Ballesta enzartapeña: Disparo apresurado",
+  "Sloggoth’s Claws": "Garras de sloggoth",
+  "Nets and Snatcha‑stikks": "Redez y paloz trinkadorez"
+ },
+ "gear": {},
+ "when": {
+  "Reaction: You declared the ‘Redeploy’ command for a friendly Gutrippaz unit wholly within 12\" of this unit": "Reacción: Has declarado la orden ‘Redespliegue’ con una unidad de Zakatripaz amiga completamente a 12\" o menos de esta unidad",
+  "Reaction: You declared the ‘All-out Attack’ command for a friendly KRULEBOYZ INFANTRY unit": "Reacción: Has declarado la orden ‘Ataque total’ con una unidad de Infantería Mandamaloz amiga",
+  "Once Per Battle, Reaction: Opponent declared an ATTACK ability": "Una vez por batalla, Reacción: El oponente ha declarado una habilidad de Ataque"
+ }
+}

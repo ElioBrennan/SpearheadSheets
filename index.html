@@ -10,13 +10,17 @@
 <body>
 <header>
   <h1 data-t="app"></h1>
+  <nav class="modes" aria-label="Modo de juego / Game mode">
+    <button type="button" data-mode="spearhead">Spearhead</button>
+    <button type="button" data-mode="matched"></button>
+  </nav>
   <div class="lang" role="group" aria-label="Idioma / Language">
     <button type="button" data-lang="es" lang="es">Español</button>
     <button type="button" data-lang="en" lang="en">English</button>
   </div>
 </header>
 
-<main>
+<main id="spearhead">
   <form id="controls" autocomplete="off">
     <label class="field"><span data-t="army"></span><select id="army"></select></label>
     <label class="field"><span data-t="name"></span><input id="name" type="text" maxlength="60"></label>
@@ -55,11 +59,25 @@
   <div id="preview"></div>
 </main>
 
+<main id="matched" hidden>
+  <form id="mSetup" autocomplete="off"></form>
+  <div id="mWork">
+    <div id="mBar"></div>
+    <div id="mIssues" role="status"></div>
+    <div id="mRegs"></div>
+    <div id="mPages"></div>
+  </div>
+</main>
+
 <script src="vendor/jspdf.umd.min.js"></script>
 <script src="vendor/fonts.js"></script>
 <script src="data/generated.js"></script>
 <script src="data/glossary.js"></script>
 <script src="js/sheet.js"></script>
 <script src="js/app.js"></script>
+<script src="data/matched.js"></script>
+<script src="js/roster.js"></script>
+<script src="js/matched-sheet.js"></script>
+<script src="js/matched.js"></script>
 </body>
 </html>

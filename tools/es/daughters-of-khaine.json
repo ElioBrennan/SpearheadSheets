@@ -1,0 +1,374 @@
+{
+ "names": {
+  "exsanguinating glare": "Mirada Desangradora",
+  "arcane resonance": "Resonancia Arcana",
+  "born of slaughter": "Nacida de la Matanza",
+  "aura of agony": "Aura de Agonía",
+  "agonising spasms": "Espasmos Agónicos",
+  "catechisms of violence": "Catecismos de Violencia",
+  "wrathful repulsion": "Repulsión Iracunda",
+  "roaring idol": "Ídolo Rugiente",
+  "paragon of slaughter": "Dechado de Matanza",
+  "the croneseer": "La Vidente Arpía",
+  "omens of doom": "Presagios de Perdición",
+  "ironscale’s fury": "Furia de Escamahierro",
+  "the iron heart of khaine": "El Corazón de Hierro de Khaine",
+  "divine matriarch": "Matriarca Divina",
+  "surge of hatred": "Oleada de Odio",
+  "two bodies, one soul": "Dos Cuerpos, un Alma",
+  "coils of the shadow queen": "Anillos de la Reina de las Sombras",
+  "crown of serpents": "Corona de Serpientes",
+  "fanatical blademaster": "Maestra de la Espada Fanática",
+  "consecrated revulsion": "Repulsión Consagrada",
+  "icon of slaughter": "Icono de Matanza",
+  "frenzied slaughter": "Matanza Frenética",
+  "wicked wardens": "Celadoras Perversas",
+  "crimson offerings": "Ofrendas Carmesíes",
+  "crystal touch": "Toque Cristalino",
+  "barbed arrows": "Flechas Dentadas",
+  "outmanoeuvre": "Superioridad en la Maniobra",
+  "shadow leap": "Salto entre Sombras",
+  "fire and flight": "Disparar y Volar",
+  "fight and flight": "Luchar y Volar",
+  "dance of death": "Danza de la Muerte",
+  "frenzied fervour": "Fervor Frenético",
+  "shadow lariat": "Lazo de Sombras",
+  "anointed ritualist": "Ritualista Ungida",
+  "bloody succession": "Sucesión Sangrienta",
+  "strident war cry": "Grito de Guerra Estridente",
+  "blood rites": "Ritos de Sangre",
+  "blessings of khaine": "Bendiciones de Khaine",
+  "bloody-handed worshippers": "Adoradoras de Manos Ensangrentadas",
+  "the breath of khaine": "El Aliento de Khaine",
+  "final frenzy": "Frenesí Final",
+  "heretic’s bane": "Azote de Herejes",
+  "murder manifested": "El asesinato manifiesto",
+  "loyal unto death": "Leales hasta la muerte",
+  "honoured among sects": "Honrada entre las sectas",
+  "hand of khaine": "Mano de Khaine",
+  "murderous duellist": "Duelista homicida",
+  "shadow-blooded": "Sangre sombría",
+  "crimson draught": "Bebedizo carmesí",
+  "darkling elixir": "Elixir Tenebroso",
+  "witchbrew": "Brebaje de brujas",
+  "steed of shadows": "Corcel de Sombras",
+  "mindrazor": "Filo Mental",
+  "black horror of ulgu": "Horror Negro de Ulgu",
+  "catechism of murder": "Catecismo de Asesinato",
+  "covenant of the iron heart": "Pacto del Corazón de Hierro",
+  "dance of doom": "Danza de la Perdición",
+  "ulguan reactions": "Reacciones ulguanas",
+  "talismans of shadow": "Talismanes de sombra",
+  "tenebrous aura": "Aura tenebrosa",
+  "summon bloodwrack viper": "Invocar Víbora Arruinasangre",
+  "summon heart of fury": "Invocar Corazón de Furia",
+  "summon bladewind": "Invocar Viento de Cuchillas"
+ },
+ "abilities": {
+  "193506f23a": [
+   "**Declara:** Si esta unidad está trabada, toma como blanco una unidad enemiga trabada con ella. Si esta unidad no está trabada, toma como blanco una unidad enemiga visible a 12\" o menos de ella.",
+   "**Efecto:** Tira 1D3. Con 2+, inflige al blanco tantos daños mortales como el resultado. Después, si esos daños mortales mataron alguna miniatura enemiga, inflige al blanco una cantidad de daños mortales igual a su atributo Salud."
+  ],
+  "887d293f84": [
+   "**Efecto:** Suma 1 a las tiradas de lanzamiento de esta unidad cuando use una habilidad de **Invocar** y suma 1 a las tiradas de destierro de esta unidad."
+  ],
+  "497f652091": [
+   "**Declara:** Si hay menos **Avatares de Khaine** amigos en el campo de batalla que **Santuarios Arruinasangre** amigos en el campo de batalla, haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa un **Avatar de Khaine** completamente a 12\" o menos del lanzador, visible para él y a más de 9\" de todas las unidades enemigas."
+  ],
+  "2868b6e209": [
+   "**Efecto:** Hasta el inicio de tu siguiente turno:",
+   "• Las **Manifestaciones** enemigas no pueden situarse a 12\" o menos de esta unidad.",
+   "• Esta unidad tiene **Salvaguarda** (4+) contra los daños mortales infligidos por habilidades de **Hechizo**, habilidades de **Plegaria** y habilidades usadas por **Manifestaciones**."
+  ],
+  "609174a4f4": [
+   "**Efecto:** Después de que se haya resuelto esa habilidad de **Disparo**, si todos los ataques de esta unidad efectuados como parte de esa habilidad de **Disparo** tomaron como blanco a la misma unidad enemiga y esos ataques mataron alguna miniatura enemiga, tira un dado. Con 3+, esa unidad enemiga tiene una puntuación de control máxima de 1 durante el resto del turno."
+  ],
+  "e78855879f": [
+   "**Efecto:** Durante el resto del turno, cada vez que una unidad de **Hijas de Khaine** amiga visible completamente a 12\" o menos de esta unidad use una habilidad de **Combatir**, después de que se haya resuelto esa habilidad, puedes elegir un **Sacerdote Hijas de Khaine** amigo visible completamente a 12\" o menos de esta unidad. Ese **Sacerdote** obtiene 1 punto de ritual."
+  ],
+  "2057139d4f": [
+   "**Declara:** Toma como blanco una unidad de **Hijas de Khaine** amiga visible que esté completamente a 12\" o menos de esta unidad y esté trabada con una unidad enemiga que haya cargado este turno. Si hay alguna **Reina de la Matanza en Caldero de Sangre** amiga en el campo de batalla, puedes elegir otra unidad que cumpla los requisitos como segundo blanco.",
+   "**Efecto:** Los blancos tienen **Salvaguarda** (5+) durante el resto del turno."
+  ],
+  "cc71441900": [
+   "**Declara:** Toma como blanco una **Manifestación Hijas de Khaine** amiga completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, el blanco no puede ser elegido como blanco de habilidades de **Desterrar** usadas por unidades enemigas hasta el inicio de tu siguiente turno."
+  ],
+  "fd4128cb13": [
+   "**Declara:** Toma como blanco una unidad de **Infantería Hijas de Khaine** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Si esta unidad está trabada, suma 1 al atributo Perforar de las armas de combate del blanco durante el resto del turno.",
+   "Si esta unidad no está trabada, tira un dado. Con 3+, suma 1 al atributo Perforar de las armas de combate del blanco durante el resto del turno."
+  ],
+  "68106c271e": [
+   "**Efecto:** Cada vez que realices un rito de sangre, inmediatamente después de que se haya resuelto la habilidad que eliminó una unidad, da a esta unidad 1 **ficha de profecía**.",
+   "• Mientras esta unidad tenga 2 o más **fichas de profecía**, esta unidad no puede ser elegida como blanco de ataques de disparo ni de habilidades de **Hechizo** usadas por unidades enemigas.",
+   "• Mientras esta unidad tenga 3 o más **fichas de profecía**, puedes repetir las tiradas de cántico sin modificar de 1 de esta unidad.",
+   "• Mientras esta unidad tenga 4 o más **fichas de profecía**, si la tirada para impactar sin modificar de un ataque que tome como blanco a esta unidad es de 1-4, el ataque falla y la secuencia de ataque termina."
+  ],
+  "b392c9b308": [
+   "**Declara:** Haz una tirada de cántico de 1D6.",
+   "**Efecto:** Elige 1 de los siguientes efectos. Si la tirada de cántico fue de 10+, elige en su lugar hasta 2 efectos distintos.",
+   "**Profecía del Exilio:** Elige un **Mago** o **Sacerdote** enemigo visible a 18\" o menos de esta unidad. Resta 1 al nivel de poder de esa unidad hasta el inicio de tu siguiente turno.",
+   "**Profecía de las Alas Oscuras:** Elige una unidad de **Infantería Hijas de Khaine** amiga visible completamente a 12\" o menos de esta unidad. Esa unidad puede usar inmediatamente la habilidad ‘Movimiento normal’ como si fuera tu fase de movimiento, y cuenta como si hubiera usado una habilidad de CORRER este turno.",
+   "**Profecía de los Esfuerzos Fútiles:** Elige una unidad enemiga visible a 12\" o menos de esta unidad. Hasta el inicio de tu siguiente turno, los ataques de esa unidad no pueden lograr impactos críticos (trátalos como impactos normales)."
+  ],
+  "a3f0ce544d": [
+   "**Declara:** Toma como blanco cada unidad de **Hijas de Khaine** amiga dentro de la zona de combate de esta unidad.",
+   "**Efecto:** Durante el resto de la fase, cada vez que un ataque de combate mate una miniatura de una unidad elegida como blanco, tira un dado. Si esa unidad es una unidad de **Hermanas de Sangre** o **Acechantes de Sangre**, tira 2 dados en su lugar. Por cada 5+, inflige 1 daño mortal a la unidad atacante."
+  ],
+  "4c0f60f686": [
+   "**Efecto:** Cada vez que realices un rito de sangre, inmediatamente después de que se haya resuelto la habilidad que eliminó una unidad, elige 1 de los siguientes efectos:",
+   "• Hasta el inicio de tu siguiente turno, esta unidad solo es visible para las unidades enemigas mientras esas unidades estén dentro de su zona de combate.",
+   "• **Cura (1D6)** a esta unidad o a una **Reina de las Sombras** amiga.",
+   "• Una **Reina de las Sombras** amiga puede usar inmediatamente la habilidad ‘Movimiento normal’ o ‘Retirarse’ como si fuera tu fase de movimiento, aunque ya haya usado esa habilidad u otra habilidad **Básica** esta fase.",
+   "**Nota de los diseñadores:** Si la Reina de las Sombras se retira con la habilidad ‘Corazón de Hierro de Khaine’, no puede usar después la habilidad ‘Combatir’ en la misma fase de combate.",
+   "• Retira esta unidad del campo de batalla y sitúala de nuevo en el campo de batalla a más de 9\" de toda unidad enemiga.",
+   "• Durante el resto del turno, el atributo Control de esta unidad pasa a ser 5 y el atributo Control de una **Reina de las Sombras** amiga pasa a ser 15."
+  ],
+  "afe42054d7": [
+   "**Declara:** Toma como blanco un **Sacerdote Hijas de Khaine** o **Mago** amigo visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Suma 1 a las tiradas de lanzamiento y a las tiradas de cántico del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "a517b07aff": [
+   "**Declara:** Toma como blanco una **Reina de las Sombras** amiga completamente a 12\" o menos de esta unidad y trabada, o bien una unidad de **Hijas de Khaine no Héroe** amiga visible completamente a 12\" o menos de esta unidad y trabada, y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Si el blanco es una **Reina de las Sombras** amiga, puede usar inmediatamente una habilidad de **Combatir** como si fuera tu fase de combate. En caso contrario, inflige 1D3 daños mortales a cada unidad enemiga trabada con el blanco."
+  ],
+  "9d2ae83f7f": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Arrancacorazones** es 5."
+  ],
+  "70e41818cd": [
+   "**Declara:** Esta unidad puede usar esta habilidad aunque haya sido eliminada. Si has usado la habilidad Bendiciones de Khaine 3 o más veces esta batalla, toma como blanco una **Morathi-Khaine** o Reina de las Sombras amiga que haya sido eliminada.",
+   "**Efecto:** Sitúa una unidad sustituta idéntica al blanco a 3\" o menos de una **Morathi-Khaine** o **Reina de las Sombras** amiga."
+  ],
+  "9367dba8f8": [
+   "**Declara:** Si alguna unidad enemiga está **constreñida**, deja de estar **constreñida**. Toma como blanco un **Héroe** o **Monstruo** enemigo trabado con esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, hasta el inicio de tu siguiente turno, el blanco está **constreñida** mientras esté trabado con esta unidad.",
+   "Los ataques de combate de esta unidad que tomen como blanco a una unidad enemiga **constreñida** logran impactos críticos con tiradas para impactar sin modificar de 5+."
+  ],
+  "c7c998713b": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira 5 dados. Suma 2 a cada tirada si el blanco está **constreñida**. Por cada 5+, elige 1 de los siguientes efectos. No puedes elegir el mismo efecto más de una vez por turno.",
+   "• Resta 1 a las tiradas para impactar de los ataques de combate del blanco durante el resto del turno.",
+   "• Resta 1 a las tiradas para herir de los ataques de combate del blanco durante el resto del turno.",
+   "• Las tiradas de atributo aleatorio para el atributo Daño de las armas de combate del blanco se tratan como tiradas sin modificar de 1 durante el resto del turno.",
+   "• Inflige 1D3 daños mortales al blanco.",
+   "• El blanco no puede ser curado ni se le pueden devolver miniaturas muertas durante el resto del turno."
+  ],
+  "062f74f417": [
+   "**Declara:** Toma como blanco una unidad de **Hijas de Khaine** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, elige una bendición de la habilidad ‘Bendiciones de Khaine’ que no esté activa. El efecto de esa bendición se aplica al blanco hasta el inicio de tu siguiente turno como si estuviera activa. Si has usado la habilidad ‘Bendiciones de Khaine’ 3 o más veces esta batalla, puedes elegir 2 bendiciones en vez de 1."
+  ],
+  "6fc32af9ca": [
+   "**Efecto:** Suma 1 a las tiradas de salvación de las unidades de **Infantería Hijas de Khaine** amigas visibles mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "e389626abd": [
+   "**Efecto:** Cada vez que una unidad de **Hijas de Khaine** amiga completamente a 12\" o menos de esta unidad use la orden ‘Reagruparse’, puedes hacer 3 tiradas de reagrupamiento de 1D6 adicionales. Además, si hay alguna **Reina Saga en Caldero de Sangre** amiga en el campo de batalla cuando se use esa orden, recibes 1D3 puntos de reagrupamiento adicionales."
+  ],
+  "921676959b": [
+   "**Declara:** Toma como blanco una unidad de **Hijas de Khaine** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Si esta unidad está trabada, puedes repetir la tirada. Si el resultado es inferior a tu **nivel de furia**, suma 1 al atributo Ataques de las armas usadas por esta unidad y el blanco hasta el inicio de tu siguiente turno."
+  ],
+  "7ef0419d92": [
+   "**Efecto:** Mientras esta unidad esté completamente a 12\" o menos de una **Reina Saga en Caldero de Sangre**, una **Reina de la Matanza en Caldero de Sangre** o un **Santuario de Tributos Oscuros** amigos, las armas de combate de esta unidad tienen **Anti Carga (+1 Perforar)**."
+  ],
+  "8a0686dc48": [
+   "**Efecto:** Si los ataques de combate de esta unidad eliminaron a una unidad enemiga este turno, al resolver esa habilidad puedes elegir 2 bendiciones en vez de 1."
+  ],
+  "bc51b88c3a": [
+   "**Declara:** Toma como blanco una unidad de **Infantería** o **Caballería** enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Si el resultado es igual o inferior al atributo Salud del blanco, el blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "2cefa36de8": [
+   "**Efecto:** Después de que se haya resuelto esa habilidad de **Disparo**, si todos los ataques de esta unidad tomaron como blanco a la misma unidad enemiga, tira un dado. Suma 1 a la tirada si alguna otra unidad de **Acechantes de Sangre** amiga eligió a esa unidad enemiga como blanco de todos sus ataques de disparo este turno. Con 3+, hasta el inicio de tu siguiente turno, resta 1 al número de dados que se tiran al hacer tiradas de carga por el blanco, hasta un mínimo de 1."
+  ],
+  "6077c3ebee": [
+   "**Efecto:** Cuando esta unidad use la orden ‘Redespliegue’, si sacas 1-3 al determinar la distancia que puede mover esta unidad, puedes usar un valor de 4 en su lugar."
+  ],
+  "8e0e5f49c5": [
+   "**Efecto:** Retira esta unidad del campo de batalla y sitúala de nuevo en el campo de batalla a más de 9\" de toda unidad enemiga."
+  ],
+  "c261864eb1": [
+   "**Efecto:** Después de que se haya resuelto esa habilidad de **Disparo**, esta unidad puede mover 2D6\". No puede pasar a estar trabada durante ninguna parte de ese movimiento."
+  ],
+  "095836c406": [
+   "**Efecto:** Si esta unidad está trabada, puede mover 12\". Puede atravesar las zonas de combate de las unidades enemigas, pero no puede acabar ese movimiento trabado. Después, haz una tirada de 1D3 por cada unidad enemiga a través de la que haya pasado esta unidad durante ese movimiento. Con 2+, inflige a esa unidad enemiga tantos daños mortales como el resultado."
+  ],
+  "8e42f3cd89": [
+   "**Declara:** Toma como blanco una unidad enemiga que haya cargado este turno y esté trabada con esta unidad.",
+   "**Efecto:** Resta 1 a las tiradas para impactar y a las tiradas para herir de los ataques de combate del blanco durante el resto del turno."
+  ],
+  "09069686b7": [
+   "**Efecto:** Suma 1 al atributo Perforar de las armas de combate de esta unidad si ha cargado durante ese mismo turno."
+  ],
+  "b93d95758a": [
+   "**Declara:** Si esta unidad no está trabada, toma como blanco un **Héroe** enemigo visible de **Infantería** o **Caballería** que no tenga más de 1 miniatura y esté a 12\" o menos de esta unidad.",
+   "**Efecto:** Si el blanco está a más de 3\" de todas las demás unidades enemigas, aplica el efecto de abajo. Si no, tira un dado. Con 3+, aplica el efecto de abajo.",
+   "Tu oponente debe retirar el blanco del campo de batalla y situarlo de nuevo trabada con esta unidad."
+  ],
+  "840681a0d8": [
+   "**Declara:** Si no hay unidades **ungidas** amigas en el campo de batalla, toma como blanco un **Héroe Hijas de Khaine no Único** amigo del campo de batalla.",
+   "**Efecto:** El blanco queda **ungido** durante el resto de la batalla, aunque haya sido eliminado. Las unidades **ungidas** amigas del campo de batalla tratan las habilidades **Gloriosas** de las hojas de unidad de las unidades **ungidas** amigas que hayan sido eliminadas como si estuvieran en sus propias hojas de unidad."
+  ],
+  "8c5f7df1c5": [
+   "**Efecto:** Cada vez que una unidad **ungida** amiga sea eliminada, después de retirarla del juego, puedes usar inmediatamente la habilidad ‘Ritualista Ungida’ como si fuera el inicio de la primera ronda de batalla."
+  ],
+  "17773a5208": [
+   "**Usada por:** Esa unidad **ungida**.",
+   "**Efecto:** Toma como blanco una unidad de **Hijas de Khaine no Héroe** amiga que no esté trabada, que esté completamente a 12\" o menos de esa unidad ungida y que no haya cargado este turno. Si esa unidad ungida carga, después de que se haya resuelto esa habilidad de **Carga**, el blanco puede usar inmediatamente la habilidad ‘Carga’ aunque no sea tu fase de carga. Además, puedes repetir las tiradas de carga del blanco durante el resto de la fase."
+  ],
+  "bf8865571b": [
+   "**Efecto:** Solo se puede realizar un rito de sangre por cada unidad eliminada. Realizas un rito de sangre cada vez que:",
+   "• Una unidad enemiga es eliminada y los ataques de combate de una unidad **ungida** amiga asignaron algún punto de daño a esa unidad en el mismo turno.",
+   "• Una unidad **ungida** amiga es eliminada.",
+   "• Una unidad amiga que disputa un objetivo que controlas es eliminada.",
+   "• Una unidad enemiga es eliminada por los ataques de una unidad de **Hijas de Khaine** amiga y alguna miniatura de esa unidad enemiga estaba disputando un objetivo que no controlas en la misma fase.",
+   "• Una unidad (amiga o enemiga) es eliminada y estaba a 3\" o menos de un **Lugar de poder** al inicio de la fase."
+  ],
+  "2345238bd3": [
+   "**Declara:** Solo puedes usar esta habilidad si has realizado algún rito de sangre este turno.",
+   "**Efecto:** Elige 1 de las siguientes bendiciones que no esté **activa**. Esa bendición está **activa**. Mientras una bendición esté **activa**, su efecto se aplica a las unidades de **Hijas de Khaine** amigas. Los efectos de más de 1 bendición pueden aplicarse a una unidad al mismo tiempo.",
+   "• **Bendición de Crueldad:** Suma 1 a las tiradas para impactar de los ataques de combate de esas unidades.",
+   "• **Bendición de Odio:** Suma 1 a las tiradas para herir de los ataques de combate de esas unidades.",
+   "• **Bendición de Premura:** Suma 3\" al atributo Movimiento de esas unidades.",
+   "• **Bendición de Fervor:** Si esas unidades han cargado en el mismo turno, tienen **Salvaguarda** (5+) durante el resto del turno.",
+   "• **Bendición de la Sombra:** Resta 1 a las tiradas para impactar de los ataques de disparo que tomen como blanco a esas unidades.",
+   "• **Bendición de Saña:** Esas unidades pueden usar habilidades de **Carga** y/o **Disparo** aunque hayan usado una habilidad de **Retirarse** en el mismo turno.",
+   "• **Bendición de Claridad:** Suma 1 a las tiradas de cántico y a las tiradas de lanzamiento de esas unidades."
+  ],
+  "f95d69ccba": [
+   "**Usada por:** Esa unidad **ungida**.",
+   "**Efecto:** Toma como blanco una unidad de **Hijas de Khaine no Héroe** amiga que no haya usado una habilidad de **Combatir** este turno y que esté dentro de la zona de combate de esa unidad **ungida**. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de que se haya resuelto la habilidad de **Combatir** usada por esa unidad **ungida**. Si es elegido para ello, las armas de combate del blanco tienen **Crít. (herida automática)** durante el resto del turno. Si sus armas de combate ya tienen **Crít. (herida automática)**, en su lugar tienen **Crít. (mortal)** durante el resto del turno."
+  ],
+  "b9e6851108": [
+   "**Efecto:** Mientras cada miniatura de una unidad de **Hijas de Khaine** amiga esté disputando un objetivo que controles, esas miniaturas no son visibles para las miniaturas enemigas que estén a más de 9\"."
+  ],
+  "54cf677229": [
+   "**Declara:** Toma como blanco cada unidad de **Hijas de Khaine** amiga que esté disputando un objetivo.",
+   "**Efecto:** Devuelve hasta 1D3 miniaturas muertas a cada blanco que tenga un atributo Salud de hasta 2. Devuelve hasta 1 miniatura muerta a cada blanco que tenga un atributo Salud de 3 o más."
+  ],
+  "58ff9c3401": [
+   "**Declara:** Toma como blanco un **Mago** o **Sacerdote** enemigo del campo de batalla.",
+   "**Efecto:** Tira un dado por cada objetivo que controles. Por cada 3+, resta 1 a las tiradas de lanzamiento y a las tiradas de cántico del blanco durante el resto del turno."
+  ],
+  "5487ff68f6": [
+   "**Efecto:** Aplica el efecto de abajo en vez del efecto de esa habilidad ‘Activar lugar de poder’.",
+   "Tira un dado. Con un 1, inflige 1D3 daños mortales a esta unidad. Con 2+, si no hay **Avatares de Khaine** amigos en el campo de batalla, sitúa un **Avatar de Khaine** completamente a 12\" o menos de esta unidad, visible para ella y a más de 9\" de todas las unidades enemigas. Se considera que esta unidad ha invocado esa **Manifestación**"
+  ],
+  "937290073d": [
+   "**Declara:** Toma como blanco otro **Héroe Hijas de Khaine** amigo que tenga un atributo Salud igual o superior al atributo Salud de esta unidad.",
+   "**Efecto:** Durante el resto de la batalla, si esta unidad está dentro de la zona de combate del blanco cuando el blanco fuera a ser eliminado, el blanco no es eliminado y los puntos de daño restantes que se le hayan infligido no tienen efecto. Después, **Cura (1D3)** al blanco. Después, esta unidad es eliminada."
+  ],
+  "17f8944ac9": [
+   "**Efecto:** Si esta unidad está **ungida**, el efecto de todas las bendiciones de la habilidad ‘Bendiciones de Khaine’ se aplica a esta unidad como si estuvieran **activas**."
+  ],
+  "f8ba498de3": [
+   "**Declara:** Toma como blanco un **Héroe** enemigo trabado con esta unidad.",
+   "**Efecto:** Tira 2D6. Si el resultado supera el atributo Salud del blanco, este es eliminado automáticamente. Si el blanco es eliminado por esta habilidad, esta unidad puede usar 2 habilidades de **Combatir** esta fase. Sin embargo, después de usar la primera, esta unidad tiene **Atacar último** durante el resto del turno."
+  ],
+  "6168a84108": [
+   "**Declara:** Toma como blanco una unidad enemiga que no tenga más de 1 miniatura y esté trabada con esta unidad.",
+   "**Efecto:** Tira 2D6. Si el resultado iguala o supera el atributo Control del blanco, durante el resto del turno, si esta unidad está trabada con el blanco cuando el blanco sea elegido para usar una habilidad de **Combatir**, todos los ataques del blanco deben tomar como blanco a esta unidad."
+  ],
+  "423be18a53": [
+   "**Efecto:** Si sacas 1-3 al determinar la distancia que puede mover esa unidad, puedes usar un valor de 4 en su lugar."
+  ],
+  "fb9db77dec": [
+   "**Efecto:** Puedes repetir las tiradas de carga de esta unidad."
+  ],
+  "cadddd25cb": [
+   "**Declara:** Toma como blanco una unidad de **Hijas de Khaine** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, el blanco puede usar inmediatamente la habilidad ‘Retirarse’ como si fuera tu fase de movimiento."
+  ],
+  "28c9d5925d": [
+   "**Declara:** Toma como blanco una unidad de **Hijas de Khaine no Única** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, ignora los modificadores negativos a las tiradas de salvación del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "c780154d14": [
+   "**Declara:** Elige un **Mago Hijas de Khaine** amigo para lanzar este hechizo, toma como blanco una unidad de **Hijas de Khaine** amiga visible completamente a 12\" o menos de él y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** El blanco puede usar habilidades de **Carga** este turno aunque haya usado una habilidad de **Correr** en el mismo turno."
+  ],
+  "04188276b7": [
+   "**Declara:** Elige un **Mago Hijas de Khaine** amigo para lanzar este hechizo, toma como blanco una unidad de **Hijas de Khaine** amiga visible completamente a 12\" o menos de él y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Las armas de combate del blanco tienen **Carga (+1 Daño)** hasta el inicio de tu siguiente turno."
+  ],
+  "2880b7f082": [
+   "**Declara:** Elige un **Mago Hijas de Khaine** amigo para lanzar este hechizo, elige un punto del campo de batalla a 18\" o menos de él, elige hasta 3 unidades enemigas a 3\" o menos de ese punto como blancos y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Los blancos no pueden usar habilidades de **Correr** hasta el inicio de tu siguiente turno."
+  ],
+  "94c35ea6eb": [
+   "**Declara:** Elige un **Sacerdote Hijas de Khaine** amigo para entonar esta plegaria, toma como blanco una unidad de **Hijas de Khaine** amiga visible completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Las armas de combate del blanco tienen **Crít. (herida automática)** hasta el inicio de tu siguiente turno. Además, si la tirada de cántico fue de 7+, los ataques de combate del blanco logran impactos críticos con tiradas para impactar sin modificar de 5+ hasta el inicio de tu siguiente turno."
+  ],
+  "d000233943": [
+   "**Declara:** Elige un **Sacerdote Hijas de Khaine** amigo para entonar esta plegaria, toma como blanco una unidad de **Hijas de Khaine** amiga visible completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Suma 10 a la puntuación de control del blanco hasta el inicio de tu siguiente turno. Además, si la tirada de cántico fue de 6+, ignora el primer punto de daño que se fuera a asignar al blanco en cada fase hasta el inicio de tu siguiente turno."
+  ],
+  "35e835222c": [
+   "**Declara:** Elige un **Sacerdote Hijas de Khaine** amigo para entonar esta plegaria, toma como blanco una unidad de **Hijas de Khaine no Única** amiga visible completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Suma 1 al atributo Ataques de las armas de combate del blanco durante el resto del turno. Además, si la tirada de cántico fue de 10+, el blanco puede usar 2 habilidades de **Combatir** este turno. Sin embargo, tras usar la primera, el blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "e6f70ab542": [
+   "**Efecto:** Gasta 1 **dados de rabia**. Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7. Después, suma 1 a esa tirada de lanzamiento, de cántico o de disipación."
+  ],
+  "398199ff57": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Durante el resto del turno:",
+   "• El blanco no puede usar habilidades de **Retirarse**.",
+   "• Si una habilidad fuera a curar a la unidad elegida como blanco o devolverle miniaturas muertas, esa habilidad no cura ningún punto de daño ni le devuelve ninguna miniatura muerta."
+  ],
+  "cd702d7058": [
+   "**Declara:** Si no hay ninguna **Víbora Arruinasangre** amiga en el campo de batalla, elige un **Mago Hijas de Khaine** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa una **Víbora Arruinasangre** completamente a 12\" o menos del lanzador, visible para él y a más de 9\" de todas las unidades enemigas."
+  ],
+  "a496a22d4c": [
+   "**Declara:** Si no hay ningún **Corazón de Furia** amigo en el campo de batalla, elige un **Mago Hijas de Khaine** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa un **Corazón de Furia** completamente a 18\" o menos del lanzador y visible para él."
+  ],
+  "fc3224a691": [
+   "**Declara:** Si no hay ningún **Viento de Cuchillas** amigo en el campo de batalla, elige un **Mago Hijas de Khaine** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa un **Viento de Cuchillas** completamente a 12\" o menos del lanzador, visible para él y a más de 9\" de todas las unidades enemigas."
+  ]
+ },
+ "weapons": {
+  "Bloodwrack Spear and Whisperclaw": "Lanza Arruinasangre y garra susurrante",
+  "Bloodwrack Stare": "Mirada Arruinasangre",
+  "Shrine Guardians’ Blades": "Hojas de las guardianas del santuario",
+  "Blade of Khaine": "Hoja de Khaine",
+  "Avatar’s Sword": "Espada del avatar",
+  "Barbed Whip and Gladiatrix’s Blade": "Látigo dentado y hoja de gladiatriz",
+  "Staff of Morai-Heg": "Báculo de Morai-Heg",
+  "Keldrisaíth": "Keldrisaíth",
+  "Heartrender and Bladed Wings": "Arrancacorazones y alas afiladas",
+  "Heartrender": "Arrancacorazones",
+  "Envenomed Tail": "Cola envenenada",
+  "Deathsword and Blade of Khaine": "Espada de muerte y hoja de Khaine",
+  "Keldrisaith": "Keldrisaith",
+  "Ki’raich": "Ki'raich",
+  "Valthrai": "Valthrai",
+  "Heartshard Glaive": "Guja de esquirla de corazón",
+  "Heartseeker Bow": "Arco buscacorazones",
+  "Scianlar": "Scianlar",
+  "Doomfire Crossbow": "Ballesta fuego de condenación",
+  "Cursed Scimitar": "Cimitarra maldita",
+  "Dark Steed’s Vicious Bite": "Dentellada maligna de Corcel Oscuro",
+  "Cursed Bolts and Missiles": "Virotes y proyectiles malditos",
+  "Blades of Murder": "Hojas de asesinato",
+  "Barbed Javelin": "Jabalina dentada",
+  "Barbed Sickle": "Hoz dentada",
+  "Kruiplash": "Kruiplash",
+  "Sciansá": "Sciansá"
+ },
+ "gear": {},
+ "when": {
+  "Reaction: You declared a SHOOT ability for this unit": "Reacción: Has declarado una habilidad de Disparo con esta unidad",
+  "Once Per Turn (Army), Reaction: You declared the ‘Blessings of Khaine’ ability": "Una vez por turno (ejército), Reacción: Has declarado la habilidad ‘Bendiciones de Khaine’",
+  "Once Per Turn (Army), Reaction: You declared a SHOOT ability for this unit": "Una vez por turno (ejército), Reacción: Has declarado una habilidad de Disparo con esta unidad",
+  "Once Per Turn (Army), Reaction: You declared a CHARGE ability for an anointed unit": "Una vez por turno (ejército), Reacción: Has declarado una habilidad de Carga con una unidad ungida",
+  "Reaction: You declared a FIGHT ability for an anointed unit": "Reacción: Has declarado una habilidad de Combatir con una unidad ungida",
+  "Once Per Turn (Army), Start of Enemy Turn": "Una vez por turno (ejército), Inicio del turno enemigo",
+  "Reaction: This unit used the ‘Activate Place of Power’ ability": "Reacción: Esta unidad ha usado la habilidad ‘Activar Lugar de Poder’",
+  "Reaction: You declared the ‘Redeploy’ command for a DAUGHTERS OF KHAINE unit wholly within 12\" of this unit": "Reacción: Has declarado la orden ‘Redespliegue’ con una unidad de Hijas de Khaine completamente a 12\" o menos de esta unidad",
+  "Reaction: You declared a Spell, Prayer or Unbind ability for a unit within 3\" of this unit": "Reacción: Has declarado una habilidad de Hechizo, de Plegaria o de Disipar con una unidad a 3\" o menos de esta unidad"
+ }
+}

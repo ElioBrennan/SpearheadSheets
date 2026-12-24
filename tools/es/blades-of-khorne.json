@@ -1,0 +1,446 @@
+{
+ "names": {
+  "the blood must flow": "La Sangre Debe Fluir",
+  "icon of the blood god": "Icono del Dios de la Sangre",
+  "rage of khorne": "Rabia de Khorne",
+  "whipped to fury": "Azuzados hasta la Furia",
+  "outrageous carnage": "Carnicería Atroz",
+  "shattering charge": "Carga Demoledora",
+  "beckon the hunt": "Llamar a la Cacería",
+  "ensnaring lash": "Látigo Atrapador",
+  "trophies of glorious deaths": "Trofeos de Muertes Gloriosas",
+  "killer of kings": "Matarreyes",
+  "offering of blood": "Ofrenda de Sangre",
+  "blood marked": "Marcada con Sangre",
+  "first of the pack": "Primero de la Manada",
+  "prey of the blood god": "Presa del Dios de la Sangre",
+  "stalk the prey": "Acechar a la Presa",
+  "lord of the bloodbound": "Señor de los Sangrejurados",
+  "’bring me their skull!’": "¡Traedme su Cráneo!",
+  "desecrating blood runes": "Runas de Sangre Profanadoras",
+  "skarbrand’s rage": "Rabia de Skarbrand",
+  "inescapable wrath": "Ira Ineludible",
+  "roar of total rage": "Rugido de Rabia Absoluta",
+  "tempered by fury": "Templado por la Furia",
+  "bone-crushing strikes": "Golpes Rompehuesos",
+  "heroes’ bane": "Azote de Héroes",
+  "the eternal duel": "El Duelo Eterno",
+  "drawn by blood": "Atraídos por la Sangre",
+  "blood sacrifice": "Sacrificio de Sangre",
+  "scorn of sorcery": "Desprecio por la Hechicería",
+  "wrathful dominance": "Dominio Iracundo",
+  "vengeance of khorne": "Venganza de Khorne",
+  "commander of tyrants": "Comandante de Tiranos",
+  "no respite": "Sin Respiro",
+  "crushing onslaught": "Embestida Aplastante",
+  "ceaseless violence": "Violencia Incesante",
+  "blood for the blood god!": "¡Sangre para el Dios de la Sangre!",
+  "the scent of blood": "El Aroma de la Sangre",
+  "pack hunters": "Jauría de Caza",
+  "hunters of mystics": "Cazadores de Místicos",
+  "horrific predators": "Depredadores Horripilantes",
+  "feast upon their bones": "Darse un Festín con sus Huesos",
+  "slaughterous charge": "Carga Sanguinaria",
+  "grind their bones, seize their skulls": "Moledles los Huesos, Tomad sus Cráneos",
+  "gruesome bombardment": "Bombardeo Espeluznante",
+  "trial of skulls": "Prueba de los Cráneos",
+  "crimson haze": "Neblina Carmesí",
+  "bloodfury": "Furia de Sangre",
+  "only the worthy": "Solo los Dignos",
+  "drawn to slaughter": "Atraídos por la Matanza",
+  "murderlust": "Ansia Asesina",
+  "blood-drenched": "Cubiertos de Sangre",
+  "blood for the blood god": "Sangre para el Dios de la Sangre",
+  "divine scorn": "Desdén Divino",
+  "skulls for the skull throne": "Cráneos para el Trono de Cráneos",
+  "punish the pacifist": "Castigar al Pacifista",
+  "murder the mystic": "Asesinar al Místico",
+  "glorious combat or naught": "Combate Glorioso o Nada",
+  "revel in battle": "Deleitarse en la Batalla",
+  "slaughter triumphant": "Matanza Triunfal",
+  "cleave wide the grin of khorne": "Ensanchar la Sonrisa de Khorne",
+  "butchers of nations": "Carniceros de Naciones",
+  "eager killers": "Asesinos Ansiosos",
+  "drawn to carnage": "Atraídos por la Carnicería",
+  "tireless conquerors": "Conquistadores Incansables",
+  "brass flesh": "Carne de latón",
+  "blade-limbs": "Filos injertados",
+  "scorpion tails": "Colas de escorpión",
+  "magical scorn": "Desprecio mágico",
+  "skull collector": "Coleccionista de cráneos",
+  "frenzied taskmaster": "Capataz frenético",
+  "ar’gath, the king of blades": "Ar’gath, el Rey de Espadas",
+  "collar of contempt": "Collar del desprecio",
+  "butcher’s blade": "Filo del carnicero",
+  "uncontrollable rage": "Rabia Incontrolable",
+  "blood boil": "Hervor de Sangre",
+  "final act of violence": "Acto Final de Violencia",
+  "stoke the flames": "Avivar las Llamas",
+  "gift of apoplexy": "Don de Apoplejía",
+  "fetters of blood": "Grilletes de Sangre",
+  "summon hexgorger skulls": "Invocar Cráneos Devoramaleficios",
+  "summon wrath-axe": "Invocar Hacha de la Ira",
+  "summon bleeding icon": "Invocar Icono Sangrante"
+ },
+ "abilities": {
+  "ca5d4ced05": [
+   "**Efecto:** Toma como blanco una unidad de **Desangradores** amiga que no haya usado una habilidad de **Combatir** este turno y esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad. Durante el resto del turno, suma 1 a las tiradas para impactar de los ataques de combate efectuados por esta unidad y por esa unidad de **Desangradores** amiga."
+  ],
+  "9626651919": [
+   "**Efecto:** Si una unidad de **Sangrejurados** amiga completamente a 12\" o menos de esta unidad usa la orden ‘Reagruparse’, puedes hacer 3 tiradas de reagrupamiento de 1D6 adicionales."
+  ],
+  "8e2f5754cd": [
+   "**Efecto:** Suma 1 al atributo Ataques de las armas de combate de las unidades de **Sangrejurados** amigas durante el resto del turno."
+  ],
+  "9ec8c6ff06": [
+   "**Declara:** Toma como blanco una unidad de **Sangrejurados no Héroe** amiga dentro de la zona de combate de esta unidad.",
+   "**Efecto:** Durante el resto del turno, el blanco puede usar habilidades de **Carga** aunque haya usado una habilidad de **Correr** en el mismo turno."
+  ],
+  "35dcf7059b": [
+   "**Efecto:** Cada vez que un ataque efectuado por esta unidad logre un impacto crítico, inflige 1D3 daños mortales a cada unidad enemiga a 8\" o menos de ella después de que se haya resuelto la habilidad de **Combatir** (y continúa la secuencia de ataque)."
+  ],
+  "44943a01ef": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Gran Hacha de Khorne** es 3."
+  ],
+  "568762764b": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco una unidad enemiga visible a 1\" o menos de ella.",
+   "**Efecto:** Tira 1D3. Con 2+, inflige al blanco tantos daños mortales como el resultado. Si el blanco es **Infantería**, inflígele 3 daños mortales adicionales."
+  ],
+  "bf2c600a7c": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de su **Poderosa Hacha de Khorne** es 4."
+  ],
+  "afd5905bcd": [
+   "**Declara:** Toma como blanco una unidad amiga que no sea **Daemon Filos de Khorne Única**.",
+   "**Efecto:** Durante el resto del turno, al hacer tiradas de carga por el blanco, tira 1 dado adicional, hasta un máximo de 3, y descarta 1 dado a tu elección."
+  ],
+  "bd68c31bb2": [
+   "**Declara:** Toma como blanco un **Monstruo** enemigo trabado con esta unidad.",
+   "**Efecto:** Si el blanco está trabado con esta unidad cuando el blanco sea elegido para usar una habilidad de **Combatir**:",
+   "• Debe elegir a esta unidad como blanco del movimiento de agruparse (Reglas básicas, 15.3).",
+   "• Resta 1 a las tiradas para impactar y a las tiradas para herir de los ataques efectuados como parte de esa habilidad de **Combatir** contra esta unidad."
+  ],
+  "43d73f4641": [
+   "**Efecto:** Tira un dado. Con 5+, esa orden no tiene efecto, sigue contando como usada y los puntos de mando gastados para usarla se pierden igualmente. Esta reacción no puede usarse más de una vez por cada orden."
+  ],
+  "c782a717f3": [
+   "**Declara:** Toma como blanco cada unidad enemiga y **Manifestación** trabada con esta unidad.",
+   "**Efecto:** Haz una tirada de 2D6 por cada blanco. Si el resultado supera el atributo Salud del blanco, 1 miniatura de esa unidad muere o, si el blanco es una **Manifestación**, es eliminada automáticamente."
+  ],
+  "3f7ae3a84d": [
+   "**Declara:** Toma como blanco una unidad amiga a 3\" o menos de esta unidad.",
+   "**Efecto:** Asigna 3 puntos de daño al blanco (no se pueden hacer tiradas de salvaguarda contra esos puntos de daño). Durante el resto del turno, suma 1 al nivel de poder de esta unidad, hasta un máximo de 2."
+  ],
+  "f37967ce5e": [
+   "**Efecto:** Esta unidad tiene **Salvaguarda** (4+) contra el daño infligido por habilidades de **Hechizo** y habilidades usadas por **Manifestaciones**."
+  ],
+  "32c5325d12": [
+   "**Efecto:** Mientras esta unidad esté completamente a 12\" o menos de una unidad de **Mastines de Khorne** amiga, suma 2 a las tiradas de carga de esta unidad. Además, mientras alguna unidad de **Mastines de Khorne** amiga esté completamente a 12\" o menos de esta unidad, puede ignorar el efecto de la habilidad ‘Bestia’."
+  ],
+  "37ad131cc7": [
+   "**Efecto:** Elige un **Héroe** enemigo como presa de esta unidad. Puedes elegir un **Héroe** que esté en la reserva."
+  ],
+  "e6634a7f9f": [
+   "**Declara:** Si la presa de esta unidad está en el campo de batalla, toma como blanco a esta unidad y hasta 1 unidad de **Mastines de Khorne** amiga.",
+   "**Efecto:** Retira los blancos del campo de batalla y sitúalos de nuevo en el campo de batalla a más de 6\" de la presa de esta unidad y a más de 9\" de todas las demás unidades enemigas. Si es elegida como blanco, la unidad de **Mastines de Khorne** también debe situarse completamente a 12\" o menos de esta unidad."
+  ],
+  "6d2044ba20": [
+   "**Efecto:** Suma 1 a las tiradas para herir de las unidades de **Infantería Sangrejurados** amigas mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "83c613a534": [
+   "**Declara:** Toma como blanco otro **Héroe de Infantería Sangrejurados** amigo completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** El blanco tiene **Atacar primero** durante el resto del turno."
+  ],
+  "5930d37a13": [
+   "**Declara:** Toma como blanco un objetivo o elemento de terreno dentro de la zona de combate de esta unidad.",
+   "**Efecto:** Durante el resto de la batalla, suma 1 a las tiradas para herir de los ataques de combate efectuados por unidades de **Sangrejurados** amigas mientras estén completamente a 12\" o menos del blanco."
+  ],
+  "46391f7784": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, o si no usó una habilidad de **Combatir** el turno anterior, los efectos de la habilidad ‘Cubiertos de Sangre’ se aplican a esta unidad."
+  ],
+  "08c341e814": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira 3 dados o bien una cantidad de dados igual al número de puntos de daño que tiene esta unidad. Inflige 1 daño mortal al blanco por cada 4+."
+  ],
+  "b627b1d423": [
+   "**Declara:** Toma como blanco otro **Héroe Sangrejurados** amigo a 8\" o menos de esta unidad.",
+   "**Efecto:** Elige 1 de las armas de combate del blanco. Suma 1 al atributo Perforar de esa arma durante el resto de la batalla."
+  ],
+  "a610aea750": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Si el resultado es igual o inferior al atributo Control del blanco, el blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "d2bcf53e87": [
+   "**Declara:** Toma como blanco un **Héroe** enemigo trabado con esta unidad.",
+   "**Efecto:** Durante el resto del turno, mientras el blanco esté trabado con esta unidad, esta unidad tiene **Atacar primero**, pero todos sus ataques de combate deben tomar como blanco a ese **Héroe** enemigo."
+  ],
+  "daad340021": [
+   "**Efecto:** Si los ataques de combate de esta unidad asignaron algún punto de daño a un **Héroe** enemigo este turno y ese **Héroe** ha sido eliminado este turno, **Cura (X)** a esta unidad, donde **X** es el número de puntos de daño que tiene esta unidad."
+  ],
+  "6c7a96037b": [
+   "**Declara:** Toma como blanco una unidad de **Héroe** enemiga que haya usado una habilidad de **Combatir** este turno.",
+   "**Efecto:** Retira esta unidad del campo de batalla y sitúala de nuevo en el campo de batalla trabada con el blanco y no trabada con ninguna otra unidad enemiga."
+  ],
+  "9959ba5474": [
+   "**Declara:** Toma como blanco una unidad (amiga o enemiga) dentro de la zona de combate de esta unidad.",
+   "**Efecto:** Tira 1D3. Con 2+:",
+   "• Inflige al blanco una cantidad de daños mortales igual al resultado.",
+   "• Esta unidad obtiene 1 punto de ritual."
+  ],
+  "fe05649e07": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Poderosa Hacha de Khorne y mangual sangriento** es 4."
+  ],
+  "8aa03c2d6c": [
+   "**Efecto:** Suma 1 a las tiradas para impactar de los ataques de esta unidad que tomen como blanco a un **Héroe** enemigo."
+  ],
+  "cab023d093": [
+   "**Declara:** Toma como blanco un **Héroe** enemigo trabado con esta unidad.",
+   "**Efecto:** Tira 8 dados. Inflige 1 daño mortal al blanco por cada 4+."
+  ],
+  "f32167a2db": [
+   "**Declara:** Toma como blanco otra unidad **Daemon Filos de Khorne no Única** amiga visible.",
+   "**Efecto:** Suma 1 al atributo Ataques de las armas de combate del blanco durante el resto del turno."
+  ],
+  "4a23e6be65": [
+   "**Efecto:** Mientras esta unidad esté disputando un objetivo que no controles, tiene **Salvaguarda** (5+)."
+  ],
+  "2d7233a021": [
+   "**Efecto:** Si la tirada de carga sin modificar de esta unidad es de 8+:",
+   "• Durante el resto de la fase, esta unidad puede pasar a través de miniaturas de unidades enemigas.",
+   "• Las unidades de **Caballería** enemigas a través de las que haya pasado esta unidad esta fase no pueden hacer movimientos de agruparse durante el resto del turno."
+  ],
+  "a9c3e04210": [
+   "**Efecto:** Si esta unidad está trabada, puede mover 3\". Puede pasar a través de la zona de combate de unidades enemigas y debe terminar ese movimiento trabada."
+  ],
+  "09069686b7": [
+   "**Efecto:** Suma 1 al atributo Perforar de las armas de combate de esta unidad si ha cargado durante ese mismo turno."
+  ],
+  "4e0f1e7291": [
+   "**Efecto:** Esta unidad puede usar la habilidad ‘Movimiento normal’ como si fuera tu fase de movimiento."
+  ],
+  "8933b374a4": [
+   "**Efecto:** Mientras esta unidad esté completamente a 12\" o menos de una unidad de **Mastines de Khorne** amiga o de un Karanak amigo, los ataques de combate de esta unidad logran impactos críticos con tiradas para impactar sin modificar de 5+."
+  ],
+  "3064f51ec8": [
+   "**Efecto:** Si la tirada de lanzamiento de un **Mago** enemigo a 12\" o menos de esta unidad contiene 2 o más resultados de 1 o 2, el lanzamiento del hechizo falla estrepitosamente.",
+   "Si la tirada de cántico de un **Sacerdote** enemigo a 12\" o menos de esta unidad es un 2 sin modificar, la plegaria falla y su efecto no se resuelve. Además, tu oponente no puede dar a ese **Sacerdote** ningún punto de ritual durante el resto de la fase."
+  ],
+  "fe076584fc": [
+   "**Efecto:** Resta 3 a las puntuaciones de control de las unidades enemigas que no sean **Monstruo** mientras estén trabadas con esta unidad."
+  ],
+  "29cddad88e": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco una unidad enemiga visible a 1\" o menos de ella.",
+   "**Efecto:** Tira 1D3. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "daaddea3e0": [
+   "**Efecto:** Si una habilidad de **Combatir** usada por esta unidad mata alguna miniatura enemiga, después de que se haya resuelto esa habilidad de **Combatir**, esta unidad puede usar inmediatamente una habilidad de **Disparo** como si fuera tu fase de disparo."
+  ],
+  "b658292a1f": [
+   "**Efecto:** Si una habilidad de **Disparo** usada por esta unidad asigna algún punto de daño a una unidad enemiga, resta 3 a la puntuación de control de esa unidad enemiga durante el resto del turno."
+  ],
+  "974b8d1ef0": [
+   "**Efecto:** Suma 8 a la puntuación de control de esta unidad mientras esté trabada."
+  ],
+  "e73c667c8f": [
+   "**Efecto:** Mientras esta unidad esté trabada, suma 1 al atributo Ataques de las armas de combate usadas por unidades de **Sangrejurados** amigas, salvo las unidades de Iracundos, mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "953343efb8": [
+   "**Declara:** Toma como blanco una miniatura enemiga visible a 3\" o menos de esta unidad.",
+   "**Efecto:** Ambos jugadores hacen una tirada enfrentada. Si ganas la tirada enfrentada, elige un arma de combate con la que esté armado el blanco. Tu oponente debe elegir una unidad visible de su ejército a 3\" o menos del blanco (puede elegir la propia unidad del blanco, incluso si es una unidad de una sola miniatura).",
+   "Tu oponente debe resolver los ataques de combate del blanco usando el arma de combate que elegiste contra la unidad que haya elegido."
+  ],
+  "be8c33267d": [
+   "**Efecto:** Se aplican los siguientes efectos acumulativos según el número de miniaturas de esta unidad que hayan muerto.",
+   "• **1+**: Suma 1 a las tiradas de carga de esta unidad.",
+   "• **4+**: Suma 1 a las tiradas para impactar de los ataques de combate de esta unidad.",
+   "• **8+**: Suma 1 a las tiradas para herir de los ataques de combate de esta unidad.",
+   "• **16+**: Duplica el atributo Ataques de las armas de combate de esta unidad y los ataques de combate de esta unidad logran impactos críticos con tiradas para impactar sin modificar de 5+."
+  ],
+  "89124f57e1": [
+   "**Efecto:** Devuelve 1 miniatura muerta a esta unidad. Si tu oponente declaró esa habilidad ‘Erupción de furia’ y la unidad que usa la habilidad está trabada con esta unidad, en su lugar devuelve 3 miniaturas muertas a esta unidad."
+  ],
+  "e3c0658c65": [
+   "No es necesario desbloquear esta habilidad para usarla. Ya está desbloqueada.",
+   "**Efecto:** Tira un dado. Puedes sustituir uno de los dados de la tirada de carga por ese valor. Si lo haces, inflige 1D3 daños mortales a la unidad que usa esa habilidad de **Carga** después de que se resuelva esa habilidad."
+  ],
+  "ca8ba37ece": [
+   "**Efecto:** Después de que se haya resuelto esa habilidad, si has desbloqueado una habilidad de **Diezmo de Sangre** este turno, toma como blanco una unidad de **Filos de Khorne** amiga. Los siguientes efectos se aplican al blanco durante el resto de la batalla:",
+   "**Brutalidad Desquiciada:** Ignora los modificadores positivos a las tiradas de salvación del blanco.",
+   "**Neblina de Sangre:** Si el blanco es **Sangrejurados**, sus armas con **Sed de sangre** tienen Crít. (mortal).",
+   "**Armas de Asesinato:** Si el blanco es una unidad **Daemon no Monstruo**, suma 1 al atributo Perforar de sus armas con **Sed de sangre**, incluidas las armas de Acompañante con **Sed de sangre**.",
+   "**Señores de la Sangre Supremos:** Si el blanco es un **Monstruo**, suma 1 al atributo Daño de sus armas con **Sed de sangre**."
+  ],
+  "a144758a24": [
+   "**Efecto:** Obtienes 1 punto de diezmo de sangre cada vez que una unidad (amiga o enemiga) es eliminada. Los puntos de diezmo de sangre se gastan para desbloquear habilidades de **Diezmo de Sangre**. Solo puedes usar las habilidades de **Diezmo de Sangre** que estén desbloqueadas. Una vez desbloqueada una habilidad de **Diezmo de Sangre**, no necesitas gastar más puntos de diezmo de sangre para usarla."
+  ],
+  "cdc6965e65": [
+   "**Declara:** Toma como blanco hasta 3 **Magos** o **Sacerdotes** enemigos a 6\" o menos de alguna unidad de **Filos de Khorne** amiga.",
+   "**Efecto:** Tira 1D6 por cada blanco. Con 3+, resta 1 al nivel de poder del blanco, hasta un mínimo de 0, hasta el inicio del siguiente turno."
+  ],
+  "efbe8c863b": [
+   "**Efecto:** Elige una habilidad de **Diezmo de Sangre** que no hayas desbloqueado y gasta el número de puntos de diezmo de sangre necesarios para desbloquear esa habilidad (indicado en la esquina superior derecha de la habilidad). Esa habilidad de **Diezmo de Sangre** queda desbloqueada durante el resto de la batalla."
+  ],
+  "79fd63efec": [
+   "**Declara:** Cada unidad (amiga y enemiga) y cada **Manifestación** enemiga que no esté trabada es un blanco.",
+   "**Efecto:** Tira un dado. Con 1-2, inflige 1 daño mortal a cada blanco. Con 3+, inflige 1 daño mortal a cada blanco enemigo."
+  ],
+  "231ecf93a5": [
+   "Solo puedes desbloquear esta habilidad si has desbloqueado ‘Desdén Divino’.",
+   "**Declara:** Toma como blanco hasta 4 **Manifestaciones** enemigas.",
+   "**Efecto:** Haz una **tirada de destierro** de 2D6 por cada blanco. Si la tirada de destierro iguala o supera el valor de destierro indicado en la hoja de unidad de esa **Manifestación**, inflige 1D3 daños mortales a cada unidad enemiga a 3\" o menos de ella; después es **desterrada** y retirada del juego."
+  ],
+  "1a80a7d9fe": [
+   "Solo puedes desbloquear esta habilidad si has desbloqueado ‘Desdén Divino’ o ‘Castigar al Pacifista’.",
+   "**Efecto:** Resta 1 a las tiradas para impactar de los ataques de disparo que tomen como blanco a unidades de **Filos de Khorne** amigas."
+  ],
+  "393ce1db0a": [
+   "Solo puedes desbloquear esta habilidad si has desbloqueado ‘Castigar al Pacifista’.",
+   "**Efecto:** Salvo la habilidad de arma Acompañante, las habilidades de arma de los ataques de combate efectuados por unidades enemigas que hayan cargado este turno y que tomen como blanco a una unidad de **Filos de Khorne** amiga no tienen efecto."
+  ],
+  "866056c3c7": [
+   "Solo puedes desbloquear esta habilidad si has desbloqueado ‘Asesinar al Místico’ o ‘Combate Glorioso o Nada’.",
+   "**Efecto:** Suma 1 al atributo Ataques de las armas usadas por unidades de **Filos de Khorne** amigas que hayan cargado en el mismo turno."
+  ],
+  "5bd38c4a84": [
+   "Solo puedes desbloquear esta habilidad si ya has desbloqueado ‘Deleitarse en la Batalla’ o ‘Combate Glorioso o Nada’.",
+   "**Efecto:** Suma 1 a las tiradas para impactar de los ataques de combate efectuados por unidades de **Filos de Khorne** amigas."
+  ],
+  "c6e7f163a9": [
+   "**Usada por:** La unidad que usa esa habilidad de **Combatir**.",
+   "**Efecto:** Toma como blanco una unidad de **Sangrejurados** amiga que no haya usado una habilidad de **Combatir** este turno y que esté completamente a 12\" o menos de la unidad que usa esta habilidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad."
+  ],
+  "004b839230": [
+   "**Efecto:** Cada unidad **Daemon Filos de Khorne** amiga que haya usado una habilidad de **Combatir** este turno y que no esté trabada puede mover 1D6\". No puede terminar ese movimiento trabada."
+  ],
+  "c29cda5787": [
+   "**Efecto:** Suma **X** a las tiradas de carga de las unidades de **Filos de Khorne** amigas, donde **X** es el número de unidades de **Caballería Filos de Khorne** o **Monstruo** amigas que ya hayan cargado esta fase y que estén completamente a 12\" o menos de la unidad por la que se hace la tirada."
+  ],
+  "2cda90d8b3": [
+   "**Efecto:** Suma 1 a las tiradas para impactar de los ataques de combate efectuados por unidades de **Sangrejurados** amigas que tomen como blanco a una unidad enemiga que esté disputando un objetivo que no controles."
+  ],
+  "b4325ac0fc": [
+   "**Efecto:** Las tiradas de salvación sin modificar de 5+ de esta unidad no pueden fallar."
+  ],
+  "89c2764359": [
+   "**Efecto:** Cada vez que esta unidad sea elegida para usar la habilidad ‘Erupción de furia’, por cada tirada para impactar sin modificar de 6 en los ataques efectuados como parte de esa habilidad, inflige 3 daños mortales adicionales a cada unidad enemiga trabada con esta unidad en vez de 1D3."
+  ],
+  "e8e746d263": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:**",
+   "• Inflige 1D3 daños mortales al blanco.",
+   "• Si el tamaño inicial de la unidad elegida como blanco era 1, resta 1 a las tiradas para herir de sus ataques de combate durante el resto del turno."
+  ],
+  "60a5e25afc": [
+   "**Efecto:** Resta 1 a las tiradas de lanzamiento de los **Magos** mientras estén a 12\" o menos de esta unidad.",
+   "Resta 1 a las tiradas de cántico de los **Sacerdotes** enemigos mientras estén a 12\" o menos de esta unidad."
+  ],
+  "3148988ecf": [
+   "**Efecto:** Si los ataques de combate de esta unidad asignaron algún punto de daño a un **Héroe** enemigo este turno y ese **Héroe** enemigo ha sido eliminado, suma 1 al atributo Ataques de las armas de combate de esta unidad durante el resto de la batalla.",
+   "Esta unidad puede verse afectada por esta habilidad varias veces y los efectos son acumulativos."
+  ],
+  "dba135ffd3": [
+   "**Declara:** Toma como blanco una unidad de **Infantería Filos de Khorne** o de **Caballería** amiga dentro de la zona de combate de esta unidad que no esté trabada.",
+   "**Efecto:** El blanco puede mover 1D6\", pero no puede terminar ese movimiento trabado. Si el blanco termina ese movimiento dentro de la zona de combate de esta unidad, inflige al blanco una cantidad de daños mortales igual al resultado."
+  ],
+  "274b5117fa": [
+   "**Efecto:** No se pueden hacer tiradas de salvaguarda por los **Héroes** enemigos mientras estén trabados con esta unidad."
+  ],
+  "18f95be7d6": [
+   "**Efecto:** Esta unidad puede usar habilidades de **Disipar** como si tuviera **Mago** (1). Cada vez que esta unidad disipe con éxito un hechizo, inflige 1D3 daños mortales al lanzador."
+  ],
+  "49a7e337c9": [
+   "**Declara:** Toma como blanco cada unidad enemiga a la que los ataques de combate de esta unidad hayan asignado algún punto de daño este turno.",
+   "**Efecto:** Tira 1D3 por cada blanco. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "b4f9cdd894": [
+   "**Declara:** Elige un **Sacerdote Filos de Khorne** amigo para entonar esta plegaria, toma como blanco una unidad amiga visible completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, los efectos de la habilidad ‘Cubiertos de Sangre’ se aplican al blanco. Además, si la tirada de cántico fue de 8+, ignora el efecto de ‘Brutalidad Desquiciada’ sobre el blanco."
+  ],
+  "93eb98d857": [
+   "**Declara:** Elige un **Sacerdote Filos de Khorne** amigo para entonar esta plegaria, toma como blanco una unidad enemiga visible a 18\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Tira una cantidad de dados igual al número de miniaturas de la unidad elegida como blanco. Inflige 1 daño mortal al blanco por cada 5+. Además, si la tirada de cántico fue de 8+, resta 1 a las tiradas para herir de los ataques del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "960c540bbb": [
+   "**Declara:** Elige un **Sacerdote Filos de Khorne** amigo para entonar esta plegaria, toma como blanco una unidad de **Filos de Khorne** amiga visible completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, cada vez que un ataque de combate mate una miniatura de la unidad elegida como blanco y esa miniatura estuviera trabada con la unidad atacante, tira un dado. Si la tirada de cántico fue de 8+, tira 2 dados en su lugar. Por cada 5+, inflige 1 daño mortal a la unidad atacante tras resolver la habilidad **Combatir**."
+  ],
+  "370d2c7028": [
+   "**Declara:** Elige un **Sacerdote Filos de Khorne** amigo para entonar esta plegaria, toma como blanco una unidad de Filos de Khorne amiga visible completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno:",
+   "• Al resolver la secuencia de daño de las unidades enemigas trabadas con el blanco, tu oponente no puede gastar dados de rabia como parte de la habilidad ‘Luchar pese al dolor’.",
+   "• Si el blanco es eliminado, obtienes 1 dado de rabia. Si la tirada de cántico fue de 6+, obtienes 2 dados de rabia en su lugar."
+  ],
+  "2d67eb4743": [
+   "**Declara:** Elige un **Sacerdote Filos de Khorne** amigo para entonar esta plegaria, toma como blanco una unidad enemiga visible a 18\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, cada vez que el blanco use una habilidad que no sea de **Movimiento** ni de **Combatir**, después de que se haya resuelto esa habilidad, inflige 1D3 daños mortales al blanco. Si la tirada de cántico fue de 8+, inflige 3 daños mortales en vez de 1D3."
+  ],
+  "eb732ca38b": [
+   "**Declara:** Elige un **Sacerdote Filos de Khorne** amigo para entonar esta plegaria, toma como blanco una unidad enemiga visible a 18\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Si la tirada de cántico fue 8+, puedes tomar como segundo blanco otra unidad que pueda ser elegida. Hasta el inicio de tu siguiente turno:",
+   "• Los blancos no pueden usar habilidades de **Retirarse** ni de **Correr**.",
+   "• Los blancos no pueden ser retirados del campo de batalla por una habilidad que permita situarlos en otro lugar del campo de batalla o en la reserva."
+  ],
+  "0a4f51f793": [
+   "**Declara:** Si no hay ninguna invocación **Cráneos Devoramaleficios** amiga en el campo de batalla, elige un **Sacerdote Filos de Khorne** amigo para entonar esta plegaria y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Sitúa una invocación **Cráneos Devoramaleficios** completamente a 12\" o menos del orador, visible para él y a más de 9\" de todas las unidades enemigas. Una invocación **Cráneos Devoramaleficios** tiene 2 partes que deben situarse a 8\" o menos de distancia la una de la otra."
+  ],
+  "9d2e285e6a": [
+   "**Declara:** Si no hay ningún **Hacha de la Ira** amigo en el campo de batalla, elige un **Sacerdote Filos de Khorne** amigo para entonar esta plegaria y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Sitúa un **Hacha de la Ira** completamente a 12\" o menos del orador, visible para él y a más de 9\" de todas las unidades enemigas."
+  ],
+  "5b3ff66348": [
+   "**Declara:** Si no hay ningún **Icono Sangrante** amigo en el campo de batalla, elige un **Sacerdote Filos de Khorne** amigo para entonar esta plegaria y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Sitúa un **Icono Sangrante** completamente a 18\" o menos del orador y visible para él."
+  ]
+ },
+ "weapons": {
+  "Blade of Blood": "Hoja de Sangre",
+  "Ensorcelled Axe": "Hacha embrujada",
+  "Torture Blade and Blood Whip": "Hoja de tortura y látigo de sangre",
+  "Great Axe of Khorne": "Gran Hacha de Khorne",
+  "Lash of Khorne": "Látigo de Khorne",
+  "Mighty Axe of Khorne": "Poderosa Hacha de Khorne",
+  "Kingslayer Axe": "Hacha Matarreyes",
+  "Blade of Blood and Hellblades": "Hoja de Sangre y hojas infernales",
+  "Savage Maws and Goreslick Claws": "Fauces salvajes y garras destripadoras",
+  "Flesh Hound’s Blood‑dark Claws": "Garras oscuras de sangre de Mastín de Khorne",
+  "Axe of Khorne": "Hacha de Khorne",
+  "Ritual Athame": "Athame ritual",
+  "Slaughter": "Matanza",
+  "Carnage": "Carnicería",
+  "Brazen Anvil": "Yunque Broncíneo",
+  "The Slayer Sword": "La Espada Asesina",
+  "Bloodbathed Weapon": "Arma bañada en sangre",
+  "Hellfire Breath": "Aliento de fuego infernal",
+  "Mighty Axe of Khorne and Bloodflail": "Poderosa Hacha de Khorne y mangual sangriento",
+  "Goreweapons": "Armas sangrientas",
+  "Juggernaut’s Brass Hooves": "Cascos de bronce de juggernaut",
+  "Bloodcrusher Hellblade": "Hoja infernal de Aplastasangre",
+  "Hellblade": "Hoja infernal",
+  "Reaver Blades and Axes": "Hojas y hachas de saqueador",
+  "Weapons of the Hunt": "Armas de la cacería",
+  "Blood-dark Claws": "Zarpas ensangrentadas",
+  "Claws and Fangs": "Garras y colmillos",
+  "Gorebathed Glaive or Axe": "Guja o hacha bañada en sangre",
+  "Juggernaut’s Brazen Hooves": "Cascos broncíneos de juggernaut",
+  "Burning Skulls": "Cráneos ardientes",
+  "Gnashing Maw": "Fauces rechinantes",
+  "Hellblades": "Hojas infernales",
+  "Daemonforged Weapons": "Armas forjadas por daemons",
+  "Wrath-flails": "Mayales de la ira"
+ },
+ "gear": {
+  "6e02d85713": [
+   "Las siguientes unidades ya no tienen hoja de unidad vigente: Aspirante a Portamuertes; Portamuertes Exaltado. Puedes usar las miniaturas de estas unidades para representar las siguientes unidades según corresponda, siempre que tengan las peanas del tamaño indicado:",
+   "Aspirante a Portamuertes → Portamuertes (40mm)",
+   "Portamuertes Exaltado → Portamuertes (40mm)"
+  ]
+ },
+ "when": {
+  "Reaction: Opponent declared a command for a unit within 8\" of this unit": "Reacción: El oponente ha declarado una orden con una unidad a 8\" o menos de esta unidad",
+  "Once Per Battle (Army), End of Enemy Turn": "Una vez por batalla (ejército), Final del turno enemigo",
+  "Once Per Turn (Army), Reaction: You or your opponent declared the ‘Eruption of Fury’ ability for a unit within 12\" of this unit": "Una vez por turno (ejército), Reacción: Tú o tu oponente habéis declarado la habilidad ‘Erupción de furia’ con una unidad a 12\" o menos de esta unidad",
+  "Once Per Turn (Army), Reaction: You declared a CHARGE ability": "Una vez por turno (ejército), Reacción: Has declarado una habilidad de Carga",
+  "Once Per Turn, Reaction: You declared the ‘Skulls for the Skull Throne’ ability": "Una vez por turno, Reacción: Has declarado la habilidad ‘Cráneos para el Trono de Cráneos’",
+  "Once Per Turn (Army), Reaction: You declared a FIGHT ability for a BLADES OF KHORNE DAEMON unit": "Una vez por turno (ejército), Reacción: Has declarado una habilidad de Combatir con una unidad de Daemon Filos de Khorne"
+ }
+}

@@ -1,0 +1,610 @@
+{
+ "names": {
+  "first of the vyrkos": "Primera de los Vyrkos",
+  "under a killing moon": "Bajo una Luna Asesina",
+  "wolfguard": "Guardia Lobuna",
+  "retribution or salvation": "Castigo o Salvación",
+  "aurelias": "Aurelias",
+  "solia, the tutor": "Solia, la Tutora",
+  "tactical insight": "Visión Táctica",
+  "scrying pool": "Estanque de Adivinación",
+  "a promising concoction": "Un Brebaje Prometedor",
+  "shrieking swarm": "Enjambre Chillón",
+  "total dominance": "Dominio Total",
+  "behemoth’s bane": "Azote de Behemots",
+  "scurrying retreat": "Retirada Escurridiza",
+  "the verminous court": "La Corte Alimaña",
+  "supernatural speed": "Velocidad Sobrenatural",
+  "starving nightmare": "Pesadilla Famélica",
+  "kiss of the blade proboscian": "Beso de la Probóscide",
+  "nightmare’s miasma": "Miasma de la Pesadilla",
+  "the queen’s dictat": "El Dictado de la Reina",
+  "impaling talons": "Garras empaladoras",
+  "wind of death": "Viento de Muerte",
+  "the mortarch of night": "El Mortarca de la Noche",
+  "the sword of unholy power": "La Espada del Poder Impío",
+  "ashigaroth’s hunger": "Hambre de Ashigaroth",
+  "the reliquary": "El Relicario",
+  "nexus of death energy": "Nexo de Energía de la Muerte",
+  "wave of power": "Ola de Poder",
+  "the staff of power": "El Báculo de Poder",
+  "hand of dust": "Mano de Polvo",
+  "invocation of nagash": "Invocación de Nagash",
+  "supreme lord of the undead": "Señor Supremo de los No Muertos",
+  "undead minions": "Esbirros No Muertos",
+  "vanhel’s danse macabre": "Danza Macabra de Vanhel",
+  "the adevore": "La Adévora",
+  "dark mist": "Niebla Oscura",
+  "the mortarch of blood": "La Mortarca de la Sangre",
+  "twilight’s allure": "Encanto del Crepúsculo",
+  "saint of slaughter": "Santa de la Matanza",
+  "trail of crimson": "Rastro Carmesí",
+  "quickblood": "Sangre Rápida",
+  "the beast will out": "La Bestia Aflora",
+  "call to the hunt": "Llamada a la Caza",
+  "armour of the night": "Armadura de la Noche",
+  "master of the pack": "Amo de la Manada",
+  "the time-swallower’s maw": "Las Fauces de Tragatiempo",
+  "serpentine agility": "Agilidad Serpentina",
+  "death’s construction": "Construcción de la Muerte",
+  "sanguine blur": "Borrón Sanguíneo",
+  "’for glory! for blood!’": "¡Por la Gloria! ¡Por la Sangre!",
+  "strike at the heart": "Golpe al Corazón",
+  "festering feast": "Festín Purulento",
+  "scything talons": "Garras Segadoras",
+  "king of shambling bones": "Señor de los Huesos Temblorosos",
+  "ancient strategies": "Estrategias Ancestrales",
+  "lord of trampling bones": "Señor de los Huesos Pisoteados",
+  "royal companions": "Compañeros Reales",
+  "indignant outburst": "Arrebato de Indignación",
+  "frenzied surge": "Oleada Frenética",
+  "gut-wrenching howl": "Aullido Desgarrador",
+  "creed of the askurga renkai": "Credo de los Askurga Renkai",
+  "guardians of the king": "Guardias del Rey",
+  "knights of the king": "Caballeros del Rey",
+  "cursed to rise once more": "Condenado a Levantarse una Vez Más",
+  "riders of ruin": "Jinetes de la Ruina",
+  "trampled to dust": "Pisoteados hasta el Polvo",
+  "locus of undeath": "Locus de la No Muerte",
+  "mindless ferocity": "Ferocidad Descerebrada",
+  "skeleton legion": "Legión Esquelética",
+  "on the hunt": "De Caza",
+  "fleet and fell": "Raudos y Funestos",
+  "death on tattered wings": "Muerte en Alas Andrajosas",
+  "loathsome descent": "Descenso Repugnante",
+  "red ruin": "Ruina Roja",
+  "death’s descent": "Descenso de la Muerte",
+  "brimming with rancour": "Rebosantes de Rencor",
+  "volatile animus": "Ánimo Volátil",
+  "ancient burial sites": "Antiguos Cementerios",
+  "the unquiet dead": "Los Muertos Inquietos",
+  "the rising dead": "Los Muertos Se Levantan",
+  "deathly invocation": "Invocación Mortífera",
+  "endless legions": "Infinitas Legiones",
+  "the hunger": "El Hambre",
+  "horror unending": "Horror Sin Fin",
+  "aristocracy of the night": "Aristocracia de la Noche",
+  "dragged down and torn apart": "Derribados y Despedazados",
+  "tide of bones and blades": "Marea de Huesos y Hojas",
+  "immortal ego": "Ego inmortal",
+  "furious endings": "Finales furiosos",
+  "eternal thrall": "Siervo eterno",
+  "lash of the sire": "Control y domino",
+  "unbending will": "Voluntad inquebrantable",
+  "unhinged rampager": "Arrasador desequilibrado",
+  "the empty graveyard": "El cementerio vacío",
+  "the never-dead": "Los Nunca Muertos",
+  "the incarnadine killers": "Los Asesinos Carmesíes",
+  "terminus clock": "Reloj fatídico",
+  "shard of night": "Esquirla de la noche",
+  "amulet of graves": "Amuleto de tumbas",
+  "vile transference": "Transferencia Vil",
+  "prison of grief": "Prisión de Pesar",
+  "waste away": "Consumirse",
+  "summon hand of nagash": "Invocar Mano de Nagash",
+  "summon sanguine swarm": "Invocar Enjambre Sanguíneo",
+  "summon unholy reliquary": "Invocar Relicario Impío"
+ },
+ "abilities": {
+  "15c23720d3": [
+   "**Efecto:** Suma 3 a las puntuaciones de control de las unidades de **Radukar el Lobo**, **Radukar la Bestia**, **Ivya Volga**, **Lady Annika** y **Kritza** amigas mientras estén completamente a 18\" o menos de esta unidad."
+  ],
+  "42bc8fcc1c": [
+   "**Declara:** Toma como blanco hasta 3 unidades de Lobos Terribles amigas visibles completamente a 18\" o menos de esta unidad y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Durante el resto del turno:",
+   "• Suma 1 al atributo Perforar de las armas de combate de los blancos (incluidas las armas de Acompañante).",
+   "• Los blancos pueden ignorar el efecto de la habilidad ‘Bestia’."
+  ],
+  "d4046d6bd8": [
+   "**Efecto:** Mientras esta unidad esté dentro de la zona de combate de una unidad de **Lobos Terribles** amiga:",
+   "• Esta unidad tiene **Salvaguarda** (4+).",
+   "• Cada vez que superes una tirada de salvaguarda por esta unidad, asigna 1 punto de daño a una unidad de **Lobos Terribles** amiga dentro de la zona de combate de esta unidad después de que se haya resuelto la secuencia de daño de esta unidad (no se pueden hacer tiradas de salvaguarda contra esos puntos de daño)."
+  ],
+  "012d9c18b1": [
+   "**Declara:** Esta unidad puede lanzar este hechizo mientras su Cado Ezechiar esté en el campo de batalla. Toma como blanco una unidad visible a 12\" o menos de esta unidad y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Si el blanco es una unidad enemiga, inflígele 1D3 daños mortales. Si el blanco es una unidad de **Repicahuesos** o **Putreandantes** amiga, resta 1 a las tiradas para herir de los ataques de combate que tomen como blanco a esa unidad durante el resto del turno."
+  ],
+  "3444bf44ea": [
+   "**Declara:** Esta unidad puede usar esta habilidad mientras su **Aurelias** esté en el campo de batalla.",
+   "**Efecto:** Elige 1 de los siguientes efectos para que se aplique durante el resto del turno:",
+   "• Suma 1 al nivel de poder de esta unidad.",
+   "• Cada vez que se haga una tirada de lanzamiento por esta unidad, puedes repetir 1 de los dados."
+  ],
+  "e00a76f26b": [
+   "**Declara:** Esta unidad puede usar esta habilidad mientras su **Cado Ezechiar** esté en el campo de batalla.",
+   "**Efecto:** Elige 1 de los siguientes efectos para que se aplique durante el resto del turno:",
+   "• Esta unidad tiene **Salvaguarda** (5+).",
+   "• El **Mandoble ezechiariano** de esta unidad tiene Crít. (mortal)."
+  ],
+  "d419b64e8d": [
+   "**Efecto:** Las unidades de **Repicahuesos** y **Putreandantes** amigas tienen **Salvaguarda** (5+) mientras estén completamente a 6\" o menos de esta unidad."
+  ],
+  "8b66f61ee3": [
+   "**Efecto:** Si una unidad de **Necroseñores Pudrealmas** amiga completamente a 12\" o menos de esta unidad usa la orden ‘Redespliegue’, puedes elegir otra unidad de **Necroseñores Pudrealmas** amiga completamente a 12\" o menos de esta unidad que no haya usado una ordesta fase para que use la orden ‘Redespliegue’ inmediatamente después de que se haya resuelto la primera (esto es una excepción a Órdenes, 1.2). No se gasta ningún punto de mando la segunda vez que se usa esa orden."
+  ],
+  "3fd3b15482": [
+   "**Declara:** Toma como blanco hasta 3 unidades **Vampiro** amigas completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Suma 1 al atributo Ataques de las armas de combate de los blancos durante el resto del turno."
+  ],
+  "c90be76087": [
+   "**Declara:** Haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Durante el resto del turno, resta 5 a las puntuaciones de control de los **Monstruos** enemigos mientras estén a 12\" o menos de esta unidad."
+  ],
+  "eda7e11c05": [
+   "**Efecto:** Resta 2 al atributo Ataques de las armas de combate de los **Monstruos** enemigos mientras estén trabados con esta unidad."
+  ],
+  "49f5343a87": [
+   "**Efecto:** Si esta unidad está trabada, tira un dado. Con 3+, esta unidad puede usar inmediatamente la habilidad ‘Retirarse’ como si fuera tu fase de movimiento sin que se le inflija ningún daño mortal."
+  ],
+  "9560e5cbda": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad y luego elige un artefacto de poder que tenga el blanco.",
+   "**Efecto:** Tira un dado. Con 3+, el blanco pierde ese artefacto de poder."
+  ],
+  "81dcf5866b": [
+   "**Declara:** Elige a esta unidad si no ha sido desplegada.",
+   "**Efecto:** Sitúa esta unidad en la reserva **al acecho**. Ya ha sido desplegada."
+  ],
+  "23261b2961": [
+   "**Declara:** Designa a esta unidad si está **al acecho**.",
+   "**Efecto:** Sitúa esta unidad completamente dentro de territorio enemigo y a más de 9\" de todas las unidades enemigas."
+  ],
+  "582ecc2b16": [
+   "**Declara:** Toma como blanco una unidad enemiga a la que se haya asignado algún punto de daño infligido por los ataques de combate de esta unidad este turno.",
+   "**Efecto:** Tira un dado. Con 2+, resta 1 a las tiradas de salvación del blanco durante el resto de la batalla."
+  ],
+  "f4c2d173db": [
+   "**Efecto:** Resta 1 al atributo Perforar de las armas de combate usadas por unidades enemigas mientras estén trabadas con esta unidad."
+  ],
+  "f105cfbfea": [
+   "**Declara:** Toma como blanco un **Monstruo Necroseñores Pudrealmas no Único** amigo visible completamente a 12\" o menos de esta unidad y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Elige 1 de las armas de combate del blanco. Si el blanco tiene armas de combate de Acompañante, debes elegir 1 de ellas. Suma 1D3 al atributo Ataques de esa arma durante el resto del turno."
+  ],
+  "490de9ec37": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco una unidad enemiga trabada con ella.",
+   "**Efecto:** Tira un dado. Si el resultado es igual o inferior al atributo Salud del blanco, inflige al blanco una cantidad de daños mortales igual al resultado."
+  ],
+  "58f338424c": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de las **Garras de Ashigaroth** es 3."
+  ],
+  "8b98851b0b": [
+   "**Declara:** Elige un punto del campo de batalla a 18\" o menos del lanzador, toma como blanco hasta 3 unidades enemigas a 6\" o menos de ese punto y visibles para el lanzador y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Tira 1D3 por cada blanco. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "72ddd93da9": [
+   "**Efecto:** La unidad que usa la orden ‘Redespliegue’ puede mover hasta quedar trabada al usar esa habilidad."
+  ],
+  "a16f8bd9dc": [
+   "**Efecto:** Si esta unidad ha matado alguna miniatura enemiga este turno, durante el resto del turno, suma 1 al atributo Ataques de las armas de combate usadas por unidades de **Repicahuesos** y **Putreandantes** amigas mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "86258f1301": [
+   "**Efecto:** Si esta unidad ha cargado este turno, tira un dado. Con 3+, esta unidad tiene **Atacar primero** durante el resto del turno."
+  ],
+  "6c016866dd": [
+   "**Efecto:** Cuando esta unidad sea situada por primera vez, sitúa un **dado de energía almacenada** junto a ella con el ‘1’ hacia arriba. Cada vez que un **Mago Necroseñores Pudrealmas** amigo lance con éxito un hechizo mientras esté a 12\" o menos de esta unidad, aumenta en 1 el valor del **dado de energía almacenada** que está junto a esta unidad (hasta un máximo de 6)."
+  ],
+  "e12ddbaa56": [
+   "**Efecto:** Cuando una unidad de **Repicahuesos** o **Putreandantes** amiga completamente a 12\" o menos de esta unidad sea elegida como blanco de la habilidad ‘Invocación Mortífera’, suma 1D3 al número de puntos de daño que se pueden curar o al atributo Salud combinado de las miniaturas que se pueden devolver."
+  ],
+  "6d75bbe86a": [
+   "**Declara:** Toma como blanco hasta 3 unidades enemigas a 10\" o menos de esta unidad.",
+   "**Efecto:** Tira 1D6 por cada blanco. Con 3+, inflige al blanco una cantidad de daños mortales igual al valor del **dado de energía almacenada** de esta unidad. Después, cambia el valor del **dado de energía almacenada** de nuevo a 1."
+  ],
+  "e2bfcaec67": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, resta 3 a su nivel de poder."
+  ],
+  "4b5c978ef6": [
+   "**Efecto:** Suma 2 a las tiradas de lanzamiento de esta unidad mientras no haya fallado estrepitosamente el lanzamiento de ningún hechizo este turno. Si esta unidad falla estrepitosamente el lanzamiento de un hechizo, ignora la restricción que le impediría lanzar más hechizos este turno."
+  ],
+  "5f7e44a808": [
+   "**Declara:** Toma como blanco un **Héroe** o **Monstruo** enemigo visible trabada con esta unidad.",
+   "**Efecto:** Esconde un dado en una de tus manos o debajo de uno de dos recipientes adecuados. Tu oponente debe elegir una de tus manos o recipientes. Si elige el que esconde el dado, esta habilidad no tiene efecto. Si elige el que está vacío, el blanco es eliminado automáticamente."
+  ],
+  "bc767fa00e": [
+   "**Declara:** Esta unidad puede lanzar este hechizo más de una vez por fase. Toma como blanco una unidad visible completamente a 18\" o menos de esta unidad que no haya sido ya blanco de este hechizo este turno y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Si el blanco es una unidad enemiga, inflígele 1D3 daños mortales. Si el blanco es una unidad de **Muerte** amiga, elige 1 de los siguientes efectos:",
+   "• Devuelve a la unidad elegida como blanco una cantidad de miniaturas muertas con un atributo Salud combinado de hasta 3.",
+   "• El blanco tiene **Salvaguarda** (5+) hasta el inicio de tu siguiente turno."
+  ],
+  "aab3508cb7": [
+   "**Declara:** Toma como blanco una unidad de **Muerte no Héroe no Única** amiga que haya sido eliminada.",
+   "**Efecto:** Sitúa una unidad sustituta idéntica al blanco completamente a 12\" o menos de esta unidad y a más de 9\" de todas las unidades enemigas."
+  ],
+  "6cddab97fe": [
+   "**Efecto:** Mientras esta unidad esté dentro de la zona de combate de una unidad de **Repicahuesos** o **Putreandantes** amiga:",
+   "• Esta unidad tiene **Salvaguarda** (4+).",
+   "• Cada vez que superes una tirada de salvaguarda por esta unidad, asigna 1 punto de daño a una unidad de **Repicahuesos** o **Putreandantes** amiga dentro de la zona de combate de esta unidad después de que se haya resuelto la secuencia de daño de esta unidad (no se pueden hacer tiradas de salvaguarda contra esos puntos de daño)."
+  ],
+  "cca9a1c508": [
+   "**Declara:** Toma como blanco una unidad de **Repicahuesos** o **Putreandantes** amiga completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** El blanco puede usar 2 habilidades de **Combatir** esta fase. Después de usar la primera, el blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "39265947b1": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de las Garras de Nagadron es 3."
+  ],
+  "60ece9ddae": [
+   "**Declara:** Toma como blanco un **Héroe** enemigo al que el Akmet-har de esta unidad haya infligido algún punto de daño este turno.",
+   "**Efecto:** Tira un dado. Con 5+, el blanco es eliminado automáticamente."
+  ],
+  "eb19a431b7": [
+   "**Declara:** Toma como blanco una unidad de **Necroseñores Pudrealmas no Monstruo** amiga visible completamente a 12\" o menos de esta unidad y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Ignora los modificadores a las tiradas de salvación del blanco (positivos y negativos) hasta el inicio de tu siguiente turno."
+  ],
+  "fd74f44da1": [
+   "**Declara:** Toma como blanco hasta 3 unidades de **Infantería Repicahuesos** o de **Infantería Putreandantes** amigas.",
+   "**Efecto:** Cada blanco puede usar inmediatamente la habilidad ‘Movimiento normal’ como si fuera tu fase de movimiento."
+  ],
+  "62863ac74f": [
+   "**Efecto:** Resta 1 a las tiradas para impactar de los ataques de combate que tomen como blanco a unidades de **Necroseñores Pudrealmas** amigas mientras estén completamente a 6\" o menos de esta unidad."
+  ],
+  "6e769c8a03": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de las Garras de Shordemaire es 5."
+  ],
+  "e6ea0ac1e0": [
+   "**Declara:** Toma como blanco una unidad **Vampiro no Monstruo** amiga que haya eliminado una unidad este turno usando una habilidad de **Combatir** y esté completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Elige 1 de los siguientes efectos para que se aplique durante el resto de la batalla:",
+   "• Suma 2\" al atributo Movimiento del blanco.",
+   "• Suma 1 al atributo Ataques de las armas de combate del blanco.",
+   "• Suma 1 al atributo Daño de las armas de combate del blanco.",
+   "Se puede aplicar más de 1 efecto a una unidad al mismo tiempo; sin embargo, cada efecto solo puede aplicarse una vez a cada unidad."
+  ],
+  "b03e4dc8a8": [
+   "**Declara:** Esta unidad puede hacer un movimiento de agruparse (aunque no esté trabada). Después, si esta unidad está trabada, toma como blanco una unidad enemiga trabada con ella.",
+   "**Efecto:** Tira un dado. Con 4+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "2d2a28d9a7": [
+   "**Declara:** Haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Esta unidad tiene **Atacar primero** hasta el inicio de tu siguiente turno."
+  ],
+  "b6d03b3480": [
+   "**Efecto:** Si esta unidad no está trabada, puede mover 1D6\". Puede mover hasta quedar trabada."
+  ],
+  "3837982358": [
+   "**Efecto:** Si esta unidad ha cargado este turno, durante el resto del turno, suma 1 a las tiradas para herir de los ataques de combate efectuados por unidades de **Repicahuesos** y **Putreandantes** amigas mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "d0b6da9fe1": [
+   "**Declara:** Haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Resta 1 a las tiradas para impactar y a las tiradas para herir de los ataques que tomen como blanco a esta unidad durante el resto del turno."
+  ],
+  "1c8831606b": [
+   "**Declara:** Haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, puedes repetir las tiradas de carga de las unidades de **Infantería Necroseñores Pudrealmas** amigas mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "a346b7ca21": [
+   "**Declara:** Toma como blanco cada unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Esta unidad no puede usar la habilidad ‘Agilidad Serpentina’ durante el resto de la batalla. Haz una tirada de 2D6 por cada blanco. Si el resultado supera el atributo Movimiento del blanco, inflige al blanco una cantidad de daños mortales igual a la diferencia entre el resultado y su atributo Movimiento."
+  ],
+  "bb98ce0b39": [
+   "**Efecto:** Si el resultado de la tirada para impactar sin modificar del ataque que toma como blanco a esta unidad es de 1-4, ese ataque fracasa y la secuencia de ataque termina."
+  ],
+  "4756d8c367": [
+   "**Declara:** Designa como blanco una unidad enemiga a 12\" o menos de esta unidad y visible para ella, y a continuación haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, mientras estén completamente a 6\" o menos de esta unidad, las unidades de **Necroseñores Pudrealmas** amigas no pueden ser elegidas como blanco de habilidades usadas por el blanco que no sean de **Combatir**."
+  ],
+  "24373e5980": [
+   "**Efecto:** Tira un dado. Con 3+, retira esta unidad del campo de batalla y sitúala de nuevo en el campo de batalla a más de 9\" de todas las unidades enemigas que no sean **Héroe** y a más de 3\" de todos los **Héroes** enemigos."
+  ],
+  "945729327a": [
+   "**Efecto:** Puedes repetir la tirada de carga de esa habilidad de **Carga**. Después, antes de hacer el movimiento de carga, puedes elegir una unidad de **Caballeros Sangrientos** amiga que no esté trabada, que esté completamente a 12\" o menos de esta unidad y que no haya usado una habilidad de **Carga** este turno como blanco. Si esta unidad carga, inmediatamente después de que se haya resuelto la habilidad de **Carga** usada por esta unidad, el blanco puede usar inmediatamente la habilidad ‘Carga’ aunque no sea tu fase de carga. Además, puedes repetir las tiradas de carga del blanco esta fase."
+  ],
+  "8d18ba6359": [
+   "**Declara:** Toma como blanco una unidad de **Caballeros Sangrientos** amiga que haya cargado este turno y esté completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Suma 1 al atributo Perforar de las **Armas Templarias** de esa unidad durante el resto del turno."
+  ],
+  "16d93792b9": [
+   "**Efecto:** Si los ataques de esta unidad asignaron algún punto de daño a unidades enemigas este turno, **Cura (1D3)** a esta unidad y a cada otro **Monstruo Necroseñores Pudrealmas** amigo completamente a 12\" o menos de esta unidad."
+  ],
+  "8026202075": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco una unidad enemiga trabada con ella.",
+   "**Efecto:** Tira un dado. Con 3+, tira un dado por cada miniatura de la unidad blanco. Inflige 1 daño mortal al blanco por cada 5+."
+  ],
+  "ab511f084f": [
+   "**Declara:** Toma como blanco una unidad de **Repicahuesos** amiga dentro de la zona de combate de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, las armas de combate del blanco tienen Crít. (2 Impactos) durante el resto del turno."
+  ],
+  "36f5b70f2a": [
+   "**Efecto:** Toma como blanco una unidad de **Infantería Repicahuesos no Héroe** amiga que no haya usado una habilidad de **Combatir** este turno y que esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad. Si es elegido para ello, suma 1 a las tiradas para impactar de los ataques del blanco durante el resto del turno."
+  ],
+  "41f2973920": [
+   "**Efecto:** Suma 1 a las tiradas de carga de las unidades de **Caballería Repicahuesos** amigas mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "4ed4d64ad1": [
+   "**Efecto:** Toma como blanco una unidad de **Caballería Repicahuesos no Héroe** amiga que no haya usado una habilidad de **Combatir** este turno y que esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad."
+  ],
+  "daec3e8782": [
+   "**Efecto:** Si esta unidad está trabada, obtienes 1 **dado de rabia**."
+  ],
+  "453e8364d1": [
+   "**Declara:** Puedes elegir otra unidad de **Infantería** o **Monstruo** **Necroseñores Pudrealmas no Héroe** amiga visible completamente a 12\" o menos de esta unidad como blanco.",
+   "**Efecto:** Esta unidad puede mover hasta **X**\", donde **X** es tu **nivel de furia**. Debe terminar ese movimiento trabada.",
+   "Después, el blanco puede mover hasta **X**\", donde **X** es tu **nivel de furia**. Puede mover a través de miniaturas enemigas y de la zona de combate de unidades enemigas durante ese movimiento, pero debe terminar ese movimiento trabada con una unidad enemiga con la que esta unidad esté trabada."
+  ],
+  "f57c642154": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Suma 1 a la tirada por cada **Sangre Maldita** de esta unidad. Con 4+, el blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "0241a79d89": [
+   "**Efecto:** Resta 1 a las tiradas para impactar de los ataques de combate efectuados por **Monstruos** enemigos que tomen como blanco a esta unidad.",
+   "Suma 1 a las tiradas para impactar de los ataques de combate efectuados por esta unidad que tomen como blanco a **Monstruos** enemigos."
+  ],
+  "b2e0d17fbe": [
+   "**Efecto:** Mientras algún **Héroe de Infantería Necroseñores Pudrealmas** amigo esté dentro de la zona de combate de esta unidad, tanto esta unidad como esas unidades amigas tienen **Salvaguarda** (5+)."
+  ],
+  "cfbd8b687b": [
+   "**Efecto:** Mientras algún **Héroe de Caballería Repicahuesos** amigo esté dentro de la zona de combate de esta unidad, tanto esta unidad como esas unidades amigas tienen **Salvaguarda** (5+)."
+  ],
+  "5e61e46f3e": [
+   "**Efecto:** Puedes devolver 1 miniatura muerta a esta unidad."
+  ],
+  "2d83ceb6d8": [
+   "**Efecto:** Cuando esta unidad mueva, puede pasar a través de miniaturas de unidades de **Infantería** enemigas y a través de la zona de combate de unidades de **Infantería** enemigas, pero no puede terminar un movimiento trabada a menos que se especifique en la habilidad usada."
+  ],
+  "ba7facaf97": [
+   "**Declara:** Toma como blanco una unidad enemiga a través de la que haya pasado esta unidad este turno.",
+   "**Efecto:** Tira 1D3. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "2138aee751": [
+   "**Efecto:** Las armas de combate usadas por otras unidades de **Putreandantes** amigas tienen Crít. (herida automática) mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "bd9732673e": [
+   "**Efecto:** Cada vez que una miniatura de esta unidad muera debido a un ataque de combate y estuviese trabada con la unidad atacante, tira 1D6. Por cada 6+, inflige 1 daño mortal a la unidad atacante una vez resuelta la habilidad **Combatir**."
+  ],
+  "975031a0fd": [
+   "**Efecto:** Puedes devolver 1D3 miniaturas muertas a esta unidad."
+  ],
+  "1a57f2f0a4": [
+   "**Efecto:** Esta unidad puede usar una habilidad de **Correr** y aun así usar habilidades de **Carga** más adelante en el turno."
+  ],
+  "98282df696": [
+   "**Efecto:** Esta unidad puede usar habilidades de **Carga** aunque haya usado una habilidad de **Retirarse** en el mismo turno. Además, las habilidades de **Retirarse** no infligen daños mortales a esta unidad."
+  ],
+  "bd9c0a13cd": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Garras dracónicas** es 5."
+  ],
+  "f8ae7bfc21": [
+   "**Declara:** Elige a esta unidad si no ha sido desplegada.",
+   "**Efecto:** Sitúa esta unidad en la reserva **en lo alto sobre el campo de batalla**. Ya ha sido desplegada."
+  ],
+  "db53532b38": [
+   "**Declara:** Designa a esta unidad si está **en lo alto sobre el campo de batalla**.",
+   "**Efecto:** Sitúa esta unidad en cualquier punto del campo de batalla a más de 9\" de toda unidad enemiga."
+  ],
+  "2149b5aac4": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira 1D3. Con 2+, resuelve los siguientes efectos:",
+   "• Inflige al blanco una cantidad de daños mortales igual al resultado.",
+   "• **Cura (X)** a esta unidad, donde X es una cantidad igual al resultado.",
+   "• Esta unidad puede ser retirada del campo de batalla y situada en la reserva, muy por encima del campo de batalla."
+  ],
+  "1b67e14269": [
+   "**Efecto:** Si esta unidad no está trabada, retírala del campo de batalla y sitúala de nuevo en el campo de batalla a más de 9\" de todas las unidades enemigas."
+  ],
+  "a07ef441ca": [
+   "**Declara:** Toma como blanco una unidad enemiga visible.",
+   "**Efecto:** Durante el resto del turno, el blanco no puede terminar movimientos hechos como parte de una habilidad que no sea de **Movimiento de carga** a **X**\" o menos de esta unidad, donde **X** es igual a tu **nivel de furia** actual."
+  ],
+  "a2325eb2c4": [
+   "**Efecto:** Gasta 1 **dados de rabia**. Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7. Después, elige 1 de los siguientes efectos:",
+   "**Postura de Represalia:** durante el resto del turno:",
+   "• Ignora los modificadores positivos a las tiradas para impactar y a las tiradas para herir de los ataques efectuados por unidades enemigas mientras estén trabadas con esta unidad.",
+   "• Suma 1 a las tiradas de salvación de esta unidad.",
+   "• Suma 1 a las tiradas para impactar de los ataques de esta unidad, incluidos los ataques efectuados con armas de **Acompañante**, que tomen como blanco a una unidad enemiga que haya usado una habilidad de **Combatir** esta fase.",
+   "**Ferocidad Implacable:** durante el resto del turno:",
+   "• Ignora los modificadores negativos a las tiradas para impactar y a las tiradas para herir de los ataques de esta unidad.",
+   "• Suma 1 a los atributos Perforar y Daño de las armas de combate de **Acompañante** de esta unidad en los ataques que tomen como blanco a una unidad enemiga que no haya usado una habilidad de **Combatir** esta fase."
+  ],
+  "796a8e4d84": [
+   "**Efecto:** Si hay un **Sepulcro Maldito** amigo en el campo de batalla, puedes situar hasta 2 **Sepulcros Malditos** adicionales en el campo de batalla. El primero debe situarse a más de 3\" de todas las unidades, objetivos y demás elementos de terreno. El segundo debe situarse completamente fuera de territorio enemigo y a más de 3\" de todas las unidades, objetivos y demás elementos de terreno.",
+   "**Nota de los diseñadores:** El **Sepulcro Maldito** original se sitúa en el Paso 1 de la fase de despliegue usando la habilidad ‘Desplegar terreno de facción’. Esta habilidad te permite situar un segundo y un tercer elemento de terreno de ese tipo y se usa en el Paso 3 de la fase de despliegue, después de que se hayan desplegado los ejércitos."
+  ],
+  "7bb4838871": [
+   "**Declara:** Elige una unidad de **Repicahuesos** o **Putreandantes** amiga que no haya sido desplegada.",
+   "**Efecto:** Sitúa esa unidad en la reserva, **en la tumba**. Ya ha sido desplegada. No puedes situar más unidades amigas **en la tumba** de las que haya en el campo de batalla."
+  ],
+  "a5b6662860": [
+   "**Declara:** Elige una unidad amiga que esté en la tumba.",
+   "**Efecto:** Sitúa esa unidad completamente a 6\" o menos de un **Sepulcro Maldito** amigo y a más de 9\" de todas las unidades enemigas, o bien completamente a 6\" o menos del borde del campo de batalla, completamente dentro de territorio amigo y a más de 9\" de todas las unidades enemigas."
+  ],
+  "a25c570e00": [
+   "**Declara:** Elige un **Héroe Necroseñores Pudrealmas** amigo para usar esta habilidad y luego elige hasta 3 unidades de **Repicahuesos** o **Putreandantes** amigas completamente a 12\" o menos de ese **Héroe** como blancos.",
+   "**Efecto:** Por cada blanco:",
+   "• Si el blanco está dañado, **Cura (3)** al blanco.",
+   "• Si el blanco no está dañado, devuélvele una cantidad de miniaturas muertas con un atributo Salud combinado de hasta 3."
+  ],
+  "5cb6b2ad3c": [
+   "**Declara:** Toma como blanco una unidad de **Repicahuesos no Única** o **Putreandantes** amiga que haya empezado la batalla con 2 o más miniaturas y que haya sido eliminada.",
+   "**Efecto:** Sitúa una unidad sustituta con la mitad de las miniaturas de la unidad elegida como blanco (redondeando hacia arriba) completamente a 12\" o menos de un **Héroe Necroseñores Pudrealmas** amigo o completamente a 6\" o menos de un **Sepulcro Maldito** amigo. Debe situarse a más de 9\" de todas las unidades enemigas.",
+   "Si es tu fase de movimiento, puedes situar la unidad sustituta a más de 3\" de todas las unidades enemigas en vez de a más de 9\", pero si la sitúas a 9\" o menos de alguna unidad enemiga, no puede usar habilidades de **Carga** este turno."
+  ],
+  "e0f05fbc07": [
+   "**Declara:** Toma como blanco cada unidad **Vampiro** amiga que haya usado una habilidad de **Combatir** este turno.",
+   "**Efecto:** **Cura (1D3)** a cada blanco. En su lugar, **Cura (2D3)** al blanco si ha eliminado a una unidad enemiga este turno usando una habilidad de **Combatir**."
+  ],
+  "09e92208cb": [
+   "**Efecto:** Durante el resto del turno, cada vez que una unidad amiga sea elegida como blanco de la habilidad ‘Invocación Mortífera’, devuelve una miniatura muerta a esa unidad (además de las que devuelva esa habilidad). Si esa unidad tiene un atributo Salud de 1, devuélvele 1D3 miniaturas muertas en su lugar."
+  ],
+  "73f59aea7e": [
+   "**Efecto:** Suma 1 a las tiradas de lanzamiento de las unidades **Vampiro** amigas que no estén trabadas y suma 1 a las tiradas para herir de los ataques de combate efectuados por unidades **Vampiro** amigas que hayan cargado en el mismo turno."
+  ],
+  "65ed11e49c": [
+   "**Declara:** Toma como blanco hasta 3 unidades de **Putreandantes** amigas trabadas.",
+   "**Efecto:** Por cada blanco:",
+   "• Haz un movimiento de agruparse.",
+   "• Después, elige una unidad enemiga trabada con el blanco y haz una tirada de 1D3. Con 2+, inflige a esa unidad enemiga tantos daños mortales como el resultado."
+  ],
+  "865d1632ba": [
+   "**Efecto:** Los ataques efectuados por unidades de **Repicahuesos** amigas que hayan cargado en el mismo turno logran impactos críticos con tiradas para impactar sin modificar de 5+ si esos ataques toman como blanco a una unidad enemiga trabada con otra unidad de **Repicahuesos** amiga que haya cargado en el mismo turno."
+  ],
+  "51a34143b9": [
+   "**Efecto:** En cada turno, puedes repetir 1 tirada para impactar, 1 tirada para herir y 1 tirada de salvación de esta unidad."
+  ],
+  "9b17b108ce": [
+   "**Efecto:** Cada vez que una **Manifestación** a 12\" o menos de esta unidad sea retirada del juego, obtienes 1 **dado de rabia**."
+  ],
+  "27ade141e6": [
+   "**Declara:** Toma como blanco otro **Héroe de Infantería Necroseñores Pudrealmas no Único** amigo.",
+   "**Efecto:** Durante el resto de la batalla, mientras el blanco esté en el campo de batalla:",
+   "• Si esta unidad es un **Nigromante**, suma 1 al nivel de poder de esta unidad.",
+   "• Si esta unidad es un **Vampiro**, suma 1 a las tiradas de disipación de esta unidad.",
+   "• Si esta unidad es **Repicahuesos**, ignora el primer punto de daño que se fuera a asignar a esta unidad en cada fase."
+  ],
+  "66f8938064": [
+   "**Declara:** Toma como blanco otra unidad **Necroseñores Pudrealmas** amiga dentro de la zona de combate de esta unidad.",
+   "**Efecto:** Tira un dado. Con 2+:",
+   "• Si el blanco no está trabado, puede mover 1D6\", pero no puede quedar trabado durante ninguna parte de ese movimiento.",
+   "• Si el blanco está trabado, puede hacer un movimiento de agruparse."
+  ],
+  "e9b2a2ae25": [
+   "**Declara:** Toma como blanco una unidad de **Repicahuesos** o **Putreandantes** amiga que tenga 2 o más miniaturas y esté completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Suma 1D6 a la puntuación de control del blanco durante el resto del turno."
+  ],
+  "62d5fdaef3": [
+   "**Efecto:** Puedes repetir las tiradas de carga de esta unidad en tu fase de carga."
+  ],
+  "9e93572c39": [
+   "**Efecto:** Retira esta unidad del campo de batalla y sitúala de nuevo a más de 9\" de todas las unidades enemigas y completamente a 7\" o menos de un elemento de terreno o bien completamente a 7\" o menos del borde del campo de batalla. Esta unidad no puede usar habilidades de **Movimiento** en el primer turno de la primera ronda de batalla."
+  ],
+  "e58579b040": [
+   "**Efecto:** Gasta 1 **dados de rabia**. Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7.",
+   "Después, durante el resto del turno, cada vez que hagas una tirada de salvación sin modificar de 5+ contra un ataque que tome como blanco a esta unidad, el ataque falla y la secuencia de ataque termina."
+  ],
+  "5e9b1c2ee3": [
+   "**Efecto:** Si esta unidad no está trabada y sus ataques de combate han eliminado a una unidad enemiga este turno, esta unidad puede mover hasta 1D6\". Puede terminar ese movimiento trabada."
+  ],
+  "fb8a3259fd": [
+   "**Efecto:** Tira un dado. Con 3+, hasta el inicio de tu siguiente turno, resta 1 a las tiradas de lanzamiento de los **Magos** enemigos mientras estén a 18\" o menos de esta unidad."
+  ],
+  "278d7c918a": [
+   "**Efecto:** Ignora los modificadores a las tiradas de salvación contra los ataques de disparo que tomen como blanco a esta unidad (positivos y negativos)."
+  ],
+  "88b3250340": [
+   "**Efecto:** Si hay menos de 3 **Sepulcros Malditos** amigos en el campo de batalla, sitúa un **Sepulcro Maldito** en el campo de batalla a más de 9\" de todas las unidades enemigas, a más de 1\" de todas las unidades amigas y a más de 3\" de todos los objetivos y demás elementos de terreno."
+  ],
+  "a35e40e4b2": [
+   "**Declara:** Designa un **Mago Necroseñores Pudrealmas** amigo para que lance este hechizo, toma como blanco una unidad enemiga visible a 18\" o menos de él y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Tira una cantidad de dados igual al número de miniaturas de la unidad elegida como blanco. Por cada 6, inflige 1 daño mortal a esa unidad. Si este hechizo mata alguna miniatura enemiga, **Cura (1D3)** al lanzador."
+  ],
+  "435dd5871d": [
+   "**Declara:** Designa un **Mago Necroseñores Pudrealmas** amigo para que lance este hechizo, toma como blanco una unidad enemiga visible a 12\" o menos de él y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** El blanco tiene **Atacar último** hasta el inicio de tu siguiente turno."
+  ],
+  "131f3a2bf1": [
+   "**Declara:** Designa un **Mago Necroseñores Pudrealmas** amigo para que lance este hechizo, toma como blanco una unidad enemiga visible a 12\" o menos de él y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Durante el resto del turno, resta 1 al atributo Daño de las armas de combate del blanco."
+  ],
+  "e0c0fa60f3": [
+   "**Declara:** Si no hay ninguna **Mano de Nagash** amiga en el campo de batalla, elige un **Mago Necroseñores Pudrealmas** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa una **Mano de Nagash** completamente a 12\" o menos del lanzador, visible para él y a más de 9\" de todas las unidades enemigas."
+  ],
+  "5b60daf40c": [
+   "**Declara:** Si no hay ningún **Enjambre Sanguíneo** amigo en el campo de batalla, elige un **Mago Necroseñores Pudrealmas** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa un **Enjambre Sanguíneo** completamente a 12\" o menos del lanzador, visible para él y a más de 9\" de todas las unidades enemigas. Un hechizo permanente **Enjambre Sanguíneo** tiene 2 partes que deben situarse a 9\" o menos de distancia la una de la otra."
+  ],
+  "7a5a8dfb7d": [
+   "**Declara:** Si no hay ningún **Relicario Impío** amigo en el campo de batalla, elige un **Mago Necroseñores Pudrealmas** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa un **Relicario Impío** completamente a 18\" o menos del lanzador, visible para él y a más de 3\" de todas las unidades enemigas."
+  ]
+ },
+ "weapons": {
+  "Timeworn Scimitar": "Cimitarra vetusta",
+  "Lupine Fangs and Claws": "Colmillos y garras lupinos",
+  "Ezechiarian Greatsword": "Mandoble ezechiariano",
+  "Sissendra’s Twin Blades": "Hojas gemelas de Sissendra",
+  "Kennistrix’s Fangs": "Colmillos de Kennistrix",
+  "Matriarch’s Stiletto": "Estilete de matriarca",
+  "Acolytes’ Poniards": "Puñales de los acólitos",
+  "Spectral Host’s Blades": "Hojas de la hueste espectral",
+  "Bat Swarm’s Needling Fangs": "Colmillos punzantes del enjambre de murciélagos",
+  "Heirloom Axe": "Hacha ancestral",
+  "Gnawblade": "Hoja roedora",
+  "The Blade Proboscian": "La Hoja Probóscide",
+  "Gore-drenched Talons": "Garras empapadas en sangre",
+  "Askurga Rapier": "Estoque Askurga",
+  "Gheistvor, the Sword of Unholy Power": "Gheistvor, la Espada del Poder Impío",
+  "Ashigaroth’s Claws": "Garras de Ashigaroth",
+  "Corpsemaster’s Staff": "Báculo de maestro de cadáveres",
+  "Zefet-nebtar, the Mortis Blade": "Zefet-nebtar, la Hoja Mortis",
+  "Alakanash, the Staff of Power": "Alakanash, el Báculo de Poder",
+  "Mortis Staff": "Báculo Mortis",
+  "Akmet-har, the Dagger of Jet": "Akmet-har, la Daga de Azabache",
+  "Aken-seth, the Staff of Pain": "Aken-seth, el Báculo del Dolor",
+  "Nagadron’s Claws": "Garras de Nagadron",
+  "Shordemaire’s Miasma": "Miasma de Shordemaire",
+  "The Bloodlance": "La Lanza de Sangre",
+  "Shordemaire’s Claws": "Garras de Shordemaire",
+  "Shordemaire’s Maw": "Fauces de Shordemaire",
+  "Blood-slick Claws": "Garras resbaladizas de sangre",
+  "Vyrkos Blood-born’s Piercing Blades": "Hojas penetrantes de los nacidos de la sangre Vyrkos",
+  "Vyrkos Barrow-blade": "Hoja de túmulo Vyrkos",
+  "Nulahmian Warglaive": "Guja de guerra Nulahmiana",
+  "Ouboroth’s Godhusk Fangs": "Colmillos de Cáscara Divina de Ouboroth",
+  "Dynastic War-relic": "Reliquia de guerra dinástica",
+  "Dynastic Cavalier Weapon": "Arma de caballero dinástico",
+  "Nightmare’s Hooves and Teeth": "Coces y mordiscos de Pesadilla",
+  "Nightmare Sabre": "Sable de pesadilla",
+  "Baleful Tomb Blade": "Arma sepulcral maligna",
+  "Lord’s Tomb Blade": "Hoja de tumba de señor",
+  "Skeletal Steed’s Hooves and Teeth": "Cascos y dientes de montura esquelética",
+  "Askurgan Weapons": "Armas Askurgan",
+  "Elongated Claws and Slavering Maw": "Garras alargadas y fauces babeantes",
+  "Wight Blade": "Espada tumularia",
+  "Barrow Lance": "Lanza fúnebre",
+  "Corpsemaster’s Weapon": "Arma de maestro de cadáveres",
+  "Zombies’ Rusty Blades": "Hojas oxidadas de los zombis",
+  "Crude Weapon or Infectious Bite": "Arma tosca o mordisco infeccioso",
+  "Ancient Weapon": "Arma vetusta",
+  "Rotting Fangs and Claws": "Colmillos y garras putrefactos",
+  "Chiropteran Fangs": "Colmillos de quiróptero",
+  "Pestilential Miasma": "Miasma pestilente",
+  "Draconic Maw": "Fauces dracónicas",
+  "Draconic Claws": "Garras dracónicas",
+  "Murderous Fangs and Talons": "Garras y colmillos asesinos"
+ },
+ "gear": {
+  "e4dc40f418": [
+   "• 1 miniatura de esta unidad es Cado Ezechiar, armado con un Mandoble ezechiariano.",
+   "• 1 miniatura de esta unidad es Sissendra, armada con las Hojas gemelas de Sissendra.",
+   "• 1 miniatura de esta unidad es Aurelias, armada con los Colmillos de Kennistrix."
+  ],
+  "5d0463ce2c": [
+   "Cada miniatura de esta unidad está armada con Armas Askurgan.",
+   "• 1/8 de las miniaturas es un Sangre Maldita y debe sustituir sus Armas Askurgan por Garras alargadas y fauces babeantes.",
+   "• El campeón es un Ejemplar Askurgan y no puede sustituir sus armas."
+  ],
+  "a100888e1a": [
+   "Puedes usar las miniaturas de estas unidades para representar las siguientes unidades según corresponda, siempre que tengan las peanas del tamaño indicado:",
+   "Guardia del Sepulcro → Guardia Fúnebre (28.5mm)"
+  ],
+  "09302ce0ad": [
+   "Puedes usar las miniaturas de estas unidades para representar las siguientes unidades según corresponda, siempre que tengan las peanas del tamaño indicado:",
+   "Caballeros Negros → Caballeros Fúnebres (60 × 35mm)"
+  ],
+  "19a7afaf49": [
+   "Puedes usar las miniaturas de estas unidades para representar las siguientes unidades según corresponda, siempre que tengan las peanas del tamaño indicado:",
+   "Dragón Zombi → Draconita Retornado (160mm)"
+  ]
+ },
+ "when": {
+  "Reaction: You declared the ‘Redeploy’ command for a SOULBLIGHT GRAVELORDS unit wholly within 12\" of this unit": "Reacción: Has declarado la orden ‘Redespliegue’ con una unidad de Necroseñores Pudrealmas completamente a 12\" o menos de esta unidad",
+  "Reaction: You declared a CHARGE ability for this unit": "Reacción: Has declarado una habilidad de Carga con esta unidad"
+ }
+}

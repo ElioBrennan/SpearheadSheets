@@ -275,16 +275,22 @@ window.SHSheet = (() => {
         : `<text x="${f(o.x)}" y="${f(o.y)}" font-size="${f(o.size * PT)}" font-family="sh-${o.font}" fill="${o.color}">${esc(o.s)}</text>`).join('');
     return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(title)}" xml:space="preserve">${body}</svg>`;
   }
+  /** `res` es una hoja o una lista de hojas, una por página. */
   function toPDF(res, title) {
     const doc = installFonts(new jspdf.jsPDF({ unit: 'mm', format: 'a4', compress: true, putOnlyUsedFonts: true }));
     doc.setProperties({ title });
-    for (const o of res.ops) {
-      if (o.k === 't') { doc.setFont(o.font, 'normal'); doc.setFontSize(o.size); doc.setTextColor(o.color); doc.text(o.s, o.x, o.y); continue; }
-      doc.setFillColor(o.fill);
-      if (o.k === 'r') doc.rect(o.x, o.y, o.w, o.h, 'F');
-      else doc.lines(o.pts.slice(1).map((p, i) => [p[0] - o.pts[i][0], p[1] - o.pts[i][1]]), o.pts[0][0], o.pts[0][1], [1, 1], 'F', true);
-    }
+    [].concat(res).forEach((page, n) => {
+      if (n) doc.addPage();
+      for (const o of page.ops) {
+        if (o.k === 't') { doc.setFont(o.font, 'normal'); doc.setFontSize(o.size); doc.setTextColor(o.color); doc.text(o.s, o.x, o.y); continue; }
+        doc.setFillColor(o.fill);
+        if (o.k === 'r') doc.rect(o.x, o.y, o.w, o.h, 'F');
+        else doc.lines(o.pts.slice(1).map((p, i) => [p[0] - o.pts[i][0], p[1] - o.pts[i][1]]), o.pts[0][0], o.pts[0][1], [1, 1], 'F', true);
+      }
+    });
     return doc;
   }
-  return { build, toSVG, toPDF, L, FAMS };
+  // Piezas que comparte js/matched-sheet.js.
+  const kit = { W, H, M, IW, PT, mix, readable, phase, phaseColor, weaponAbility, wardOf, rich, width, wrap, spear, RUN_ON };
+  return { build, toSVG, toPDF, L, FAMS, kit };
 })();

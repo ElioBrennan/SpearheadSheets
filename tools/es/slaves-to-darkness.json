@@ -1,0 +1,601 @@
+{
+ "names": {
+  "warlord of the first circle": "Señor de la Guerra del Primer Círculo",
+  "roar of domination": "Rugido de Dominación",
+  "gorbolga the accurs’d": "Gorbolga el Maldito",
+  "blood of molten varanite": "Sangre de Varanita Fundida",
+  "three-headed titan": "Titán de Tres Cabezas",
+  "the slayer of kings": "El Matarreyes",
+  "the eye of sheerian": "El Ojo de Sheerian",
+  "enfeeble foe": "Debilitar Enemigo",
+  "shadow form": "Forma de Sombra",
+  "deadly trap": "Trampa Mortal",
+  "the dark master": "El Señor Oscuro",
+  "marshal of the legions": "Mariscal de las Legiones",
+  "glory in battle": "Gloria en la Batalla",
+  "the knights of chaos": "Los Caballeros del Caos",
+  "drive the legions forward": "Impulsar las Legiones",
+  "brutish rampage": "Desenfreno Brutal",
+  "oracular visions": "Visiones Oraculares",
+  "the mounted skulls of the fallen": "Los Cráneos Montados de los Caídos",
+  "airborne horror": "Horror Aéreo",
+  "immortal champion": "Campeón Inmortal",
+  "tribal warleader": "Señor de la Guerra Tribal",
+  "oath of murder": "Juramento de Asesinato",
+  "cavalry warleader": "Líder de Caballería",
+  "ruin-blessed conqueror": "Conquistador Bendecido por la Ruina",
+  "oath of supremacy": "Juramento de Supremacía",
+  "veins of black lightning": "Venas de Relámpago Negro",
+  "network of spies": "Red de Espías",
+  "glory-seeker": "Buscador de Gloria",
+  "minions of the silver tower": "Esbirros de la Torre de Plata",
+  "book of profane secrets": "Libro de Secretos Profanos",
+  "divert realmgate": "Desviar Puerta del Reino",
+  "arcane imprisonment": "Prisión Arcana",
+  "carve a path to glory": "Abrirse Camino a la Gloria",
+  "oath of bloodshed": "Juramento de Derramar Sangre",
+  "swift as the wind": "Veloz como el Viento",
+  "uncanny shot": "Disparo Portentoso",
+  "pit master": "Amo del Foso",
+  "myrmidon rage": "Rabia de Mirmidón",
+  "ferocious influence": "Influencia Feroz",
+  "wrathful abandon": "Abandono Iracundo",
+  "swift death": "Muerte Rápida",
+  "heralds of ruination": "Heraldos de la Ruina",
+  "sneaky little devils": "Diablillos Escurridizos",
+  "impaling charge": "Carga Empaladora",
+  "sow confusion": "Sembrar Confusión",
+  "drawn to power": "Atraídos por el Poder",
+  "bringers of desolation": "Portadores de Desolación",
+  "oath of the raider": "Juramento del Incursor",
+  "swift attackers": "Atacantes Veloces",
+  "oath of the marauder": "Juramento del Saqueador",
+  "glorious death": "Muerte Gloriosa",
+  "oath of conquest": "Juramento de Conquista",
+  "feed on flesh": "Alimentarse de Carne",
+  "primal sorcery": "Hechicería Primigenia",
+  "cursed destroyers": "Destructores Malditos",
+  "brutal momentum": "Inercia Brutal",
+  "dominate mind": "Dominar Mente",
+  "mutant regeneration": "Regeneración Mutante",
+  "aura of mutation": "Aura de Mutación",
+  "unleashed savagery": "Salvajismo Desatado",
+  "crazed flock": "Bandada Enloquecida",
+  "sigils of  domination": "Sigilos de Dominación",
+  "rampaging charge": "Carga Desenfrenada",
+  "broken nadja": "Nadja Rota",
+  "withering death": "Muerte Marchitadora",
+  "relentless killers": "Asesinos Implacables",
+  "for the glory of the dark gods": "Por la Gloria de los Dioses Oscuros",
+  "eye of the gods": "Ojo de los Dioses",
+  "pledge to chaos": "Consagrarse al Caos",
+  "dark apotheosis": "Apoteosis Oscura",
+  "pledged to tzeentch": "Consagrada a Tzeentch",
+  "pledged to khorne": "Consagrada a Khorne",
+  "pledged to nurgle": "Consagrada a Nurgle",
+  "pledged to slaanesh": "Consagrada a Slaanesh",
+  "united in darkness": "Unidos en la Oscuridad",
+  "ironclad onslaught": "Embestida Acorazada",
+  "you will serve!": "¡Me Servirás!",
+  "rally the tribes": "Reunir a las Tribus",
+  "aelfskin scroll": "Pergamino de piel aélfica",
+  "darkflame pendant": "Colgante de la llama oscura",
+  "rune of murder": "Runa de asesinato",
+  "favoured of the pantheon": "Favorito del Panteón",
+  "deathmonger": "Asesino nato",
+  "radiance of dark glory": "Resplandor de la Gloria Oscura",
+  "infernal puppet": "Marioneta infernal",
+  "the conqueror’s crown": "Corona del conquistador",
+  "realmwarper’s twist-rune": "Runa del Deformarreinos",
+  "brand of unbreakable bonds": "Marca de vínculos inquebrantables",
+  "brand of apoplexy": "Marca de la apoplejía",
+  "brand of the unaligned": "Marca de los no alineados",
+  "spite-tongue curse": "Maldición de la Lengua Rencorosa",
+  "binding damnation": "Condenación Vinculante",
+  "daemonic speed": "Velocidad Daemónica",
+  "summon darkfire daemonrift": "Invocar Falla Daemónica de Fuego Oscuro",
+  "summon eightfold doom-sigil": "Invocar Sigilo Óctuple de Perdición",
+  "summon realmscourge rupture": "Invocar Ruptura Azotarreinos",
+  "the dread banner": "Estandarte del Terror",
+  "the banner of rage": "El Estandarte de furia",
+  "the blasted standard": "El Estandarte maldito",
+  "the eroding icon": "El Icono Erosivo",
+  "the banner of screaming flesh": "El Estandarte de Carne Aullante"
+ },
+ "abilities": {
+  "0acd03f3d6": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de las **Garras y Colmillos de Thanatorg** es 4."
+  ],
+  "bf1a114dc6": [
+   "**Efecto:** Si una unidad de **Guardia de Varán** amiga usa la habilidad ‘Asesinos Implacables’ mientras está completamente a 12\" o menos de esta unidad, esa unidad no tiene **Atacar último** como resultado de esa habilidad."
+  ],
+  "c1455707ed": [
+   "**Declara:** Toma como blanco un **Héroe** enemigo trabado con esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, resta 1 al atributo Ataques de las armas de combate del blanco durante el resto del turno."
+  ],
+  "c057a299c9": [
+   "**Efecto:** Si esta unidad está trabada, tira un dado y aplica el efecto correspondiente:",
+   "**1 - Poder Incontrolable:** Asigna 1 punto de daño a esta unidad.",
+   "**2 - La Lanza Duerme:** Sin efecto.",
+   "**3-5 - Varanita al Rojo Blanco:** Suma 1 al atributo Daño de la Gorbolga de esta unidad durante el resto del turno.",
+   "**6 - Mutación Desenfrenada:** Se aplica el efecto de ‘Varanita al Rojo Blanco’ y la Gorbolga de esta unidad tiene Crít. (mortal) durante el resto del turno."
+  ],
+  "a459371c55": [
+   "**Efecto:** Tira un dado cada vez que se asigne a esta unidad un punto de daño infligido por un ataque de combate. Por cada 4+, inflige 1 daño mortal a la unidad atacante una vez resuelta la habilidad **Combatir**."
+  ],
+  "d014942c99": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de las **Garras y Colas de Dorghar** es 4."
+  ],
+  "8fa6185424": [
+   "**Efecto:** Elige 1 de los siguientes efectos:",
+   "**Escupeinmundicia:** Elige una unidad enemiga a 6\" o menos de esta unidad y tira una cantidad de dados igual al número de miniaturas de esa unidad, hasta un máximo de 7. Por cada 3+, inflige 1 daño mortal a esa unidad.",
+   "**Tragacráneos:** Elige una unidad enemiga trabada con esta unidad y tira un dado. Si el resultado supera el atributo Salud de esa unidad, 1 miniatura de esa unidad muere y puedes aplicar **Cura (X)** a esta unidad, donde **X** es el atributo Salud de esa unidad.",
+   "**Comehechizos:** Elige una **Manifestación** a 12\" o menos de esta unidad y tira un dado. Con 2+, es desterrada y retirada del juego. Además, inflige 1D3 daños mortales a la unidad que la invocó."
+  ],
+  "d3fef3659e": [
+   "**Efecto:** Cada vez que esta unidad use una habilidad de **Combatir**, si la tirada para herir sin modificar de 2 o más ataques efectuados con la Matarreyes que tomen como blanco al mismo **Héroe** es 6, ese **Héroe** es eliminado automáticamente."
+  ],
+  "b5a96bbf81": [
+   "**Efecto:** Tira un dado. Esta tirada sustituye a la tirada de prioridad de la próxima ronda de batalla. Con 1-3, tu oponente debe jugar el primer turno de esa ronda de batalla. Con 4-6, debes jugar tú el primer turno de esa ronda de batalla. Esta habilidad no puede usarse si hay un **Archaon** enemigo en el campo de batalla."
+  ],
+  "9140dbb557": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Hoja de Sombras** es 6."
+  ],
+  "619ce3042a": [
+   "**Declara:** Designa como blanco una unidad enemiga a 18\" o menos de esta unidad y visible para ella, y a continuación haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno:",
+   "• Resta 1 a las tiradas para impactar de los ataques de combate del blanco.",
+   "• Los ataques de combate del blanco no pueden lograr impactos críticos (trátalos como impactos normales)."
+  ],
+  "ba3af5c9c9": [
+   "**Efecto:** Ignora los modificadores a las tiradas de salvación de esta unidad (positivos y negativos)."
+  ],
+  "eac4d300ac": [
+   "**Declara:** Toma como blanco a esta unidad y hasta 2 unidades de **Esclavos de la Oscuridad** amigas dentro de la zona de combate de esta unidad.",
+   "**Efecto:** Tira 1D6 por cada blanco. Con 4+, ese blanco tiene **Atacar primero** durante el resto del turno."
+  ],
+  "4a287f81f6": [
+   "**Declara:** Toma como blanco una unidad enemiga visible.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, cada vez que el blanco sea elegido para usar una habilidad, tira un dado como reacción. Con 3+, esa habilidad no tiene efecto."
+  ],
+  "08d056093c": [
+   "**Efecto:** Toma como blanco una unidad **Daemon no Héroe** o de Legionarios del Caos amiga que no haya usado una habilidad de **Combatir** este turno y que esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad. Si es elegido para ello, suma 1 a las tiradas para impactar de los ataques del blanco durante el resto del turno."
+  ],
+  "f076db145a": [
+   "**Efecto:** Toma como blanco una unidad de **Infantería Guerreros del Caos no Héroe** amiga que no haya usado una habilidad de **Combatir** este turno y que esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad. Si es elegido para ello, suma 1 a las tiradas para herir de los ataques del blanco durante el resto del turno."
+  ],
+  "12e9fea196": [
+   "**Efecto:** Toma como blanco una unidad de **Caballería Guerreros del Caos no Héroe** amiga que no haya usado una habilidad de **Combatir** este turno y que esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad. Si es elegido para ello, suma 1 a las tiradas para herir de los ataques del blanco durante el resto del turno."
+  ],
+  "6703714df8": [
+   "**Declara:** Toma como blanco a esta unidad y hasta 2 unidades de **Guerreros del Caos** amigas que no sean **Héroe** ni **Caballería** completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Suma 2 a las tiradas de carga de los blancos durante el resto del turno."
+  ],
+  "9d4de438cf": [
+   "**Declara:** Si esta unidad ha cargado esta fase, toma como blanco hasta 3 unidades enemigas a 1\" o menos de ella.",
+   "**Efecto:** Tira 1D3 por cada blanco. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "7fb056e0e9": [
+   "**Declara:** Designa como blanco una unidad **Guerreros del Caos** amiga completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Si esta unidad ha lanzado con éxito un hechizo esta fase, el blanco tiene **Salvaguarda** (5+) hasta el inicio de tu siguiente turno. En caso contrario, el blanco tiene **Salvaguarda** (6+) hasta el inicio de tu siguiente turno."
+  ],
+  "ac7f16f65f": [
+   "**Efecto:** Si esta unidad tiene un **Perchero de trofeos**, sus **Armas forjadas en el infierno** también tienen Anti **Héroe** (+1 Perforar)."
+  ],
+  "bf90537768": [
+   "**Efecto:** Si esta unidad tiene **Alas**, tiene un atributo Movimiento de 10\" y tiene VOLAR."
+  ],
+  "e8e089e090": [
+   "**Efecto:** Tira un dado. Con 4+, esta unidad tiene **Atacar primero** durante el resto del turno."
+  ],
+  "40c2727c92": [
+   "**Efecto:** Toma como blanco una unidad de **Infantería Pactoscuro no Héroe** amiga que no haya usado una habilidad de **Combatir** este turno y que esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad. Si es elegida para ello, suma 1 al atributo Ataques de las armas de combate del blanco durante el resto del turno."
+  ],
+  "9dd949e099": [
+   "**Efecto:** Si esta unidad ha eliminado a un **Héroe** o **Monstruo** enemigo este turno, esta unidad tiene **Atacar primero** durante el resto de la batalla."
+  ],
+  "195e474803": [
+   "**Efecto:** Puedes repetir las tiradas de carga de las unidades de **Caballería Pactoscuro** amigas mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "af2b59b217": [
+   "**Declara:** Elige un objetivo que esta unidad esté disputando.",
+   "**Efecto:** Tira un dado. Con 3+, durante el resto del turno, las unidades **Pactoscuro** amigas tienen **Salvaguarda** (5+) mientras estén disputando ese objetivo."
+  ],
+  "9a14933a75": [
+   "**Efecto:** Si esta unidad está completamente dentro de territorio enemigo y ha cargado esta fase, durante el resto de la batalla, suma 1 a las tiradas para impactar de los ataques de combate efectuados por unidades **Pactoscuro** amigas mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "ceabfae9d7": [
+   "**Declara:** Esta unidad puede usar esta habilidad si ha sido eliminada.",
+   "**Efecto:** Tira 2D6. Suma 1 a la tirada si hay un **Be'lakor** amigo en el campo de batalla. Con 8+, sitúa una unidad sustituta en el campo de batalla a más de 9\" de todas las unidades enemigas."
+  ],
+  "a20801bda0": [
+   "**Efecto:** Tira un dado. Suma 1 a la tirada si la unidad enemiga está trabada con una unidad de **Legionarios del Caos** o de **Furias del Caos** amiga. Con 5+, esa orden no tiene efecto. La orden sigue contando como usada y los puntos de mando gastados para usarla se pierden igualmente."
+  ],
+  "9ca81be967": [
+   "**Efecto:** Suma 1 al atributo Daño de las armas de combate de esta unidad en los ataques que tomen como blanco a **Héroes** o **Monstruos**."
+  ],
+  "dfd5d463d9": [
+   "**Declara:** Designa como blanco una unidad amiga que no haya sido situada.",
+   "**Efecto:** El blanco se sitúa en la reserva **en una Torre de Plata**. Ya ha sido desplegada."
+  ],
+  "7b8a67d4ad": [
+   "**Declara:** Toma como blanco una unidad amiga que esté **en una Torre de Plata**.",
+   "**Efecto:** Sitúa el blanco en el campo de batalla completamente a 12\" o menos de esta unidad y a más de 9\" de todas las unidades enemigas."
+  ],
+  "69abc45d2c": [
+   "**Declara:** Haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Las unidades situadas este turno mediante la habilidad ‘Libro de Secretos Profanos’ de esta unidad pueden situarse completamente a 18\" o menos de esta unidad y a más de 7\" de todas las unidades enemigas en vez de a las distancias indicadas en la habilidad."
+  ],
+  "72c8169240": [
+   "**Declara:** Toma como blanco un **Héroe** enemigo trabado con esta unidad y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Si la tirada de lanzamiento sin modificar supera el atributo Salud del blanco, este es eliminado automáticamente. Durante el resto de la batalla, esa unidad no puede ser elegida como blanco de una habilidad que permita situar una unidad sustituta."
+  ],
+  "4e0a1040b4": [
+   "**Declara:** Esta unidad solo puede usar esta habilidad si está trabada con un **Héroe** enemigo.",
+   "**Efecto:** Esta unidad puede usar 2 habilidades de **Combatir** esta fase. Sin embargo, después de usar la primera, esta unidad tiene **Atacar último** durante el resto del turno. Al usar la segunda habilidad de **Combatir**, esta unidad debe elegir a un **Héroe** enemigo como blanco de todos sus ataques."
+  ],
+  "afb5660e83": [
+   "**Declara:** Esta unidad solo puede usar esta habilidad si sus ataques de combate han eliminado a algún **Héroe** enemigo este turno.",
+   "**Efecto:** Las unidades de **Juramentados de Gunnar** amigas tienen **Salvaguarda** (4+) durante el resto de la batalla."
+  ],
+  "6ca6688ac3": [
+   "**Efecto:** Solo los impactos críticos logran impactar en los ataques de disparo que tomen como blanco a esta unidad."
+  ],
+  "f5caf3ddeb": [
+   "**Efecto:** Suma 1 al atributo Perforar del **Arco de Guerra de Singri** de esta unidad en los ataques que tomen como blanco a unidades enemigas que estén a 6\" o menos de un **Gunnar Brand** amigo."
+  ],
+  "271457b2ca": [
+   "**Efecto:** Toma como blanco una unidad de **Teridones Ogroides** amiga que no haya usado una habilidad de **Combatir** este turno y esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad. Si es elegido para ello, suma 1 a las tiradas para impactar de los ataques del blanco durante el resto del turno."
+  ],
+  "6792545e5e": [
+   "**Efecto:** Mientras esta unidad esté dañada, suma 2 al atributo Ataques de sus armas de combate."
+  ],
+  "c69d7c9b03": [
+   "**Declara:** Solo puedes usar esta habilidad si esta unidad ha cargado este turno. Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Durante el resto del turno:",
+   "• Suma 1 al atributo Daño de las armas de **Acompañante** de esta unidad en los ataques que tomen como blanco a esa unidad enemiga.",
+   "• Suma 1 a las tiradas para impactar de los ataques efectuados con armas de **Acompañante** usadas por unidades de **Caballería Esclavos de la Oscuridad** y de **Máquina de Guerra** amigas mientras estén completamente a 12\" o menos de esta unidad y sean visibles para ella."
+  ],
+  "395ec63409": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco a esta unidad y a una unidad de **Guerreros del Caos no Héroe** amiga que haya cargado este turno y esté completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Cada blanco puede mover una cantidad de pulgadas igual a tu **nivel de furia**. Si un blanco estaba trabado al inicio del movimiento, debe terminar ese movimiento trabado con todas las unidades con las que ya estaba trabado al inicio del movimiento. No puede quedar trabado con unidades con las que no estuviera ya trabado al inicio de ese movimiento"
+  ],
+  "16bc642409": [
+   "**Efecto:** Esta unidad puede usar 2 habilidades de **Combatir** esta fase. Sin embargo, después de usar la primera, esta unidad tiene **Atacar último** durante el resto del turno."
+  ],
+  "49f5343a87": [
+   "**Efecto:** Si esta unidad está trabada, tira un dado. Con 3+, esta unidad puede usar inmediatamente la habilidad ‘Retirarse’ como si fuera tu fase de movimiento sin que se le inflija ningún daño mortal."
+  ],
+  "4919365fa7": [
+   "**Efecto:** Si esta unidad ha cargado este turno, durante el resto del turno, suma 1 al atributo Perforar de sus **Lanzas de caballería maldita**."
+  ],
+  "c0f49cc63b": [
+   "**Declara:** Toma como blanco una unidad enemiga a 6\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 4+, el blanco no puede usar órdenes durante el resto del turno."
+  ],
+  "6a40a2dfc1": [
+   "**Efecto:** Mientras esta unidad esté completamente a 12\" o menos de un **Príncipe Daemon** amigo, puedes repetir las tiradas de atributo aleatorio para los atributos Movimiento y Ataques de esta unidad."
+  ],
+  "200f056028": [
+   "**Efecto:** Suma 1 al atributo Ataques de las **Armas grabadas con runas** de esta unidad mientras esté disputando un objetivo que controles."
+  ],
+  "e6be519311": [
+   "**Efecto:** Si esta unidad ha cargado esta fase y solo está trabada con 1 unidad enemiga, y esa unidad enemiga solo está trabada con esta unidad, suma 1 al atributo Perforar de las armas de esta unidad durante el resto de la batalla."
+  ],
+  "4ea61d8f3c": [
+   "**Efecto:** Resta 1 a las tiradas para impactar de los ataques de disparo que tomen como blanco esta unidad."
+  ],
+  "31f7d34cb8": [
+   "**Efecto:** Si esta unidad ha cargado esta fase y la tirada de carga sin modificar fue de 8+, suma 1 al atributo Perforar de las armas de esta unidad durante el resto de la batalla."
+  ],
+  "502b4a6b5f": [
+   "**Efecto:** Mientras esta unidad esté completamente a 12\" o menos de algún **Héroe Pactoscuro** amigo, cada vez que un ataque de combate mate una miniatura de esta unidad y esa miniatura estuviera trabada con la unidad atacante, tira un dado. Por cada 5+, inflige 1 daño mortal a la unidad atacante una vez resuelta la habilidad **Combatir**."
+  ],
+  "f00b2a0766": [
+   "**Efecto:** Si esta unidad está disputando un objetivo que controlas y que no está dentro de territorio amigo, esta unidad tiene **Salvaguarda** (5+) durante el resto de la batalla."
+  ],
+  "0192b78c68": [
+   "**Efecto:** Cada vez que una miniatura (amiga o enemiga) muera a 12\" o menos de esta unidad, da a esta unidad un **punto de sacrificio**, hasta un máximo de 6. Si hay más de 1 unidad de **Bestia Caída Pactoscuro** amiga a 12\" o menos de la miniatura muerta, solo 1 de ellas puede recibir un **punto de sacrificio** por esa miniatura muerta."
+  ],
+  "a462ba29a3": [
+   "**Efecto:** Elige 1 de los siguientes efectos:",
+   "**Velo Mental:** Elige una unidad enemiga a 12\" o menos de esta unidad como blanco y tira una cantidad de dados igual al número de **puntos de sacrificio** que tenga esta unidad. Si alguno de los resultados es de 5+, el blanco no puede usar órdenes durante el resto del turno.",
+   "**Fuego Aciago Deformador:** Elige una unidad enemiga a 12\" o menos de esta unidad como blanco y tira una cantidad de dados igual al número de **puntos de sacrificio** que tenga esta unidad. Inflige 1 daño mortal al blanco por cada 3+.",
+   "**Poder Oscuro: Cura (X)** a esta unidad, donde X es el número de **puntos de sacrificio** que tenga esta unidad.",
+   "Después de aplicar el efecto elegido, los **puntos de sacrificio** de esta unidad vuelven a 0."
+  ],
+  "7f3fc733fd": [
+   "**Declara:** Elige un elemento de terreno a 1\" o menos de esta unidad y luego elige cada otra unidad (amiga y enemiga) a 3\" o menos de ese elemento de terreno como blancos.",
+   "**Efecto:** Tira 1D3 por cada blanco. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "ae4310979c": [
+   "**Efecto:** Cuando esta unidad use la orden ‘Arrollar’, inflige 1D3 daños mortales adicionales al blanco y suma 3\" a la distancia que esta unidad puede mover como parte de esa habilidad."
+  ],
+  "bf813f785d": [
+   "**Declara:** Toma como blanco una unidad enemiga a 6\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Si el resultado supera el atributo Control del blanco, el blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "d503bf1c44": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Fauces tentaculadas** es 8."
+  ],
+  "f809dcec8d": [
+   "**Efecto:** **Cura (1D3)** a esta unidad."
+  ],
+  "f95ed4ace6": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 12\" o menos de ella.",
+   "**Efecto:** Tira un dado y aplica el efecto correspondiente de abajo. Si esta unidad está completamente a 12\" o menos de un **Mago** amigo **Consagrado** A **Tzeentch**, puedes tirar 2 dados en su lugar, elegir cualquiera de los resultados y aplicar el efecto correspondiente de abajo.",
+   "**1 - Intacto** Sin efecto.",
+   "**2 - Desfiguración Horrenda** Resta 3 a la puntuación de control del blanco hasta el inicio de tu siguiente turno.",
+   "**3 - Cerebro de Trogg** El blanco no puede usar órdenes durante el resto del turno.",
+   "**4 - Don de Mutaciones** Resta 1\" al atributo Movimiento del blanco durante el resto de la batalla.",
+   "**5 - Absorción Horrenda** Inflige 1D6 daños mortales al blanco. Después, **Cura (1D6)** a esta unidad.",
+   "**6 - Transmogrificación** Elige cualquier otro efecto."
+  ],
+  "3d2aef0ddd": [
+   "**Efecto:** Suma 1 al atributo Daño de las armas de combate de esta unidad durante el resto del turno."
+  ],
+  "62d9fc43f0": [
+   "**Efecto:** Si esta unidad ha cargado este turno, durante el resto del turno, suma 1 al atributo Ataques de sus armas de combate. Esta habilidad también afecta a las armas de **Acompañante**."
+  ],
+  "c4cb004e11": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Garras afiladas como cuchillas** es 5."
+  ],
+  "0fc07d3cd4": [
+   "**Declara:** Elige un **Héroe Esclavos de la Oscuridad** amigo dentro de la zona de combate de esta unidad como amo de esta unidad.",
+   "**Efecto:** Durante el resto de la batalla, mientras esta unidad esté dentro de la zona de combate de su amo:",
+   "• Suma 1 al número de dados que se tiran al hacer tiradas de carga para esta unidad, hasta un máximo de 3.",
+   "• Esta unidad puede ignorar los efectos de la habilidad de arma **Acompañante** en sus armas."
+  ],
+  "a8fb7a7585": [
+   "**Declara:** Si esta unidad ha cargado durante esta fase, toma como blanco una unidad enemiga a 1\" o menos de ella.",
+   "**Efecto:** Tira 1D3. Con 2+, inflige al blanco tantos daños mortales como el resultado. Si la unidad elegida como blanco es **Infantería**, duplica la cantidad de daños mortales infligidos."
+  ],
+  "89e4c7829b": [
+   "**Efecto:** Mientras la **Nadja Rota** de esta unidad esté en el campo de batalla, esta unidad tiene **Mago** (1)."
+  ],
+  "1e70fbf5f4": [
+   "**Declara:** Toma como blanco un **Héroe** enemigo visible a 18\" o menos de esta unidad y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Inflige 1 daño mortal al blanco y resta 1 al atributo Ataques de las armas de combate del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "0dcf01a4f6": [
+   "**Efecto:** Hasta el inicio de tu siguiente turno, se aplican los siguientes efectos acumulativos según tu **nivel de furia**.",
+   "• **1+ Enfadada:** Esta unidad tiene **Salvaguarda** (6+).",
+   "• **4+ Furibunda:** Las armas de combate de esta unidad tienen Anti Carga (+1 Perforar).",
+   "• **7 Enfurecida:** Esta unidad tiene **Atacar primero** mientras no haya cargado en el mismo turno."
+  ],
+  "7ced123fa6": [
+   "**Declara:** Toma como blanco una unidad de **Guerreros del Caos no Única** o un **Héroe Pactoscuro** amigos.",
+   "**Efecto:** Durante la batalla, el blanco obtiene puntos de **Apoteosis Oscura** de la siguiente manera:",
+   "• Cada vez que el blanco use una habilidad de **Combatir**, obtiene 1D3 puntos de **Apoteosis Oscura**.",
+   "• Al final de cada uno de tus turnos, si el blanco está disputando un objetivo que esté completamente fuera de territorio amigo, obtiene 1D3 puntos de **Apoteosis Oscura**."
+  ],
+  "cc3da114b3": [
+   "**Declara:** Toma como blanco una unidad de **Esclavos de la Oscuridad no Única** amiga que no tenga ya una de las claves de abajo.",
+   "**Efecto:** Elige 1 de las siguientes claves de **Consagrarse al Caos**:",
+   "• **Consagrada a** **Khorne**",
+   "• **Consagrada a** **Tzeentch**",
+   "• **Consagrada a Nurgle**",
+   "• **Consagrada a Slaanesh**",
+   "El blanco tiene esa clave durante el resto de la batalla."
+  ],
+  "8a52d56aa5": [
+   "**Declara:** Toma como blanco una unidad amiga con 8 o más puntos de **Apoteosis Oscura**.",
+   "**Efecto:** Elige 1 de las siguientes opciones:",
+   "**Aura del Caos: Cura (X)** al blanco, donde **X** es el número de puntos de daño asignados al blanco. Además, el blanco tiene **Salvaguarda** (5+) durante el resto de la batalla.",
+   "**Daemonicidad:** Sitúa un **Príncipe Daemon** a 1\" o menos del blanco. Después, retira el blanco del campo de batalla. Si el blanco es tu general, el **Príncipe Daemon** pasa a ser tu general en su lugar y se añade al regimiento de tu general. Si el blanco tiene alguna mejora, el **Príncipe Daemon** tiene esas mejoras en su lugar. Si el blanco tiene una clave de **Consagrarse al Caos**, el **Príncipe Daemon** tiene la misma clave. En caso contrario, elige 1 clave de **Consagrarse al Caos** para que el **Príncipe Daemon** la tenga durante el resto de la batalla. Si alguna **Manifestación** invocada por el blanco está en el campo de batalla, esas **Manifestaciones** son retiradas del juego."
+  ],
+  "dd571b2b6d": [
+   "**Declara:** Toma como blanco una unidad amiga **Consagrada** A **Tzeentch**.",
+   "**Efecto:** Tira 2D6. Después, elige un punto a una cantidad de pulgadas del blanco igual o inferior al resultado. Retira el blanco del campo de batalla y sitúalo de nuevo en el campo de batalla completamente a 6\" o menos de ese punto y a más de 9\" de todas las unidades enemigas."
+  ],
+  "892d68298d": [
+   "**Efecto:** Suma 1 al atributo Ataques de las armas de combate usadas por unidades amigas **Consagradas** A **Khorne**."
+  ],
+  "c6b471df1a": [
+   "**Efecto:** Las unidades amigas **Consagradas** A **Nurgle** tienen **Salvaguarda** (6+). Si una unidad ya tiene **Salvaguarda** (6+), en su lugar tiene **Salvaguarda** (5+)."
+  ],
+  "0e3a500e81": [
+   "**Efecto:** Durante el resto del turno, al hacer tiradas de carga por unidades amigas **Consagradas** A **Slaanesh**, puedes tirar 1 dado adicional (hasta un máximo de 3), pero si lo haces, debes descartar 1 dado a tu elección."
+  ],
+  "18b9880584": [
+   "**Efecto:** Mientras haya al menos 1 **Héroe Guerreros del Caos** amigo y 1 otro **Héroe Daemon** o **Héroe Pactoscuro** amigo en el campo de batalla, suma 2 a las puntuaciones de control de las unidades de **Esclavos de la Oscuridad** amigas mientras estén disputando un objetivo que esté completamente fuera de territorio amigo."
+  ],
+  "ff3c4e92f9": [
+   "**Declara:** Toma como blanco un objetivo que esté disputado por alguna unidad amiga.",
+   "**Efecto:** Sitúa una **ficha de profanación** junto al objetivo elegido. Después, haz una tirada de 1D3 por cada unidad enemiga que dispute un objetivo que tenga una **ficha de profanación** amiga. Con 2+, inflige a esa unidad enemiga tantos daños mortales como el resultado."
+  ],
+  "b9124420fc": [
+   "**Declara:** Designa un **Príncipe Daemon** amigo para usar esta habilidad. Después, toma como blanco una unidad de **Esclavos de la Oscuridad** amiga visible que no sea **Daemon** ni **Única** y que no tenga un Estandarte embrujado completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Retira todas las claves de **Consagrarse al Caos** que tenga el blanco. Después, el blanco obtiene todas las claves de **Consagrarse al Caos** que tenga esta unidad."
+  ],
+  "32b961a256": [
+   "**Declara:** Si hay un **Héroe Pactoscuro** amigo en el campo de batalla, toma como blanco una unidad **Pactoscuro** amiga que no sea **Héroe** ni **Única** y que haya sido eliminada.",
+   "**Efecto:** Sitúa una unidad sustituta con la mitad de las miniaturas de la unidad elegida como blanco (redondeando hacia arriba) en el campo de batalla, completamente a 6\" o menos de un borde del campo de batalla y a más de 3\" de todas las unidades enemigas."
+  ],
+  "252af9dcbe": [
+   "**Efecto:** Elige un **Mago Esclavos de la Oscuridad** amigo visible a 18\" o menos de esta unidad. Después de que se haya resuelto esa habilidad de **Hechizo**, ese **Mago** amigo puede usar una habilidad de **Hechizo** como si fuera tu fase de héroe, y la tirada de lanzamiento de ese hechizo es igual a la tirada de lanzamiento de ese hechizo enemigo. No cuentes ese hechizo para el número de habilidades de **Hechizo** que ese **Mago** amigo puede usar esta fase."
+  ],
+  "042aa4bb8c": [
+   "**Efecto:** Resta 1 al atributo Daño de las armas usadas en ataques que tomen como blanco a esta unidad."
+  ],
+  "620568fa67": [
+   "**Declara:** Toma como blanco 1 de las armas de combate de esta unidad.",
+   "**Efecto:** Elige 1 de los siguientes efectos:",
+   "• Inflige 3 daños mortales a esta unidad. Después, duplica el atributo Ataques del arma elegida durante el resto del turno.",
+   "• Suma 1D6 al atributo Ataques del arma elegida durante el resto del turno."
+  ],
+  "7fba2134d4": [
+   "**Efecto:** Si esta unidad es elegida como blanco de la habilidad ‘Ojo de los Dioses’, obtiene 3 puntos de **Apoteosis Oscura**."
+  ],
+  "23b1233eb5": [
+   "**Declara:** Toma como blanco cada unidad amiga dañada completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira 1D6 por cada blanco. Con 3+, **Cura (1)** al blanco. En su lugar, **Cura (3)** al blanco si es un **Monstruo**."
+  ],
+  "3402a4b5ad": [
+   "**Declara:** Toma como blanco un **Mago** enemigo visible a 24\" o menos de esta unidad.",
+   "**Efecto:** Durante el resto del turno, cada vez que el blanco sea elegido para usar una habilidad de **Hechizo**, inflige 1D3 daños mortales al blanco como reacción. Si el blanco es eliminado por esta habilidad, no resuelvas el efecto de esa habilidad de **Hechizo**."
+  ],
+  "d5cab9c814": [
+   "**Efecto:** Resta 5 a las puntuaciones de control de las unidades de **Infantería** enemigas mientras estén trabadas con esta unidad."
+  ],
+  "87139d350e": [
+   "**Declara:** Toma como blanco un elemento de terreno a 12\" o menos de esta unidad.",
+   "**Efecto:** Si el blanco no tiene la habilidad de terreno ‘Oscurecedor’, obtiene esa habilidad hasta el inicio de tu siguiente turno. Después, tira un dado por cada miniatura (amiga y enemiga) a 1\" o menos del blanco. Por cada 5+, inflige 1 daño mortal a la unidad de esa miniatura."
+  ],
+  "5831573a2f": [
+   "**Efecto:** Retira esta unidad del campo de batalla y sitúala de nuevo completamente a 3\" o menos de un objetivo que controles y no trabada. Esta unidad no puede usar habilidades de **Carga** durante el resto del turno."
+  ],
+  "1a18a7a892": [
+   "**Efecto:** Mientras tu **nivel de furia** sea 7, suma 1 al atributo Daño de las armas de esta unidad."
+  ],
+  "603ce92c9b": [
+   "**Declara:** Esta unidad no puede usar esta habilidad si tiene un **Estandarte embrujado**.",
+   "**Efecto:** Retira todas las claves de **Consagrarse al Caos** de esta unidad. Después, elige 1 de las siguientes claves de **Consagrarse al Caos**. No puedes elegir una clave que ya hayas elegido para esta unidad antes en la batalla.",
+   "• Consagrada a Khorne",
+   "• Consagrada a Tzeentch",
+   "• Consagrada a Nurgle",
+   "• Consagrada a Slaanesh",
+   "Esta unidad tiene esa clave durante el resto de la batalla."
+  ],
+  "0ccb9870ac": [
+   "**Declara:** Designa un **Mago Esclavos de la Oscuridad** amigo para que lance este hechizo, toma como blanco una unidad enemiga visible a 12\" o menos de él y haz una tirada de lanzamiento de 2D6. Si el intento de lanzamiento no tiene éxito o si el hechizo es disipado, inflige 1D3 daños mortales al lanzador.",
+   "**Efecto:** Inflige 3 daños mortales al blanco."
+  ],
+  "9598055eae": [
+   "**Declara:** Designa un **Mago Esclavos de la Oscuridad** amigo para que lance este hechizo, toma como blanco una unidad enemiga visible a 12\" o menos de él y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** El blanco tiene **Atacar último** hasta el inicio de tu siguiente turno."
+  ],
+  "e81dd5821d": [
+   "**Declara:** Elige un **Mago Esclavos de la Oscuridad** amigo para lanzar este hechizo, toma como blanco una unidad de **Esclavos de la Oscuridad** amiga visible completamente a 12\" o menos de él y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Durante el resto del turno, suma 1 al número de dados que se tiran al hacer tiradas de carga por el blanco, hasta un máximo de 3."
+  ],
+  "5c6f39dbc9": [
+   "**Declara:** Si no hay ninguna **Falla Daemónica de Fuego Oscuro** amiga en el campo de batalla, elige un **Mago Esclavos de la Oscuridad** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa una **Falla Daemónica de Fuego Oscuro** completamente a 12\" o menos del lanzador, visible para él y a más de 9\" de todas las unidades enemigas."
+  ],
+  "0b82d4720b": [
+   "**Declara:** Si no hay ningún **Sigilo Óctuple de Perdición** amigo en el campo de batalla, elige un **Mago Esclavos de la Oscuridad** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa un **Sigilo Óctuple de Perdición** completamente a 12\" o menos del lanzador y visible para él"
+  ],
+  "06dceac29f": [
+   "**Declara:** Si no hay ninguna **Ruptura Azotarreinos** amiga en el campo de batalla, elige un **Mago Esclavos de la Oscuridad** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa una **Ruptura Azotarreinos** completamente a 12\" o menos del lanzador, visible para él y a más de 9\" de todas las unidades enemigas."
+  ],
+  "fbcc6da4ec": [
+   "**Efecto:** Mientras esta unidad incluya algún portaestandarte, las unidades enemigas no pueden usar órdenes mientras estén trabadas con esta unidad."
+  ],
+  "1aea524f0d": [
+   "**Efecto:** Esta unidad tiene la clave **Consagrada a Khorne**.",
+   "Además, mientras esta unidad incluya algún portaestandarte, suma 1 a las tiradas para herir de los ataques de combate de esta unidad."
+  ],
+  "47fd7344ce": [
+   "**Efecto:** Esta unidad tiene la clave **Consagrada a Tzeentch**.",
+   "Además, mientras esta unidad incluya algún portaestandarte, esta unidad tiene **Salvaguarda** (4+) contra el daño infligido por ataques de disparo."
+  ],
+  "f31027f31f": [
+   "**Efecto:** Esta unidad tiene la clave **Consagrada a Nurgle**.",
+   "Además, mientras esta unidad incluya algún portaestandarte, los ataques que tomen como blanco a esta unidad no pueden lograr impactos críticos (trátalos como impactos normales)."
+  ],
+  "87f31bd146": [
+   "**Efecto:** Esta unidad tiene la clave **Consagrada a Slaanesh**.",
+   "Además, mientras esta unidad incluya algún portaestandarte, si esta unidad ha cargado este turno, suma 1 al atributo Ataques de las armas de combate de esta unidad durante el resto del turno."
+  ]
+ },
+ "weapons": {
+  "Gorbolga": "Gorbolga",
+  "The Thanatorg’s Claws and Fangs": "Garras y colmillos del Thanatorg",
+  "Dorghar’s Heads": "Cabezas de Dorghar",
+  "Dorghar’s Claws and Tails": "Garras y colas de Dorghar",
+  "The Slayer of Kings": "El Matarreyes",
+  "Fell Claw and Spearing Tail": "Garra funesta y cola ensartadora",
+  "Blade of Shadows": "Hoja de Sombras",
+  "Centaurion Weapons": "Armas de Centaurión",
+  "Reaperblade": "Filo segador",
+  "Daemonic Mount’s Mighty Hooves": "Cascos poderosos de la montura daemónica",
+  "Cursed Weapons": "Armas malditas",
+  "Hexed Weapons": "Armas hechizadas",
+  "Karkadrak’s Claws and Horn": "Garras y cuerno de karkadrak",
+  "Sorcerer Staff and Runeblade": "Báculo de hechicero y hoja rúnica",
+  "Hellforged Weapons": "Armas forjadas en el infierno",
+  "Cursed Broadsword": "Espada ancha maldita",
+  "Darkoath Cursed Weapon": "Arma maldita Pactoscuro",
+  "Warsteed’s Hooves": "Cascos de montura de guerra",
+  "Rune-etched Axe": "Hacha cubierta de runas",
+  "Drakocephalus’s Fangs": "Colmillos de drakocéfalo",
+  "Deathglaive and Skull Flail": "Guja de muerte y mayal de cráneo",
+  "Blades of the Dark Champion": "Hojas del Campeón Oscuro",
+  "Changestaff": "Báculo del cambio",
+  "Warptongue Blade": "Hoja de lengua bruja",
+  "Disc’s Teeth and Horns": "Dientes y cuernos del disco",
+  "Dual Axes": "Hachas dobles",
+  "Singri’s Warbow": "Arco de guerra de Singri",
+  "Brand Ancestral Knife": "Cuchillo ancestral Brand",
+  "Gladiator Spear": "Lanza de gladiador",
+  "Lashing Whip": "Látigo restallante",
+  "Chaos Greatblade": "Gran hoja del Caos",
+  "Chaos Steeds’ Trampling Hooves": "Cascos pisoteadores de los corceles del Caos",
+  "Chaos War-flail": "Mayal de guerra del Caos",
+  "Soul Splitter": "Partealmas",
+  "Razor-sharp Dagger and Claws": "Daga y garras afiladas",
+  "Cursed Lance": "Lanza de caballería maldita",
+  "Darkiron Weapons": "Armas de hierro oscuro",
+  "Freakish Mutations": "Mutaciones monstruosas",
+  "Rune-etched Weapons": "Armas grabadas con runas",
+  "Marauder Javelin": "Jabalina de saqueador",
+  "Fellrider Blades": "Filos de Jinete",
+  "Raider Weapons": "Armas de invasor",
+  "Darkoath Weapons": "Armas de pactoscuro",
+  "Razor-sharp Claws": "Garras afiladas",
+  "Flesh-tearing Maw": "Fauces desgarracarne",
+  "Hurled Terrain": "Terreno arrojado",
+  "Crushing Fists and Swinging Masonry": "Puños aplastantes y mampostería",
+  "Gorebeast’s Crushing Fists": "Puños aplastantes de bestia destripadora",
+  "Shredding Claws": "Garras desgarradoras",
+  "Betentacled Maw": "Fauces tentaculadas",
+  "Crushing Claws": "Garras aplastantes",
+  "Goroan Weapons": "Armas goroanas",
+  "Razor-sharp Beak and Talons": "Pico y garras afilados",
+  "Razor-tipped Claws": "Garras afiladas como cuchillas",
+  "Mighty Jaws": "Fauces poderosas",
+  "Gnarled Staff": "Báculo nudoso",
+  "Heavy Darkoath Weapon": "Arma pesada Pactoscuro",
+  "Daemonforged Blades": "Hojas forjadas por daemons",
+  "Steed’s Tearing Fangs": "Colmillos desgarradores del corcel"
+ },
+ "gear": {
+  "613b86263b": [
+   "Marcas del Caos",
+   "Al componer tu ejército, si esta unidad forma parte de un ejército de Esclavos de la Oscuridad, puedes elegir 1 de las siguientes claves de Consagración al Caos para esta unidad:",
+   "• Consagrada a Khorne",
+   "• Consagrada a Tzeentch",
+   "• Consagrada a Nurgle",
+   "• Consagrada a Slaanesh",
+   "Esta unidad está armada con Armas forjadas en el infierno y tiene 1 de las opciones siguientes:",
+   "• Alas",
+   "• Perchero de trofeos"
+  ],
+  "443ffe2a2d": [
+   "Esta unidad está armada con Látigo restallante, Cascos pisoteadores de los corceles del Caos y 1 de las opciones siguientes:",
+   "• Mayal de guerra del Caos",
+   "• Gran hoja del Caos"
+  ],
+  "5cfe5f31a6": [
+   "Cada miniatura de esta unidad está armada con Cascos de montura de guerra y 1 de las opciones siguientes:",
+   "• Jabalina de saqueador",
+   "• Filos de Jinete"
+  ],
+  "e2b4e221b0": [
+   "Esta unidad está armada con Látigo restallante, Puños aplastantes de bestia destripadora y 1 de las opciones siguientes:",
+   "• Mayal de guerra del Caos",
+   "• Gran hoja del Caos"
+  ],
+  "0754d4fcf1": [
+   "• La Reina Guerrera Tanari y Dendrel Direbrand están equipadas cada una con un Arma pesada Pactoscuro.",
+   "• Nadja Rota está armada con un Báculo nudoso."
+  ]
+ },
+ "when": {
+  "Reaction: Opponent declared a command for a unit within 12\" of this unit": "Reacción: El oponente ha declarado una orden con una unidad a 12\" o menos de esta unidad",
+  "Once Per Battle, Reaction: Opponent declared a Spell ability for a Wizard within 18\" of this unit": "Una vez por batalla, Reacción: El oponente ha declarado una habilidad de Hechizo con un Mago a 18\" o menos de esta unidad"
+ }
+}

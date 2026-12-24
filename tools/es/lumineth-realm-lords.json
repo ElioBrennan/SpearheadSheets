@@ -1,0 +1,453 @@
+{
+ "names": {
+  "strength of stone": "Fuerza de la Piedra",
+  "raise the earth": "Alzar la Tierra",
+  "aura of celennar": "Aura de Celennar",
+  "archmage": "Archimago",
+  "the light of truth": "La Luz de la Verdad",
+  "discs of the aelementiri": "Discos de los Aelementiri",
+  "call of the mountains": "Llamada de las Montañas",
+  "with the force of a landslide": "Con la Fuerza de un Alud",
+  "unbreakable bulwark": "Baluarte Inquebrantable",
+  "equal prodigies": "Prodigios Iguales",
+  "sudden translocation": "Translocación Repentina",
+  "total eclipse": "Eclipse Total",
+  "windleap": "Salto del Viento",
+  "transporting vortex": "Vórtice Transportador",
+  "champion of the lord phoenix": "Campeón del Señor Fénix",
+  "focused fury": "Furia Concentrada",
+  "realmscribe": "Escriba del Reino",
+  "darkness of the soul": "Oscuridad del Alma",
+  "rune of enthlai": "Runa de Enthlai",
+  "clarity of thought": "Claridad de Pensamiento",
+  "independent operative": "Agente Independiente",
+  "arcane discovery": "Descubrimiento Arcano",
+  "call of the winds": "Llamada de los Vientos",
+  "spirit of the wind": "Espíritu del Viento",
+  "searing desert winds": "Vientos Abrasadores del Desierto",
+  "supreme swordmaster": "Maestro de la Espada Supremo",
+  "valorous intervention": "Intervención Valerosa",
+  "world banner": "Estandarte del Mundo",
+  "shining example": "Ejemplo Radiante",
+  "wall of blades": "Muralla de Espadas",
+  "lead the charge": "Encabezar la Carga",
+  "purest aetherquartz": "Eterocuarzo Purísimo",
+  "elemental endurance": "Resistencia Elemental",
+  "earth’s grip": "Presa de la Tierra",
+  "arcane nullification": "Anulación Arcana",
+  "leashed fury": "Furia Contenida",
+  "rain of stone": "Lluvia de Piedra",
+  "fortitude of the earth": "Fortaleza de la Tierra",
+  "hunters of majestic beasts": "Cazadores de Bestias Majestuosas",
+  "hurricane winds": "Vientos Huracanados",
+  "guided by the winds": "Guiados por los Vientos",
+  "lofted shots": "Disparos Elevados",
+  "anticipated strike": "Golpe Anticipado",
+  "guardians of the scinari": "Guardianes de los Scinari",
+  "masters of combat": "Maestros del Combate",
+  "dawnrider charge": "Carga de los Jinetes del Alba",
+  "scryhawks": "Halcones Videntes",
+  "blinding bolts": "Virotes Cegadores",
+  "travel the waterways": "Recorrer las Vías Fluviales",
+  "relentless as the driving current": "Implacables como la Corriente",
+  "depict rune": "Representar Runa",
+  "strike as one": "Golpear como Uno Solo",
+  "ancient spirits": "Espíritus Ancestrales",
+  "trick of the light": "Truco de Luz",
+  "arcane focus": "Foco Arcano",
+  "masterful tactician": "Maestro estratega",
+  "flawless commander": "Comandante impecable",
+  "acolyte of the runes": "Acólito de las runas",
+  "scholar of the sigils": "Erudito de los glifos",
+  "peerless swordsman": "Esgrimista sin par",
+  "dispassionate soul": "Alma desapasionada",
+  "phoenix stone": "Piedra fénix",
+  "silver wand": "Varita argéntea",
+  "waystone": "Piedra Guía",
+  "beacon of hysh": "Faro de Hysh",
+  "overwhelming heat": "Calor Abrumador",
+  "piercing refraction": "Refracción Penetrante",
+  "focused erosion": "Erosión Concentrada",
+  "elemental push": "Empuje Elemental",
+  "realmshield": "Escudo del Reino",
+  "perfect footwork": "Juego de piernas perfecto",
+  "patient strike": "Golpe paciente",
+  "dazzling phalanx": "Falange deslumbrante",
+  "summon hyshian twinstones": "Invocar Piedras Gemelas Hyshianas",
+  "summon rune of petrification": "Invocar Runa de Petrificación",
+  "summon sanctum of amyntok": "Invocar Santuario de Amyntok"
+ },
+ "abilities": {
+  "353ca6d560": [
+   "**Declara:** Toma como blanco una unidad de **Guardias Pétreos Alarith** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Durante el resto del turno:",
+   "• Suma 1 al atributo Perforar de las armas de combate del blanco.",
+   "• El blanco no puede hacer movimientos de agruparse."
+  ],
+  "cf5fc45238": [
+   "**Declara:** Toma como blanco un objetivo a 18\" o menos de esta unidad y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, cada vez que una unidad sin VOLAR (amiga o enemiga) que esté disputando el objetivo elegido use una habilidad de **Movimiento**, inflige 1D6 daños mortales a esa unidad después de que se haya resuelto esa habilidad."
+  ],
+  "f2a8254232": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de las **Garras Lunares de Celennar** es 3."
+  ],
+  "08396dea82": [
+   "**Efecto:** Suma 1 a las tiradas de lanzamiento y a las tiradas de destierro de los **Magos Lumineth Soberanos** amigos mientras estén completamente a 12\" o menos de esta unidad.",
+   "Además, esta unidad puede usar las habilidades de Hechizo del Saber de Hysh, del Saber de los Reinos Despertados y de las hojas de unidad de todos los **Magos Lumineth Soberanos** amigos del campo de batalla."
+  ],
+  "da0cf8cdde": [
+   "**Efecto:** Elige 1 de las siguientes opciones:",
+   "**Supremacía Mágica:** En vez de hacer una tirada de lanzamiento para la próxima habilidad de **Hechizo** que use esta unidad este turno, puedes usar un valor de 12 para la tirada, que no se puede modificar.",
+   "**Drenar Poder:** Elige un **Mago** o **Sacerdote** enemigo visible a 18\" o menos de esta unidad como blanco. Resta 1 al nivel de poder del blanco, hasta un mínimo de 0, hasta el inicio de tu siguiente turno."
+  ],
+  "6a63af6e91": [
+   "**Declara:** Toma como blanco cualquier cantidad de unidades enemigas visibles distintas a 18\" o menos de esta unidad y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Inflige 1D3 daños mortales a cada blanco."
+  ],
+  "1f104bdea9": [
+   "**Declara:** No puedes usar esta habilidad en la primera ronda de batalla.",
+   "**Efecto:** Representa una runa a tu elección en tu **escritura de batalla**.",
+   "**Nota de los diseñadores:** Esto te permite tener esa runa representada antes en la **escritura de batalla** a efectos de otras habilidades. No resuelvas el efecto de la habilidad ‘Representar Runa’ como parte de esta habilidad."
+  ],
+  "54e92f395e": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Martillos Robafuegos** es 4."
+  ],
+  "8768da8fa8": [
+   "**Efecto:** Mientras una unidad **Alarith** amiga visible esté completamente a 12\" o menos de esta unidad:",
+   "• Se considera que tienes 1 representación adicional de **Alaithi, Runa de la Montaña** en tu **escritura de batalla** a efectos de las habilidades de la hoja de unidad de esa unidad.",
+   "• Si esa unidad es elegida como blanco de la habilidad ‘Representar Runa’, puedes aplicarle los efectos potenciados de esa habilidad como si tuvieras una **Alaithi, Runa de la Montaña** representada en tu **escritura de batalla**."
+  ],
+  "89bc06d4a2": [
+   "**Efecto:** Suma 1 al atributo Ataques de los **Martillos Robafuegos** de esta unidad por cada representación de **Alaithi, Runa de la Montaña** en tu **escritura de batalla**."
+  ],
+  "eea3d0c43c": [
+   "**Declara:** Si esta unidad no cargó en este turno, toma como blanco una unidad enemiga trabada con ella.",
+   "**Efecto:** Tira un dado. Con 3+, durante el resto del turno, mientras esa unidad enemiga esté trabada con esta unidad, todos los ataques efectuados por miniaturas de esa unidad enemiga que estén dentro de la zona de combate de esta unidad deben tomar como blanco a esta unidad."
+  ],
+  "70ef2c27b8": [
+   "**Declara:** Elige si lidera Ellania o lidera Ellathor.",
+   "**Efecto:** Si lidera Ellania, hasta el inicio de tu siguiente turno, suma 1 al nivel de poder de esta unidad, que además tiene **Salvaguarda** (4+).",
+   "Si lidera Ellathor, hasta el inicio de tu siguiente turno, suma el número de la ronda de batalla actual al atributo Daño de Altairi."
+  ],
+  "add29cce59": [
+   "**Declara:** Esta unidad solo puede usar esta habilidad si sus ataques de combate han matado alguna miniatura enemiga este turno.",
+   "**Efecto:** **Cura (1D6)** a esta unidad. Después, retírala del campo de batalla y sitúala de nuevo en el campo de batalla a más de 9\" de todas las unidades enemigas."
+  ],
+  "5117880bba": [
+   "**Declara:** Haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, la primera vez que una unidad enemiga a 18\" o menos de esta unidad use una orden, a menos que tu oponente gaste 1 punto de mando adicional, la orden no tiene efecto, sigue contando como usada y los puntos de mando gastados para usarla se pierden igualmente."
+  ],
+  "1fc340d522": [
+   "**Declara:** Toma como blanco hasta 3 unidades de **Hurakan** amigas visibles y completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Durante el resto del turno, cada blanco puede usar una habilidad de **Correr** y aun así usar habilidades de **Disparo** y/o **Carga** más adelante en el turno."
+  ],
+  "df70ec5c53": [
+   "**Declara:** Toma como blanco una unidad de **Lumineth Soberanos** amiga visible completamente a 12\" o menos de esta unidad y no trabada y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Retira el blanco del campo de batalla y sitúalo de nuevo en el campo de batalla a más de 9\" de toda unidad enemiga."
+  ],
+  "b637e10755": [
+   "**Efecto:** Mientras una unidad **Vanari** amiga visible esté completamente a 12\" o menos de esta unidad:",
+   "• Se considera que tienes 1 representación adicional de **Varinor, Runa de la Fuerza** en tu **escritura de batalla** a efectos de las habilidades de la hoja de unidad de esa unidad.",
+   "• Si esa unidad es elegida como blanco de la habilidad ‘Representar Runa’, puedes aplicarle los efectos potenciados de esa habilidad como si tuvieras una **Varinor, Runa de la Fuerza** representada en tu **escritura de batalla**."
+  ],
+  "e574f406e4": [
+   "**Declara:** Haz una tirada de lanzamiento de 2D6. Suma 2 a la tirada si esta unidad está trabada.",
+   "**Efecto:** Esta unidad tiene **Atacar primero** durante el resto del turno."
+  ],
+  "5e6bd1e095": [
+   "**Efecto:** Sustituye 1 representación de una runa de tu **escritura de batalla** por 1 de las siguientes:",
+   "• **Varinor, Runa de la Fuerza**",
+   "• **Ydriliqi, Runa del Río**",
+   "• **Alaithi, Runa de la Montaña**",
+   "• **Oreali, Runa del Viento**"
+  ],
+  "e3e427b9b3": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 18\" o menos de ella.",
+   "**Efecto:** Tira un dado. Con 3+, el blanco no puede usar órdenes hasta el inicio de tu siguiente turno."
+  ],
+  "f6dbbb03c2": [
+   "**Efecto:** Si ese hechizo se lanza con éxito, tira un dado. Con 4+, después de resolver el efecto de ese hechizo, esta unidad puede lanzar inmediatamente ese hechizo por segunda vez usando la misma tirada de lanzamiento. No cuentes el segundo hechizo para el número de habilidades de **Hechizo** que esta unidad puede usar este turno."
+  ],
+  "76ed477f8d": [
+   "**Declara:** Toma como blanco una unidad de **Infantería Lumineth Soberanos** amiga visible completamente a 12\" o menos de esta unidad y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, los ataques que tomen como blanco a esa unidad amiga no pueden lograr impactos críticos (trátalos como impactos normales)."
+  ],
+  "8e0e5f49c5": [
+   "**Efecto:** Retira esta unidad del campo de batalla y sitúala de nuevo en el campo de batalla a más de 9\" de toda unidad enemiga."
+  ],
+  "5091a24eb4": [
+   "**Declara:** Toma como blanco un elemento de terreno que no sea **Terreno de facción** a 3\" o menos de esta unidad.",
+   "**Efecto:** Durante el resto de la batalla, suma 1 a las tiradas de lanzamiento de las unidades (amigas y enemigas) mientras estén a 3\" o menos del blanco."
+  ],
+  "f2c8db9ef8": [
+   "**Efecto:** Mientras una unidad **Hurakan** amiga visible esté completamente a 12\" o menos de esta unidad:",
+   "• Se considera que tienes 1 representación adicional de **Oreali, Runa del Viento** en tu **escritura de batalla** a efectos de las habilidades de la hoja de unidad de esa unidad.",
+   "• Si esa unidad es elegida como blanco de la habilidad ‘Representar Runa’, puedes aplicarle los efectos potenciados de esa habilidad como si tuvieras una **Oreali, Runa del Viento** representada en tu **escritura de batalla**."
+  ],
+  "a95cb1f2f0": [
+   "**Efecto:** Si esta unidad ha usado una habilidad de **Disparo** esta fase, esta unidad puede mover 1D6\". Suma 2 a la tirada por cada representación de **Oreali, Runa del Viento** en tu **escritura de batalla**. No puede terminar ese movimiento trabada."
+  ],
+  "5e55e42df5": [
+   "**Declara:** Toma como blanco hasta 3 unidades enemigas visibles a 6\" o menos de esta unidad.",
+   "**Efecto:** Tira 1D3 por cada blanco. Con 2+, inflige al blanco una cantidad de daños mortales igual al resultado y resta 1 a las tiradas para herir de los ataques del blanco durante el resto del turno."
+  ],
+  "864e14078e": [
+   "**Efecto:** Ignora los modificadores negativos a las tiradas para impactar y a las tiradas para herir de los ataques de combate de esta unidad."
+  ],
+  "5c9ebafb81": [
+   "**Declara:** Esta unidad no puede usar esta habilidad si está trabada. Toma como blanco una unidad de **Lumineth Soberanos** amiga que esté trabada.",
+   "**Efecto:** Retira esta unidad del campo de batalla y sitúala de nuevo a 1\" o menos del blanco, a 1\" o menos de una unidad enemiga y trabada. Esta unidad ha cargado."
+  ],
+  "1ceb2c019d": [
+   "**Efecto:** Mientras una unidad de **Lumineth Soberanos** amiga visible esté completamente a 12\" o menos de esta unidad, puede usar la orden ‘Reagruparse’ aunque esté trabada."
+  ],
+  "8902404188": [
+   "**Efecto:** Cada vez que una unidad de **Lumineth Soberanos** amiga completamente a 12\" o menos de esta unidad use la orden ‘Reagruparse’, puedes hacer 3 tiradas de reagrupamiento de 1D6 adicionales."
+  ],
+  "d85384eb6f": [
+   "**Declara:** Elige una unidad de **Guardianes Auralanos Vanari** amiga completamente a 12\" o menos de esta unidad como muro de hojas. Después, toma como blanco una unidad enemiga trabada con el muro de hojas.",
+   "**Efecto:** Tira un dado por cada miniatura del muro de hojas que esté a 3\" o menos del blanco. Inflige 1 daño mortal al blanco por cada 5+."
+  ],
+  "7c18b882cd": [
+   "**Efecto:** Puedes repetir las tiradas de carga de las unidades de **Lumineth Soberanos** amigas mientras estén completamente a 6\" o menos de esta unidad."
+  ],
+  "fb59d888ea": [
+   "**Efecto:** Durante el resto del turno, suma 1 a las tiradas para impactar de los ataques de esta unidad y resta 1 a las tiradas para impactar de los ataques que tomen como blanco a esta unidad."
+  ],
+  "cc2bed6b9f": [
+   "**Efecto:** Si esta unidad es elegida como blanco de la habilidad ‘Representar Runa’, durante el resto de esa ronda de batalla, al resolver la secuencia de daño de una unidad de **Lumineth Soberanos** amiga mientras esté completamente a 12\" o menos de esta unidad, si gastas dados de rabia como parte de la habilidad ‘Luchar pese al dolor’, retira 1 punto de daño de la reserva de daño de esa unidad con 2+ en vez de con 3+"
+  ],
+  "865ef52423": [
+   "**Declara:** Toma como blanco una unidad enemiga visible que no tenga más de 1 miniatura y esté a 18\" o menos de esta unidad y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Durante el resto de la batalla, el blanco está **apresado** hasta que esta unidad sea eliminada, el blanco **se libera** o elijas un blanco distinto para este hechizo.",
+   "Mientras el blanco esté **apresado**, cada vez que use una habilidad de **Movimiento**, tu oponente debe tirar un dado como reacción y sumar su **nivel de furia** a la tirada. Con 7+, el blanco **se libera**. En caso contrario, esa habilidad de **Movimiento** no tiene efecto."
+  ],
+  "7872a3e238": [
+   "**Declara:** Toma como blanco un **Héroe** enemigo visible a 12\" o menos de esta unidad.",
+   "**Efecto:** Si esta unidad está trabada con el blanco, el efecto correspondiente de abajo se aplica hasta el inicio de tu siguiente turno. Si no, tira un dado. Con 3+, el efecto correspondiente de abajo se aplica hasta el inicio de tu siguiente turno:",
+   "**Poseedor de Tesoros Prohibidos:** Si el blanco tiene un artefacto de poder, ese artefacto de poder no tiene efecto.",
+   "**Un Subordinado Insignificante:** Si el blanco no tiene un artefacto de poder, salvo la habilidad de arma **Acompañante**, las habilidades de arma de los ataques de combate del blanco no tienen efecto."
+  ],
+  "1aa79bf94a": [
+   "**Efecto:** Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7. Después, durante el resto del turno:",
+   "• Cada vez que esta unidad sea elegida para usar la habilidad ‘Erupción de furia’, si gastas 1 **dado de rabia** como parte de esa habilidad, cuenta como 3 **dados de rabia**.",
+   "• Esta unidad puede ser elegida para usar la habilidad ‘Erupción de furia’ aunque ya la hayas usado este turno."
+  ],
+  "7fb1f5e293": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Martillo Mundial de Corazón de Piedra** es 3."
+  ],
+  "c5e0409feb": [
+   "**Efecto:** Suma 1 al atributo Ataques de los **Martillo Mundial de Corazón de Piedra** de esta unidad por cada representación de **Alaithi, Runa de la Montaña** en tu **escritura de batalla**."
+  ],
+  "85f84b0812": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira 1D3. Suma 2 a la tirada si el blanco ha cargado este turno. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "f677d7c601": [
+   "**Efecto:** Mientras tengas 2 o más representaciones de **Alaithi, Runa de la Montaña** en tu **escritura de batalla**, el atributo Salvación de esta unidad es 3+."
+  ],
+  "0248f4f8f1": [
+   "**Efecto:** El atributo Daño del **Arco de la Venganza de los Vientos** de esta unidad es 3 en los ataques que tomen como blanco a **Monstruos**."
+  ],
+  "0cdcee00d3": [
+   "**Declara:** Toma como blanco una unidad enemiga a la que se hayan asignado daños en este turno por los ataques de disparo de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, el blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "bc3ac9981c": [
+   "**Efecto:** Mientras tengas 2 o más representaciones de **Oreali, Runa del Viento** en tu **escritura de batalla**, suma 6\" al atributo Alcance de los **Arcos de Cargavientos** de esta unidad."
+  ],
+  "b560410ac2": [
+   "**Efecto:** Durante el resto del turno, suma 6\" al atributo Alcance de los **Arcos auralanos** de esta unidad, pero resta 1 a las tiradas para impactar de los ataques de disparo de esta unidad."
+  ],
+  "896226537d": [
+   "**Efecto:** Si esta unidad no ha cargado este turno, ignora el efecto de la habilidad **Carga (+1 Daño)** en los ataques de combate efectuados por unidades enemigas que tomen como blanco a esta unidad."
+  ],
+  "2d05bb1757": [
+   "**Efecto:** Mientras algún **Héroe Scinari** amigo esté completamente dentro de la zona de combate de esta unidad, tanto esta unidad como esas unidades amigas tienen **Salvaguarda** (5+)."
+  ],
+  "04dec9d563": [
+   "**Efecto:** Suma 1 al atributo Perforar de las **Hojas de Metal Solar** de esta unidad por cada representación de **Varinor, Runa de la Fuerza** en tu **escritura de batalla**."
+  ],
+  "20825925ec": [
+   "**Efecto:** Suma 1 al atributo Perforar de las **Lanzas y Hojas de Jinetes del Alba** de esta unidad si ha cargado durante el mismo turno."
+  ],
+  "58b5a11282": [
+   "**Efecto:** Suma 6\" al atributo Alcance de los **Virotes Astroesquirla** de esta unidad mientras esté completamente a 12\" o menos de alguna unidad de **Centinelas Auralanos Vanari** amiga."
+  ],
+  "f26fbb13dd": [
+   "**Declara:** Toma como blanco una unidad enemiga que haya sido blanco de todos los ataques de disparo de esta unidad esta fase.",
+   "**Efecto:** Tira un dado. Suma 1 a la tirada si el blanco es un **Monstruo**. Con 3+, resta 1 a las tiradas para impactar de los ataques del blanco durante el resto del turno."
+  ],
+  "132ae7cf87": [
+   "**Efecto:** Retira esta unidad del campo de batalla y sitúala de nuevo en el campo de batalla completamente a 6\" o menos de un borde del campo de batalla y a más de 9\" de todas las unidades enemigas.",
+   "Si elegiste representar **Ydriliqi, Runa del Río** en tu **escritura de batalla** en esta ronda de batalla, en su lugar puedes situar esta unidad en cualquier lugar del campo de batalla a más de 9\" de todas las unidades enemigas."
+  ],
+  "6388171500": [
+   "**Efecto:** Si esta unidad está trabada, puede mover 2D6\". Puede pasar a través de miniaturas de unidades enemigas, pero debe terminar ese movimiento trabada."
+  ],
+  "4375586481": [
+   "**Efecto:** Elige 1 de las siguientes runas para representarla en tu **escritura de batalla**. El efecto y los efectos **potenciados** condicionales de esa runa duran el resto de la ronda de batalla. Cada runa permanece en tu **escritura de batalla** durante el resto de la batalla o hasta que otra habilidad la retire o la sustituya.",
+   "• **Varinor, Runa de la Fuerza:** Elige hasta 2 unidades de **Lumineth Soberanos** amigas por cada representación de esta runa en tu **escritura de batalla** como blancos. Suma 1 a las tiradas de correr y a las tiradas de carga de cada blanco. Además, se aplican los siguientes efectos **potenciados**:",
+   "• Mientras **Ydriliqi, Runa del Río** esté representada en tu **escritura de batalla**, suma 1 a las tiradas para herir de los ataques de combate de cada blanco.",
+   "• Mientras **Oreali, Runa del Viento** esté representada en tu **escritura de batalla**, cada blanco puede usar habilidades de **Disparo** y/o **Carga** aunque haya usado una habilidad de **Retirarse** en el mismo turno.",
+   "• **Alaithi, Runa de la Montaña:** Elige hasta 2 unidades de **Lumineth Soberanos** amigas por cada representación de esta runa en tu **escritura de batalla** como blancos. Cada blanco tiene **Salvaguarda** (5+). Además, se aplican los siguientes efectos **potenciados**:",
+   "• Mientras **Varinor, Runa de la Fuerza** esté representada en tu **escritura de batalla**, las armas de combate de los blancos tienen Anti Carga (+1 Perforar).",
+   "• Mientras **Ydriliqi, Runa del Río** esté representada en tu **escritura de batalla**, resta 1 a las tiradas para herir de los ataques efectuados por unidades enemigas mientras estén trabadas con alguno de los blancos.",
+   "• **Ydriliqi, Runa del Río:** Elige hasta 2 unidades de **Lumineth Soberanos** amigas por cada representación de esta runa en tu **escritura de batalla** como blancos. Resta 2 a las tiradas de carga de las unidades enemigas mientras estén a 12\" o menos de alguno de los blancos. Además, se aplican los siguientes efectos **potenciados**:",
+   "• Mientras **Alaithi, Runa de la Montaña** esté representada en tu **escritura de batalla**, ignora los modificadores negativos a las tiradas para impactar y a las tiradas para herir de los ataques efectuados por los blancos.",
+   "• Si **Oreali, Runa del Viento** está representada en tu **escritura de batalla**, cada blanco puede mover inmediatamente hasta 3\". Pueden pasar a través de la zona de combate de unidades enemigas y pueden terminar ese movimiento trabados.",
+   "• **Oreali, Runa del Viento:** Elige hasta 2 unidades de **Lumineth Soberanos** amigas por cada representación de esta runa en tu **escritura de batalla** como blancos. Resta 1 a las tiradas para impactar de los ataques efectuados por unidades enemigas mientras estén trabadas con alguno de los blancos. Además, se aplican los siguientes efectos **potenciados**:",
+   "• Mientras **Varinor, Runa de la Fuerza** esté representada en tu **escritura de batalla**, suma 4\" al atributo Movimiento de cada blanco.",
+   "• Mientras **Alaithi, Runa de la Montaña** esté representada en tu **escritura de batalla**, suma 5 a la puntuación de control de cada blanco.",
+   "• **Thalari, Runa del Cénit:** Suma 2 a las tiradas de lanzamiento de las unidades de **Lumineth Soberanos** amigas. Además, si tienes 4 o más runas distintas representadas en tu **escritura de batalla**, suma 4\" al atributo Movimiento de las unidades de **Lumineth Soberanos** amigas, y los ataques de las unidades de **Lumineth Soberanos** amigas logran impactos críticos con tiradas para impactar sin modificar de 5+.",
+   "**Nota de los diseñadores:** Recomendamos anotar en un papel las runas que hayas inscrito en cada ronda de batalla para llevar la cuenta de cuáles están representadas en tu **escritura de batalla**. Puedes anotarlas por tipo (Fuerza, Río, Montaña, etc.), por inicial (cada una tiene una primera letra distinta) o, si te sientes con ganas de aventura, ¡puedes probar suerte con la caligrafía aélfica y aprender a dibujar cada runa!"
+  ],
+  "cae70b3f0b": [
+   "**Efecto:** Cuando los jugadores se alternen para elegir unidades que usen una habilidad de **Combatir**, cuando te toque elegir una unidad, puedes elegir 2 unidades de **Lumineth Soberanos** amigas en vez de 1. Resuelve la segunda habilidad de **Combatir** inmediatamente después de la primera."
+  ],
+  "126e192619": [
+   "**Declara:** Toma como blanco una unidad **Monstruo Lumineth Soberanos** amiga.",
+   "**Efecto:** Durante el resto del turno, ignora el primer punto de daño que se fuera a asignar a cada unidad de **Lumineth Soberanos** amiga visible en cada fase mientras esté completamente a 12\" o menos del blanco."
+  ],
+  "89f86858c4": [
+   "**Efecto:** Las unidades de **Lumineth Soberanos** amigas pueden usar la orden ‘Arrollar’ aunque no hayan cargado este turno."
+  ],
+  "da3de364e9": [
+   "**Efecto:** Las habilidades de **Hechizo** del Saber de Hysh o del Saber de los Reinos Despertados usadas por **Magos Lumineth Soberanos** amigos tienen la clave **Ilimitado**. Sin embargo, no puedes elegir la misma unidad como blanco de la misma habilidad de **Hechizo** en el mismo turno."
+  ],
+  "423be18a53": [
+   "**Efecto:** Si sacas 1-3 al determinar la distancia que puede mover esa unidad, puedes usar un valor de 4 en su lugar."
+  ],
+  "6437c4eb35": [
+   "**Declara:** Toma como blanco hasta 3 unidades de **Infantería Lumineth Soberanos** amigas visibles y completamente a 18\" o menos de esta unidad.",
+   "**Efecto:** Cada blanco puede usar la habilidad ‘Movimiento normal’ como si fuera tu fase de movimiento."
+  ],
+  "8ed4652156": [
+   "**Declara:** Toma como blanco un **Héroe Lumineth Soberanos** amigo completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Ese **Héroe** puede ser elegido como blanco adicional la próxima vez que uses la habilidad ‘Representar Runa’."
+  ],
+  "43af77f207": [
+   "**Efecto:** Elige 1 de las siguientes runas y aplica el efecto correspondiente durante el resto de la batalla. Esa runa no puede representarse en tu escritura de batalla durante el resto de la batalla.",
+   "**Varinor, Runa de la Fuerza**: Suma 1 a las tiradas de correr y a las tiradas de carga de esta unidad.",
+   "**Alaithi, Runa de la Montaña**: Esta unidad tiene **Salvaguarda** (5+).",
+   "**Ydriliqi, Runa del Río**: Las armas de combate de esta unidad tienen **Anti Carga (+1 Perforar)** y las armas a distancia de esta unidad tienen **A bocajarro**.",
+   "**Oreali, Runa del Viento**: Resta 1 a las tiradas para impactar de los ataques de combate que tomen como blanco a esta unidad.",
+   "**Thalari, Runa del Cénit**: Suma 1 a las tiradas de lanzamiento de esta unidad"
+  ],
+  "ca0915a126": [
+   "**Declara:** Toma como blanco una unidad enemiga con un tamaño inicial de 1 que esté trabada con esta unidad y luego elige 1 de las armas de combate de esta unidad que no sea de **Acompañante** como **hoja de parada**.",
+   "**Efecto:** Tira una cantidad de dados igual al atributo Ataques de la **hoja de parada**. Por cada 3+, resta 1 al atributo Ataques de las armas de combate del blanco que no sean de **Acompañante** durante el resto del turno. Además, por cada 5+, inflige 1 daño mortal al blanco."
+  ],
+  "bc0550d8f5": [
+   "**Efecto:** Si esta unidad está trabada con un **Héroe** enemigo, reduce el **nivel de furia** de tu oponente en **X**, donde **X** es el número de runas distintas representadas en tu escritura de batalla."
+  ],
+  "7620edbeb5": [
+   "**Efecto:** La primera vez que esta unidad fuera a ser eliminada, antes de retirarla del juego, tira un dado. Con 3+, esta unidad no es eliminada y los puntos de daño restantes que se le hayan infligido no tienen efecto. Después, **Cura (1D3)** a esta unidad."
+  ],
+  "a99c96be79": [
+   "**Efecto:** Si esta unidad no es un **Mago**, puede usar la habilidad ‘Disipar’ como si tuviera **Mago** (1). En caso contrario, suma 1 a las tiradas de lanzamiento de esta unidad."
+  ],
+  "e4d7aa3d42": [
+   "**Efecto:** Retira esta unidad del campo de batalla y sitúala de nuevo completamente dentro de territorio amigo y a más de 9\" de todas las unidades enemigas."
+  ],
+  "6329aa0b65": [
+   "**Declara:** Elige un **Mago Lumineth Soberanos** amigo para lanzar este hechizo, toma como blanco una unidad de **Lumineth Soberanos no Monstruo** amiga visible completamente a 12\" o menos de él y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, si la tirada para impactar sin modificar de un ataque que tome como blanco a esa unidad amiga es de 1-3, el ataque falla y la secuencia de ataque termina."
+  ],
+  "f83d742b2d": [
+   "**Declara:** Designa un **Mago Lumineth Soberanos** amigo para que lance este hechizo, toma como blanco una unidad enemiga visible a 18\" o menos de él y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Reduce a la mitad el atributo Movimiento del blanco hasta el inicio de tu siguiente turno y luego tira un dado. Si el resultado iguala o supera el atributo Salvación del blanco, inflígele 1D3 daños mortales."
+  ],
+  "1f89dc6f9d": [
+   "**Declara:** Designa un **Mago Lumineth Soberanos** amigo para que lance este hechizo, toma como blanco una unidad enemiga visible a 18\" o menos de él y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Tira un dado por cada miniatura de la unidad blanco. Inflige 1 daño mortal al blanco por cada 5+."
+  ],
+  "5d6dbf1e49": [
+   "**Declara:** Designa un **Mago Lumineth Soberanos** amigo para que lance este hechizo, toma como blanco una unidad enemiga visible a 18\" o menos de él y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Resta 1 al atributo Perforar de las armas del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "4c7fa04d35": [
+   "**Declara:** Elige un **Mago Lumineth Soberanos** amigo para lanzar este hechizo, toma como blanco una unidad de **Lumineth Soberanos** amiga visible completamente a 12\" o menos de él que no haya sido situada este turno y luego haz una tirada de lanzamiento de 2D6. Resta 1 a la tirada si el blanco está trabado.",
+   "**Efecto:** El blanco puede mover hasta 5\". Puede atravesar las zonas de combate de las unidades enemigas, pero no puede acabar ese movimiento trabado."
+  ],
+  "ff796f8def": [
+   "**Declara:** Elige un **Mago Lumineth Soberanos** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, las unidades de **Lumineth Soberanos** amigas tienen **Salvaguarda** (5+) mientras estén completamente a 12\" o menos del lanzador."
+  ],
+  "f2188d42d3": [
+   "**Efecto:** Si todas las miniaturas de esta unidad están disputando el mismo objetivo, esta unidad puede mover hasta 6\". Puede mover a través de la zona de combate de unidades enemigas, pero solo puede terminar ese movimiento trabada con unidades con las que estuviera trabada al inicio del movimiento. No es obligatorio que termine ese movimiento trabada. Debe terminar ese movimiento con todas sus miniaturas disputando el mismo objetivo. Después, esta unidad no puede usar habilidades de Correr durante el resto del turno."
+  ],
+  "22e2f0d836": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado por cada miniatura de esta unidad que esté trabada con el blanco. Inflige 1 daño mortal al blanco por cada 4+."
+  ],
+  "3114d84ea5": [
+   "**Efecto:** Gasta 1 **dados de rabia**. Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7. Después, durante el resto del turno, suma 1 a las tiradas para herir de los ataques de combate de esta unidad que tomen como blanco a la unidad enemiga que usa esa habilidad de **Carga**"
+  ],
+  "d1dc481dbe": [
+   "**Declara:** Si no hay ningún hechizo permanente **Piedras Gemelas Hyshianas** amigo en el campo de batalla, elige un **Mago Lumineth Soberanos** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa un hechizo permanente **Piedras Gemelas Hyshianas** completamente a 18\" o menos del lanzador, visible para él y a más de 9\" de todas las unidades enemigas."
+  ],
+  "cff4fc6187": [
+   "**Declara:** Si no hay ninguna **Runa de Petrificación** amiga en el campo de batalla, elige un **Mago Lumineth Soberanos** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa una **Runa de Petrificación** completamente a 12\" o menos del lanzador y visible para él."
+  ],
+  "0a322e14c7": [
+   "**Declara:** Si no hay ningún **Santuario de Amyntok** amigo en el campo de batalla, elige un **Mago Lumineth Soberanos** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa un **Santuario de Amyntok** completamente a 12\" o menos del lanzador y a más de 3\" de toda unidad enemiga. Un **Santuario de Amyntok** tiene 3 partes que deben situarse tocándose entre sí de modo que formen un anillo."
+  ]
+ },
+ "weapons": {
+  "Staff of the High Peaks": "Báculo de las Altas Cumbres",
+  "Lunar Staff": "Báculo lunar",
+  "Sword of Teclis": "Espada de Teclis",
+  "Celennar’s Moonbright Talons": "Garras lunares de Celennar",
+  "Geomantic Blast": "Ráfaga geomántica",
+  "Firestealer Hammers": "Martillos Robafuegos",
+  "Blazing Sunbolt": "Rayo solar abrasador",
+  "Altairi": "Altairi",
+  "Dianaer": "Dianaer",
+  "Windblast Vortex": "Ataque de vórtice eólico",
+  "Aspiragillum": "Aspiragillum",
+  "Daemonbane": "Matadaemons",
+  "Lyrior’s Sword": "Espada de Lyrior",
+  "Farael’s Horns and Claws": "Cuernos y garras de Farael",
+  "Calligrave Blade": "Hoja de grafólogo",
+  "Despairing Touch": "Toque desesperante",
+  "Crescent Staff": "Báculo creciente",
+  "Enlightener Blade": "Hoja de iluminador",
+  "Eclipsian Staff": "Báculo eclipsiano",
+  "Loreseeker Blade": "Hoja de buscador de saber",
+  "Enathrai, the Howling Death": "Enathrai, la Muerte Aullante",
+  "Swirling Shards": "Fragmentos cortantes",
+  "Searing Darts of Light": "Dardos de luz abrasadores",
+  "Fangsword of Eltharion": "Espada Colmillo de Eltharion",
+  "Celennari Blade": "Hoja celennari",
+  "Bannerblade’s Sword": "Espada de portaestandarte",
+  "Regent’s Sword": "Espada de regente",
+  "Lightcourser’s Horns and Claws": "Cuernos y garras de corcel de luz",
+  "Stoneheart Worldhammer": "Martillo Mundial de Corazón de Piedra",
+  "Stoneguard Hammers": "Martillos de Guardia de Piedra",
+  "Bow of the Wind’s Vengeance": "Arco de la venganza del viento",
+  "Windcharger Bow": "Arco de Cargavientos",
+  "Windcharger Blade": "Filo de Cargavientos",
+  "Treerunner’s Claws": "Garras de saltarramas",
+  "Auralan Bow": "Arco auralano",
+  "Sentinel Blade": "Hoja de centinela",
+  "Warden Pike and Blade": "Pica y espada de Guardián",
+  "Sunmetal Blade": "Hoja de metal solar",
+  "Dawnrider Lance and Blade": "Lanza y hoja de Jinete del Alba",
+  "Stallion’s Hooves": "Cascos del corcel",
+  "Starshard Bolts": "Virotes Astroesquirla",
+  "Crew’s Arming Swords": "Espadas de armas de la dotación",
+  "Ythara Darts": "Dardos Ythara",
+  "Ydrilan Blades": "Hojas ydrilanas"
+ },
+ "gear": {},
+ "when": {
+  "Once Per Battle (Army), Reaction: You declared the ‘Depict Rune’ ability": "Una vez por batalla (ejército), Reacción: Has declarado la habilidad ‘Representar Runa’",
+  "Once Per Turn (Army), Reaction: You declared an UNLIMITED SPELL ability for this unit": "Una vez por turno (ejército), Reacción: Has declarado una habilidad de Hechizo (Ilimitado) con esta unidad",
+  "Reaction: You declared the ‘Redeploy’ command for a visible friendly LUMINETH REALM-LORDS unit wholly within 12\" of this unit": "Reacción: Has declarado la orden ‘Redespliegue’ con una unidad de Lumineth Soberanos amiga visible completamente a 12\" o menos de esta unidad",
+  "Reaction: Opponent declared a Charge ability for a unit within 9\" of and visible to this unit": "Reacción: El oponente ha declarado una habilidad de Carga con una unidad a 9\" o menos de esta unidad y visible para ella"
+ }
+}

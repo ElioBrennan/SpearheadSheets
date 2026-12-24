@@ -2,12 +2,18 @@
 // básicas y la referencia de Spearhead. [nombre EN, nombre ES, resumen EN, resumen ES]
 window.SH_WEAPON = {
   'anti-charge': ['Anti-charge (+1 Rend)', 'Anti Carga (+1 Perforar)', '+1 Rend if the target charged this turn. Different Anti abilities add up.', '+1 a Perforar si el blanco ha cargado este turno. Varias Anti distintas se acumulan.'],
+  'anti-beast': ['Anti-Beast (+1 Rend)', 'Anti Bestia (+1 Perforar)', '+1 Rend against Beasts.', '+1 a Perforar contra Bestias.'],
+  'anti-daemon': ['Anti-Daemon (+1 Rend)', 'Anti Daemon (+1 Perforar)', '+1 Rend against Daemons.', '+1 a Perforar contra Daemons.'],
+  'anti-faction-terrain': ['Anti-Faction Terrain (+1 Rend)', 'Anti Terreno de facción (+1 Perforar)', '+1 Rend against Faction Terrain.', '+1 a Perforar contra Terreno de facción.'],
+  'anti-war-machine': ['Anti-War Machine (+1 Rend)', 'Anti Máquina de guerra (+1 Perforar)', '+1 Rend against War Machines.', '+1 a Perforar contra Máquinas de guerra.'],
   'anti-cavalry': ['Anti-Cavalry (+1 Rend)', 'Anti Caballería (+1 Perforar)', '+1 Rend against Cavalry.', '+1 a Perforar contra Caballería.'],
   'anti-hero': ['Anti-Hero (+1 Rend)', 'Anti Héroe (+1 Perforar)', '+1 Rend against Heroes.', '+1 a Perforar contra Héroes.'],
   'anti-infantry': ['Anti-Infantry (+1 Rend)', 'Anti Infantería (+1 Perforar)', '+1 Rend against Infantry.', '+1 a Perforar contra Infantería.'],
+  'anti-manifestation': ['Anti-Manifestation (+1 Rend)', 'Anti Manifestación (+1 Perforar)', '+1 Rend against Manifestations.', '+1 a Perforar contra Manifestaciones.'],
   'anti-monster': ['Anti-Monster (+1 Rend)', 'Anti Monstruo (+1 Perforar)', '+1 Rend against Monsters.', '+1 a Perforar contra Monstruos.'],
   'anti-priest': ['Anti-Priest (+1 Rend)', 'Anti Sacerdote (+1 Perforar)', '+1 Rend against Priests.', '+1 a Perforar contra Sacerdotes.'],
   'anti-wizard': ['Anti-Wizard (+1 Rend)', 'Anti Mago (+1 Perforar)', '+1 Rend against Wizards.', '+1 a Perforar contra Magos.'],
+  'blood-hungry': ['Blood-hungry', 'Sed de sangre', 'Has no effect by itself: other Blades of Khorne rules refer to these weapons.', 'No hace nada por sí sola: otras reglas de los Filos de Khorne se refieren a estas armas.'],
   'charge': ['Charge (+1 Damage)', 'Carga (+1 Daño)', '+1 Damage if the attacking unit charged this turn.', '+1 a Daño si la unidad atacante ha cargado este turno.'],
   'companion': ['Companion', 'Acompañante', 'Ignores friendly abilities that change its Attacks or its attack sequence.', 'Ignora las habilidades amigas que modifiquen sus Ataques o su secuencia de ataque.'],
   'crit-hits': ['Crit (2 Hits)', 'Crít. (2 impactos)', 'A critical hit scores 2 hits instead of 1; roll to wound for each.', 'Un impacto crítico causa 2 impactos en vez de 1; tira para herir por cada uno.'],

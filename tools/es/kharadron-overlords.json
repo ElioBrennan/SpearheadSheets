@@ -1,0 +1,404 @@
+{
+ "names": {
+  "atmospheric isolation": "Aislamiento Atmosférico",
+  "aetheric augmentation": "Potenciación Aetérica",
+  "aethersight": "Aetervisión",
+  "read the winds": "Leer los Vientos",
+  "the admiral’s flagship": "El Buque Insignia del Almirante",
+  "bring every gun to bear!": "¡Que Disparen Todos los Cañones!",
+  "command the fleet": "Comandar la Flota",
+  "first rule of grungsson": "Primera Regla de Grungsson",
+  "moustache-mounted aetherblasters": "Aeterbláster Montado en el Bigote",
+  "advisory role": "Labor de Asesoría",
+  "captain of the aelsling": "Capitán del Aelsling",
+  "she can handle it!": "¡Aguantará!",
+  "auxiliary skyhook": "Arpón Aéreo Auxiliar",
+  "mobile repairs": "Reparaciones Móviles",
+  "combat engineers": "Ingenieros de Combate",
+  "’aye aye, captain!’": "¡A la Orden, Capitán!",
+  "protection of the void": "Protección del Vacío",
+  "nullsuit": "Traje Anulador",
+  "customised nullsuit": "Traje Anulador Personalizado",
+  "diligent researcher": "Investigador Diligente",
+  "grizzled buccaneers": "Bucaneros Curtidos",
+  "transport capacity": "Capacidad de Transporte",
+  "assault boat": "Navío de Asalto",
+  "incoming!": "¡Ahí Va!",
+  "medium bomb racks": "Portabombas Medio",
+  "heavy bomb racks": "Portabombas Pesado",
+  "emergency field repairs": "Reparaciones de Emergencia",
+  "long-line slings": "Eslingas de Cable Largo",
+  "light bomb racks": "Portabombas Ligero",
+  "aethershot overwatch": "Vigilancia con Aeterdisparos",
+  "specialist grundstok ammunition": "Munición Especializada Grundstok",
+  "timed charges": "Cargas Programadas",
+  "light endrinpacks": "Endrinmochilas Ligeras",
+  "spotter’s flaregun": "Pistola de Bengalas del Observador",
+  "we're working here!": "¡Que Estamos Trabajando!",
+  "skyvessel cover": "Cobertura del Aerobajel",
+  "flying high": "Volar Alto",
+  "the flagship": "El Buque Insignia",
+  "descend from the clouds": "Descender de las Nubes",
+  "transport skyfarers": "Transportar Surcacielos",
+  "gritty fortune-hunters": "Cazafortunas Tenaces",
+  "extra rappel anchors": "Anclas de Rápel Adicionales",
+  "entrenched crews": "Tripulaciones Atrincheradas",
+  "special procurement": "Adquisición Especial",
+  "shrewd opportunist": "Oportunista astuto",
+  "bold as brass": "Más chulo que un ocho",
+  "combat grafter": "Machaca prolífico",
+  "blazebeard and sons bamboozling flakgun": "Magnetoboleadoras \"trabadracos\" de Barballama e Hijos",
+  "celestium burst grenade": "Granada de racimo de Celestium",
+  "voidstone orb": "Orbe de piedravacía",
+  "persistent drillbill": "Aguiladro persistente",
+  "experimental aether-powered ejector rig": "Equipo aetérico de eyección experimental",
+  "heat-seeking auto‑endrin": "Autoendrino Termodirigido",
+  "artycle 15, point 4": "Artículo 15, punto 4",
+  "artycle 20, amendment 2": "Artículo 20, enmienda 2",
+  "artycle 25, point 6": "Artículo 25, punto 6",
+  "hegsson solutions ’old reliable’ hullplates": "Placas de Casco “Vieja Fiable” de Soluciones Hegsson",
+  "gruksson wide-bore cylinders": "Cilindros de boca ancha Gruksson",
+  "coalbeard’s collapsible bombrack": "Portabombas plegables de Barbacarbón",
+  "tracer-fire rounds": "Balas trazadoras",
+  "grandiose fuselage": "Fuselaje grandioso",
+  "nullstone galvanisation": "Galvanización nula"
+ },
+ "abilities": {
+  "3b19f200f9": [
+   "**Efecto:** Resta 1 a las tiradas de carga de las unidades enemigas a 9\" o menos de esta unidad."
+  ],
+  "3c48febcc6": [
+   "**Declara:** Designa como blanco una unidad **Compañía Arkanauta** amiga completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, suma 1 al atributo Perforar de las armas a distancia del blanco durante el resto del turno."
+  ],
+  "4654a8d777": [
+   "**Declara:** Toma como blanco un **Aerobajel** o un **Autoendrin** amigo dentro de la zona de combate de esta unidad y que no esté trabado.",
+   "**Efecto:** Retira el blanco del campo de batalla y sitúalo de nuevo en el campo de batalla a más de 9\" de toda unidad enemiga. Después, si el blanco es un **Aerobajel**, puedes retirar esta unidad del campo de batalla y situarla de nuevo en el campo de batalla completamente a 6\" o menos del blanco y a más de 9\" de todas las unidades enemigas."
+  ],
+  "e9c45498ce": [
+   "**Declara:** Toma como blanco un **Buque insignia** amigo completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Durante el resto de la fase, cada vez que el blanco use una habilidad de **Disparo**, puedes repetir 1 de las tiradas para impactar efectuadas para esa habilidad."
+  ],
+  "b559c17184": [
+   "**Declara:** Toma como blanco un **Aerobajel** amigo completamente a 24\" o menos de esta unidad.",
+   "**Efecto:** Durante el resto del turno, suma 1 al atributo Ataques de las armas a distancia del blanco."
+  ],
+  "199eab4746": [
+   "**Declara:** Toma como blanco hasta 3 **Aerobajeles** amigos visibles completamente a 24\" o menos de esta unidad que no estén trabados.",
+   "**Efecto:** Cada blanco puede usar una habilidad de **Correr** y aun así usar habilidades de **Disparo** y/o **Carga** más adelante en el turno."
+  ],
+  "b2b9226f84": [
+   "**Declara:** Toma como blanco hasta 2 otras unidades de **Surcacielos** amigas dentro de la zona de combate de esta unidad.",
+   "**Efecto:** Suma 1 al atributo Ataques de las armas de combate de los blancos durante el resto del turno."
+  ],
+  "14e09b478c": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira 1D3. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "4ba060e240": [
+   "**Declara:** Toma como blanco hasta 3 unidades de **Surcacielos** amigas visibles.",
+   "**Efecto:** Tira 1D6 por cada blanco. Con 3+, elige 1 de los siguientes efectos para que se aplique a ese blanco durante el resto del turno:",
+   "**Buscar Nuevas Perspectivas:** Suma 5 a la puntuación de control del blanco.",
+   "**No Discutas con el Viento:** Suma 1 a las tiradas de correr y a las tiradas de carga del blanco.",
+   "**Con Algunos No Se Puede Comerciar:** El blanco puede usar una habilidad de **Retirarse** y aun así usar habilidades de **Disparo** más adelante en el turno. Además, las habilidades de **Retirarse** no infligen daños mortales al blanco."
+  ],
+  "fc44293582": [
+   "**Declara:** Toma como blanco una **Fragata Arkanauta** del regimiento de esta unidad. Esta unidad puede usar esta habilidad mientras esté en la reserva, y el blanco también puede estar en la reserva.",
+   "**Efecto:** El blanco tiene la clave **Aelsling**. Suma 1 al atributo Daño de las **Armas de abordaje** del blanco durante el resto de la batalla."
+  ],
+  "d9a4acf27f": [
+   "**Efecto:** Puedes repetir las tiradas de correr y las tiradas de carga del **Aelsling** mientras esté completamente a 12\" o menos de esta unidad."
+  ],
+  "77985b5dbf": [
+   "**Declara:** Toma como blanco un **Monstruo** enemigo trabado con esta unidad.",
+   "**Efecto:** Tira 1D3. Con 2+:",
+   "• Inflige al blanco una cantidad de daños mortales igual al resultado.",
+   "• Resta 1 a las tiradas para herir de los ataques del blanco durante el resto del turno."
+  ],
+  "0c2c24a553": [
+   "**Declara:** Toma como blanco un **Aerobajel** o una **Endrindársena Zontari** amigos dentro de la zona de combate de esta unidad.",
+   "**Efecto:** Tira un dado. Con 2+, **Cura (3)** al blanco."
+  ],
+  "3da5f98712": [
+   "**Declara:** Toma como blanco a esta unidad y hasta 1 unidad de **Endrimecánicos** amiga completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Durante el resto del turno, los ataques de combate efectuados por los blancos contra unidades enemigas que hayan cargado este turno tienen Crít. (2 Impactos)."
+  ],
+  "9098b1449e": [
+   "**Declara:** Toma como blanco un **Aerobajel** amigo dentro de la zona de combate de esta unidad.",
+   "**Efecto:** Durante el resto del turno:",
+   "• El blanco puede usar una habilidad de **Retirarse** o **Correr** y aun así usar habilidades de **Disparo** más adelante en el turno.",
+   "• El blanco no sufre daños mortales por habilidades **Retirarse**."
+  ],
+  "8a17cd9556": [
+   "**Efecto:** Mientras estén completamente a 12\" o menos de esta unidad, las unidades de **Surcacielos** amigas tienen **Salvaguarda** (5+) contra los daños mortales infligidos por habilidades de **Hechizo**, habilidades de **Plegaria** y habilidades usadas por **Manifestaciones**."
+  ],
+  "356eb19fa7": [
+   "**Efecto:** Duplica el atributo Daño de las armas de esta unidad en los ataques que tomen como blanco a **Sacerdotes**, **Magos** o **Manifestaciones**."
+  ],
+  "5b0f3f012d": [
+   "**Efecto:**",
+   "• Esta unidad puede usar habilidades de **Disipar** y **Desterrar** como si tuviera **Mago** (1).",
+   "• Suma 1 al número de dados que se tiran al hacer tiradas de disipación y tiradas de destierro por esta unidad, hasta un máximo de 3."
+  ],
+  "24ed597847": [
+   "**Efecto:** Cada vez que tu oponente gaste **dados de rabia** como parte de la habilidad ‘Erupción de furia’, después de que se haya resuelto esa habilidad, si esta unidad no está trabada, puede mover hasta **X**1D6\", donde **X** es el número de **dados de rabia** gastados. No puede terminar ese movimiento trabada."
+  ],
+  "77e11a5e93": [
+   "**Declara:** Toma como blanco una unidad enemiga que haya cargado este turno y esté trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+:",
+   "• Esta unidad puede usar inmediatamente una habilidad de **Disparo** como si fuera tu fase de disparo, pero todos sus ataques deben tomar como blanco a la unidad enemiga elegida.",
+   "• Durante el resto de la fase, las **Armas Pesadas de Corsario** de esta unidad tienen A bocajarro."
+  ],
+  "8a0547b182": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Artillería celeste pesada** es 3."
+  ],
+  "59d2216d44": [
+   "**Efecto:** Esta unidad puede transportar hasta 2 unidades de **Infantería Altos Señores Kharadron** amigas con un total combinado de hasta 12 miniaturas (consulta los Atributos de batalla)."
+  ],
+  "c1f145256a": [
+   "**Declara:** Esta unidad no puede usar esta habilidad si está trabada o ha usado una habilidad de **Correr** o **Retirarse** este turno. Toma como blanco una cantidad de unidades de hasta su Capacidad de transporte que estén completamente a 6\" o menos de ella, que no estén trabadas y que no hayan cargado este turno. Después, haz una tirada de carga de 2D6.",
+   "**Efecto:** Esta unidad puede mover una distancia de hasta el valor de la tirada de carga y debe terminar el movimiento a ½\" o menos de una unidad enemiga visible. Si lo hace:",
+   "• Retira los blancos del campo de batalla y sitúalos de nuevo completamente dentro de la zona de combate de esta unidad. Los blancos pueden situarse trabados.",
+   "• Esta unidad y los blancos han cargado, y los blancos no pueden usar otra habilidad **Básica** esta fase.",
+   "• Elige hasta 1 de los blancos para que tenga **Atacar primero** durante el resto del turno."
+  ],
+  "09ebc8a8ef": [
+   "**Declara:** Toma como blanco una unidad enemiga que haya cargado este turno y esté trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "55ce46a001": [
+   "**Declara:** Toma como blanco una unidad enemiga que no tenga VOLAR y a través de la que haya pasado esta unidad esta fase.",
+   "**Efecto:** Tira 6 dados. Inflige 1 daño mortal al blanco por cada 4+."
+  ],
+  "7cc4810440": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Gran artillería celeste** es 4."
+  ],
+  "089c1ceeab": [
+   "**Efecto:** Esta unidad puede transportar hasta 3 unidades de **Infantería Altos Señores Kharadron** amigas con un total combinado de hasta 22 miniaturas (consulta los Atributos de batalla)."
+  ],
+  "659e7220dd": [
+   "**Declara:** Toma como blanco una unidad enemiga que no tenga VOLAR y a través de la que haya pasado esta unidad esta fase.",
+   "**Efecto:** Tira 10 dados. Inflige 1 daño mortal al blanco por cada 4+."
+  ],
+  "4499015911": [
+   "**Declara:** Toma como blanco un **Aerobajel** o una **Endrindársena Zontari** amigos dentro de la zona de combate de esta unidad.",
+   "**Efecto:** Haz una tirada de reparaciones de campaña de 1D6 por cada miniatura de esta unidad. Por cada 4-5, **Cura (1)** al blanco. Por cada 6, **Cura (2)** al blanco."
+  ],
+  "6c28bed021": [
+   "**Efecto:** Esta unidad puede transportar hasta 1 unidad de **Infantería Altos Señores Kharadron** amiga de hasta 5 miniaturas (consulta los Atributos de batalla)."
+  ],
+  "a67d7c8e99": [
+   "**Efecto:** Cuando uses la habilidad ‘Transportar Surcacielos’ para esta unidad, puedes elegir como blancos unidades trabadas."
+  ],
+  "4d5e1878b4": [
+   "**Declara:** Toma como blanco una unidad enemiga que no tenga VOLAR y a través de la que haya pasado esta unidad esta fase.",
+   "**Efecto:** Tira 4 dados. Inflige 1 daño mortal al blanco por cada 4+."
+  ],
+  "5e2e8d4901": [
+   "**Declara:** Toma como blanco una unidad enemiga que haya cargado este turno y esté trabada con esta unidad.",
+   "**Efecto:** Tira 1D3. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "68d643433e": [
+   "**Declara:** Elige munición **Rompeescudos** o munición **Thunderdrakk**.",
+   "**Efecto:** Si todos los ataques efectuados para esa habilidad de **Disparo** toman como blanco a la misma unidad enemiga, después de que se haya resuelto esa habilidad de **Disparo**, tira un dado y suma el número de puntos de daño asignados al blanco por esa habilidad de **Disparo**. Si el resultado es superior al atributo Control del blanco, aplica al blanco el siguiente efecto según el tipo de munición elegido:",
+   "**Rompeescudos:** No se pueden hacer tiradas de salvaguarda por el blanco hasta el inicio de tu siguiente turno.",
+   "**Thunderdrakk:** Ese blanco tiene una puntuación de control máxima de 1 hasta el inicio de tu siguiente turno."
+  ],
+  "8d0efaa924": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira 1D3. Con 2+:",
+   "• Inflige al blanco una cantidad de daños mortales igual al resultado.",
+   "• Esta unidad puede usar inmediatamente la habilidad ‘Retirarse’ como si fuera tu fase de movimiento sin que se le inflija ningún daño mortal."
+  ],
+  "771967ee19": [
+   "**Efecto:** Si esta unidad está trabada, puede mover 2D6\", pero debe terminar ese movimiento trabada."
+  ],
+  "b56778cdcd": [
+   "**Declara:** Toma como blanco un objetivo a 9\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, aplica los siguientes efectos durante el resto del turno:",
+   "• Suma 1 a las tiradas para impactar de los ataques de combate efectuados por unidades de **Surcacielos** amigas que tomen como blanco a una unidad que esté disputando el objetivo elegido.",
+   "• Suma 1 al atributo Perforar de las armas de combate usadas por unidades de **Reclamanaves Vongrim** y **Arponeros Vongrim** amigas en los ataques que tomen como blanco a una unidad que esté disputando el objetivo elegido."
+  ],
+  "61f926b1ac": [
+   "**Efecto:** Hasta el inicio de tu siguiente turno, si esta unidad no ha cargado en el mismo turno, se aplican los siguientes efectos acumulativos según tu **nivel de furia**.",
+   "• **1+ Irritados:** Las Sierras etermáticas de esta unidad tienen Crít. (herida automática).",
+   "• **4+ Exasperados:** Esta unidad tiene **Salvaguarda** (5+).",
+   "• **7 Encolerizados:** Suma 1 al atributo Daño de las armas de combate de esta unidad."
+  ],
+  "3370a45472": [
+   "**Efecto:** Resta 1 a las tiradas para impactar de los ataques que tomen como blanco a unidades de **Infantería Altos Señores Kharadron** amigas que no hayan cargado en el mismo turno mientras estén completamente a 6\" o menos de un **Acorazado Arkanauta** o una **Fragata Arkanauta** amigos que no hayan cargado en el mismo turno."
+  ],
+  "dbffe8465f": [
+   "**Declara:** Elige un **Aerobajel** amigo que esté en un regimiento del que no se haya desplegado ninguna unidad y luego elige una cantidad de unidades de hasta su Capacidad de transporte (consulta su hoja de unidad) que estén en su regimiento.",
+   "**Efecto:** Sitúa todas esas unidades en la reserva **en las nubes**. Ahora se consideran desplegadas."
+  ],
+  "0916642f8b": [
+   "**Declara:** Toma como blanco una unidad **Aerobajel** amiga. El blanco puede estar en la reserva.",
+   "**Efecto:** El blanco tiene la clave **Buque insignia** durante el resto de la batalla. Si el blanco no tiene una Gran obra endrin, dale 1 **Gran obra endrin**.",
+   "**Nota de los diseñadores:** Esta Gran obra endrin se da a la unidad durante la fase de despliegue, no durante la composición del ejército."
+  ],
+  "d41087b73a": [
+   "**Declara:** Elige un **Aerobajel** amigo **en las nubes** para usar esta habilidad.",
+   "**Efecto:** Sitúa ese **Aerobajel** en cualquier lugar del campo de batalla a más de 9\" de todas las unidades enemigas. Después, sitúa todas las demás unidades que se situaron **en las nubes** con ese **Aerobajel** completamente a 6\" o menos de él y a más de 9\" de todas las unidades enemigas."
+  ],
+  "248f715a1a": [
+   "**Efecto:** Toma como blanco una cantidad de unidades de hasta la Capacidad de transporte de ese **Aerobajel** (consulta su hoja de unidad) que estén completamente a 6\" o menos de él y no trabadas. Las unidades que hayan sido transportadas este turno no pueden ser blancos.",
+   "Retira los blancos del campo de batalla. Después de que el **Aerobajel** termine su movimiento, debes situar cada unidad elegida como blanco en el campo de batalla, completamente a 6\" o menos de ese **Aerobajel** y no trabada. Esas unidades han sido transportadas. Una unidad no puede usar habilidades de **Carga** si ha sido transportada durante ese mismo turno."
+  ],
+  "faae395a13": [
+   "**Efecto:** Las unidades de **Arponeros Vongrim** y **Reclamanaves Vongrim** amigas tienen **Salvaguarda** (6+) mientras estén disputando un objetivo."
+  ],
+  "1daf337b8e": [
+   "**Efecto:** Las **Cañoneras Grundstok** amigas pueden transportar hasta 2 unidades de **Infantería Altos Señores Kharadron** amigas en vez de 1 y con un total combinado de hasta 6 miniaturas en vez de 5 (consulta los Atributos de batalla)."
+  ],
+  "2af4631560": [
+   "**Declara:** Toma como blanco hasta 3 unidades **Compañía Arkanauta** amigas.",
+   "**Efecto:** Durante el resto de la ronda de batalla, si el blanco no ha sido situado en esta ronda de batalla y mientras no haya movido este turno, resta 1 al atributo Perforar de los ataques que tomen como blanco a esa unidad."
+  ],
+  "99f623b46d": [
+   "**Declara:** Elige un **Héroe Altos Señores Kharadron no Único** amigo que no tenga un artefacto de poder. El blanco puede estar en la reserva.",
+   "**Efecto:** Da a ese Héroe 1 artefacto de poder de los ‘Inventos de los Puertos Celestes’ o de las ‘Innovaciones Ingeniosas’.",
+   "**Nota de los diseñadores:** Este artefacto de poder se da a la unidad durante la fase de despliegue, no durante la composición del ejército."
+  ],
+  "f7c1f982e9": [
+   "**Declara:** Toma como blanco a esta unidad y hasta 2 otras unidades de **Infantería** **Altos Señores Kharadron** amigas **no Héroe**.",
+   "**Efecto:** Cada blanco puede usar inmediatamente la habilidad ‘Movimiento normal’ como si fuera tu fase de movimiento."
+  ],
+  "387291b1a6": [
+   "**Efecto:** Suma 5 a la puntuación de control de esta unidad."
+  ],
+  "3ed5abd575": [
+   "**Efecto:** Esta unidad puede usar 2 habilidades de **Combatir** esta fase. Sin embargo, después de usar la primera, esta unidad tiene **Atacar último** durante el resto de la fase."
+  ],
+  "ffe515c0b2": [
+   "**Efecto:** Elige 1 dado de esa tirada de carga. Después, haz una tirada de metralla desconcertante de 1D6. Si el resultado iguala o supera el valor del dado, retira ese dado de la tirada de carga."
+  ],
+  "b82beaae89": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 12\" o menos de ella.",
+   "**Efecto:** No se pueden hacer tiradas de salvaguarda por el blanco durante el resto del turno."
+  ],
+  "3aa5d0dc81": [
+   "**Efecto:** Ese hechizo es disipado."
+  ],
+  "f7ee8a8c51": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 12\" o menos de ella.",
+   "**Efecto:** Tira 1D3. Con 2+:",
+   "• Inflige al blanco una cantidad de daños mortales igual al resultado.",
+   "• Si el tamaño inicial de la unidad elegida como blanco era 1, resta 1 a las tiradas para impactar de los ataques del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "e1998546e6": [
+   "**Efecto:** Retira esta unidad del campo de batalla y sitúala de nuevo completamente a 3\" o menos de un **Aerobajel** o una **Endrindársena Zontari** amigos y a más de 9\" de todas las unidades enemigas."
+  ],
+  "bb226a7adf": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 18\" o menos de ella.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, resta el **nivel de furia** de tu oponente a la puntuación de control del blanco.",
+   "**Nota de los diseñadores:** Usa el nivel de furia que tenga tu oponente en el momento en que se determine la puntuación de control de la unidad."
+  ],
+  "f54624847b": [
+   "**Efecto:**",
+   "• Suma 1 a las tiradas para impactar de los ataques de combate de esta unidad que tomen como blanco a una unidad enemiga que tenga VOLAR.",
+   "• Suma 1 a las tiradas para herir de los ataques de combate de esta unidad que tomen como blanco a una unidad enemiga que no tenga **Volar**."
+  ],
+  "23058b6d4f": [
+   "**Declara:** Si esta unidad no ha cargado este turno, toma como blanco una unidad enemiga que haya cargado este turno y esté trabada con esta unidad.",
+   "**Efecto:** Los ataques del blanco no pueden lograr impactos críticos durante el resto del turno (trátalos como impactos normales)."
+  ],
+  "52138f4d95": [
+   "**Efecto:** Los **Héroes Altos Señores Kharadron** amigos tienen **Salvaguarda** (5+) mientras estén dentro de la zona de combate de esta unidad."
+  ],
+  "c4e1e4ffa1": [
+   "**Efecto:** Esta unidad tiene **Salvaguarda** (5+) contra el daño infligido por habilidades de **Disparo**."
+  ],
+  "a1c3e2411d": [
+   "**Efecto:** Suma 2\" al atributo Movimiento de esta unidad."
+  ],
+  "a91971a38b": [
+   "**Efecto:** Suma 1 a cada tirada de dado al usar la habilidad ‘Portabombas Pesado’, ‘Portabombas Medio’ o ‘Portabombas Ligero’ de esta unidad."
+  ],
+  "a62c147874": [
+   "**Efecto:** Si todos los ataques toman como blanco a la misma unidad enemiga, ignora los modificadores negativos a las tiradas para impactar de esos ataques."
+  ],
+  "bf7e307a20": [
+   "**Efecto:** Suma 5 al atributo Control de esta unidad."
+  ],
+  "46d39356dc": [
+   "**Efecto:** Inflige 1D6 daños mortales a cada **Manifestación** enemiga dentro de la zona de combate de esta unidad."
+  ]
+ },
+ "weapons": {
+  "Atmospheric Anatomiser": "Anatomizador atmosférico",
+  "Heavy Instruments": "Instrumentos pesados",
+  "Ranging Pistol": "Pistola telemétrica",
+  "Zephyrscope": "Zephyrscopio",
+  "Masterwork Volley Pistol": "Pistola de salvas magistral",
+  "Skalfhammer": "Skalfhammer",
+  "The Magnate’s Charter": "El Fuero del Magnate",
+  "Grungsson’s Boast": "Orgullo de Grungsson",
+  "Brokk’s Aethermatic Saw": "Sierra aetermática de Brokk",
+  "Aethershot Pistol": "Pistola de aeterdisparos",
+  "Battletome": "Tomo de batalla",
+  "The Aethermatic Equaliser Mk. III": "El Ecualizador Aetermático Mk. III",
+  "Grunnsson’s Axe": "Hacha de Grunnsson",
+  "Aethercannon": "Aetercañón",
+  "Dirigible Suit Weapon Battery": "Batería de armas de la armadura dirigible",
+  "Upgraded Aethermatic Saw": "Sierra aetermática mejorada",
+  "Aethermight Hammer": "Martillo de aeterpoder",
+  "Null-gas Extinguisher": "Extintor de gas nulo",
+  "Prospecting Clamp": "Pinza de prospección",
+  "Privateer Pistol": "Pistola de corsario",
+  "Privateer Heavy Weapon": "Arma pesada de corsario",
+  "Arkanaut Hand Weapon": "Arma de mano de Arkanauta",
+  "Skypike": "Picaérea",
+  "Heavy Sky Ordnance": "Artillería celeste pesada",
+  "Boarding Weapons": "Armas de abordaje",
+  "Aethershock Torpedoes": "Torpedos de aeterchoque",
+  "Great Sky Ordnance": "Gran artillería celeste",
+  "Rapid-fire Rivet Gun": "Remachadora de fuego rápido",
+  "Aethermatic Volley Gun": "Fusil de salvas aetermático",
+  "Skyrigger Heavy Weapon": "Arma pesada de aparejador celeste",
+  "Aethermatic Saw": "Sierra aetermática",
+  "Gun Butt": "Culata",
+  "Sky Ordnance": "Artillería celeste",
+  "Aethershot Rifle": "Rifle de aeterdisparos",
+  "Aetheric Fumigator or Decksweeper": "Fumigador aetérico o barrecubiertas",
+  "Grundstok Mortar or Aethercannon": "Mortero Grundstok o aetercañón",
+  "Vulcaniser Pistol": "Pistola vulcanizadora",
+  "Skywarden’s Skypike": "Picaérea de Guardián Celeste",
+  "Skydrake Harpoon or Firearm": "Arpón celeste o arma de fuego",
+  "Pioneer Weapons": "Armas de pionero",
+  "Vongrim Cutlass": "Alfanje Vongrim"
+ },
+ "gear": {
+  "48844c507e": [
+   "• Cada miniatura de esta unidad está armada con Pistola de corsario y Arma de mano de Arkanauta.",
+   "• 2/10 de las miniaturas pueden sustituir su Pistola de corsario por Arma pesada de corsario (Fusil de salvas aetermático o Arpón aéreo ligero).",
+   "• 1/10 de las miniaturas puede sustituir sus dos armas por Picaérea.",
+   "• El campeón no puede sustituir sus armas."
+  ],
+  "9b3ac4abd8": [
+   "• Cada miniatura de esta unidad está armada con Remachadora de fuego rápido y Sierra aetermática.",
+   "• 1/3 de las miniaturas puede sustituir sus armas por Fusil de salvas aetermático y Culata.",
+   "• 1/3 de las miniaturas puede sustituir sus armas por Arma pesada de aparejador celeste (Lanzagarfios, Arpón aéreo o Lanzataladros) y Culata.",
+   "• El campeón no puede sustituir sus armas."
+  ],
+  "d2bf772be3": [
+   "• Cada miniatura de esta unidad está armada con Rifle de aeterdisparos y Culata.",
+   "• 2/5 de las miniaturas pueden sustituir su Rifle de aeterdisparos por un Fumigador aetérico o un Barrecubiertas.",
+   "• 2/5 de las miniaturas pueden sustituir su Rifle de aeterdisparos por un Mortero Grundstok o un Aetercañón.",
+   "• El campeón no puede sustituir su Rifle de aeterdisparos."
+  ],
+  "ca8da0e17f": [
+   "• Cada miniatura de esta unidad está armada con Pistola vulcanizadora y Picaérea de Guardián Celeste.",
+   "• 1/3 de las miniaturas puede sustituir sus armas por Fusil de salvas aetermático y Culata.",
+   "• 1/3 de las miniaturas puede sustituir sus armas por Arma pesada de aparejador celeste (Lanzagarfios, Arpón aéreo o Lanzataladros) y Culata.",
+   "• El campeón no puede sustituir sus armas."
+  ]
+ },
+ "when": {
+  "Once Per Turn (Army), Your Shooting Phase, Reaction: You declared a SHOOT ability for this unit": "Una vez por turno (ejército), Tu fase de disparo, Reacción: Has declarado una habilidad de Disparo con esta unidad",
+  "Your Movement Phase, Reaction: You declared a non-CHARGE MOVE ability for a friendly SKYVESSEL": "Tu fase de movimiento, Reacción: Has declarado una habilidad de Movimiento que no sea de Carga con un Aerobajel amigo",
+  "Once Per Turn, Reaction: Opponent declared a CHARGE ability for a unit within 12\" of this unit": "Una vez por turno, Reacción: El oponente ha declarado una habilidad de Carga con una unidad a 12\" o menos de esta unidad",
+  "Once Per Battle, Reaction: Opponent declared a SPELL ability for a WIZARD within 30\" of this unit": "Una vez por batalla, Reacción: El oponente ha declarado una habilidad de Hechizo con un Mago a 30\" o menos de esta unidad",
+  "Your Shooting Phase, Reaction: You declared a Shoot ability for this unit": "Tu fase de disparo, Reacción: Has declarado una habilidad de Disparo con esta unidad"
+ }
+}

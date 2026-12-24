@@ -1,0 +1,321 @@
+{
+ "names": {
+  "iron-fisted commander": "Comandante de Puño de Hierro",
+  "get bashin’!": "¡A Machakar!",
+  "strength from victory": "Fuerza de la Victoria",
+  "voice of gork": "Voz de Gorko",
+  "monster grapple": "Agarrar Monztruo",
+  "rampaging destruction": "Destrucción Desenfrenada",
+  "the end of empires": "El Fin de los Imperios",
+  "the shield inviolate": "El Escudo Inviolado",
+  "avatar of destruction": "Avatar de la Destrucción",
+  "lead da brutes": "Guiar a loz Brutoz",
+  "destructive bulk": "Mole Destructiva",
+  "head of the stampede": "Kabeza de la Eztampida",
+  "unstoppable momentum": "Inercia Imparable",
+  "rhythm of destruction": "Ritmo de Deztrukzión",
+  "brutal power": "Poder Brutal",
+  "power of da great green god": "Poder del Gran Dioz Verde",
+  "klonk": "Klonk",
+  "ward-smashing choppa": "Rebanadora rompezalvaguardaz",
+  "get in there and wallop ’em!": "¡Meteoz Ahí y Zurradloz!",
+  "you ain’t gonna show me up": "No Vaz a Dejarme en Ridíkulo",
+  "shield bash": "Escudazo",
+  "unleashed rage": "Rabia Desenfrenada",
+  "berserkers": "Berserkers",
+  "you messin’?": "¿De Ké Vaz?",
+  "gore-grunta charge": "Carga de Gruntas",
+  "flattened into the mud": "Aplaztadoz en el Barro",
+  "carve a path": "Abrirze Pazo",
+  "you call dat a punch?": "¿A Ezo lo Llamaz Puñetazo?",
+  "mighty destroyers": "Deztruktorez Poderozoz",
+  "ironjawz waaagh!": "¡Waaagh! Piñohierro",
+  "natural disaster": "Desastre Natural",
+  "smashin’ and bashin’": "Machakar y Aporrear",
+  "spirit of gork": "Espíritu de Gorko",
+  "’ere we come!": "¡Akí Venimoz!",
+  "chimeric mantle": "Manto quimérico",
+  "horn of shattatusk": "Cuerno de Kolmillo Dezpedazador",
+  "weird skullz": "Kráneoz Eztrambótikoz",
+  "an eye for da fight": "Inztinto pa luchar",
+  "mega bossy": "El Máz Mandón",
+  "hulking brute": "Mole descomunal",
+  "trophy skulls": "Cráneos Trofeo",
+  "armour of gork": "Armadura de Gorko",
+  "amberbone whetstone": "Piedra de Afilar de Ambaróseo",
+  "big ’un": "¡Mira ké grande!",
+  "angry ’un": "¡Mira ké enfadada!",
+  "fast ’un": "¡Mira ké rápida!",
+  "bash ’em ladz!": "¡A Machakar, Chikoz!",
+  "mighty ’eadbutt": "Poderozo Kabezazo",
+  "da great big green hand of gork": "La Gran Manaza Verde de Gorko",
+  "get ’em beat": "Ritmo de Machakar",
+  "fixin’ beat": "Ritmo de Arreglar",
+  "killa beat": "Ritmo de Matar",
+  "summon foot of gork": "Invocar Pie de Gorko",
+  "summon morkspit marsh": "Invocar Ciénaga Escupemorko",
+  "summon gork-roara": "Invocar Rugegorko"
+ },
+ "abilities": {
+  "ee8815665f": [
+   "**Efecto:** Si una unidad de **Rezioz** amiga completamente a 12\" o menos de esta unidad usa la orden ‘Reagruparse’, puedes hacer 3 tiradas de reagrupamiento de 1D6 adicionales."
+  ],
+  "3c78f5b011": [
+   "**Efecto:** Suma 1 a las tiradas de golpe de escudo de las unidades de **Rezioz** amigas mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "b1eb974280": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de las **Puños y Cola de Dientegordo** es 6."
+  ],
+  "0a6097daa0": [
+   "**Efecto:** Si los ataques de combate de esta unidad asignaron algún punto de daño a una unidad enemiga este turno y esa unidad enemiga ha sido eliminada, da a esta unidad una **ficha de ¡Waaagh!**, hasta un máximo de 3.",
+   "Hasta el final del siguiente turno, suma 1 al atributo Ataques de las armas de esta unidad por cada **ficha de ¡Waaagh!** que tenga."
+  ],
+  "3d08f2ef07": [
+   "**Efecto:** Hasta el inicio de tu siguiente turno, suma 1 a las tiradas para impactar de los ataques de combate efectuados por unidades de **Piñohierroz** amigas mientras estén completamente a 18\" o menos de esta unidad."
+  ],
+  "4cf45ba207": [
+   "**Declara:** Toma como blanco un **Monstruo** enemigo trabado con esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, elige 1 de las armas del blanco. Debes elegir un arma de Acompañante si tiene alguna. Reduce a la mitad el atributo Ataques de esa arma (redondeando hacia arriba) durante el resto del turno."
+  ],
+  "eb89ae0e13": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de **La Maza del Pavor** es 4 y esta unidad tiene un atributo Control de 10."
+  ],
+  "a9bf8dc05c": [
+   "**Efecto:** Si esta unidad ha cargado esta fase, elige 1 de los siguientes efectos:",
+   "• Tira un dado por cada unidad enemiga a 1\" o menos de esta unidad. Con 2+, inflige a esa unidad tantos daños mortales como el resultado.",
+   "• Elige un **Monstruo** enemigo trabado con esta unidad y tira 2D6. Con un 7, esta habilidad no tiene efecto. En caso contrario, inflige a esa unidad una cantidad de daños mortales igual a los resultados de los dados usados para la tirada de 2D6 multiplicados entre sí. Por ejemplo, una tirada de 2D6 de 2 y 6 infligiría 12 daños mortales (2 × 6)."
+  ],
+  "f5f66ce1d1": [
+   "**Efecto:** Durante el resto del turno, suma 1 al número de dados que se tiran al hacer tiradas de carga por unidades de **Destrucción** amigas mientras estén completamente a 12\" o menos de esta unidad, hasta un máximo de 3."
+  ],
+  "e9085cdfbb": [
+   "**Efecto:** Si esta unidad fue elegida como blanco de ese hechizo, tira un dado. Con 3+, ignora el efecto de ese hechizo sobre esta unidad. Esta unidad puede usar esta habilidad más de una vez por fase, pero solo una vez por habilidad de **Hechizo**."
+  ],
+  "b5750857f8": [
+   "**Efecto:** Si esta unidad fuera a ser eliminada automáticamente, no es eliminada automáticamente. En su lugar, asígnale 6 puntos de daño (no se pueden hacer tiradas de salvaguarda contra esos puntos de daño)."
+  ],
+  "0113befec5": [
+   "**Efecto:** Toma como blanco una unidad de **Brutoz** amiga que no haya usado una habilidad de **Combatir** este turno y esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad. Si es elegida para ello, suma 1 al atributo Ataques de las armas de combate del blanco durante el resto del turno."
+  ],
+  "c85ac50a8a": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Puños y Cola de Muerdeaplazta** es 5."
+  ],
+  "07ee350857": [
+   "**Efecto:** Si esta unidad ha cargado este turno, tira 1D3. Con 2+, esta unidad puede mover 2D6\". Puede atravesar las zonas de combate de unidades enemigas y terminar ese movimiento trabada. A continuación, designa una unidad enemiga sobre la que haya pasado esta unidad durante ese movimiento. Inflige al blanco una cantidad de daños mortales igual a la tirada de 1D3. Si esa unidad enemiga es **Infantería**, duplica los daños mortales infligidos."
+  ],
+  "b1da4687eb": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Colmillos de Muerdegrunta** es 3."
+  ],
+  "d801a3d642": [
+   "**Declara:** Si esta unidad ha cargado esta fase, toma como blanco hasta 3 unidades de **Muerdegrunta** amigas completamente a 12\" o menos de esta unidad que hayan cargado este turno.",
+   "**Efecto:** Cada blanco obtiene 1 punto de inercia."
+  ],
+  "d358770de4": [
+   "**Efecto:** Cada vez que esta unidad cargue como resultado de usar una habilidad de **Carga**, obtiene 1 **punto de inercia**.",
+   "Cada vez que use una habilidad de **Correr**, obtiene 2 **puntos de inercia**. Puede tener un máximo de 3 **puntos de inercia** al mismo tiempo.",
+   "Suma el número de **puntos de inercia** que tenga esta unidad al atributo Daño de sus **Colmillos de Muerdegrunta**. Al final de cada ronda de batalla, resta 1 a sus **puntos de inercia**, hasta un mínimo de 0."
+  ],
+  "36e7bca2b5": [
+   "**Efecto:** Si los ataques de combate de esta unidad han matado alguna miniatura enemiga este turno, da a esta unidad 1D3 puntos de ritual."
+  ],
+  "6cd93ed2a3": [
+   "**Efecto:** Suma 1 al nivel de poder de esta unidad mientras haya alguna unidad de **Piñohierroz** amiga que tenga 10 o más miniaturas completamente a 12\" o menos de ella."
+  ],
+  "8030ce52f7": [
+   "**Declara:** Toma como blanco una unidad de **Infantería Piñohierroz** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Haz una tirada de forja de 1D6. Suma 1 a la tirada si esta unidad está armada con **Tenazas para gruntas**. Con 4+, las armas de combate del blanco tienen Crít. (mortal) hasta el inicio de tu siguiente turno."
+  ],
+  "8c64f43ba4": [
+   "**Efecto:** **Klonk** es una ficha. Puedes repetir las tiradas de forja de esta unidad mientras el **Klonk** de esta unidad esté en el campo de batalla.",
+   "Si haces una tirada de salvación sin modificar de 1 por esta unidad, retira los **Klonk** de esta unidad del campo de batalla después de que se haya resuelto la habilidad de **Ataque** (el punto de daño se inflige igualmente)."
+  ],
+  "7caf0fdd1c": [
+   "**Efecto:** Si un ataque efectuado con la **Rebanadora rompezalvaguardaz** de esta unidad logra un impacto, el blanco tiene la clave **Salvaguarda Aplastada** durante el resto de la batalla. No se pueden hacer tiradas de salvaguarda por una unidad con **Salvaguarda Aplastada**, aunque esta unidad haya sido eliminada."
+  ],
+  "6536457c25": [
+   "**Declara:** Toma como blanco una unidad de **Piñohierroz** amiga completamente a 12\" o menos de esta unidad que no haya sido situada este turno.",
+   "**Efecto:** Durante el resto del turno, cuando uses la habilidad ‘Deztruktorez Poderozoz’, puedes elegir a esa unidad amiga como segundo blanco."
+  ],
+  "97b1e59035": [
+   "**Efecto:** Si esta unidad ha usado una habilidad de **Combatir** este turno, gasta 1 **dado de rabia**. Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7.",
+   "Después, suma 1 al atributo Daño de la **Rebanadora de Jefe** de esta unidad durante el resto de la batalla. Esta unidad puede verse afectada por esta habilidad varias veces y los efectos son acumulativos."
+  ],
+  "8cd1b81fe4": [
+   "**Declara:** Toma como blanco una unidad enemiga a 1\" o menos de esta unidad.",
+   "**Efecto:** Haz una tirada de ezkudazo de 1D6 por cada miniatura de esta unidad que esté a 3\" o menos del blanco. Inflige 1 daño mortal al blanco por cada 6+."
+  ],
+  "311087106d": [
+   "**Efecto:** Esta unidad tiene **Atacar primero** si cargó en el mismo turno."
+  ],
+  "1a57f2f0a4": [
+   "**Efecto:** Esta unidad puede usar una habilidad de **Correr** y aun así usar habilidades de **Carga** más adelante en el turno."
+  ],
+  "4c59642921": [
+   "**Efecto:** Las unidades enemigas con un atributo Salud de 1 o 2 no pueden disputar objetivos mientras están trabadas con esta unidad."
+  ],
+  "31ad414ae8": [
+   "**Declara:** Si esta unidad ha cargado durante esta fase, toma como blanco una unidad enemiga a 1\" o menos de ella.",
+   "**Efecto:** Tira 1D3. Con 2+, inflige al blanco tantos daños mortales como el resultado. Suma 1 a los daños mortales infligidos (si los hay) si el blanco es **Caballería**."
+  ],
+  "6b18ba1942": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco una unidad enemiga a 1\" o menos de ella.",
+   "**Efecto:** Tira un dado y suma a la tirada el número de **puntos de inercia** que tenga esta unidad. Con 5+, el blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "58473ec345": [
+   "**Efecto:** Si esta unidad está trabada, puede mover una distancia de hasta su atributo Movimiento. Puede pasar a través de miniaturas y de la zona de combate de unidades enemigas, pero no puede terminar ese movimiento trabada.",
+   "Después, toma como blanco cada unidad enemiga a través de la que haya pasado esta unidad durante ese movimiento. Tira 1D3 por cada blanco. Con 2+, inflige al blanco tantos daños mortales como el resultado. Después, esta unidad obtiene 2 **puntos de inercia**."
+  ],
+  "486c898b5b": [
+   "**Efecto:** Durante el resto del turno, suma 1 a las tiradas para impactar y a las tiradas para herir de los ataques de combate de esta unidad que tomen como blanco a esa unidad enemiga."
+  ],
+  "e18edc8bbe": [
+   "**Declara:** Toma como blanco una unidad de **Piñohierroz** amiga que no haya sido situada este turno.",
+   "**Efecto:** El blanco puede mover hasta 3\". Puede mover hasta quedar trabada. Si estaba trabada al inicio del movimiento, debe acabar ese movimiento trabada."
+  ],
+  "573339f7b0": [
+   "**Declara:** Toma como blanco una unidad **Héroe Piñohierroz** amiga. No puedes elegir al mismo **Héroe** como blanco de esta habilidad más de una vez por batalla.",
+   "**Efecto:** Durante el resto del turno, los siguientes efectos se aplican a las unidades de **Piñohierroz** amigas mientras estén completamente a 18\" o menos del blanco:",
+   "• Suma 1 a las tiradas de carga de esas unidades.",
+   "• Suma 1 al atributo Ataques de las armas de combate de esas unidades."
+  ],
+  "b65a150c29": [
+   "**Efecto:** Si haces una tirada de carga sin modificar de 8+ por una unidad de **Piñohierroz no Héroe** amiga, suma 1 al atributo Ataques de las armas de combate de esa unidad durante el resto del turno."
+  ],
+  "42ebc5d82b": [
+   "**Efecto:** La primera vez en cada turno que una unidad enemiga sea eliminada por una habilidad de **Combatir** usada por una unidad de **Piñohierroz** amiga, suma 1 a las tiradas para impactar de los ataques de combate efectuados por la siguiente unidad de **Piñohierroz** amiga que sea elegida para usar una habilidad de **Combatir** durante el resto del turno."
+  ],
+  "863af5bc40": [
+   "**Efecto:** Las unidades de **Infantería Piñohierroz** amigas tienen **Salvaguarda** (6+) mientras estén completamente a 12\" o menos de algún **Mago Piñohierroz** o **Sacerdote Piñohierroz** amigo."
+  ],
+  "c9b2d4f988": [
+   "**Efecto:** Suma el número de unidades enemigas que hayan sido eliminadas esta batalla al atributo Movimiento de las unidades de **Jinetez de Grunta** y **Muerdegrunta** amigas, hasta un máximo de +4."
+  ],
+  "6c7ef2366c": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Durante el resto del turno, resta 1D3 al atributo Ataques de las armas de **Acompañante** del blanco mientras esté trabado con esta unidad."
+  ],
+  "bc85ae73d1": [
+   "**Efecto:** Durante el resto del turno, suma 1 al atributo Ataques de las armas de **Acompañante** usadas por unidades de **Piñohierroz** amigas mientras estén completamente a 18\" o menos de esta unidad."
+  ],
+  "d0510be8da": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 18\" o menos de ella.",
+   "**Efecto:** Tira un dado. Si el blanco está a 12\" o menos de esta unidad, suma 1 a la tirada. Con 4+:",
+   "• Inflige 1 daño mortal al blanco.",
+   "• Resta 1 al nivel de poder del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "423be18a53": [
+   "**Efecto:** Si sacas 1-3 al determinar la distancia que puede mover esa unidad, puedes usar un valor de 4 en su lugar."
+  ],
+  "d6bb53f8ea": [
+   "**Efecto:** Si esta unidad ha cargado este turno, durante el resto del turno, suma 1 a las tiradas de carga de las unidades de **Piñohierroz** amigas mientras estén completamente a 18\" o menos de esta unidad."
+  ],
+  "081edb2c87": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco una unidad enemiga a 1\" o menos de ella.",
+   "**Efecto:** Tira 1D3. Con 2+, inflige al blanco tantos daños mortales como el resultado. Si la tirada de carga sin modificar de esta unidad este turno fue de 8+, tira 1D6 en vez de 1D3."
+  ],
+  "29eb277d04": [
+   "**Efecto:** Suma 10 a la puntuación de control de esta unidad."
+  ],
+  "a96d3a8c9e": [
+   "**Efecto:** Esta unidad tiene **Salvaguarda** (6+)."
+  ],
+  "ab885ec0cb": [
+   "**Efecto:** Elige 1 de las armas de combate de esta unidad. Suma 1 al atributo Perforar de esa arma durante el resto de la batalla."
+  ],
+  "f07fff494b": [
+   "**Efecto:** Suma 1 al atributo Perforar de las armas de **Acompañante** de esta unidad."
+  ],
+  "edb89e2e72": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco una unidad enemiga visible a 1\" o menos de ella.",
+   "**Efecto:** Tira una cantidad de dados igual a tu **nivel de furia**. Inflige 1 daño mortal al blanco por cada 3+."
+  ],
+  "25a1c936b2": [
+   "**Efecto:** Si esta unidad no ha sido situada este turno, puede usar la habilidad ‘Movimiento normal’ como si fuera tu fase de movimiento."
+  ],
+  "1d827398c9": [
+   "**Declara:** Elige un **Mago Piñohierroz** amigo para lanzar este hechizo, toma como blanco una unidad de **Piñohierroz** amiga visible completamente a 12\" o menos de él y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Las armas de combate del blanco tienen **Crít. (2 Impactos)** hasta el inicio de tu siguiente turno."
+  ],
+  "47d63101f7": [
+   "**Declara:** Designa un **Mago Piñohierroz** amigo para que lance este hechizo, toma como blanco una unidad enemiga visible a 18\" o menos de él y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Inflige 1D3 daños mortales al blanco. Si el blanco es un **Mago**, inflígele 3 daños mortales en su lugar."
+  ],
+  "3ad6d1ad51": [
+   "**Declara:** Elige un **Mago Piñohierroz** amigo para lanzar este hechizo, toma como blanco una unidad amiga visible completamente a 12\" o menos de él y que no esté trabada y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Retira el blanco del campo de batalla y sitúalo de nuevo completamente a 24\" o menos del lanzador y a más de 9\" de todas las unidades enemigas."
+  ],
+  "366c410ef0": [
+   "**Declara:** Elige un **Sacerdote Piñohierroz** amigo para entonar esta plegaria, toma como blanco una unidad de **Piñohierroz** amiga visible completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Durante el resto del turno, suma 1 a las tiradas de carga del blanco. Además, si la tirada de cántico fue de 8+, suma 1 al número de dados que se tiran al hacer tiradas de carga por el blanco, hasta un máximo de 3."
+  ],
+  "cb4905173f": [
+   "**Declara:** Elige un **Sacerdote Piñohierroz** amigo para entonar esta plegaria, toma como blanco una unidad de **Piñohierroz** amiga visible completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** **Cura (1D6)** al blanco. Si la tirada de cántico fue de 8+, en su lugar **Curar** (1D3+3) al blanco."
+  ],
+  "b60e3fd7c6": [
+   "**Declara:** Elige un **Sacerdote Piñohierroz** amigo para entonar esta plegaria, toma como blanco una unidad de **Piñohierroz** amiga visible completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Suma 1 al atributo Daño de las armas de combate del blanco hasta el inicio de tu siguiente turno. Si la tirada de cántico fue 10+, puedes tomar como segundo blanco otra unidad que pueda ser elegida."
+  ],
+  "189c3d5de5": [
+   "**Declara:** Si no hay ningún **Pie de Gorko** amigo en el campo de batalla, elige un **Mago Piñohierroz** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa un **Pie de Gorko** completamente a 12\" o menos del lanzador, visible para él y a más de 9\" de todas las unidades enemigas. Un **Pie de Gorko** tiene 2 partes que deben situarse a 9\" o menos de distancia la una de la otra."
+  ],
+  "bdf3257052": [
+   "**Declara:** Si no hay ninguna **Ciénaga Escupemorko** amiga en el campo de batalla, elige un **Mago Piñohierroz** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa una **Ciénaga Escupemorko** completamente a 18\" o menos del lanzador y visible para él."
+  ],
+  "31c9e33bf3": [
+   "**Declara:** Si no hay ningún **Rugegorko** amigo en el campo de batalla, elige un **Mago Piñohierroz** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa un **Rugegorko** completamente a 12\" o menos del lanzador, visible para él y a más de 9\" de todas las unidades enemigas."
+  ]
+ },
+ "weapons": {
+  "Boss-hacka and Choppa": "Tajadora de jefe y rebanadora",
+  "Bigteef’s Roar": "Rugido de Dientegordo",
+  "Bigteef’s Fists and Tail": "Puños y cola de Dientegordo",
+  "Smasha and Kunnin’": "Machaka y Aztuta",
+  "Tuskbreaker": "Rompecolmillos",
+  "Hooves of Wrack and Ruin": "Pezuñas de la Ruina y la Destrucción",
+  "The Dread Mace": "La Maza del Pavor",
+  "Boss-choppa": "Rebanadora de jefe",
+  "Maw-krusha’s Roar": "Rugido de muerdeaplazta",
+  "Boss-choppa or Boss-hacka": "Rebanadora o tajadora de jefe",
+  "Maw-krusha’s Fists and Tail": "Puños y cola de muerdeaplazta",
+  "Maw-grunta’s Trotters": "Pezuñas de muerdegrunta",
+  "Kill-choppas": "Rebanadoraz matadoraz",
+  "Pig-hacka": "Tajadora de cerdo",
+  "Maw-grunta’s Tusks": "Colmillos de muerdegrunta",
+  "Gorkstikk and Morkstikk": "Palogorko y Palomorko",
+  "Green Puke": "Vómito verde",
+  "Waaagh! Staff": "Báculo ¡Waaagh!",
+  "Grunta-tongs": "Tenazas para gruntas",
+  "Ward-smashing Choppa": "Rebanadora rompezalvaguardaz",
+  "Skull-crushing Basha": "Machakador aplaztacráneoz",
+  "Choppa or Stikka": "Rebanadora o pinchador",
+  "Rager Weapons": "Armaz de Irakundo",
+  "Brute Weapons": "Armaz de Bruto",
+  "Gore-choppa": "Rebanadora zangrienta",
+  "Choppa or Hacka": "Rebanadora o tajadora",
+  "Grunta’s Tusks": "Colmillos de grunta",
+  "Choppas": "Rebanadoraz",
+  "Chain-smasha": "Aplaztador de kadena"
+ },
+ "gear": {
+  "60cb45d469": [
+   "Esta unidad está armada con un Machakador aplaztacráneoz y 1 de las opciones siguientes:",
+   "• Rebanadora rompezalvaguardaz",
+   "• Tenazas para gruntas"
+  ],
+  "bef7ead3f5": [
+   "Cada miniatura de esta unidad está armada con Armaz de Bruto.",
+   "• 1/5 de las miniaturas puede sustituir sus Armaz de Bruto por una Rebanadora zangrienta.",
+   "• El campeón no puede sustituir sus armas."
+  ]
+ },
+ "when": {
+  "Once Per Battle, Reaction: You declared a WAAAGH! ability": "Una vez por batalla, Reacción: Has declarado una habilidad de ¡Waaagh!",
+  "Once Per Turn (Army), Reaction: Opponent declared an Attack ability that targeted this unit": "Una vez por turno (ejército), Reacción: El oponente ha declarado una habilidad de Ataque que toma como blanco a esta unidad",
+  "Reaction: You declared the ‘Ironjawz Waaagh!’ ability and picked this unit to be the target": "Reacción: Has declarado la habilidad ‘¡Waaagh! Piñohierroz’ y has elegido a esta unidad como blanco",
+  "Reaction: You declared the ‘Redeploy’ command for a friendly IRONJAWZ unit wholly within 12\" of this unit": "Reacción: Has declarado la orden ‘Redespliegue’ con una unidad de Piñohierroz amiga completamente a 12\" o menos de esta unidad"
+ }
+}

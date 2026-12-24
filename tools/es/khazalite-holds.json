@@ -1,0 +1,674 @@
+{
+ "names": {
+  "masterflame rune": "Runa de la Llama Maestra",
+  "fire-fuelled anger": "Ira Avivada por el Fuego",
+  "relight the fire": "Reavivar el Fuego",
+  "commanding presence": "Presencia Imponente",
+  "royal retinue": "séquito real",
+  "volcanic blood": "Sangre Volcánica",
+  "raging inferno": "Infierno Desatado",
+  "warrior-kings": "Reyes Guerreros",
+  "high priest of the zharrgrim": "Sumo Sacerdote del Zharrgrim",
+  "master of the runes": "Maestro de las Runas",
+  "magmic passage": "Pasaje Mágmico",
+  "righteous wrath": "Ira Justiciera",
+  "lashing tail": "Cola Restallante",
+  "runic empowerment": "Potenciación Rúnica",
+  "dauntless assault": "Asalto Intrépido",
+  "fearless charge": "Carga sin Miedo",
+  "calamitous crash": "Choque Calamitoso",
+  "packdroth": "Drot de Carga",
+  "bard of the lodge": "Bardo de la Logia",
+  "icon of grimnir": "Icono de Grimnir",
+  "oathbound": "Atados por el Juramento",
+  "runic power": "Poder Rúnico",
+  "indifferent and pragmatic": "Indiferente y Pragmático",
+  "too stubborn to die": "Demasiado Terco para Morir",
+  "a glorious doom": "Una Muerte Gloriosa",
+  "wrathful wanderer": "Errante Iracundo",
+  "alone but never outnumbered": "Solo pero Nunca Superado en Número",
+  "relentless wrath": "Ira Implacable",
+  "grimwrath oaths": "Juramentos de Grimwrath",
+  "battle-fury": "Furia de Batalla",
+  "defend the high throne!": "¡Defended el Alto Trono!",
+  "high kyng’s war council": "Consejo de Guerra del Alto Rey",
+  "stirring the high kyng’s ire": "Despertar la Ira del Alto Rey",
+  "tide of stone": "Marea de Piedra",
+  "book of fallen holds": "Libro de las Fortalezas Caídas",
+  "talisman of the lost karak": "Talismán del Karak Perdido",
+  "last of her clan": "Última de su Clan",
+  "vulcatrix’s fury": "Furia de Vulcatrix",
+  "drothmaster at heart": "Maestro de Drots de Corazón",
+  "smoke and ash": "Humo y Ceniza",
+  "grudgement of the forge": "Castigo de la Forja",
+  "rhythmic hammering": "Martilleo Rítmico",
+  "steadfast retribution": "Represalia Inquebrantable",
+  "fight shoulder to shoulder": "Luchar Hombro con Hombro",
+  "defend the throne!": "¡Defended el Trono!",
+  "karak war council": "Consejo de Guerra del Karak",
+  "forge a path": "Abrir Camino",
+  "tectonic impact": "Impacto Tectónico",
+  "seeing red": "Verlo Todo Rojo",
+  "fire, blood and vengeance": "Fuego, Sangre y Venganza",
+  "molten rockbolts": "Pernos Fundidos",
+  "focused ire": "Ira Concentrada",
+  "thrundok hail": "Andanada de Thrundok",
+  "settled with a bullet": "Zanjado de un Balazo",
+  "blasted and dazed": "Aturdidos por la Explosión",
+  "grim retaliation": "Represalia Sombría",
+  "tough as stone": "Duros Como Piedra",
+  "remember their names": "Recordad sus Nombres",
+  "runes of gazul": "Runas de Gazul",
+  "armour-crushing swings": "Golpes Aplastaarmaduras",
+  "icons of valaya": "Iconos de Valaya",
+  "shield strike": "Golpe de Escudo",
+  "fury of grimnir": "Furia de Grimnir",
+  "duty unto death": "Deber Hasta la Muerte",
+  "artillerist’s revenge": "Venganza del Artillero",
+  "oathkeeper apprentice runestriker": "Aprendiz de Golpearrunas de Guardajuramentos",
+  "stonebreaker apprentice runestriker": "Aprendiz de Runas Rompepiedras",
+  "shield maidens": "Doncellas Escuderas",
+  "protection of valaya": "Protección de Valaya",
+  "warriors of the hearth": "Guerreras del Hogar",
+  "berserk fury": "Furia Berserker",
+  "whirlwind of destruction": "Torbellino de Destrucción",
+  "drothmasters": "Maestros de Drots",
+  "blunt their horns and fangs!": "¡Melladles los Cuernos y los Colmillos!",
+  "fiery disposition": "Carácter Fogoso",
+  "we honour valaya!": "¡Honramos a Valaya!",
+  "thorgrim’s beard! there are grudges to be settled!": "¡Por las Barbas de Thorgrim! ¡Hay Agravios que Saldar!",
+  "inghilde, our light in the darkness": "Inghilde, Nuestra Luz en la Oscuridad",
+  "reclaim the karaks": "Reclamar los Karaks",
+  "grimnir’s wrath will burn bright!": "¡La Ira de Grimnir Arderá con Fuerza!",
+  "let it be known!": "¡Que se Sepa!",
+  "by grungni, stand firm!": "¡Por Grungni, Manteneos Firmes!",
+  "gazul, remember the fallen!": "¡Gazul, Recuerda a los Caídos!",
+  "enlighten us with your wisdom, grombrindal!": "¡Ilumínanos con tu Sabiduría, Grombrindal!",
+  "well-travelled roamers": "Trotamundos Curtidos",
+  "lock shields!": "¡Trabad Escudos!",
+  "stalwart resolve": "Determinación Inquebrantable",
+  "bellicose belligerents": "Belicosos Pendencieros",
+  "innate resonance": "Resonancia innata",
+  "long of beard or braid": "De barba o trenzas largas",
+  "sworn to vengeance": "Consagrado a la venganza",
+  "deep-earth runic weapon": "Arma rúnica de las entrañas de la tierra",
+  "flamescale rune cloak": "Capa rúnica de escamasígneas",
+  "hearthflares": "Bengalas del hogar",
+  "aureate hide": "Pellejo dorado",
+  "intense fyrestream": "Chorro de fuego intenso",
+  "thickened scales": "Escamas reforzadas",
+  "rune of dismay": "Runa de Consternación",
+  "rune of courage": "Runa de Coraje",
+  "rune of the furnace": "Runa del Horno",
+  "rune of might": "Runa de Poder",
+  "rune of sanctuary": "Runa de Santuario",
+  "rune of warding": "Runa de Protección",
+  "recitation to valaya": "Recitación a Valaya",
+  "recitation to gazul": "Recitación a Gazul",
+  "recitation to grimnir": "Recitación a Grimnir",
+  "ichor of the ur-salamander": "Icor de la Ur-Salamandra",
+  "fury of vulcatrix": "Furia de Vulcatrix",
+  "blazing impetus": "Ímpetu Abrasador",
+  "summon runic fyrewall": "Invocar Muro de Fuego Rúnico",
+  "summon molten infernoth": "Invocar Infernoth Fundido",
+  "summon zharrgron flame-spitter": "Invocar Escupellamas Zharrgron"
+ },
+ "abilities": {
+  "3b3ce003af": [
+   "**Declara:** Toma como blanco una unidad de **Infantería Grimmdron** amiga visible completamente a 12\" o menos de esta unidad. Después, haz una tirada de runa de Llama Maestra tirando un dado.",
+   "**Efecto:** Con un 1, o si el resultado es igual o inferior al número de unidades de **Fortalezas Khazalitas** amigas que hayan sido eliminadas durante la batalla, elige 1 de los siguientes efectos para que se aplique hasta el inicio de tu siguiente turno:",
+   "**Brío de Grimnir:** El blanco tiene **Salvaguarda** (5+).",
+   "**Determinación de Grimnir:** Puedes repetir las tiradas de carga del blanco.",
+   "**Venganza de Grimnir:** Suma 1 al atributo Daño de las armas de combate del blanco."
+  ],
+  "ba4eab20b9": [
+   "**Efecto:** Resta 2 a las tiradas de runa de Llama Maestra de esta unidad mientras tenga alguna **marca de agravio**."
+  ],
+  "3842eea04c": [
+   "**Efecto:** Si esta unidad es eliminada, antes de retirarla del juego, da a cada unidad **Grimmdron** amiga visible a 6\" o menos de ella 1 **marca de agravio**."
+  ],
+  "98f19be7e9": [
+   "**Efecto:** Mientras esta unidad tenga alguna **marca de agravio**, el **séquito real** tiene **Salvaguarda** (4+) mientras esté completamente a 6\" o menos de esta unidad."
+  ],
+  "e82538dd1d": [
+   "**Declara:** Elige una unidad de **Infantería Grimmdron no Héroe** amiga dentro de la zona de combate de esta unidad como **séquito real**.",
+   "**Efecto:** Durante el resto de la batalla, mientras el **séquito real** esté completamente a 6\" o menos de esta unidad y sea visible para ella:",
+   "• Suma 1 a las tiradas para impactar de los ataques del **séquito real**.",
+   "• Esta unidad tiene **Salvaguarda** (4+)."
+  ],
+  "2cb23169b7": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Fauces, garras y cuernos de Magmadroth** es 4."
+  ],
+  "59b89b312a": [
+   "**Efecto:** Cada vez que saques un 1 sin modificar en una tirada de salvación para un ataque de combate que tome como blanco a esta unidad, inflige 1 daño mortal a la unidad atacante tras resolver la habilidad de **Combatir**."
+  ],
+  "2a53e7940f": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, resta 1 a las tiradas de salvación del blanco durante el resto del turno."
+  ],
+  "4dab96139f": [
+   "**Efecto:** Durante el resto del turno, suma 1 al atributo Ataques de las armas de combate usadas por unidades **Grimmdron** amigas mientras estén completamente a 12\" o menos de esta unidad.",
+   "Si esta unidad tiene alguna **marca de agravio**, durante el resto del turno, en su lugar suma 1 al atributo Ataques de las armas de combate usadas por las siguientes unidades amigas visibles mientras estén completamente a 12\" o menos de esta unidad:",
+   "• Unidades **Grimmdron**",
+   "• Unidades **Infantería Kromdron**"
+  ],
+  "78d927d325": [
+   "**Efecto:** Cada vez que una plegaria entonada por esta unidad sea respondida, después de que se haya resuelto esa habilidad, tira un dado. Con 5+, da a esta unidad 1 **marca de agravio**."
+  ],
+  "8d28fbcdd4": [
+   "**Efecto:** Retira 1 **marca de agravio** de esta unidad. Si lo haces, durante el resto del turno, suma 1 a las tiradas de salvación de las unidades de **Infantería Grimmdron** amigas mientras estén completamente a 12\" o menos de esta unidad y sean visibles para ella."
+  ],
+  "ea0aad64bb": [
+   "**Declara:** Toma como blanco una unidad de **Infantería Grimmdron** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, suma 2\" al atributo Movimiento del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "1292039977": [
+   "**Efecto:** Suma 1 a las tiradas de cántico de esta unidad mientras tenga alguna **marca de agravio**."
+  ],
+  "6a7e17323c": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira 2D6. Si el resultado es igual o inferior al número de miniaturas de la unidad elegida como blanco, inflige 1D3+3 daños mortales al blanco."
+  ],
+  "6415b902c5": [
+   "**Declara:** Toma como blanco una unidad de **Grimmdron** amiga visible completamente a 12\" o menos de esta unidad. Si esta unidad tiene alguna **marca de agravio**, en su lugar elige una unidad de **Fortalezas Khazalitas** amiga visible completamente a 12\" o menos de esta unidad como blanco.",
+   "**Efecto:** Tira un dado. Con 3+, suma 1 a las tiradas para herir de los ataques de combate del blanco durante el resto del turno."
+  ],
+  "9cd821d87d": [
+   "**Efecto:** Si declaraste una habilidad de **Combatir** para esta unidad, toma como blanco una unidad de **Infantería Grimmdron no Héroe** amiga que no haya usado una habilidad de **Combatir** este turno, que esté dentro de la zona de combate de esta unidad y que sea visible para esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad. Si es elegido para ello, suma 1 a las tiradas para impactar de los ataques del blanco durante el resto del turno.",
+   "Si declaraste una habilidad de **Combatir** para una unidad de **Infantería Grimmdron no Héroe** amiga, si esta unidad no ha usado una habilidad de **Combatir** este turno, puede ser elegida para usar una habilidad de **Combatir** inmediatamente después de que se haya resuelto la habilidad de **Combatir** usada por esa unidad amiga de **Infantería Grimmdron no Héroe**. Si es elegida para ello, suma 1 a las tiradas para impactar de los ataques de esta unidad durante el resto del turno.",
+   "**Nota de los diseñadores**: Esta habilidad permite que otra unidad amiga combata inmediatamente después de esta unidad o que esta unidad combata inmediatamente después de esa otra unidad amiga. Suma 1 a las tiradas para impactar de la que combata en segundo lugar de esas dos unidades."
+  ],
+  "dca1836f96": [
+   "**Efecto:** Suma 1 a las tiradas de carga de las unidades de **Infantería Fortalezas Khazalitas** amigas visibles mientras estén completamente a 12\" o menos de esta unidad. Mientras esta unidad tenga alguna **marca de agravio**, en su lugar suma 2 a las tiradas de carga de las unidades de **Infantería Fortalezas Khazalitas** amigas visibles mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "d9291c34b9": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, tira un dado por cada miniatura de la unidad blanco. Por cada 5+, inflige 1 daño mortal a esa unidad."
+  ],
+  "0e73d84e34": [
+   "**Efecto:** Toma como blanco una unidad de **Infantería Grimmdron** amiga visible que esté completamente a 6\" o menos de esta unidad, que no esté trabada y que no haya sido situada este turno. Retira el blanco del campo de batalla. Después de que esta unidad termine su movimiento, debes situar el blanco completamente a 6\" o menos de esta unidad y no trabado. A menos que esta unidad tenga alguna **marca de agravio**, el blanco no puede usar habilidades de **Carga** durante el resto del turno."
+  ],
+  "0b54a478e8": [
+   "**Efecto:** Cada vez que una unidad de **Grimmdron** amiga completamente a 12\" o menos de esta unidad use la orden ‘Reagruparse’, puedes hacer 3 tiradas de reagrupamiento de 1D6 adicionales."
+  ],
+  "76a0629608": [
+   "**Efecto:**",
+   "• Ignora los modificadores negativos a las puntuaciones de control de las unidades **Grimmdron** amigas visibles mientras estén completamente a 12\" o menos de esta unidad.",
+   "• Mientras esta unidad tenga alguna **marca de agravio**, suma 3 a las puntuaciones de control de las unidades **Grimmdron** amigas visibles mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "f27c9eb46a": [
+   "**Declara:** Elige una unidad enemiga como presa de esta unidad. Puedes elegir una unidad que haya sido desplegada en la reserva.",
+   "**Efecto:** Suma 1 a las tiradas para impactar y a las tiradas para herir de los ataques de esta unidad que tomen como blanco a su presa.",
+   "Si esta unidad es eliminada mientras está trabada con su presa, da 1 **marca de agravio** a cada unidad **Grimmdron** amiga a 12\" o menos de la presa de esta unidad inmediatamente después de que se haya resuelto la habilidad que eliminó a esta unidad."
+  ],
+  "edca9bfbdc": [
+   "**Efecto:** Suma 1 al atributo Daño de las armas de combate de esta unidad mientras esta unidad tenga 1 punto de daño.",
+   "En su lugar, suma 2 al atributo Daño de las armas de combate de esta unidad mientras esta unidad tenga 2 o más puntos de daño."
+  ],
+  "0d502ad217": [
+   "**Efecto:** Esta unidad no puede tener **marcas de agravio** ni verse afectada por habilidades de **Voto Ancestral**."
+  ],
+  "7620edbeb5": [
+   "**Efecto:** La primera vez que esta unidad fuera a ser eliminada, antes de retirarla del juego, tira un dado. Con 3+, esta unidad no es eliminada y los puntos de daño restantes que se le hayan infligido no tienen efecto. Después, **Cura (1D3)** a esta unidad."
+  ],
+  "1640cf192f": [
+   "**Efecto:** Mientras esta unidad esté trabada con algún **Héroe** o **Monstruo** enemigo:",
+   "• Solo puede elegir a esas unidades enemigas como blancos de sus ataques de combate.",
+   "• Suma 2 al atributo Ataques de las armas de combate de esta unidad por cada unidad **Héroe** o **Monstruo** enemiga trabada con ella.",
+   "**Nota de los diseñadores**: Una unidad con las claves **Héroe** y **Monstruo** a la vez solo suma 2 al atributo Ataques de las armas de combate de esta unidad."
+  ],
+  "f97a60b0df": [
+   "**Efecto:** Retira esta unidad del campo de batalla y luego sitúala de nuevo en el campo de batalla completamente a 6\" o menos de un borde del campo de batalla y a más de 9\" de todas las unidades enemigas."
+  ],
+  "6bea543a22": [
+   "**Efecto:** Esta unidad tiene **Atacar primero** mientras no haya otras unidades amigas a 6\" o menos de ella."
+  ],
+  "e551b8a962": [
+   "**Efecto:** Si esta unidad tiene alguna **marca de agravio** y no está trabada, puede mover 1D6\". Puede mover a través de la zona de combate de unidades enemigas, pero no puede terminar ese movimiento trabada ni más lejos de la unidad enemiga más cercana."
+  ],
+  "4180d5b611": [
+   "**Efecto:** Si una unidad **Grimmdron** amiga estaba a 6\" o menos de esta unidad y era visible para ella cuando fue eliminada este turno, puedes dar a esta unidad 1 **marca de agravio**."
+  ],
+  "b57dd4e5af": [
+   "**Efecto:** Si esta unidad tiene alguna **marca de agravio** y está trabada, puedes retirar 1 **marca de agravio** de esta unidad. Si lo haces, esta unidad puede usar 2 habilidades de **Combatir** esta fase. Sin embargo, después de usar la primera, esta unidad tiene **Atacar último** durante el resto de la fase."
+  ],
+  "8e344cf4f8": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Arsenal del Consejo de Guerra del Karak** es 4."
+  ],
+  "4b321a9c00": [
+   "**Declara:** Toma como blanco otra unidad de **Fortalezas Khazalitas** amiga visible completamente a 12\" o menos de esta unidad. Por cada **marca de agravio** que tenga esta unidad, puedes elegir otra unidad que cumpla los requisitos como blanco adicional.",
+   "**Efecto:** Durante el resto del turno, los siguientes efectos se aplican a los blancos mientras estén completamente a 6\" o menos de esta unidad. Suma 3\" a esta distancia por cada **marca de agravio** que tenga esta unidad.",
+   "• Las armas de combate del blanco tienen **Anti Carga (+1 Perforar)**.",
+   "• Si el blanco no tiene **marcas de agravio**, cuenta como si tuviera 1 **marca de agravio**."
+  ],
+  "52c88bd885": [
+   "**Efecto:** Elige 1 de los siguientes efectos para que se aplique hasta el inicio de tu siguiente turno:",
+   "**Perturbación del Picapedrero**: El picapedrero hace temblar con violencia el suelo bajo un grupo de enemigos y rompe su cohesión.",
+   "Toma como blanco una unidad enemiga visible para esta unidad y a 12\" o menos de ella. El blanco tiene una puntuación de control máxima de 1.",
+   "**Denuncia del Portador de Agravios**: Las exhortaciones del portador de agravios infunden en los duardin un afán implacable de vengarse del enemigo.",
+   "Mientras estén completamente a 12\" o menos de esta unidad, las unidades de **Fortalezas Khazalitas** amigas visibles pueden usar habilidades de **Carga** aunque hayan usado una habilidad de **Retirarse** en el mismo turno. Además, las habilidades de **Retirarse** no infligen daños mortales a esas unidades amigas.",
+   "**Guía del Buscafortalezas**: El buscafortalezas revela zonas del campo de batalla con resonancia mágica para ayudar en su labor a quienes trabajan las runas.",
+   "Suma 1 a las tiradas de lanzamiento, a las tiradas de cántico y a las tiradas de destierro de las unidades de **Fortalezas Khazalitas** amigas mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "c184c7360f": [
+   "**Declara:** Elige un **Héroe** enemigo visible a 18\" o menos de esta unidad que no haya sido elegido como blanco de esta habilidad esta batalla como blanco.",
+   "**Efecto:** Tu oponente debe decidir si el blanco va a **aceptar la acusación** o a **rechazar la acusación**.",
+   "Si decide **aceptar la acusación**, durante el resto de la ronda de batalla, suma 1 a las tiradas para impactar de los ataques de combate efectuados por unidades de **Fortalezas Khazalitas** amigas que tomen como blanco a esa unidad enemiga.",
+   "Si decide **rechazar la acusación**, el blanco no puede usar órdenes durante el resto de la ronda de batalla."
+  ],
+  "b766202a32": [
+   "**Efecto:** Esta unidad puede mover 1D6\" o, si es tu fase de movimiento, puede mover 2D6\". Puede atravesar otras miniaturas y las zonas de combate de las unidades enemigas pero no puede acabar el movimiento trabada. Después, elige una unidad enemiga a través de la que haya pasado esta unidad durante ese movimiento como blanco y tira un dado. Con 3+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "cd8ffa41f2": [
+   "**Declara:** Debes usar esta habilidad. Designa una unidad enemiga que sea el **objeto de venganza**. Puedes elegir una unidad enemiga que esté en la reserva.",
+   "**Efecto:** Durante el resto de la batalla:",
+   "• Mientras la unidad enemiga **objeto de venganza** esté a 12\" o menos de esta unidad y sea visible para ella, puedes repetir las tiradas de carga de las unidades de **Fortalezas Khazalitas** amigas mientras estén completamente a 12\" o menos de esta unidad.",
+   "• Mientras no haya ninguna unidad enemiga **objeto de venganza** en el campo de batalla, suma 3 a las puntuaciones de control de las unidades de **Fortalezas Khazalitas** amigas mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "aacfb87515": [
+   "**Efecto:** Mientras esta unidad esté trabada, suma 1 a las tiradas para impactar de los ataques de combate efectuados por unidades de **Infantería Fortalezas Khazalitas no Héroe** amigas mientras estén a 3\" o menos de esta unidad y sean visibles para ella."
+  ],
+  "36920f4313": [
+   "**Declara:** Toma como blanco a esta unidad y hasta 2 otras unidades de **Fortalezas Khazalitas no Héroe** amigas visibles completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Si esta unidad tiene alguna **marca de agravio**, aplica este efecto automáticamente. En caso contrario, tira un dado por cada blanco. Con 3+, hasta el inicio de tu siguiente turno, ignora el primer punto de daño que se fuera a asignar a ese blanco en cada fase."
+  ],
+  "b7cb139b78": [
+   "**Efecto:** Mientras esta unidad tenga alguna **marca de agravio**, suma 1 al atributo Ataques de las armas de **Acompañante** usadas por unidades de **Fortalezas Khazalitas** amigas visibles mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "ba146fedbc": [
+   "**Declara:** Toma como blanco una unidad de **Buscallamas de Vulkyn** o un **Monstruo Grimmdron** amigos visibles completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Elige 1 de los siguientes efectos:",
+   "• Si elegiste una unidad de **Buscallamas de Vulkyn** amiga como blanco, hasta el inicio de tu siguiente turno, ignora los modificadores negativos a las tiradas para impactar y a las tiradas para herir de los ataques de combate del blanco e ignora los modificadores negativos a la puntuación de control del blanco.",
+   "• Si elegiste un **Monstruo Grimmdron** amigo como blanco, suma 1 a las tiradas para impactar de los ataques efectuados con las armas de **Acompañante** del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "37cdb99e5f": [
+   "**Declara:** Si esta unidad contiene a **Lengua de Ceniza**, toma como blanco una unidad enemiga visible a 9\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, hasta el inicio de tu siguiente turno, las unidades (amigas y enemigas), los elementos de terreno y las **Manifestaciones** no son visibles para el blanco mientras estén a más de 6\" de él."
+  ],
+  "c9b4150c9b": [
+   "**Efecto:** Suma 1 a las tiradas de disipación, a las tiradas de destierro y a las tiradas de martilleo rítmico de esta unidad mientras tenga alguna **marca de agravio**."
+  ],
+  "ed9f1f016c": [
+   "**Efecto:** Si la tirada de lanzamiento de ese hechizo iguala o supera su valor de lanzamiento, haz una tirada de martilleo rítmico de 2D6.",
+   "Si una tirada de martilleo rítmico es inferior al valor de lanzamiento de ese hechizo, el hechizo falla y su efecto no se resuelve.",
+   "Si una tirada de martilleo rítmico iguala o supera el valor de lanzamiento de ese hechizo, aumenta el alcance de ese hechizo en 3\". Puedes seguir haciendo tiradas de martilleo rítmico para ese hechizo hasta que saques menos que su valor de lanzamiento. Los efectos de esta habilidad son acumulativos."
+  ],
+  "4ba546660a": [
+   "**Efecto:** Suma 1 al atributo Ataques de las armas de combate de esta unidad, hasta un máximo de +3, por cada otra unidad amiga visible completamente a 6\" o menos de esta unidad que tenga alguna **marca de agravio**."
+  ],
+  "b2f866a6d0": [
+   "**Efecto:** Si declaraste una habilidad de **Combatir** para esta unidad, toma como blanco una unidad de **Infantería Kromdron no Héroe** amiga que no haya usado una habilidad de **Combatir** este turno, que esté dentro de la zona de combate de esta unidad y que sea visible para esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad. Si es elegido para ello, suma 1 a las tiradas para impactar de los ataques del blanco durante el resto del turno.",
+   "Si declaraste una habilidad de **Combatir** para una unidad de **Infantería Kromdron no Héroe** amiga, si esta unidad no ha usado una habilidad de **Combatir** este turno, puede ser elegida para usar una habilidad de **Combatir** inmediatamente después de que se haya resuelto la habilidad de **Combatir** usada por esa unidad amiga de **Infantería Kromdron no Héroe**. Si es elegida para ello, suma 1 a las tiradas para impactar de los ataques de esta unidad durante el resto del turno.",
+   "**Nota de los diseñadores**: Esta habilidad permite que otra unidad amiga combata inmediatamente después de esta unidad o que esta unidad combata inmediatamente después de esa otra unidad amiga. Suma 1 a las tiradas para impactar de la que combata en segundo lugar de esas dos unidades."
+  ],
+  "832c8b2232": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de las **Arsenal del Consejo de Guerra del Karak** es 4."
+  ],
+  "e8780d5daf": [
+   "**Declara:** Toma como blanco otra unidad de **Fortalezas Khazalitas** amiga visible completamente a 12\" o menos de esta unidad. Por cada **marca de agravio** que tenga esta unidad, puedes elegir otra unidad que cumpla los requisitos como blanco adicional.",
+   "**Efecto:** Durante el resto del turno, las armas de combate de los blancos tienen **Anti Carga (+1 Perforar)** mientras estén completamente a 6\" o menos de esta unidad. Suma 3\" a esta distancia por cada **marca de agravio** que tenga esta unidad."
+  ],
+  "c020dff8f8": [
+   "**Efecto:** Elige 1 de los siguientes efectos para que se aplique hasta el inicio de tu siguiente turno:",
+   "**Pasaje del Picapedrero**: El picapedrero mueve roca y tierra para facilitar las maniobras de los duardin cercanos.",
+   "Suma 2\" al atributo Movimiento de las unidades de **Infantería Fortalezas Khazalitas** amigas visibles mientras estén completamente a 12\" o menos de esta unidad. Además, las habilidades de **Retirarse** no infligen daños mortales a esas unidades amigas.",
+   "**Acusación del Portador de Agravios**: El portador de agravios señala a un campeón enemigo como blanco de la venganza de los duardin.",
+   "Toma como blanco un **Héroe** enemigo visible a 18\" o menos de esta unidad. Las unidades de **Infantería Fortalezas Khazalitas** amigas pueden ignorar los efectos de la habilidad ‘Héroe protegido’ sobre el blanco al elegir los blancos de sus ataques de disparo.",
+   "**Protección del Buscafortalezas**: Al despertar las runas de su bastón, el buscafortalezas envuelve a los duardin cercanos en un aura que repele los ataques del enemigo.",
+   "Toma como blanco una unidad de **Fortalezas Khazalitas** amiga visible completamente a 12\" o menos de esta unidad. Tira un dado. Con 3+, salvo la habilidad de arma **Acompañante**, las habilidades de arma de los ataques que tomen como blanco a esa unidad amiga no tienen efecto."
+  ],
+  "346bed7bee": [
+   "**Efecto:** Toma como blanco una unidad de **Infantería Kromdron** amiga visible que esté completamente a 6\" o menos de esta unidad, que no esté trabada y que no haya sido situada este turno.",
+   "Retira el blanco del campo de batalla. Después de que esta unidad termine su movimiento, debes situar el blanco completamente a 6\" o menos de esta unidad y a más de 9\" de todas las unidades enemigas."
+  ],
+  "cb4585347c": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco una unidad enemiga visible a 1\" o menos de ella.",
+   "**Efecto:** Tira un dado. Con 3+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "195e1e5809": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Garras y Cuernos de Magmadroth** es 4."
+  ],
+  "52d934e90d": [
+   "**Efecto:** Gasta 1 **dados de rabia**. Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7. Después, elige 1 de los siguientes efectos:",
+   "**Ira Canalizada**: Suma 1 al atributo Ataques de las armas de combate de **Acompañante** de esta unidad durante el resto del turno.",
+   "**Liberación Catártica**: Tira una cantidad de dados igual a tu **nivel de furia**. Por cada 4+, **Cura (1)** a esta unidad.",
+   "**Escudo de Ira**: Esta unidad tiene **Salvaguarda** (5+) durante el resto del turno."
+  ],
+  "d8a8a1b43b": [
+   "**Declara:** Toma como blanco un **Padre Rúnico Áurico** **en Magmadroth** amigo del campo de batalla.",
+   "**Efecto:** Suma 1 al atributo Daño de las armas de combate de esta unidad, incluidas las armas de **Acompañante**, mientras el blanco esté trabado, dañado o eliminado."
+  ],
+  "3715397262": [
+   "**Declara:** Toma como blanco una unidad enemiga a la que se hayan asignado daños en este turno por los ataques de disparo de esta unidad.",
+   "**Efecto:** Resta 1 a las tiradas para impactar de los ataques del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "ca1d68fc42": [
+   "**Efecto:** Suma 1 a las tiradas para impactar de los ataques de disparo de esta unidad mientras tenga alguna **marca de agravio**."
+  ],
+  "f41f67dc34": [
+   "**Declara:** Toma como blanco una unidad enemiga a la que se hayan asignado daños en este turno por los ataques de disparo de esta unidad.",
+   "**Efecto:** Tira un dado. Suma 1 a la tirada si el blanco es **Caballería** o tiene VOLAR. En su lugar, suma 2 a la tirada si el blanco es un **Monstruo**. Con 4+, reduce a la mitad el atributo Movimiento del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "b79e2fe120": [
+   "**Efecto:** Suma 1 a las tiradas para herir de los ataques de disparo de esta unidad mientras tenga alguna **marca de agravio**."
+  ],
+  "e8bda4e196": [
+   "**Declara:** Toma como blanco una unidad enemiga a la que se hayan asignado daños en este turno por los ataques de disparo de esta unidad.",
+   "**Efecto:** Tira un dado. Suma 1 a la tirada si el blanco no tiene VOLAR. Con 4+, hasta el inicio de tu siguiente turno, resta 1 al número de dados que se tiran al hacer tiradas de carga por el blanco, hasta un mínimo de 1."
+  ],
+  "e549f6ade8": [
+   "**Efecto:** Suma 1 al atributo Ataques de las armas a distancia de esta unidad mientras tenga alguna **marca de agravio**."
+  ],
+  "cacf31c455": [
+   "**Efecto:** Resta 1 al atributo Perforar de las armas usadas en ataques de combate que tomen como blanco a esta unidad mientras todas las miniaturas de esta unidad estén a 3\" o menos de un objetivo que controles."
+  ],
+  "847ee06f4e": [
+   "**Efecto:** Suma 1 a las tiradas para herir de los ataques de esta unidad mientras tenga alguna **marca de agravio**."
+  ],
+  "65438cca24": [
+   "**Efecto:** Resta 1 a las tiradas de salvaguarda contra los puntos de daño infligidos por los ataques de combate de esta unidad."
+  ],
+  "b45ea582d4": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tu oponente puede elegir si el blanco va a **intentar esquivarlo** o no. Si lo hace, resta 1 a las tiradas para impactar de los ataques del blanco durante el resto del turno.",
+   "A continuación, tira un dado. Resta 1 a la tirada si el blanco **intentó esquivarlo**. Si el resultado iguala o supera el atributo Salvación del blanco, resta 1 a las tiradas de salvación del blanco durante el resto del turno."
+  ],
+  "4337c0fe12": [
+   "**Efecto:** Si esta unidad es eliminada, antes de retirarla del juego, da a cada unidad amiga visible que no sea **Gólem de Valaya** 1 **marca de agravio**."
+  ],
+  "39a4d78538": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco una unidad enemiga visible a 1\" o menos de ella.",
+   "**Efecto:** Tira un dado. Con 3+, el blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "18cf2c28c3": [
+   "**Efecto:** Mientras algún **Héroe de Infantería Grimmdron** amigo esté completamente dentro de la zona de combate de esta unidad, tanto esta unidad como esas unidades amigas tienen **Salvaguarda** (5+)."
+  ],
+  "6bfc574f38": [
+   "**Efecto:** Las armas a distancia de esta unidad tienen **Crít. (2 Impactos)** mientras tenga alguna **marca de agravio**."
+  ],
+  "626ae36631": [
+   "**Declara:** Toma como blanco una unidad enemiga a la que se hayan asignado daños en este turno por los ataques de disparo de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, elige 1 de los efectos siguientes:",
+   "**Runa de Ruptura**: hasta el inicio de tu siguiente turno, resta 1 al atributo Perforar de las armas de combate del blanco.",
+   "**Runa de Quemadura**: durante el resto del turno, los ataques de combate que tomen como blanco a esa unidad enemiga logran impactos críticos con tiradas para impactar sin modificar de 5+.",
+   "**Runa de Conmoción**: El blanco tiene **Atacar último** hasta el inicio de tu siguiente turno."
+  ],
+  "89849a74eb": [
+   "**Declara:** Toma como blanco una unidad enemiga a la que se hayan asignado daños en este turno por los ataques de disparo de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, elige 1 de los efectos siguientes:",
+   "**Runa de Detonación**: Haz una tirada de 1D3 por cada unidad enemiga a 3\" o menos del blanco. Con 2+, inflige a esa unidad enemiga tantos daños mortales como el resultado.",
+   "**Runa del Trueno**: hasta el inicio de tu siguiente turno, el blanco tiene una puntuación de control máxima de 1.",
+   "**Runa del Terremoto**: El blanco no puede usar habilidades de **Correr** hasta el inicio de tu siguiente turno."
+  ],
+  "1b1c5e4c65": [
+   "**Declara:** Toma como blanco una unidad enemiga que haya cargado este turno y esté trabada con esta unidad.",
+   "**Efecto:** Tira un dado por cada miniatura enemiga trabada con esta unidad. Inflige 1 daño mortal al blanco por cada 4+."
+  ],
+  "84a87f428b": [
+   "**Efecto:** Mientras esta unidad tenga alguna **marca de agravio**, las unidades de **Infantería Fortalezas Khazalitas** y las unidades que no sean **Máquina de Guerra Gólem** amigas visibles tienen **Salvaguarda** (5+) mientras estén completamente a 6\" o menos de esta unidad."
+  ],
+  "fbd30ac1f3": [
+   "**Declara:** Si esta unidad no está trabada y no ha usado una habilidad de **Correr** o **Retirarse** este turno, haz una tirada de carga de 2D6. Mientras esta unidad tenga alguna **marca de agravio**, puedes repetir esa tirada de carga.",
+   "**Efecto:** Esta unidad puede mover una distancia de hasta el valor de la tirada de carga. Puede mover a través de la zona de combate de unidades enemigas y pasar a través de miniaturas enemigas, y debe terminar ese movimiento a ½\" o menos de una unidad enemiga visible. Si lo hace, ha cargado. Después, si esta unidad ha cargado este turno, elige una unidad enemiga a través de la que haya pasado este turno. Inflige 1D3 daños mortales a esa unidad enemiga."
+  ],
+  "84a9633c71": [
+   "**Efecto:** Cada vez que una miniatura de esta unidad muera debido a un ataque de combate y estuviese trabada con la unidad atacante, tira 1D6. Si esta unidad tiene alguna **marca de agravio**, suma 1 a la tirada. Por cada 6+, inflige 1 daño mortal a la unidad atacante una vez resuelta la habilidad **Combatir**."
+  ],
+  "68bbe9f964": [
+   "**Efecto:** Suma 1 al atributo Ataques de las armas de combate de esta unidad mientras esta unidad tenga alguna **marca de agravio**."
+  ],
+  "8d957e23e3": [
+   "**Declara:** Toma como blanco un **Monstruo** enemigo trabado con esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, resta 2 al atributo Daño de las armas de combate de **Acompañante** del blanco durante el resto del turno."
+  ],
+  "b105761084": [
+   "**Efecto:** Mientras esta unidad tenga alguna **marca de agravio**:",
+   "• Resta 2 al atributo Ataques de las armas de combate de **Acompañante** usadas por **Monstruos** enemigos mientras estén trabados con esta unidad.",
+   "• Los **Monstruos** enemigos no pueden usar habilidades de **Acometida** mientras estén trabados con esta unidad."
+  ],
+  "3470309815": [
+   "**Efecto:** Gasta 1 **dados de rabia**. Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7. Después, elige 1 de los siguientes efectos para que se aplique hasta el inicio de tu siguiente turno, donde **X** es igual a tu **nivel de furia**.",
+   "**Vigor de la Ur-Salamandra**: Suma **X**\" al atributo Movimiento de esta unidad.",
+   "**Determinación Ardiente**: Suma **X** a la puntuación de control de esta unidad.",
+   "**Cólera Avivada**: Suma **X** al atributo Ataques de los **Dientes de Brasa** de esta unidad."
+  ],
+  "54c1521523": [
+   "**Declara:** Elige hasta 3 unidades de **Duardin Fortalezas Khazalitas** amigas trabadas para que sean **bendecidas por Valaya**. Después, por cada unidad **bendecida por Valaya** este turno, elige una unidad enemiga trabada con ella como su blanco.",
+   "**Efecto:** Haz una tirada de 1D3 por cada unidad **bendecida por Valaya** este turno. Si esa unidad es **Valayana**, usa un valor de 3 en su lugar. Inflige a su blanco una cantidad de daños mortales igual al resultado. Después, puedes elegir 1 de las siguientes opciones:",
+   "• **Cura (X)** a la unidad **bendecida por Valaya**, donde **X** es igual al valor de la tirada.",
+   "• Devuelve a la unidad **bendecida por Valaya** una cantidad de miniaturas muertas con un atributo Salud combinado de hasta el valor de la tirada.",
+   "No puedes usar ninguna otra habilidad de **Voto Ancestral** durante el resto de la ronda de batalla."
+  ],
+  "a1be62b233": [
+   "**Efecto:** Si tu general ha sido eliminado este turno, puedes dar a hasta 3 unidades de **Fortalezas Khazalitas** amigas 1 **marca de agravio**.",
+   "En caso contrario, elige hasta 3 de los siguientes efectos:",
+   "• Si alguna unidad de **Fortalezas Khazalitas** amiga ha sido eliminada este turno, da 1 **marca de agravio** a una unidad de **Fortalezas Khazalitas** amiga.",
+   "• Si alguna unidad **Kromdron** amiga está disputando un objetivo que también disputa alguna unidad enemiga, da 1 **marca de agravio** a una unidad de **Fortalezas Khazalitas** amiga.",
+   "• Si alguna unidad **Grimmdron** amiga ha cargado este turno, está trabada, no ha sido eliminada y no ha eliminado a una unidad enemiga este turno, da 1 **marca de agravio** a una unidad de **Fortalezas Khazalitas** amiga.",
+   "• Si se ha asignado algún punto de daño a tu general este turno, da 1 **marca de agravio** a una unidad de **Fortalezas Khazalitas** amiga que no sea tu general."
+  ],
+  "1c34606c8f": [
+   "**Declara:** Toma como blanco hasta 1 unidad de **Infantería Fortalezas Khazalitas no Héroe** amiga y hasta 1 **Héroe de Infantería Fortalezas Khazalitas** amigo que estén completamente a 6\" o menos del mismo elemento de terreno y no trabados.",
+   "**Efecto:** Retira los blancos del campo de batalla y sitúalos de nuevo completamente a 6\" o menos de un elemento de terreno y a más de 9\" de todas las unidades enemigas. Si hay 2 blancos, debes situarlos a 3\" o menos de distancia el uno del otro.",
+   "No puedes usar ninguna otra habilidad de **Voto Ancestral** durante el resto de la ronda de batalla."
+  ],
+  "3978f807de": [
+   "**Efecto:** Inmediatamente después de que tu oponente obtenga el control de un objetivo dentro de tu territorio, puedes dar 1 **marca de agravio** a una unidad de **Fortalezas Khazalitas** amiga.",
+   "Cada vez que una unidad de **Fortalezas Khazalitas** amiga use la habilidad ‘Retirarse’, después de que se haya resuelto esa habilidad, debes retirar 1 **marca de agravio** de esa unidad (si tiene alguna)."
+  ],
+  "f42b1d4abd": [
+   "**Declara:** Toma como blanco hasta 3 unidades **Duardin Fortalezas Khazalitas** amigas.",
+   "**Efecto:** Durante el resto de la ronda de batalla:",
+   "• Suma 1 a las tiradas para herir de los ataques de combate de los blancos.",
+   "• Si un blanco es **Infantería Grimmdron**, tiene **Atacar primero** si ha cargado en el mismo turno.",
+   "No puedes usar ninguna otra habilidad de **Voto Ancestral** durante el resto de la ronda de batalla."
+  ],
+  "f1c8a6a488": [
+   "**Declara:** Elige un **Héroe Fortalezas Khazalitas** amigo para usar esta habilidad y luego elige una unidad de **Fortalezas Khazalitas no Héroe** amiga visible completamente a 12\" o menos de ese **Héroe** como blanco.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, el blanco tiene 1 **marca de agravio** adicional."
+  ],
+  "a6818316c2": [
+   "**Declara:** Toma como blanco hasta 3 unidades **Duardin Fortalezas Khazalitas** amigas.",
+   "**Efecto:** Durante el resto de la ronda de batalla, mientras un blanco no haya usado una habilidad de **Carga** en esta ronda de batalla, resta 1 al atributo Perforar de las armas de combate usadas en ataques que tomen como blanco a esa unidad.",
+   "No puedes usar ninguna otra habilidad de **Voto Ancestral** durante el resto de la ronda de batalla."
+  ],
+  "b2eb8f3ddf": [
+   "**Efecto:** Mientras al menos la mitad de las miniaturas de una unidad de **Duardin Fortalezas Khazalitas** hayan muerto, suma 1 al atributo Ataques de sus armas de combate.",
+   "**Nota de los diseñadores**: Las miniaturas muertas y devueltas a la unidad no cuentan como muertas a efectos de esta habilidad."
+  ],
+  "4762b131a4": [
+   "**Efecto:** Durante el resto de la ronda de batalla:",
+   "• Suma 1 a las tiradas de lanzamiento y a las tiradas de cántico de las unidades de **Fortalezas Khazalitas** amigas.",
+   "• Mientras estén completamente a 12\" o menos de un **Mago Fortalezas Khazalitas** o **Sacerdote** amigo, las unidades de **Fortalezas Khazalitas** amigas tienen **Salvaguarda** (4+) contra los puntos de daño infligidos por habilidades de **Hechizo**, habilidades de **Plegaria** y habilidades usadas por **Manifestaciones**.",
+   "No puedes usar ninguna otra habilidad de **Voto Ancestral** durante el resto de la ronda de batalla."
+  ],
+  "ff91d7ae83": [
+   "**Efecto:** Si esa unidad está a más de 6\" de todas las demás unidades amigas, puedes repetir la tirada que determina cuánto puede mover."
+  ],
+  "9962817fe7": [
+   "**Efecto:** Resta 1 a las tiradas para impactar de los ataques de disparo que tomen como blanco a unidades de **Fortalezas Khazalitas** amigas mientras estén completamente dentro de territorio amigo o mientras todas las miniaturas de la unidad estén disputando un objetivo que controles."
+  ],
+  "cee9b7bd98": [
+   "**Efecto:** Mientras una unidad enemiga esté trabada con una unidad de **Fortalezas Khazalitas** amiga, resta 1 al número de pulgadas que esa unidad enemiga puede mover cuando haga un movimiento de agruparse, hasta un mínimo de 1\"."
+  ],
+  "9dc4042fbd": [
+   "**Efecto:** Resta 3 a las puntuaciones de control de las unidades enemigas mientras estén trabadas con alguna unidad de **Fortalezas Khazalitas** amiga."
+  ],
+  "884d81912b": [
+   "**Efecto:** Si esta unidad no es un **Sacerdote**, tiene **Mago** (1). Si esta unidad ya tiene **Mago** (1), en su lugar tiene **Mago** (2). Además, las **Manifestaciones** enemigas tienen **Atacar último** mientras estén a 12\" o menos de esta unidad."
+  ],
+  "61485890e5": [
+   "**Efecto:** Cada vez que una unidad de **Fortalezas Khazalitas** amiga visible completamente a 12\" o menos de esta unidad use la orden ‘Reagruparse’, puedes hacer 3 tiradas de reagrupamiento de 1D6 adicionales."
+  ],
+  "e099c455ad": [
+   "**Efecto:** Si los ataques efectuados con las armas de esta unidad que no sean de **Acompañante** asignaron algún punto de daño a una unidad enemiga este turno y esa unidad enemiga ha sido eliminada, da a esta unidad una **ficha de venganza**, hasta un máximo de 3. Hasta el final del siguiente turno, suma 1 al atributo Ataques de las armas de combate de esta unidad que no sean de **Acompañante** por cada **ficha de venganza** que tenga."
+  ],
+  "6973bd7f40": [
+   "**Declara:** Elige 1 de las armas de combate de esta unidad que no sea de **Acompañante** como **arma rúnica**. Esta unidad puede usar esta habilidad aunque esté en la reserva.",
+   "**Efecto:** Suma 1 al atributo Perforar del **arma rúnica** durante el resto de la batalla. Después, elige 1 de las siguientes opciones:",
+   "**Golpear una Runa**: Tira un dado. Con 3+, suma también 1 al atributo Ataques del **arma rúnica** durante el resto de la batalla.",
+   "**Golpear Repetidamente una Runa**: Tira un dado. Con 5+, suma también 1 al atributo Ataques y al atributo Daño del **arma rúnica** durante el resto de la batalla."
+  ],
+  "2499af6250": [
+   "**Efecto:** Resta 1 a las tiradas para impactar de los ataques que tomen como blanco a esta unidad si no ha cargado este turno."
+  ],
+  "ea5cc3b3d3": [
+   "**Declara:** Toma como blanco un objetivo a 12\" o menos de esta unidad.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, suma 5 a las puntuaciones de control de las unidades de **Fortalezas Khazalitas** amigas mientras estén disputando el blanco."
+  ],
+  "e31f6a1768": [
+   "**Efecto:** Después de que se haya resuelto esa habilidad de **Combatir**, si esa habilidad de **Combatir** mató alguna miniatura enemiga, puedes elegir un **Sacerdote Fortalezas Khazalitas** amigo visible completamente a 12\" o menos de esta unidad. Da a ese **Sacerdote** 1D3 puntos de ritual."
+  ],
+  "151dbb077e": [
+   "**Efecto:** Gasta 1 **dados de rabia**. Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7. Después, durante el resto del turno:",
+   "• Suma **X**\" al atributo Alcance y **X** al atributo Ataques de las armas a distancia de **Acompañante** de esta unidad, donde X es igual a tu **nivel de furia**.",
+   "• Las armas a distancia de **Acompañante** de esta unidad tienen **A bocajarro**."
+  ],
+  "dfe64ac853": [
+   "**Efecto:** Resta 1 al atributo Perforar de las armas usadas en ataques que tomen como blanco a esta unidad."
+  ],
+  "b5deac8ec2": [
+   "**Declara:** Elige un **Mago Fortalezas Khazalitas** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, resta 1 al atributo Ataques de las armas de combate usadas por unidades enemigas mientras estén a 6\" o menos del lanzador."
+  ],
+  "a7638c9cbc": [
+   "**Declara:** Elige un **Mago Fortalezas Khazalitas** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, puedes repetir las tiradas de carga de las unidades de **Fortalezas Khazalitas** amigas mientras estén completamente a 12\" o menos del lanzador."
+  ],
+  "0704881c57": [
+   "**Declara:** Elige un **Mago Fortalezas Khazalitas** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Inflige 1D3 daños mortales a cada unidad enemiga visible a 12\" o menos del lanzador."
+  ],
+  "7285ff7afc": [
+   "**Declara:** Elige un **Mago Fortalezas Khazalitas** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, suma 1 al atributo Perforar de las armas de combate usadas por unidades de **Fortalezas Khazalitas** amigas mientras estén a 3\" o menos del lanzador."
+  ],
+  "d89b139458": [
+   "**Declara:** Elige un **Mago Fortalezas Khazalitas** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, mientras estén completamente a 12\" o menos del lanzador, las unidades de **Fortalezas Khazalitas** amigas no son visibles para las unidades enemigas que estén a más de 12\" de ellas."
+  ],
+  "2546ed00e5": [
+   "**Declara:** Elige un **Mago Fortalezas Khazalitas** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, mientras estén a 12\" o menos del lanzador, los ataques efectuados por unidades enemigas no pueden lograr impactos críticos (trátalos como impactos normales)."
+  ],
+  "802ab9d6e6": [
+   "**Declara:** Elige un **Sacerdote Fortalezas Khazalitas** amigo para entonar esta plegaria, toma como blanco una unidad de **Fortalezas Khazalitas** amiga visible completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Si la tirada de cántico fue 8+, puedes tomar como segundo blanco otra unidad que pueda ser elegida. Resta 1 a las tiradas para herir de los ataques que tomen como blanco a esas unidades amigas hasta el inicio de tu siguiente turno."
+  ],
+  "adac625f1b": [
+   "**Declara:** Elige un **Sacerdote Fortalezas Khazalitas** amigo para entonar esta plegaria y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, las unidades enemigas y las **Manifestaciones** enemigas no pueden situarse a 12\" o menos del orador. Si la tirada de cántico fue de 9+, en su lugar las unidades enemigas y las **Manifestaciones** enemigas no pueden situarse a 18\" o menos del orador."
+  ],
+  "aa6f5b4c55": [
+   "**Declara:** Elige un **Sacerdote Fortalezas Khazalitas** amigo para entonar esta plegaria, toma como blanco una unidad enemiga visible a 18\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, cada vez que el blanco use una habilidad **Básica**, después de que se haya resuelto esa habilidad, inflige 1 daño mortal al blanco o, si la tirada de cántico fue de 10+, inflige 1D3 daños mortales al blanco en su lugar."
+  ],
+  "50fc8ae472": [
+   "**Declara:** Elige un **Sacerdote Fyreslayers** amigo para entonar esta plegaria, toma como blanco un **Monstruo Fyreslayers** amigo visible completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, si la habilidad ‘Sangre Volcánica’ del blanco infligió algún punto de daño a una unidad enemiga, después de que se haya resuelto la secuencia de daño, inflige 3 daños mortales a esa unidad enemiga. Si la tirada de cántico fue de 6+, inflige 1D3+3 daños mortales en su lugar."
+  ],
+  "6b99342efe": [
+   "**Declara:** Elige un **Sacerdote Grimmdron** amigo para entonar esta plegaria, toma como blanco una unidad de **Grimmdron** amiga visible completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Si la tirada de cántico fue 6+, puedes tomar como segundo blanco otra unidad que pueda ser elegida. Hasta el inicio de tu siguiente turno:",
+   "• Si el blanco es un **Monstruo**, cada vez que su habilidad ‘Sangre Volcánica’ fuera a infligir 1 daño mortal a una unidad enemiga, inflige 1D3 daños mortales en su lugar.",
+   "• Si el blanco es una unidad que no es **Monstruo**, cada vez que hagas una tirada de salvación sin modificar de 1 contra un ataque de combate que tome como blanco a esa unidad, inflige 1 daño mortal a la unidad atacante después de que se haya resuelto la habilidad de **Combatir**."
+  ],
+  "771e973ed8": [
+   "**Declara:** Elige un **Sacerdote Grimmdron** amigo para entonar esta plegaria, toma como blanco una unidad de **Grimmdron** amiga visible completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Suma 1 a las tiradas para impactar de los ataques de combate del blanco, incluidos los efectuados con armas de **Acompañante**, hasta el inicio de tu siguiente turno.",
+   "Además, si la tirada de cántico fue de 8+, suma 1 al atributo Ataques de las armas de combate del blanco, incluidas las armas de **Acompañante**, hasta el inicio de tu siguiente turno."
+  ],
+  "1d1d706945": [
+   "**Declara:** Elige un **Sacerdote Fyreslayers** amigo para entonar esta plegaria, toma como blanco una unidad de **Fyreslayers** amiga visible completamente a 12\" o menos de él que no haya sido situada este turno y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** El blanco puede usar la habilidad ‘Movimiento normal’ como si fuera tu fase de movimiento. Si la tirada de cántico fue 10+, puedes tomar como segundo blanco otra unidad que pueda ser elegida."
+  ],
+  "7332661c9d": [
+   "**Declara:** Elige un **Sacerdote Fyreslayers** amigo para entonar esta plegaria, toma como blanco una unidad de **Fyreslayers** amiga visible completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Suma 1 a las tiradas para impactar de los ataques de combate del blanco, incluidos los efectuados con armas de **Acompañante**, hasta el inicio de tu siguiente turno.",
+   "Además, si la tirada de cántico fue de 8+, suma 2 al atributo Ataques de las armas de **Acompañante** del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "7ccc341db7": [
+   "**Declara:** Elige un **Sacerdote Grimmdron** amigo para entonar esta plegaria, toma como blanco una unidad **Grimmdron** amiga visible que no haya sido situada este turno y que esté completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Si la tirada de cántico fue 10+, puedes tomar como segundo blanco otra unidad que pueda ser elegida. Cada blanco puede usar la habilidad ‘Movimiento normal’ o ‘Retirarse’ como si fuera tu fase de movimiento."
+  ],
+  "b135c1fe92": [
+   "**Declara:** Si no hay ningún **Muro de Fuego Rúnico** amigo en el campo de batalla, elige un **Sacerdote Grimmdron** amigo para entonar esta plegaria y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Sitúa un **Muro de Fuego Rúnico** completamente a 12\" o menos del orador y visible para él."
+  ],
+  "70c59da587": [
+   "**Declara:** Si no hay ningún **Infernoth Fundido** amigo en el campo de batalla, elige un **Sacerdote Grimmdron** amigo para entonar esta plegaria y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Sitúa un **Infernoth Fundido** completamente a 12\" o menos del orador, visible para él y a más de 9\" de todas las unidades enemigas."
+  ],
+  "76a31e3eeb": [
+   "**Declara:** Si no hay ningún **Escupellamas Zharrgron** amigo en el campo de batalla, elige un **Sacerdote Grimmdron** amigo para entonar esta plegaria y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Sitúa un **Escupellamas Zharrgron** completamente a 12\" o menos del orador y visible para él."
+  ]
+ },
+ "weapons": {
+  "Brazier Axe": "Hacha brasero",
+  "Latchkey Grandaxe": "Gran hacha llave",
+  "Roaring Fyrestream": "Torrente de fuego rugiente",
+  "Magmadroth’s Maw, Claws and Horns": "Fauces, garras y cuernos de Magmadroth",
+  "Brazier Staff": "Báculo brasero",
+  "Latch-axe": "Hacha llave",
+  "Ancestral Weapons": "Armas ancestrales",
+  "Ancestral Battle-axe": "Hacha de batalla ancestral",
+  "Doomseeker Weapons": "Armas de Buscaperdición",
+  "Zangrom-Thaz": "Zangrom-Thaz",
+  "Fyre-rune Hammers": "Martillos de runas ígneas",
+  "Fyrestorm Greataxe": "Gran hacha de tormenta ígnea",
+  "Forge-spark Lightning": "Relámpago de chispa de forja",
+  "Bharadreng": "Bharadreng",
+  "Karak War Council’s Armoury": "Arsenal del Consejo de Guerra del Karak",
+  "Azangrom": "Azangrom",
+  "Ormyr’s Double-bladed Axe and Punchblade": "Hacha de doble filo y hoja de puño de Ormyr",
+  "Ashtongue’s Maw and Claws": "Fauces y garras de Lengua de Ceniza",
+  "Runic Forgehammers": "Martillos de forja rúnicos",
+  "Grudgehammer and Runic Axe": "Martillo de agravios y hacha rúnica",
+  "Thrynn’s Runeweapons": "Armas rúnicas de Thrynn",
+  "Magmadroth’s Blazing Maw": "Fauces abrasadoras de Magmadroth",
+  "Magmadroth’s Claws and Horns": "Garras y cuernos de Magmadroth",
+  "Magmapike": "Pico de magma",
+  "Thrundok Rifle": "Rifle Thrundok",
+  "Rifle Butt": "Culata de rifle",
+  "Thrundrin Shotcannon": "Escopeta Thrundrin",
+  "Shotcannon Butt": "Culata de escopeta",
+  "Kromdron Weapon": "Arma Kromdron",
+  "Gazulite Great Hammer": "Gran martillo gazulita",
+  "Valayan Great Axe": "Gran hacha de Valaya",
+  "Broadaxe or Flamestrike Poleaxe": "Hacha ancha o hacha de asta de golpe ígneo",
+  "Oathkeeper Shot": "Bala Guardajuramentos",
+  "Oathkeeper Crew Tools": "Herramientas de dotación Guardajuramentos",
+  "Stonebreaker Shot": "Proyectil rompepiedras",
+  "Stonebreaker Crew Tools": "Herramientas de dotación rompepiedras",
+  "Valayan Rune Axe": "Hacha rúnica de Valaya",
+  "Valayan Runic Halberd": "Alabarda rúnica de Valaya",
+  "Fyresteel Weapons": "Armas de acero ígneo",
+  "Vulkyn Weapons": "Armas Vulkyn",
+  "Kyndledroth’s Fangs": "Colmillos de Prendedroth",
+  "Emberteeth": "Dientes de Brasa"
+ },
+ "gear": {
+  "4e302af464": [
+   "• Ormyr está armado con el Hacha de doble filo y la Hoja de puño de Ormyr.",
+   "• Lengua de Ceniza está armado con Fauces y garras de Lengua de Ceniza."
+  ],
+  "0aa1797c17": [
+   "Cada miniatura de esta unidad está armada con Armas Vulkyn.",
+   "• 1/9 de las miniaturas es un Prendedroth y debe sustituir sus armas por Colmillos de Prendedroth.",
+   "• El campeón es un Padre de las Runas de Vulkyn y no puede sustituir sus armas."
+  ],
+  "31a558595d": [
+   "Cada miniatura de esta unidad está armada con Armas Vulkyn.",
+   "• 1/9 de las miniaturas es un Prendedroth y debe sustituir sus armas por Dientes de Brasa.",
+   "• El campeón es un Padre de las Runas de Vulkyn y no puede sustituir sus armas."
+  ]
+ },
+ "when": {
+  "Reaction: You declared a FIGHT ability for this unit or a HERO GRIMMDRON INFANTRY unit within 3\" of this unit": "Reacción: Has declarado una habilidad de Combatir con esta unidad o con un Héroe de Infantería Grimmdron a 3\" o menos de esta unidad",
+  "Once Per Turn (Army), Reaction: You declared a MOVE ability for this unit in your movement phase": "Una vez por turno (ejército), Reacción: Has declarado una habilidad de Movimiento con esta unidad en tu fase de movimiento",
+  "Reaction: You declared a SPELL ability from the ‘Reverberations of the Runes’ or the ‘Resonance of the Runes’ for this unit": "Reacción: Has declarado con esta unidad una habilidad de Hechizo de ‘Reverberaciones de las Runas’ o de ‘Resonancia de las Runas’",
+  "Once Per Turn (Army), Reaction: You declared a FIGHT ability for this unit or a HERO KROMDRON INFANTRY unit within 3\" of and visible to this unit": "Una vez por turno (ejército), Reacción: Has declarado una habilidad de Combatir con esta unidad o con un Héroe de Infantería Kromdron a 3\" o menos de esta unidad y visible para ella",
+  "Once Per Turn (Army), Reaction: You declared a RUN or CHARGE ability for a KHAZALITE HOLDS unit": "Una vez por turno (ejército), Reacción: Has declarado una habilidad de Correr o de Carga con una unidad de Fortalezas Khazalitas"
+ }
+}

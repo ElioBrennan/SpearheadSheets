@@ -1,0 +1,493 @@
+{
+ "names": {
+  "musicians, play!": "¡Músicos, Tocad!",
+  "countless servants": "Incontables Sirvientes",
+  "insular contemplations": "Cavilaciones Aisladas",
+  "banishing liturgy": "Liturgia de Destierro",
+  "code of honour": "Código de Honor",
+  "vassals, to arms!": "¡Vasallos, a las Armas!",
+  "necromantic limits": "Límites Nigrománticos",
+  "ferocious hunger": "Hambre Feroz",
+  "a majestic menagerie": "Un Zoológico Majestuoso",
+  "wicked predator": "Depredador Malvado",
+  "for the kingdom!": "¡Por el Reino!",
+  "monstrous hunger": "Hambre Monstruosa",
+  "draconic terror": "Terror Dracónico",
+  "lord of the marches": "Señor de las Marcas",
+  "trespassers!": "¡Intrusos!",
+  "defenders of the kingdom": "Defensores del Reino",
+  "blessed blood": "Sangre Bendita",
+  "knightly exemplar": "Ejemplo de Caballería",
+  "on winged steeds": "Sobre Corceles Alados",
+  "mind-shattering cacophony": "Cacofonía Destrozamentes",
+  "arrest those miscreants!": "¡Arrestad a Esos Bribones!",
+  "accusations of regicide": "Acusaciones de Regicidio",
+  "be mine eyes": "Sed Mis Ojos",
+  "winged reconnoitrer": "Explorador Alado",
+  "sir felgryn is abroad!": "¡Sir Felgryn Está de Ronda!",
+  "the king’s entreaty": "La Súplica del Rey",
+  "infected": "Infectada",
+  "utter contempt": "Desprecio Absoluto",
+  "the staff of power": "El Báculo de Poder",
+  "hand of dust": "Mano de Polvo",
+  "invocation of nagash": "Invocación de Nagash",
+  "supreme lord of the undead": "Señor Supremo de los No Muertos",
+  "executioner’s entourage": "Séquito del Verdugo",
+  "off with their head!": "¡Que le Corten la Cabeza!",
+  "the one true king": "El Único Rey Verdadero",
+  "epicentre of delusion": "Epicentro del Delirio",
+  "glimpse of delusion": "Atisbo del Delirio",
+  "shroudcage fragment": "Fragmento de la Jaula Amortajada",
+  "executioner and enforcer": "Verdugo y Ejecutor",
+  "heads on pikes": "Cabezas en Picas",
+  "to our liege!": "¡Por Nuestro Señor!",
+  "royal approval": "Aprobación Real",
+  "holy blades of bone": "Filo Sagrado de Hueso",
+  "royal bodyguard": "Escolta Real",
+  "elite guardians": "Guardianes de Élite",
+  "predator knights": "Caballeros Depredadores",
+  "hunter’s instincts": "Instintos de Cazador",
+  "shriek of terror": "Chillido de Terror",
+  "on rotten wings": "Sobre Alas Podridas",
+  "soaring terror": "Terror Planeador",
+  "victory feast": "Festín de la Victoria",
+  "the howling saint": "El Santo Aullante",
+  "a kingdom deluded": "Un Reino Engañado",
+  "a splendid pageant": "Un Desfile Espléndido",
+  "a glorious banquet": "Un Banquete Glorioso",
+  "royal blood": "Sangre Real",
+  "summon loyal subjects": "Convocar a Súbditos Leales",
+  "muster guard": "Convocar a la Guardia",
+  "feeding frenzy": "Alimentación Enajenada",
+  "sound the charge": "Toque de Carga",
+  "raise the banners": "Alzad los Estandartes",
+  "like snapping hounds": "Como Sabuesos Mordedores",
+  "indulge, my pretties": "Daos el Gusto, Preciosos Míos",
+  "fool’s cap": "Gorro de bufón",
+  "flayed flags": "Banderas desolladas",
+  "ring of nightmarish visions": "Anillo de visiones pesadillescas",
+  "cruel taskmaster": "Capataz cruel",
+  "savage beyond reason": "Salvaje sin razón",
+  "stronger in madness": "La locura fortalece",
+  "charnel vestments": "Vestiduras occisas",
+  "the grisly pennant": "La guirnalda lúgubre",
+  "the splintered femur": "El fémur astillado",
+  "homage and fealty": "Rendir homenaje y lealtad",
+  "defenders of chivalry": "Defensores de la caballería",
+  "loyal squires": "Escuderos leales",
+  "charnel feast": "Festín Macabro",
+  "deranged transformation": "Transformación Desquiciada",
+  "miasma of madness": "Miasma de Locura",
+  "excommunication!": "¡Excomunión!",
+  "charnel conviction": "Convicción Macabra",
+  "the summerking’s favour": "El Favor del Rey del Verano",
+  "summon cadaverous barricade": "Invocar Barricada Cadavérica",
+  "summon corpsemare stampede": "Invocar Estampida de Corceles Cadavéricos",
+  "summon chalice of ushoran": "Invocar Cáliz de Ushoran"
+ },
+ "abilities": {
+  "277341633f": [
+   "**Efecto:** Mientras creas en este **Delirio**, resta 1 a las tiradas para impactar de los ataques de disparo que tomen como blanco a unidades de **Cortes Comecarne** amigas mientras estén completamente a 12\" o menos de un **Héroe Cortes Comecarne** amigo."
+  ],
+  "c37fa77c08": [
+   "**Declara:** Toma como blanco una unidad de **Siervos** o **Caballeros** amiga completamente a 12\" o menos de esta unidad.",
+   "**Efecto:**",
+   "• Si el blanco es una unidad de **Siervos**, puedes devolver hasta 3 miniaturas muertas a esa unidad.",
+   "• Si el blanco es una unidad de **Caballeros**, puedes devolver 1 miniatura muerta a esa unidad."
+  ],
+  "e7cd0e60bc": [
+   "**Efecto:** Mientras esta unidad esté a más de 6\" de todas las unidades enemigas, suma 1 a las tiradas de cántico de esta unidad."
+  ],
+  "331f1a1c53": [
+   "**Efecto:** Mientras creas en este **Delirio**:",
+   "Suma 2 a las tiradas de destierro de las unidades de **Cortes Comecarne** amigas.",
+   "Las unidades de **Cortes Comecarne** amigas tienen **Salvaguarda** (4+) contra los puntos de daño infligidos por habilidades de **Hechizo**, habilidades de **Plegaria** y habilidades usadas por **Manifestaciones**."
+  ],
+  "ef4be8b202": [
+   "**Efecto:** Mientras creas en este **Delirio**, suma 1 al atributo Daño de las armas de combate usadas por **Héroes Cortes Comecarne no Únicos** amigos en los ataques que tomen como blanco a un **Héroe** enemigo."
+  ],
+  "5ae2602c99": [
+   "**Efecto:** Toma como blanco una unidad de **Siervos** amiga que no haya usado una habilidad de **Combatir** este turno y esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad. Si es elegido para ello, suma 1 a las tiradas para herir de los ataques del blanco durante el resto del turno."
+  ],
+  "55c9e1d4a2": [
+   "**Efecto:** Las **Garras Esqueléticas de Espiriterror** de esta unidad tienen un atributo Ataques máximo de 10.",
+   "Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Garras Esqueléticas de Espiriterror** es 4."
+  ],
+  "036b0e3f15": [
+   "**Efecto:** Tira un dado. Con 3+, suma 1 a las tiradas para impactar de los ataques efectuados con las armas de combate de Acompañante de esta unidad durante el resto del turno."
+  ],
+  "0f86a59628": [
+   "**Efecto:** Mientras creas en este **Delirio**, suma 1 al atributo Ataques de las armas de combate de Acompañante usadas por unidades de **Cortes Comecarne** amigas mientras estén completamente a 12\" o menos de algún **Héroe Cortes Comecarne** amigo."
+  ],
+  "eeb74cb46d": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Por cada campeón, portaestandarte y músico de la unidad elegida como blanco, suma 1 al atributo Ataques de las **Garras Esqueléticas de Espiriterror** de esta unidad, hasta un máximo de 10, durante el resto de la fase. Esos ataques adicionales deben tomar como blanco a esa unidad enemiga."
+  ],
+  "0ee61bd70c": [
+   "**Efecto:** Las **Garras dracónicas** de esta unidad tienen un atributo Ataques máximo de 10.",
+   "Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Garras dracónicas** es 5."
+  ],
+  "e68ea143be": [
+   "**Efecto:** Mientras creas en este **Delirio**, suma 1 a las tiradas de carga de las unidades de **Caballeros** amigas y de los **Monstruos Cortes Comecarne** amigos mientras estén completamente a 12\" o menos de algún **Héroe Cortes Comecarne** amigo.",
+   "En su lugar, suma 2 a las tiradas de carga de las unidades de **Caballeros** amigas y de los **Monstruos Cortes Comecarne** amigos mientras estén completamente a 12\" o menos de algún **Rey Necrófago Abominable en Dragón Zombi Real** amigo."
+  ],
+  "f39c1cdbaf": [
+   "**Efecto:** Mientras estén completamente a 12\" o menos de esta unidad, los **Monstruos Cortes Comecarne no Héroe** amigos pueden usar habilidades de **Carga** aunque hayan usado una habilidad de **Correr** en el mismo turno."
+  ],
+  "6c874bd8fe": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Si el resultado supera el atributo Control del blanco, el blanco no puede usar órdenes durante el resto del turno."
+  ],
+  "e5bbe03735": [
+   "**Declara:** Toma como blanco a esta unidad y hasta 2 unidades de **Cortes Comecarne** amigas del regimiento de esta unidad que no hayan sido desplegadas.",
+   "**Efecto:** Sitúa las unidades elegidas como blancos en la reserva **patrullando las fronteras**. Ahora se consideran desplegadas."
+  ],
+  "11f9e0c39d": [
+   "**Declara:** Elige a esta unidad si está **patrullando las fronteras** y luego elige una unidad enemiga como blanco.",
+   "**Efecto:** Sitúa esta unidad a más de 6\" del blanco y a más de 9\" de todas las demás unidades enemigas. Después, sitúa las unidades que estuvieran **patrullando las fronteras** con esta unidad completamente a 12\" o menos de esta unidad y a más de 9\" de todas las unidades enemigas."
+  ],
+  "142a6fa90c": [
+   "**Efecto:** Mientras creas en este **Delirio** y esta unidad esté en el campo de batalla, suma 1 a las tiradas de carga de las unidades de **Cortes Comecarne** amigas mientras estén completamente a 12\" o menos de un **Héroe Cortes Comecarne** amigo. En su lugar, suma 2 a las tiradas de carga si además han sido situadas en el mismo turno.",
+   "Al usar la habilidad ‘Un Reino Engañado’, puedes elegir este **Delirio** aunque esta unidad esté **patrullando las fronteras**."
+  ],
+  "f809dcec8d": [
+   "**Efecto:** **Cura (1D3)** a esta unidad."
+  ],
+  "33539c75c7": [
+   "**Efecto:** Toma como blanco una unidad de **Horrores de la Cripta** amiga que no haya usado una habilidad de **Combatir** este turno y esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad. Si es elegido para ello, suma 1 a las tiradas para impactar de los ataques del blanco durante el resto del turno."
+  ],
+  "4468489941": [
+   "**Declara:** Toma como blanco una unidad de **Desolladores de la Cripta** amiga que haya usado la habilidad ‘¡Por Nuestro Señor!’ este turno y esté completamente a 9\" o menos de esta unidad.",
+   "**Efecto:** El blanco puede mover inmediatamente 1D3\", pero no puede terminar ese movimiento trabado."
+  ],
+  "833cc89eb5": [
+   "**Declara:** Toma como blanco una unidad enemiga a la que se hayan asignado puntos de daño este turno por ataques realizados con las **Chillido mortal penetrante** de esta unidad.",
+   "**Efecto:** Durante el resto del turno, suma 1 al atributo Daño de las armas a distancia usadas por unidades de **Desolladores de la Cripta** amigas en los ataques que tomen como blanco a esa unidad enemiga."
+  ],
+  "664bcc6d22": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 18\" o menos de ella.",
+   "**Efecto:** Tira un dado. Con 3+, hasta el inicio de tu siguiente turno, el blanco tiene **Atacar último** mientras esté trabado con algún **Héroe Cortes Comecarne** amigo y alguna unidad de **Siervos** o **Caballeros** amiga."
+  ],
+  "44f990b5b9": [
+   "**Efecto:** Mientras creas en este **Delirio**, suma 1 al atributo Daño de las armas de combate usadas por unidades de **Siervos** y **Caballeros** amigas mientras estén completamente a 12\" o menos de algún **Héroe Cortes Comecarne** amigo al que se haya asignado algún punto de daño en el mismo turno."
+  ],
+  "5c60f1a4f3": [
+   "**Declara:** El **Grype** de esta unidad es un marcador. Si el **Grype** de esta unidad no está junto a una unidad enemiga, toma como blanco una unidad enemiga a 18\" o menos de esta unidad y no trabada.",
+   "**Efecto:** Sitúa al **Grype** de esta unidad junto al blanco. Si el blanco es eliminado mientras **Grype** de esta unidad está junto a él, retira a **Grype** de esta unidad del campo de batalla."
+  ],
+  "cf3865da8e": [
+   "**Efecto:** Mientras el **Grype** de esta unidad esté junto a una unidad enemiga, no se pueden hacer tiradas de salvaguarda contra los puntos de daño infligidos a esa unidad enemiga por ataques de combate efectuados por esta unidad y por unidades de **Siervos** amigas."
+  ],
+  "a1feb84129": [
+   "**Efecto:** Mientras creas en este **Delirio**, resta 10 a las puntuaciones de control de las unidades enemigas mientras estén trabadas con alguna unidad de **Siervos** amiga, algún **Monstruo Cortes Comecarne no Héroe** amigo o alguna unidad de **Bestia** amiga."
+  ],
+  "2a5b2f80aa": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 6\" o menos de ella.",
+   "**Efecto:** Tira un dado. Con 3+, tu oponente debe decidir si el blanco acepta o rechaza la súplica de esta unidad.",
+   "**Aceptar:** El blanco tiene la clave **Infectada** durante el resto de la batalla.",
+   "**Rechazar:** El blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "8cf22ddf9e": [
+   "**Efecto:** Tira un dado. Con 5+:",
+   "• Si declaró una orden, esa orden no tiene efecto, sigue contando como usada y los puntos de mando gastados para usarla se pierden igualmente.",
+   "• Si declaró una habilidad de **Hechizo** o **Plegaria**, ese hechizo o plegaria falla.",
+   "Esta reacción puede usarse más de una vez por fase, pero solo una vez por cada orden, habilidad de **Hechizo** o habilidad de **Plegaria**.",
+   "Esta unidad puede usar esta habilidad aunque haya sido eliminada."
+  ],
+  "e2bfcaec67": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, resta 3 a su nivel de poder."
+  ],
+  "3d391d771b": [
+   "**Efecto:** Esta unidad ignora los efectos de las habilidades de **Delirio**."
+  ],
+  "4b5c978ef6": [
+   "**Efecto:** Suma 2 a las tiradas de lanzamiento de esta unidad mientras no haya fallado estrepitosamente el lanzamiento de ningún hechizo este turno. Si esta unidad falla estrepitosamente el lanzamiento de un hechizo, ignora la restricción que le impediría lanzar más hechizos este turno."
+  ],
+  "5f7e44a808": [
+   "**Declara:** Toma como blanco un **Héroe** o **Monstruo** enemigo visible trabada con esta unidad.",
+   "**Efecto:** Esconde un dado en una de tus manos o debajo de uno de dos recipientes adecuados. Tu oponente debe elegir una de tus manos o recipientes. Si elige el que esconde el dado, esta habilidad no tiene efecto. Si elige el que está vacío, el blanco es eliminado automáticamente."
+  ],
+  "bc767fa00e": [
+   "**Declara:** Esta unidad puede lanzar este hechizo más de una vez por fase. Toma como blanco una unidad visible completamente a 18\" o menos de esta unidad que no haya sido ya blanco de este hechizo este turno y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Si el blanco es una unidad enemiga, inflígele 1D3 daños mortales. Si el blanco es una unidad de **Muerte** amiga, elige 1 de los siguientes efectos:",
+   "• Devuelve a la unidad elegida como blanco una cantidad de miniaturas muertas con un atributo Salud combinado de hasta 3.",
+   "• El blanco tiene **Salvaguarda** (5+) hasta el inicio de tu siguiente turno."
+  ],
+  "aab3508cb7": [
+   "**Declara:** Toma como blanco una unidad de **Muerte no Héroe no Única** amiga que haya sido eliminada.",
+   "**Efecto:** Sitúa una unidad sustituta idéntica al blanco completamente a 12\" o menos de esta unidad y a más de 9\" de todas las unidades enemigas."
+  ],
+  "c01c73023c": [
+   "**Efecto:** Toma como blanco una unidad de **Siervos** amiga que no haya usado una habilidad de **Combatir** este turno y esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad. Si es elegido para ello, las armas de combate del blanco tienen Crít. (2 Impactos) durante el resto del turno."
+  ],
+  "7d5e82bf39": [
+   "**Efecto:** Inmediatamente después de que se haya resuelto esa habilidad de **Combatir**, toma como blanco un **Héroe de Infantería** enemigo trabado con esta unidad. Tira 2D6. Si el resultado supera el atributo Salud del blanco, este es eliminado automáticamente."
+  ],
+  "51e6ed4eb9": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Garras monstruosas** es 4."
+  ],
+  "4bce57414c": [
+   "**Efecto:** Mientras creas en este **Delirio**:",
+   "• Suma 1 a las tiradas de correr y a las tiradas de carga de las unidades de **Cortes Comecarne** amigas.",
+   "• Resta 1 a las tiradas de correr y a las tiradas de carga de las unidades enemigas.",
+   "• Las armas de combate usadas por unidades de **Siervos** amigas tienen Anti Carga (+1 Perforar) mientras estén completamente dentro de territorio amigo y no hayan cargado en el mismo turno."
+  ],
+  "03e624d328": [
+   "**Efecto:** Cada vez que hagas una tirada de delirio, puedes sumar 1 o restar 1 a la tirada."
+  ],
+  "a8dd5e6fea": [
+   "**Declara:** Toma como blanco una miniatura enemiga visible a 18\" o menos de esta unidad, elige una unidad enemiga que sea visible para el blanco y esté dentro de su zona de combate como víctima y luego haz una tirada de lanzamiento de 2D6. Solo puedes elegir la unidad del blanco como víctima si esa unidad tiene 2 o más miniaturas.",
+   "**Efecto:** Elige 1 de las armas de combate del blanco. Resuelve inmediatamente los ataques de combate del blanco efectuados con esa arma contra la víctima."
+  ],
+  "6839f9ea70": [
+   "**Declara:** Toma como blanco hasta 3 unidades enemigas trabadas con esta unidad.",
+   "**Efecto:** Tira 1D6 por cada blanco. Si el resultado supera el atributo Control del blanco, el blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "6708a5d1b9": [
+   "**Declara:** Toma como blanco otra unidad **Infantería Cortes Comecarne** amiga dentro de la zona de combate de esta unidad.",
+   "**Efecto:** 1 miniatura de la unidad elegida como blanco muere automáticamente. Después, hasta el inicio de tu siguiente turno, ignora el primer punto de daño que se fuera a asignar a cada unidad de **Cortes Comecarne** amiga visible en cada fase mientras esté completamente a 12\" o menos de esta unidad."
+  ],
+  "93e05ee73b": [
+   "**Declara:** Si los ataques de combate de esta unidad asignaron algún punto de daño a un **Héroe** enemigo este turno y ese **Héroe** enemigo ha sido eliminado, toma como blanco un objetivo o elemento de terreno a 6\" o menos de esta unidad.",
+   "**Efecto:** Gasta 1 **dados de rabia**. Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7. Después, durante el resto del turno, resta 5 a las puntuaciones de control de las unidades enemigas mientras estén disputando el objetivo o elemento de terreno elegido."
+  ],
+  "201fd7ac3b": [
+   "**Efecto:** Si esta unidad no está trabada, retírala del campo de batalla y sitúala de nuevo completamente a 12\" o menos de un **Héroe Cortes Comecarne** amigo y a más de 9\" de todas las unidades enemigas."
+  ],
+  "b8b347d47b": [
+   "**Efecto:** Suma 1 al atributo Perforar de las armas de combate de esta unidad mientras esté completamente a 12\" o menos de algún **Noble** o **Abominable** amigo."
+  ],
+  "c9a37f7dcc": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira 2 dados por cada miniatura de esta unidad. Suma 2 a cada tirada si el blanco está **Caballería**. Inflige 1 daño mortal al blanco por cada 5+."
+  ],
+  "b710790ef7": [
+   "**Efecto:** Mientras algún **Héroe Cortes Comecarne no Monstruo** amigo esté completamente dentro de la zona de combate de esta unidad, tanto esta unidad como esos **Héroes** tienen **Salvaguarda** (5+)."
+  ],
+  "dd23657460": [
+   "**Efecto:** Si esta unidad está trabada con alguna unidad enemiga que haya cargado este turno, tira un dado. Con 3+, durante el resto del turno, esta unidad tiene **Atacar primero**, pero no se pueden hacer tiradas de salvaguarda por ella."
+  ],
+  "d47806768f": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Inflige 1D3 daños mortales al blanco. Después, esta unidad puede usar una habilidad de **Retirarse** como si fuera tu fase de movimiento. Esa habilidad de **Retirarse** no inflige daños mortales a esta unidad."
+  ],
+  "80caf5b706": [
+   "**Efecto:** Los **Monstruos** enemigos no pueden usar habilidades de **Acometida** mientras estén trabados con esta unidad.",
+   "Además, resta 1 al atributo Daño de las armas de combate usadas por **Monstruos** y **Bestias** enemigos mientras estén trabados con esta unidad."
+  ],
+  "6839b81743": [
+   "**Efecto:** Las Garras Esqueléticas de esta unidad tienen un atributo Ataques máximo de 10.",
+   "Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Garras esqueléticas** es 4."
+  ],
+  "93b9087494": [
+   "**Declara:** Toma como blanco una unidad de **Infantería** enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado por cada miniatura de la unidad blanco. Inflige 1 daño mortal al blanco por cada 6. Si esta habilidad asigna 3 o más puntos de daño al blanco, resta 1 a las tiradas para impactar de los ataques del blanco durante el resto del turno."
+  ],
+  "ad671d9b8e": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Por cada campeón, portaestandarte y músico de la unidad elegida como blanco, suma 1 al atributo Ataques de las **Garras esqueléticas** de esta unidad, hasta un máximo de 10, durante el resto de la fase. Esos ataques adicionales deben tomar como blanco a esa unidad enemiga."
+  ],
+  "0d051fcb5a": [
+   "**Efecto:** Retira esta unidad del campo de batalla y sitúala de nuevo en el campo de batalla a más de 9\" de todas las unidades enemigas."
+  ],
+  "85f3d9bd88": [
+   "**Efecto:** Si esta unidad ha cargado este turno, tira un dado. Con 3+, esta unidad puede mover 2D6\". Puede pasar a través de la zona de combate de unidades enemigas, pero debe terminar ese movimiento trabada. A continuación, designa una unidad enemiga sobre la que haya pasado esta unidad durante ese movimiento. Inflige 1D3 daños mortales a esa unidad enemiga."
+  ],
+  "27f0f5d770": [
+   "**Efecto:** Si esta unidad ha matado alguna miniatura este turno:",
+   "• **Cura (1D6)** a esta unidad.",
+   "• Si esta unidad está trabada, puede mover inmediatamente 10\". Puede mover a través de la zona de combate de unidades enemigas, pero debe terminar ese movimiento trabada con las unidades con las que ya estaba trabada al inicio del movimiento.",
+   "• Si esta unidad no está trabada, puede mover inmediatamente 10\", pero no puede terminar ese movimiento trabada."
+  ],
+  "cdeffe729d": [
+   "**Declara:** Toma como blanco un **Sacerdote Cortes Comecarne** amigo visible completamente a 18\" o menos de esta unidad.",
+   "**Efecto:** La próxima vez que el blanco use una habilidad de **Plegaria** esta fase:",
+   "• Al elegir los blancos de esa plegaria, puedes medir el alcance y la visibilidad desde esta unidad en vez de desde el orador.",
+   "• Suma 1 a la tirada de cántico de esa plegaria."
+  ],
+  "fb6057e0a7": [
+   "**Declara:** Debes usar esta habilidad al inicio de cada turno. Si es el primer turno de la batalla, elige un **Delirio** de estos atributos de batalla o, a menos que se especifique lo contrario, de la hoja de unidad de una unidad amiga del campo de batalla. Si no es el primer turno, haz una tirada de delirio de 1D6.",
+   "**Efecto:** Con una tirada de delirio de 1-2, debes elegir un **Delirio** distinto al que elegiste el turno anterior. Con 3-4, debes elegir el mismo Delirio que elegiste el turno anterior, aunque esté en la hoja de unidad de una unidad que haya sido eliminada. En tales casos, el efecto de ese **Delirio** se aplica como si la unidad no hubiera sido eliminada. Con 5-6, debes elegir un **Delirio** como hiciste en el primer turno. Durante el resto del turno, crees en el **Delirio** que hayas elegido."
+  ],
+  "4da12e2ea8": [
+   "**Efecto:** Mientras creas en este **Delirio**:",
+   "• Cada vez que una unidad de **Cortes Comecarne** amiga completamente a 12\" o menos de un **Héroe Cortes Comecarne** amigo use una habilidad de **Correr**, si sacas 1-3 al determinar la distancia que puede mover esa unidad, puedes usar un valor de 4 en su lugar.",
+   "• Mientras un **Héroe de Infantería Cortes Comecarne** amigo esté dentro de la zona de combate de una unidad de **Infantería Cortes Comecarne** amiga que tenga 5 o más miniaturas, ese **Héroe** no es visible para las unidades enemigas que estén a más de 6\"."
+  ],
+  "5886555750": [
+   "**Efecto:** Mientras creas en este **Delirio**, suma 1 a las tiradas para impactar de los ataques de combate efectuados por unidades de **Cortes Comecarne** amigas que hayan cargado en el mismo turno mientras estén completamente a 12\" o menos de algún **Héroe Cortes Comecarne** amigo."
+  ],
+  "65c3ffb4fb": [
+   "**Declara:** Toma como blanco cualquier cantidad de **Abominables** amigos.",
+   "**Efecto:** **Cura (1D3)** a cada blanco."
+  ],
+  "39760c74d4": [
+   "**Declara:** Elige un **Abominable** amigo para usar esta habilidad y luego elige una unidad de **Siervos** o **Caballeros** amiga que haya sido eliminada como blanco.",
+   "**Efecto:** Sitúa una unidad sustituta con la mitad de las miniaturas de la unidad elegida como blanco (redondeando hacia arriba) completamente a 6\" o menos de un borde del campo de batalla y a más de 9\" de todas las unidades enemigas."
+  ],
+  "b4bc6239c2": [
+   "**Declara:** Toma como blanco cualquier cantidad de **Nobles** amigos.",
+   "**Efecto:** Por cada blanco, elige 1 de las siguientes opciones:",
+   "• Devuelve hasta 3 miniaturas muertas a una unidad de **Siervos** amiga completamente a 12\" o menos de él.",
+   "• Devuelve 1 miniatura muerta a una unidad de **Caballeros** amiga completamente a 12\" o menos de él.",
+   "Esta habilidad no puede devolver miniaturas a la misma unidad más de una vez por turno."
+  ],
+  "fa81087025": [
+   "**Declara:** Toma como blanco un **Héroe Cortes Comecarne** amigo trabado.",
+   "**Efecto:** Durante el resto del turno, suma 1 al atributo Ataques de las armas de combate, incluidas las armas de Acompañante, usadas por unidades de **Cortes Comecarne** amigas mientras estén completamente a 12\" o menos del blanco."
+  ],
+  "106e61c636": [
+   "**Efecto:** Suma 1 al atributo Perforar de las armas de combate usadas por **Caballeros** amigos que hayan cargado en el mismo turno mientras estén completamente a 12\" o menos de algún **Héroe Cortes Comecarne** amigo."
+  ],
+  "32f71ee87b": [
+   "**Efecto:** Cada vez que otra habilidad devuelva al menos 1 miniatura muerta a una unidad amiga que no esté trabada, después de que se haya resuelto esa habilidad, si esa unidad es una unidad de **Siervos**, puedes devolverle 1 miniatura muerta adicional, y si es una unidad de **Caballeros**, tira un dado. Con 4+, puedes devolverle 1 miniatura muerta adicional."
+  ],
+  "dc552ab3d5": [
+   "**Declara:** Toma como blanco cada unidad de **Siervos** amiga trabada.",
+   "**Efecto:** Por cada blanco:",
+   "• Haz un movimiento de agruparse.",
+   "• Después, elige una unidad enemiga trabada con el blanco y haz una tirada de 1D3. Con 2+, inflige a esa unidad enemiga tantos daños mortales como el resultado."
+  ],
+  "26597d5fc9": [
+   "**Efecto:** Mientras un **Monstruo Cortes Comecarne no Héroe** o una **Bestia** amigos estén completamente a 12\" o menos de algún **Héroe Cortes Comecarne** amigo:",
+   "• Esa unidad que no es **Héroe** puede usar una habilidad de **Acometida** de su hoja de unidad aunque otro **Monstruo** amigo ya haya usado esa habilidad en el mismo turno.",
+   "• Si esa unidad que no es **Héroe** ha cargado en el mismo turno y la tirada de carga sin modificar fue de 9+, tiene **Atacar primero** durante el resto del turno."
+  ],
+  "ca2bfb0ef5": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 12\" o menos de ella.",
+   "**Efecto:** Gasta 1 **dados de rabia**. Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7.",
+   "Después, durante el resto del turno:",
+   "• Suma 1 a las tiradas de carga del blanco.",
+   "• Cada vez que el blanco use una habilidad de **Carga**, si es posible, debe terminar el movimiento de carga a 1/2\" o menos de esta unidad.",
+   "• Mientras el blanco esté trabado con esta unidad, resta 1 a las tiradas para impactar de los ataques de combate del blanco que no tomen como blanco a esta unidad."
+  ],
+  "0a3f89d846": [
+   "**Declara:** Toma como blanco un objetivo que no controles a 18\" o menos de esta unidad.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, al resolver la secuencia de daño de las unidades enemigas que disputen el objetivo elegido, tu oponente no puede gastar **dados de rabia** como parte de la habilidad ‘Luchar pese al dolor’"
+  ],
+  "dc1ed8baaa": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira una cantidad de dados igual a tu **nivel de furia**. Suma 1 a cada tirada si esta unidad ha cargado este turno. Inflige 1 daño mortal al blanco por cada 4+."
+  ],
+  "af1e46dd37": [
+   "**Declara:** Designa como blanco una unidad amiga que no sea **Héroe Cortes Comecarne** completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Durante el resto del turno, puedes repetir las tiradas de carga del blanco."
+  ],
+  "b03e1c6bfb": [
+   "**Efecto:** Suma 1 al atributo Ataques de las armas de combate de esta unidad, incluidas las armas de Acompañante, si no usó una habilidad de **Combatir** en el turno anterior. En su lugar, suma 2 al atributo Ataques de esas armas mientras esta unidad no haya usado una habilidad de **Combatir** esta batalla."
+  ],
+  "84bb4d961a": [
+   "**Efecto:** Ignora el primer punto de daño que se fuera a asignar a esta unidad en cada fase.",
+   "Además, salvo la habilidad de arma Acompañante, las habilidades de arma de los ataques de combate que tomen como blanco a esta unidad no tienen efecto."
+  ],
+  "b5c91454e2": [
+   "**Efecto:** Si esta unidad no es un **Sacerdote**, tiene **Sacerdote** (1). Si esta unidad ya es un **Sacerdote**, suma 1 a las tiradas de cántico de esta unidad. Si esta unidad es un **Mago**, no puede usar habilidades de **Hechizo** y habilidades de **Plegaria** en la misma fase."
+  ],
+  "96f6f8359c": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco una unidad enemiga trabada con ella.",
+   "**Efecto:** Tira un dado. Si el resultado es superior al atributo Control del blanco o es un 6, se aplican los siguientes efectos durante el resto del turno:",
+   "• Resta 1 a las tiradas para impactar de los ataques de combate del blanco.",
+   "• Suma 1 a las tiradas para impactar de los ataques de combate efectuados por unidades amigas que tomen como blanco a esa unidad enemiga."
+  ],
+  "4bc1b5b0c0": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira 1D3. Con 2+, elige 1 de las siguientes opciones:",
+   "• Inflige al blanco una cantidad de daños mortales igual al resultado.",
+   "• Resta 1 al nivel de poder del blanco, hasta un mínimo de 0, hasta el inicio de tu siguiente turno.",
+   "• Si el blanco es una **Manifestación**, es desterrada y retirada del juego."
+  ],
+  "1c5b57f540": [
+   "**Declara:** Si esta unidad es un **Caballero**, toma como blanco una unidad de **Siervos** amiga completamente a 12\" o menos de él. Si esta unidad es un **Siervo**, toma como blanco una unidad de **Caballeros** amiga completamente a 12\" o menos de ella.",
+   "**Efecto:** Durante el resto de la batalla, suma 1 a las tiradas de salvación de esta unidad y del blanco mientras estén a 3\" o menos de distancia y sean visibles entre sí."
+  ],
+  "d8721c048a": [
+   "**Efecto:** Mientras tu **nivel de furia** sea 7, suma 1 al atributo Perforar de las armas de combate de esta unidad."
+  ],
+  "374b2f7748": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con un **Cortesano Varghulf** amigo.",
+   "**Efecto:** Durante el resto de la fase:",
+   "• Suma 2 a las tiradas de carga de esta unidad.",
+   "• Si esta unidad usa una habilidad de **Carga**, debe terminar el movimiento de carga trabada con el blanco."
+  ],
+  "b872a098b7": [
+   "**Declara:** Elige un **Mago Cortes Comecarne** amigo para lanzar este hechizo y elige una unidad enemiga visible a 18\" o menos de él como blanco. También puedes elegir una unidad de **Siervos** amiga a 6\" o menos del blanco como tropas alzadas. A continuación, haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Inflige 1D3 daños mortales al blanco. Por cada punto de daño asignado al blanco por esta habilidad, puedes devolver 1 miniatura muerta a las tropas alzadas."
+  ],
+  "591b051489": [
+   "**Declara:** Elige un **Mago Cortes Comecarne** amigo para lanzar este hechizo, toma como blanco una unidad de **Infantería Cortes Comecarne** o **Caballería** amiga visible completamente a 12\" o menos de él y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno:",
+   "• Suma 2\" al atributo Movimiento del blanco.",
+   "• Suma 1 a las tiradas para herir de los ataques de combate del blanco."
+  ],
+  "3394376fee": [
+   "**Declara:** Designa un **Mago Cortes Comecarne** amigo para que lance este hechizo, toma como blanco una unidad enemiga visible a 18\" o menos de él y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, por cada tirada para impactar sin modificar de 1 en un ataque de combate efectuado por el blanco, inflige 1 daño mortal al blanco después de que se haya resuelto la habilidad de **Combatir**."
+  ],
+  "a8ad264242": [
+   "**Declara:** Elige un **Sacerdote Cortes Comecarne** amigo para entonar esta plegaria, toma como blanco una unidad enemiga visible a 18\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, ignora los modificadores positivos a las tiradas de salvación del blanco. Además, si la tirada de cántico fue de 10+, no se pueden hacer tiradas de salvaguarda por el blanco hasta el inicio de tu siguiente turno."
+  ],
+  "9d68f8d72e": [
+   "**Declara:** Elige un **Sacerdote Cortes Comecarne** amigo para entonar esta plegaria, toma como blanco una unidad de **Cortes Comecarne** amiga visible completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, el blanco tiene **Salvaguarda** (5+). Si la tirada de cántico fue 10+, puedes tomar como segundo blanco otra unidad que pueda ser elegida."
+  ],
+  "d18ce50c8a": [
+   "**Declara:** Elige un **Sacerdote Cortes Comecarne** amigo para entonar esta plegaria, toma como blanco un **Héroe Cortes Comecarne** amigo visible completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6. No puedes elegir a **Nagash** como blanco de esta plegaria.",
+   "**Efecto:** Resuelve el efecto de ‘Poder Afamado’ de abajo. Si la tirada de cántico fue de 10+, en su lugar resuelve el efecto de ‘Poder Afamado’ o el de ‘Tenacidad Justiciera’.",
+   "**Poder Afamado:** Suma 1 al atributo Daño de las armas de combate del blanco durante el resto del turno.",
+   "**Tenacidad Justiciera:** El blanco puede usar 2 habilidades de **Combatir** este turno. Sin embargo, tras usar la primera, el blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "771e674daa": [
+   "**Declara:** Si no hay ninguna **Barricada Cadavérica** amiga en el campo de batalla, elige un **Mago Cortes Comecarne** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa una **Barricada Cadavérica** completamente a 18\" o menos del lanzador y visible para él."
+  ],
+  "a87a70ee23": [
+   "**Declara:** Si no hay ninguna **Estampida de Corceles Cadavéricos** amiga en el campo de batalla, elige un **Mago Cortes Comecarne** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa una **Estampida de Corceles Cadavéricos** completamente a 12\" o menos del lanzador, visible para él y a más de 9\" de todas las unidades enemigas."
+  ],
+  "7e34ee9d80": [
+   "**Declara:** Si no hay ningún **Cáliz de Ushoran** amigo en el campo de batalla, elige un **Mago Cortes Comecarne** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa un **Cáliz de Ushoran** completamente a 12\" o menos del lanzador y visible para él."
+  ]
+ },
+ "weapons": {
+  "Gory Talons and Fangs": "Garras y colmillos sangrientos",
+  "Cursed Crosier": "Báculo pastoral maldito",
+  "Bloodstained Talons and Fangs": "Garras y colmillos ensangrentados",
+  "Death Shriek": "Chillido mortal",
+  "Terrorgheist’s Fanged Maw": "Fauces colmilludas de espiriterror",
+  "Terrorgheist’s Skeletal Talons": "Garras esqueléticas de espiriterror",
+  "Baneful Breath": "Aliento funesto",
+  "Draconic Jaws": "Fauces dracónicas",
+  "Draconic Claws": "Garras dracónicas",
+  "Massive Bone Club and Rancid Talons": "Garrote de hueso enorme y garras rancias",
+  "Piercing Death Screech": "Chillido mortal penetrante",
+  "Skewering Claws": "Garras ensartadoras",
+  "Gore-streaked Gavel": "Mazo de juez ensangrentado",
+  "Carrion Flock": "Bandada carroñera",
+  "Filthy Talons and Fangs": "Garras y colmillos mugrientos",
+  "Bone Scythe": "Guadaña de hueso",
+  "Alakanash, the Staff of Power": "Alakanash, el Báculo de Poder",
+  "Zefet-nebtar, the Mortis Blade": "Zefet-nebtar, la Hoja Mortis",
+  "Headsman’s Axe": "Hacha de verdugo",
+  "Sceptre of the Carrion King": "Cetro del Rey Carroñero",
+  "Monstrous Talons": "Garras monstruosas",
+  "Death Scream": "Grito de muerte",
+  "Piercing Talons": "Garras penetrantes",
+  "Sharpened Teeth and Filthy Claws": "Dientes afilados y garras mugrientas",
+  "Club and Septic Talons": "Garrote y garras infectadas",
+  "Cursed Weapon": "Arma maldita",
+  "Nightshrieker’s Claws and Teeth": "Garras y dientes de Aullidonocturno",
+  "Grisly Lance": "Lanza truculenta",
+  "Beastflayer Weapons": "Armas de Fustigabestias",
+  "Fanged Maw": "Fauces colmilludas",
+  "Skeletal Talons": "Garras esqueléticas",
+  "Immense Claws": "Garras inmensas",
+  "Dagger-like Fangs": "Colmillos como dagas"
+ },
+ "gear": {},
+ "when": {
+  "Reaction: Opponent declared a command, SPELL ability or PRAYER ability for an INFECTED unit": "Reacción: El oponente ha declarado una orden, una habilidad de Hechizo o una habilidad de Plegaria con una unidad Infectada",
+  "Once Per Turn (Army), End of Enemy Turn": "Una vez por turno (ejército), Final del turno enemigo"
+ }
+}

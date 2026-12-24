@@ -1,0 +1,431 @@
+{
+ "names": {
+  "seasons of war": "Estaciones de Guerra",
+  "lifebloom": "Flor de Vida",
+  "metamorphosis": "Metamorfosis",
+  "the goddess of life": "La Diosa de la Vida",
+  "living battering ram": "Ariete Viviente",
+  "gossamid commander": "Comandante de los Cendales",
+  "fight and fly": "Luchar y Volar",
+  "kurnothi war-horn": "Cuerno de Guerra Kurnothi",
+  "huntmaster’s strike": "Golpe del Maestro de Caza",
+  "rhythm of the chase": "Ritmo de la Caza",
+  "slay the trespassers!": "¡Muerte a los Intrusos!",
+  "terror of the deep woods": "Terror de los Bosques Profundos",
+  "enrage the spites": "Enfurecer a los Espíritus",
+  "merciless ambush": "Emboscada Despiadada",
+  "soulshriek": "Chillido de Almas",
+  "regenesis": "Regénesis",
+  "guardian of the glades": "Guardián de los Claros",
+  "groundshaker": "Sacudetierras",
+  "hand of the everqueen": "Mano de la Reina Eterna",
+  "protection of the everqueen": "Protección de la Reina Eterna",
+  "verdian crown": "Corona Verdiana",
+  "awaken slumbering spirits": "Despertar a los Espíritus Dormidos",
+  "eldest of elders": "El Más Antiguo de los Ancianos",
+  "alarielle’s song": "Canción de Alarielle",
+  "rousing accompaniment": "Acompañamiento Enardecedor",
+  "arcane osmosis": "Ósmosis Arcana",
+  "jade abjuration": "Abjuración de Jade",
+  "one with the forest": "Uno con el Bosque",
+  "forest fighters": "Combatientes del Bosque",
+  "zephyrspites": "Fatas del Céfiro",
+  "hunter’s endurance": "Resistencia del Cazador",
+  "steady aim": "Puntería Firme",
+  "crashing impact": "Impacto Demoledor",
+  "tanglethorn thickets": "Matorrales de Espinos Enmarañados",
+  "deafening drone": "Zumbido Ensordecedor",
+  "shadowcreep": "Sombra Reptante",
+  "strike and fade": "Atacar y Desvanecerse",
+  "warriors of the woods": "Guerreros de los Bosques",
+  "lash and tangle": "Azotar y Enredar",
+  "strangling grasp": "Presa Estranguladora",
+  "latching paraspites": "Paraspíritus Aferrados",
+  "pain-induced frenzy": "Frenesí Inducido por el Dolor",
+  "vital rangers": "Exploradores Vitales",
+  "the creeping overgrowth": "La Espesura Reptante",
+  "fury of the forest": "Furia del Bosque",
+  "the land awakens": "La Tierra Despierta",
+  "endless growth": "Crecimiento Sin Fin",
+  "reclaimed by nature": "Reclamado por la Naturaleza",
+  "creeping dread": "Pavor Reptante",
+  "sacred quarry": "Presa Sagrada",
+  "memories of the fallen": "Recuerdos de los Caídos",
+  "nature’s titans": "Titanes de la Naturaleza",
+  "fear of the deepwoods": "Miedo a los Bosques Profundos",
+  "dancing mystiflies": "Mistimoscas bailarinas",
+  "glamourweave": "Tejido encantador",
+  "amulet of resonance": "Amuleto de resonancia",
+  "realmroot guide": "Guía Reinorraíces",
+  "spellsinger": "Cantaconjuros",
+  "spirit of the dark forest": "Espíritu del bosque oscuro",
+  "amberglade nectar": "Néctar de claroambar",
+  "seed of rebirth": "Semilla del Renacer",
+  "wychwood glaive": "Guja de bosquebrujo",
+  "aspect of harvestboon": "Aspecto de Buenacosecha",
+  "aspect of ironbark": "Aspecto de Cortezaférrea",
+  "aspect of heartwood": "Aspecto del Bosque Corazón",
+  "jade thorns": "Espinas de Jade",
+  "zephyrspite rush": "Embate de los Espíritus Céfiro",
+  "grasping roots": "Raíces Aferradoras",
+  "song of the lost": "Canción de los Perdidos",
+  "song of war": "Canción de Guerra",
+  "song of dread": "Canción de Pavor",
+  "summon gladewyrm": "Invocar Sierpe del Claro",
+  "summon vengeful skullroot": "Invocar Raíz Calavera Vengativa",
+  "summon spiteswarm hive": "Invocar Colmena de Espíritus"
+ },
+ "abilities": {
+  "c29697499e": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Cornamenta de los Escarabajos Wardroth** es 4."
+  ],
+  "1f71cb1db2": [
+   "**Declara:** Debes usar esta habilidad.",
+   "**Efecto:** Elige 1 de los siguientes efectos para que se aplique durante el resto de la ronda de batalla. No puedes elegir el efecto que elegiste en la ronda de batalla anterior.",
+   "**El Florecimiento:** Cada vez que una **Arboleda silvestre despertada** amiga use la habilidad ‘Siempre en Crecimiento’, puedes elegir como blanco cualquier elemento de terreno que tu oponente no controle en vez del más cercano.",
+   "**La Siega:** Suma 1 a las tiradas de lanzamiento y a las tiradas de cántico de las unidades de **Sylvaneth** amigas mientras estén completamente a 12\" o menos de esta unidad.",
+   "**La Mengua:** Las unidades de **Sylvaneth** amigas pueden usar habilidades de **Carga** aunque hayan usado una habilidad de **Retirarse** en el mismo turno. Además, no se inflige ningún daño mortal a esas unidades cuando usan habilidades de **Retirarse**.",
+   "**Ocaso Eterno:** Cada vez que uses la habilidad ‘Pavor Reptante’ en esta ronda de batalla, puedes elegir hasta 3 blancos en vez de 1."
+  ],
+  "a7291e9593": [
+   "**Efecto:** **Cura (2D6)** a esta unidad."
+  ],
+  "00ffd0f8b5": [
+   "**Declara:** Designa como blanco una unidad enemiga a 12\" o menos de esta unidad y visible para ella, y a continuación haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Inflige 2D3 daños mortales al blanco. Si el blanco fuera a ser eliminado por este hechizo, antes de retirar ninguna miniatura, elige el elemento de terreno más cercano al blanco que no tenga una **ficha de espesura** amiga y dale una **ficha de espesura** amiga. Si todos los elementos de terreno del campo de batalla ya tienen una **ficha de espesura** amiga, en su lugar inflige 1D3 daños mortales a cada unidad enemiga a 6\" o menos del blanco."
+  ],
+  "3527c5dc7b": [
+   "**Declara:** Esta unidad puede usar esta habilidad aunque haya sido eliminada.",
+   "**Efecto:** Sitúa una unidad sustituta con 8 puntos de daño asignados (no se pueden hacer tiradas de salvaguarda contra esos puntos de daño) completamente dentro de la **espesura reptante** y a más de 9\" de todas las unidades enemigas."
+  ],
+  "cb4585347c": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco una unidad enemiga visible a 1\" o menos de ella.",
+   "**Efecto:** Tira un dado. Con 3+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "c2799dfeeb": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco una unidad de **Arqueros Cendales** amiga visible que no esté trabada y que esté completamente a 18\" o menos de esta unidad.",
+   "**Efecto:** El blanco puede usar inmediatamente una habilidad de **Disparo** como si fuera tu fase de disparo, pero todos los ataques efectuados como parte de esa habilidad de **Disparo** deben tomar como blanco a una unidad enemiga que esté trabada con esta unidad."
+  ],
+  "5e687d8f8e": [
+   "**Efecto:** Si esta unidad ha cargado este turno, puede mover hasta 2D6\" después de que se haya resuelto esa habilidad de **Combatir**. No puede terminar ese movimiento trabada."
+  ],
+  "764454b685": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Mandíbulas de Gran Espíritu Carnelian** es 3."
+  ],
+  "230f7b8c12": [
+   "**Efecto:** Suma 2\" al atributo Movimiento de las unidades **Kurnothi** amigas mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "20d762d00b": [
+   "**Efecto:** Si esta unidad ha cargado este turno, retírala del campo de batalla y sitúala de nuevo a más de 6\" de todas las unidades enemigas y completamente dentro de la **espesura reptante**."
+  ],
+  "497b605231": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira 1D3. Con 2+, inflige al blanco una cantidad de daños mortales igual al resultado; luego puedes retirar esta unidad del campo de batalla y situarla de nuevo a 1\" o menos del blanco."
+  ],
+  "3faf9de70c": [
+   "**Declara:** Toma como blanco una unidad enemiga que esté dentro de la **espesura reptante** o que sea visible para esta unidad y esté dentro de territorio amigo.",
+   "**Efecto:** Tira un dado. Con 3+, suma 1 a las tiradas para herir de los ataques de combate que tomen como blanco a esa unidad enemiga durante el resto del turno."
+  ],
+  "abf60ed79e": [
+   "**Efecto:** Las unidades enemigas no pueden usar habilidades de **Correr** ni **Retirarse** mientras estén a 9\" o menos de esta unidad."
+  ],
+  "3d2845edfc": [
+   "**Declara:** Toma como blanco hasta 3 unidades enemigas que sean visibles para esta unidad y estén a 12\" o menos de ella o que estén dentro de la **espesura reptante** y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Inflige 1D3 daños mortales a cada blanco."
+  ],
+  "1904123086": [
+   "**Declara:** Si esta unidad no está trabada y no ha usado una habilidad de **Correr** o **Retirarse** este turno, haz una tirada de carga de 2D6.",
+   "**Efecto:** Puedes retirar esta unidad del campo de batalla y situarla de nuevo a ½\" o menos de una unidad enemiga y completamente a X\" o menos de un elemento de terreno que tenga una **ficha de espesura** amiga, donde X es igual a la tirada de carga. Si lo haces, esta unidad ha cargado."
+  ],
+  "b9101b8263": [
+   "**Declara:** Toma como blanco cada unidad **Revenant no Héroe** amiga completamente a 12\" o menos de esta unidad y visible para ella.",
+   "**Efecto:** Durante el resto de la fase, cada vez que un ataque de combate mate una miniatura de una unidad elegida como blanco, tira un dado. Con 5+, inflige 1 daño mortal a la unidad atacante."
+  ],
+  "387e21826c": [
+   "**Declara:** Toma como blanco una unidad de **Sylvaneth** amiga que esté completamente dentro de la **espesura reptante** o que sea visible para esta unidad y esté completamente a 12\" o menos de ella y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Si la tirada de cántico fue 6+, puedes tomar como segundo blanco otra unidad que pueda ser elegida. Si un blanco es una unidad de **Infantería Revenant no Héroe** o de **Dríades**, devuelve hasta 1D3 miniaturas a la unidad elegida como blanco. En caso contrario, **Cura (3)** a ese blanco."
+  ],
+  "4481effe2c": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Espada Guardiana** es 3."
+  ],
+  "16d254f309": [
+   "**Efecto:** Suma 2 a la tirada de carga, pero esta unidad debe terminar ese movimiento de carga a ½\" o menos de una unidad enemiga que esté trabada con otro **Héroe Sylvaneth** amigo."
+  ],
+  "97ca7d5813": [
+   "**Declara:** Toma como blanco una unidad de **Infantería** o **Caballería** enemiga **sin Volar** trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, el blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "33871385e7": [
+   "**Declara:** Toma como blanco un elemento de terreno a 18\" o menos de esta unidad que tenga una **ficha de espesura** amiga.",
+   "**Efecto:** La próxima vez que esta unidad use una habilidad de **Hechizo que no sea de Invocar** esta fase, al elegir los blancos de ese hechizo, puedes medir el alcance y la visibilidad desde el elemento de terreno elegido en vez de desde esta unidad, y tu oponente puede medir el alcance y la visibilidad hasta el elemento de terreno elegido en vez de hasta esta unidad a efectos de la habilidad ‘Disipar’."
+  ],
+  "7636ba3202": [
+   "**Declara:** Haz una tirada de lanzamiento de 2D6. Suma 1 a la tirada si esta unidad está completamente dentro de la **espesura reptante**.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, las unidades de **Sylvaneth** amigas tienen **Salvaguarda** (5+) mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "ed7875c74b": [
+   "**Declara:** Toma como blanco un elemento de terreno a 18\" o menos de esta unidad que no tenga una ficha de espesura amiga.",
+   "**Efecto:** Da al blanco una **ficha de espesura** amiga."
+  ],
+  "a877a3fca3": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Golpes de Barrido** es 3."
+  ],
+  "c3ce897def": [
+   "**Declara:** Elige un elemento de terreno visible que tenga una **ficha de espesura** amiga y esté a 12\" o menos de esta unidad. Después, toma como blanco una unidad **Kurnothi no Única** o un **Señor Arbóreo** amigos que hayan sido eliminados.",
+   "**Efecto:** Sitúa una unidad sustituta con 1 miniatura de la unidad elegida como blanco completamente a 6\" o menos de ese elemento de terreno y a más de 9\" de todas las unidades enemigas. Después, retira la **ficha de espesura** amiga de ese elemento de terreno. Si el blanco era un **Señor Arbóreo**, asigna 10 puntos de daño a la unidad sustituta (no se pueden hacer tiradas de salvaguarda contra esos puntos de daño)."
+  ],
+  "8b36147a16": [
+   "**Declara:** Toma como blanco cada **Anciano del Bosque** amigo dentro de la zona de combate de esta unidad.",
+   "**Efecto:** Tira 1D6 por cada blanco. Con 3+, suma 1 a las tiradas para impactar de los ataques de combate de ese blanco hasta el inicio de tu siguiente turno."
+  ],
+  "b82dbea193": [
+   "**Efecto:** Las unidades de **Sylvaneth** amigas tienen **Salvaguarda** (6+) mientras estén completamente a 12\" o menos de esta unidad. Resta 1 a las tiradas de salvaguarda de las unidades enemigas mientras estén a 12\" o menos de esta unidad."
+  ],
+  "411802a875": [
+   "**Efecto:** Repite esa tirada de cántico."
+  ],
+  "5d3ab64cf9": [
+   "**Efecto:** Durante el resto del turno:",
+   "• Cada vez que hagas una tirada de lanzamiento por esta unidad, suma 1D3 a la tirada.",
+   "• Esta unidad no puede mover ni ser retirada del campo de batalla por una habilidad que permita situarla en otro lugar del campo de batalla o en la reserva."
+  ],
+  "36d5d36372": [
+   "**Declara:** Toma como blanco a esta unidad o una **Arboleda silvestre despertada** amiga visible completamente a 12\" o menos de esta unidad y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno:",
+   "• Ignora los efectos de las habilidades de **Hechizo** enemigas sobre las unidades (amigas y enemigas) mientras estén a 6\" o menos del blanco.",
+   "• Las armas usadas por **Manifestaciones** enemigas tienen un atributo Ataques máximo de 1 mientras estén a 6\" o menos del blanco."
+  ],
+  "04b63eb1e4": [
+   "**Efecto:** Resta 1 a las tiradas para impactar y a las tiradas para herir de los ataques que tomen como blanco a esta unidad mientras esté completamente dentro de la **espesura reptante**."
+  ],
+  "2e104c9c02": [
+   "**Efecto:** Tras haber resuelto una habilidad **Disparo**, esta unidad puede mover hasta 1D6\". No puede pasar a estar trabada durante ninguna parte de ese movimiento."
+  ],
+  "21a3e46e3b": [
+   "**Efecto:** Resta 1 al atributo Perforar de las armas usadas en ataques que tomen como blanco a esta unidad mientras esté completamente dentro de la **espesura reptante**."
+  ],
+  "aff752023e": [
+   "**Efecto:** Si esta unidad no ha usado una habilidad de **Movimiento** este turno y no ha sido situada este turno, suma 1 a las tiradas para impactar de los ataques de disparo de esta unidad durante el resto del turno."
+  ],
+  "78a9f7fca4": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco una unidad enemiga trabada con ella.",
+   "**Efecto:** Tira un dado por cada miniatura de esta unidad que esté trabada con el blanco. Inflige 1 daño mortal al blanco por cada 3+."
+  ],
+  "17ce8cb33b": [
+   "**Declara:** Toma como blanco una unidad enemiga que haya cargado este turno y esté trabada con esta unidad.",
+   "**Efecto:** Tira un dado por cada miniatura de esta unidad que esté trabada con el blanco. Inflige 1 daño mortal al blanco por cada 3+."
+  ],
+  "e2e9b9c6e8": [
+   "**Declara:** Si esta unidad no cargó en este turno, toma como blanco una unidad enemiga trabada con ella.",
+   "**Efecto:** Resta 1 al atributo Ataques de las armas de combate del blanco durante el resto del turno."
+  ],
+  "717d7b6bbe": [
+   "**Efecto:** Si esta unidad está completamente dentro de la **espesura reptante**, retira esta unidad del campo de batalla y sitúala de nuevo completamente a 3\" o menos de un elemento de terreno y a más de 9\" de todas las unidades enemigas. Después, suma 1 a las tiradas de carga de esta unidad durante el resto del turno."
+  ],
+  "b010b15613": [
+   "**Efecto:** Si esta unidad ha cargado este turno, retírala del campo de batalla y sitúala de nuevo a más de 9\" de todas las unidades enemigas y completamente dentro de la **espesura reptante**."
+  ],
+  "e0c375907c": [
+   "**Efecto:** Mientras esta unidad esté trabada y no haya cargado este turno, suma 1 al atributo Daño de las armas de combate de esta unidad."
+  ],
+  "a88fbcc6d0": [
+   "**Declara:** Toma como blanco una unidad enemiga a la que se hayan asignado puntos de daño este turno por ataques realizados con las **Raíces Estranguladoras** de esta unidad.",
+   "**Efecto:** Tira un dado. Suma 1 a la tirada si el blanco está dentro de la **espesura reptante**. Con 3+, resta 1 a las tiradas para impactar de los ataques del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "91f73164ae": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 10\" o menos de ella.",
+   "**Efecto:** Tira un dado. Si el resultado supera el atributo Salud del blanco, 1 miniatura de la unidad elegida como blanco muere."
+  ],
+  "644235e6d4": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** El blanco tiene la clave **Infestada** durante el resto de la batalla. Las unidades enemigas **Infestadas** no pueden mover más de 6\" al usar habilidades que no sean de **Movimiento de carga**."
+  ],
+  "13d0e6c98c": [
+   "**Efecto:** Las armas de combate de esta unidad tienen **Crít. (2 Impactos)** si ha cargado en el mismo turno."
+  ],
+  "f2b651d147": [
+   "**Efecto:** Si esta unidad no está trabada, puede mover una distancia de hasta su atributo Movimiento. Debe terminar ese movimiento dentro de la **espesura reptante** y no trabada."
+  ],
+  "1bd16c6573": [
+   "**Efecto:** La **espesura reptante** se mide desde cada elemento de terreno que tenga una **ficha de espesura** amiga. El alcance de la **espesura reptante** depende del número de **fichas de espesura** amigas que haya en el campo de batalla, como se indica:",
+   "• **Fichas de maleza / Alcance de la maleza reptante**",
+   "• 0-2: 6\"",
+   "• 3-5: 9\"",
+   "• 6-8: 12\"",
+   "• 9+: Todo el campo de batalla",
+   "**Nota de los diseñadores:** Las Arboledas silvestres despertadas son tu principal forma de generar fichas de espesura. Algunas habilidades de unidad también te permiten hacerlo."
+  ],
+  "0091fc34ca": [
+   "**Declara:** Elige una unidad de **Sylvaneth** amiga completamente dentro de la **espesura reptante** y que esté trabada con solo 1 unidad enemiga para usar esta habilidad.",
+   "**Efecto:** La unidad que usa esta habilidad tiene **Atacar primero** durante el resto del turno."
+  ],
+  "574254e71e": [
+   "**Declara:** Toma como blanco una unidad de **Infantería Revenant no Héroe** o de **Dríades** amiga que haya sido eliminada.",
+   "**Efecto:** Sitúa una unidad sustituta con la mitad de las miniaturas de la unidad elegida como blanco (redondeando hacia arriba) completamente dentro de la **espesura reptante** y a más de 9\" de todas las unidades enemigas."
+  ],
+  "55cf87636e": [
+   "**Declara:** Toma como blanco cada unidad de **Sylvaneth** amiga que esté completamente dentro de la **espesura reptante**.",
+   "**Efecto:** Por cada blanco, haz una tirada de 1D3 y elige 1 de los siguientes efectos:",
+   "• **Cura (X)** al blanco, donde **X** es igual al resultado.",
+   "• Devuélvele una cantidad de miniaturas muertas con un atributo Salud combinado de hasta el valor de la tirada."
+  ],
+  "f57e5260c8": [
+   "**Efecto:** Si hay menos de 3 **Arboledas Silvestres Despertadas** amigas en el campo de batalla, puedes situar una **Arboleda silvestre despertada** en el campo de batalla a más de 3\" de todos los objetivos y unidades enemigas, a más de 12\" de todas las demás **Arboledas Silvestres Despertadas** amigas y a más de 1\" de todos los demás elementos de terreno."
+  ],
+  "8381f03972": [
+   "**Declara:** Toma como blanco una unidad enemiga dentro de la **espesura reptante**.",
+   "**Efecto:** Durante el resto del turno, la primera vez que tu oponente declare una orden para el blanco mientras no esté completamente a 12\" o menos de un **Héroe** de su ejército, a menos que tu oponente gaste 1 punto de mando adicional para usar esa orden, la orden no tiene efecto, sigue contando como usada y los puntos de mando gastados para usarla se pierden igualmente."
+  ],
+  "545107b856": [
+   "**Declara:** Toma como blanco una unidad **Sylvaneth** amiga.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, suma 1 a las tiradas para impactar de los ataques del blanco mientras esté completamente a 12\" o menos del general enemigo o un **Señor de la guerra** enemigo."
+  ],
+  "a7dff823c1": [
+   "**Declara:** Por cada unidad de **Sylvaneth** amiga o **Arboleda silvestre despertada** amiga que haya sido eliminada en el turno anterior, puedes elegir una unidad de **Sylvaneth** amiga como blanco.",
+   "**Efecto:** Suma 1 al atributo Ataques de las armas de combate de cada blanco durante el resto del turno."
+  ],
+  "1326e84999": [
+   "**Efecto:** Al usar la habilidad ‘Crecimiento Sin Fin’, no hagas una tirada de 1D3 por los blancos que sean **Monstruos**. En su lugar, **Cura (3)** a cada uno de esos blancos."
+  ],
+  "1c5e8b35e7": [
+   "**Efecto:** En la habilidad ‘Pavor Reptante’, sustituye ‘mientras no esté completamente a 12\" o menos de un **Héroe** de su ejército’ por ‘mientras no esté completamente a 6\" o menos de un **Héroe** de su ejército’."
+  ],
+  "134049950d": [
+   "**Efecto:**",
+   "• Si esta unidad no es un **Mago**, puede usar la habilidad ‘Disipar’ como si tuviera **Mago** (1). En caso contrario, puede usar la habilidad ‘Disipar’ una vez adicional en cada fase.",
+   "• Si esta unidad disipa con éxito el hechizo al que reacciona y el lanzador está dentro de la **espesura reptante**, inflige al lanzador una cantidad de daños mortales igual a la diferencia entre la tirada de lanzamiento y la tirada de disipación, hasta un máximo de 6."
+  ],
+  "51a34143b9": [
+   "**Efecto:** En cada turno, puedes repetir 1 tirada para impactar, 1 tirada para herir y 1 tirada de salvación de esta unidad."
+  ],
+  "905c82bcb7": [
+   "**Efecto:** Si esta unidad ha usado la habilidad ‘Erupción de furia’ este turno o has gastado **dados de rabia** como parte de la habilidad ‘Luchar pese al dolor’ al resolver la secuencia de daño de esta unidad este turno, da 1 punto de ritual a cada **Sacerdote Sylvaneth** amigo visible completamente a 12\" o menos de esta unidad."
+  ],
+  "f7c4b88216": [
+   "**Declara:** Esta unidad solo puede usar esta habilidad si está completamente dentro de la **espesura reptante**. Toma como blanco a esta unidad y hasta 1 otra unidad de **Sylvaneth** amiga dentro de la zona de combate de esta unidad.",
+   "**Efecto:** Retira los blancos del campo de batalla y sitúalos de nuevo completamente dentro de la **espesura reptante** y a más de 9\" de todas las unidades enemigas."
+  ],
+  "6d3c20eafe": [
+   "**Efecto:** Si esta unidad es un **Mago**, suma 1 a las tiradas de lanzamiento de esta unidad.",
+   "Si esta unidad no es un **Mago**, puede usar la habilidad ‘Disipar’ como si tuviera **Mago** (1)."
+  ],
+  "7a49e973be": [
+   "**Declara:** Toma como blanco un **Héroe** enemigo visible.",
+   "**Efecto:** Reduce a la mitad el atributo Movimiento del blanco durante el resto del turno."
+  ],
+  "4c9307a2b0": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 6\" o menos de ella.",
+   "**Efecto:** Durante el resto del turno, suma 1 al atributo Daño de las armas de **Acompañante** usadas por unidades de **Sylvaneth** amigas en los ataques que tomen como blanco a esa unidad enemiga."
+  ],
+  "7620edbeb5": [
+   "**Efecto:** La primera vez que esta unidad fuera a ser eliminada, antes de retirarla del juego, tira un dado. Con 3+, esta unidad no es eliminada y los puntos de daño restantes que se le hayan infligido no tienen efecto. Después, **Cura (1D3)** a esta unidad."
+  ],
+  "733eb4e9d5": [
+   "**Declara:** Toma como blanco una unidad enemiga a la que los ataques de combate de esta unidad hayan asignado algún punto de daño este turno.",
+   "**Efecto:** Resta 1 a las tiradas de salvación del blanco durante el resto de la batalla. Esta unidad puede usar esta habilidad aunque haya sido eliminada."
+  ],
+  "301a1d7a3b": [
+   "**Efecto:** Suma 2\" al atributo Movimiento de esta unidad mientras esté completamente dentro de la **espesura reptante**."
+  ],
+  "de3928aa7c": [
+   "**Efecto:** Al resolver la secuencia de daño de esta unidad, si gastas **dados de rabia** como parte de la habilidad ‘Luchar pese al dolor’, puedes repetir cualquiera de los dados que determinan si se retiran puntos de daño de la reserva de daño de esta unidad.",
+   "Después de que se haya resuelto la secuencia de daño, si sacaste un total de 10+ en esas repeticiones, esta habilidad no tiene efecto durante el resto de la batalla"
+  ],
+  "d672af9dcf": [
+   "**Efecto:** Si esta unidad está completamente dentro de la **espesura reptante**, por cada blanco de esa habilidad que esté completamente a 12\" o menos de esta unidad, puedes elegir 1 de los siguientes efectos:",
+   "• Al resolver esa habilidad, haz una tirada de 1D6 por el blanco en vez de una de 1D3. Si, como resultado de otra habilidad, fueras a aplicar **Cura (3)** al blanco en vez de tirar un dado, en su lugar **Cura (6)** al blanco.",
+   "• Si el blanco es **Kurnothi**, en vez de hacer una tirada de 1D3 y elegir 1 de los efectos de esa habilidad para aplicárselo, puedes devolver 1 miniatura muerta a la unidad elegida como blanco."
+  ],
+  "a3415d43f4": [
+   "**Declara:** Elige un **Mago Sylvaneth** amigo para lanzar este hechizo, toma como blanco una unidad de **Sylvaneth** amiga visible completamente a 12\" o menos de él y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Suma 1 a las tiradas para herir de los ataques de combate del blanco durante el resto del turno, incluidos los ataques efectuados con armas de **Acompañante**."
+  ],
+  "6f1b9662e7": [
+   "**Declara:** Elige un **Mago Sylvaneth** amigo para lanzar este hechizo, toma como blanco una unidad de **Sylvaneth** amiga visible completamente a 12\" o menos de él y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Durante el resto del turno, el blanco puede usar habilidades de **Carga** aunque haya usado una habilidad de **Correr** en el mismo turno."
+  ],
+  "6e9ecf6b24": [
+   "**Declara:** Designa un **Mago Sylvaneth** amigo para que lance este hechizo, toma como blanco una unidad enemiga visible a 18\" o menos de él y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno:",
+   "• El blanco no puede usar habilidades de **Correr**.",
+   "• Resta 1 a las tiradas de carga del blanco."
+  ],
+  "414588dffe": [
+   "**Declara:** Elige un **Sacerdote Sylvaneth** amigo para entonar esta plegaria, toma como blanco una unidad de **Sylvaneth** amiga que esté completamente dentro de la **espesura reptante** o que sea visible para él y esté completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, resta 1 a las tiradas para herir de los ataques que tomen como blanco a esa unidad amiga. Además, si la tirada de cántico fue de 8+, elige 1 de los siguientes efectos:",
+   "• Puedes aplicar **Cura (3)** al blanco.",
+   "• Si el blanco no es un **Monstruo**, ignora los modificadores a las tiradas de salvación del blanco (positivos y negativos) hasta el inicio de tu siguiente turno."
+  ],
+  "82fd327d2b": [
+   "**Declara:** Elige un **Sacerdote Sylvaneth** amigo para entonar esta plegaria, toma como blanco una unidad de **Sylvaneth** amiga que esté completamente dentro de la **espesura reptante** o que sea visible para él y esté completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Si la tirada de cántico fue 10+, puedes tomar como segundo blanco otra unidad que pueda ser elegida. Hasta el inicio de tu siguiente turno, suma 1 al atributo Perforar de las armas de combate de los blancos."
+  ],
+  "a59b9980c7": [
+   "**Declara:** Elige un **Sacerdote Sylvaneth** amigo para entonar esta plegaria, toma como blanco una unidad enemiga que esté completamente dentro de la **espesura reptante** o que sea visible para él y esté a 18\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Si la tirada de cántico fue 8+, puedes tomar como segundo blanco otra unidad que pueda ser elegida. Hasta el inicio de tu siguiente turno, cada vez que un blanco use una habilidad de **Movimiento** y termine ese movimiento dentro de la **espesura reptante**, inflige 1D3 daños mortales a ese blanco después de que se haya resuelto esa habilidad de **Movimiento**."
+  ],
+  "678cc6f141": [
+   "**Declara:** Si no hay ninguna **Sierpe del Claro** amiga en el campo de batalla, elige un **Mago Sylvaneth** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa una **Sierpe del Claro** completamente a 12\" o menos del lanzador, visible para él y a más de 9\" de todas las unidades enemigas."
+  ],
+  "c3ca2b1ccf": [
+   "**Declara:** Si no hay ninguna **Raíz Calavera Vengativa** amiga en el campo de batalla, elige un **Mago Sylvaneth** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa una **Raíz Calavera Vengativa** completamente a 12\" o menos del lanzador, visible para él y a más de 9\" de todas las unidades enemigas."
+  ],
+  "0012e01ddc": [
+   "**Declara:** Si no hay ninguna **Colmena de Espíritus** amiga en el campo de batalla, elige un **Mago Sylvaneth** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa una **Colmena de Espíritus** completamente a 12\" o menos del lanzador y visible para él."
+  ]
+ },
+ "weapons": {
+  "Spear of Kurnoth": "Lanza de Kurnoth",
+  "Wardroth Beetle’s Antlers": "Cornamenta del escarabajo wardroth",
+  "Arch-Revenant’s Glaive": "Archa de Archiaparecido",
+  "Kurnoth Glaive": "Guja de Kurnoth",
+  "Carnelian Greatspite’s Mandibles": "Mandíbulas de gran espíritu carnelian",
+  "Greenwood Scythe and Bittergrub": "Guadaña del bosque verde y larvamarga",
+  "Slashing Talons": "Garras cortantes",
+  "Swarm of Spites": "Enjambre de espíritus",
+  "Grove Sickle or Shears": "Hoz o cizallas de arboleda",
+  "Guardian Spites": "Espíritus guardianes",
+  "Verdant Blast": "Ráfaga verdeante",
+  "Guardian Sword": "Espada Guardiana",
+  "Massive Impaling Talons": "Enormes garras empaladoras",
+  "Kurnotheal’s Wrath": "Ira de Kurnotheal",
+  "Kurnotheal’s Wrath and Lashing Vines": "Ira de Kurnotheal y enredaderas restallantes",
+  "Doom Tendril Staff": "Báculo de Zarcillo de Perdición",
+  "Sweeping Blows": "Golpes de barrido",
+  "Spirit Falchion and Spearing Vines": "Alfanjón espiritual y enredaderas ensartadoras",
+  "Wracking Talons": "Garras atormentadoras",
+  "Gossamid Bow": "Arco cendal",
+  "Cruel Talons": "Garras crueles",
+  "Kurnoth Greatbow": "Arco largo kurnothi",
+  "Vicious Claws": "Garras malignas",
+  "Kurnoth Greatsword": "Montante de Kurnoth",
+  "Kurnoth Greatscythe": "Guadaña de Kurnoth",
+  "Seeker’s Sickle": "Hoz de buscador",
+  "Dragonspite’s Mandibles": "Mandíbulas de Dracofata",
+  "Cruel Talons and Fangs": "Garras y colmillos crueles",
+  "Spiterider Lance": "Lanza de jinete de dracofata",
+  "Revenant Blade": "Hoja de Revenant",
+  "Strangleroots": "Raíces estranguladoras",
+  "Voracious Swarm": "Enjambre voraz",
+  "Warden’s Bow": "Arco de guardián",
+  "Twistroot Weapons": "Armas de raíz retorcida"
+ },
+ "gear": {
+  "d7829f2634": [
+   "Cada miniatura de esta unidad está armada con Armas de raíz retorcida.",
+   "• El campeón es un Sabio del Enjambre y también está armado con un Enjambre voraz.",
+   "• 2/8 de las miniaturas son Guardianes Raíz Retorcida.",
+   "• 1/2 de los Guardianes Raíz Retorcida también puede estar armado con un Arco de guardián."
+  ]
+ },
+ "when": {
+  "Once Per Turn (Army), Reaction: You declared a CHARGE ability for this unit": "Una vez por turno (ejército), Reacción: Has declarado una habilidad de Carga con esta unidad",
+  "Once Per Turn (Army), Reaction: You made an unmodified chanting roll of 1 for a SYLVANETH PRIEST wholly within 12\" of this unit": "Una vez por turno (ejército), Reacción: Has sacado un 1 sin modificar en una tirada de cántico de un Sacerdote Sylvaneth completamente a 12\" o menos de esta unidad",
+  "Reaction: You declared a SHOOT ability for this unit": "Reacción: Has declarado una habilidad de Disparo con esta unidad",
+  "Reaction: Opponent declared a Spell ability for an unit within 30\" of this unit": "Reacción: El oponente ha declarado una habilidad de Hechizo con una unidad a 30\" o menos de esta unidad",
+  "Once Per Battle, Reaction: You declared the ‘Endless Growth’ ability": "Una vez por batalla, Reacción: Has declarado la habilidad ‘Crecimiento Sin Fin’"
+ }
+}

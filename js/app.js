@@ -67,6 +67,12 @@
     }));
     renderSheet();
   }
+  /** Tiñe la interfaz con el color principal. */
+  function theme(color) {
+    document.documentElement.style.setProperty('--p', color);
+    const [r, g, b] = [1, 3, 5].map(i => parseInt(color.slice(i, i + 2), 16));
+    document.documentElement.style.setProperty('--on', r * 0.299 + g * 0.587 + b * 0.114 > 150 ? '#111' : '#fff');
+  }
   let frame;
   function renderSheet() { cancelAnimationFrame(frame); frame = requestAnimationFrame(drawSheet); }
   function drawSheet() {
@@ -76,9 +82,7 @@
     const none = p.hidden.length >= army().sheets.length;
     $('download').disabled = none || !result.fits;
     $('status').textContent = none ? u.none : !result.fits ? u.nofit : result.minPt < 6 ? u.tight : '';
-    document.documentElement.style.setProperty('--p', p.colors[0]);
-    const [r, g, b] = [1, 3, 5].map(i => parseInt(p.colors[0].slice(i, i + 2), 16));
-    document.documentElement.style.setProperty('--on', r * 0.299 + g * 0.587 + b * 0.114 > 150 ? '#111' : '#fff');
+    if (!$('spearhead').hidden) theme(p.colors[0]);
     save();
   }
 
@@ -98,5 +102,6 @@
   });
 
   const fonts = S.FAMS.map(f => new FontFace('sh-' + f, `url(data:font/ttf;base64,${SH_FONTS[f]})`));
-  Promise.all(fonts.map(f => f.load().then(x => document.fonts.add(x)))).finally(renderText);
+  // js/matched.js arranca después y comparte idioma, color y fuentes.
+  window.SHApp = { theme, lang: () => st.lang, redraw: renderText, ready: Promise.all(fonts.map(f => f.load().then(x => document.fonts.add(x)))).catch(() => {}).then(renderText) };
 })();

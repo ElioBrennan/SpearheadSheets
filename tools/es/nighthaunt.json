@@ -1,0 +1,399 @@
+{
+ "names": {
+  "passage through the underworlds": "Pasaje por los Inframundos",
+  "drifting on spectral tides": "A la Deriva en Mareas Espectrales",
+  "nightmare lantern": "Farol de Pesadilla",
+  "stolen hours": "Horas Robadas",
+  "infantry overseer": "Capataz de Infantería",
+  "cavalry overseer": "Capataz de Caballería",
+  "empowered through excruciation": "Fortalecido por el Suplicio",
+  "hail kurdoss! king of nothing!": "¡Salve, Kurdoss! ¡Rey de Nada!",
+  "if i cannot rule, none shall rule!": "¡Si Yo No Puedo Reinar, Nadie Reinará!",
+  "mortarch of grief": "Mortarca del Pesar",
+  "no rest for the wicked": "Sin Descanso para los Malvados",
+  "grief-stricken": "Afligida",
+  "staring death in the face": "Mirar a la Muerte a la Cara",
+  "ghastly descent": "Descenso Espeluznante",
+  "spectral alchemy": "Alquimia Espectral",
+  "the staff of power": "El Báculo de Poder",
+  "hand of dust": "Mano de Polvo",
+  "invocation of nagash": "Invocación de Nagash",
+  "supreme lord of the undead": "Señor Supremo de los No Muertos",
+  "wraithstorm": "Tormenta de Espectros",
+  "corpse candles": "Velas de Cadáver",
+  "grim justice": "Justicia Sombría",
+  "sentenced to eternal torment": "Sentenciada al Tormento Eterno",
+  "judge, jury and executioner": "Juez, Jurado y Verdugo",
+  "captured soul energy": "Energía de las Almas Capturadas",
+  "runaway coach": "Carruaje Desbocado",
+  "nimbus of power": "Nimbo de Poder",
+  "evocation of death": "Evocación de la Muerte",
+  "thrashing desperation": "Bandazos Desesperados",
+  "another link in the chain": "Otro Eslabón en la Cadena",
+  "chilling horde": "Horda Escalofriante",
+  "black-hearted lackeys": "Lacayos de Corazón Negro",
+  "curse of loyalty": "Maldición de Lealtad",
+  "phantasmal discorporation": "Desvanecimiento Fantasmal",
+  "harrowing shrieks": "Chillido Horripilante",
+  "reaped like corn": "Segados Cual Maíz",
+  "spectral hunters": "Cazadores Espectrales",
+  "spell-eaters": "Comehechizos",
+  "light a pyre": "Encender una Pira",
+  "drawn to war": "Atraídas a la Guerra",
+  "spectral attendants": "Asistentes Espectrales",
+  "one stop, no return": "Una Parada, Sin Regreso",
+  "spectral carriage": "Carruaje Espectral",
+  "terrifying spectres": "Espectros Aterradores",
+  "ethereal": "Etéreos",
+  "ethereal translocation": "Translocación Etérea",
+  "mounting dread": "Terror Creciente",
+  "sepulchral apparitions": "Apariciones Sepulcrales",
+  "there is no escape": "No Hay Escapatoria",
+  "vanish and reappear": "Desvanecerse y Reaparecer",
+  "lethal rancour": "Rencor Letal",
+  "petrify": "Petrificar",
+  "tome of the restless crypts": "Tomo de las criptas sin descanso",
+  "ethereal fetters": "Grilletes etéreos",
+  "urn of despondency": "Urna del desaliento",
+  "deathly possessor": "Posesión Letal",
+  "ruler of the spectral hosts": "Señor de las huestes espectrales",
+  "shadowy aura": "Aura sombría",
+  "brazier of nagashizzar": "Brasero de Nagashizzar",
+  "lightshard of the harvest moon": "Esquirla de luz de la Luna de la Cosecha",
+  "mirror of echoing failures": "Espejo de fracasos resonantes",
+  "vociferous defamers": "Difamadores vociferantes",
+  "backstabbing betrayers": "Traidores desleales",
+  "cowards and deserters": "Cobardes y desertores",
+  "fell blades": "Hojas Funestas",
+  "wrench souls": "Arrancar Almas",
+  "chains of death": "Cadenas de la Muerte",
+  "summon shyish reaper": "Invocar Segador de Shyish",
+  "summon mortalis terminexus": "Invocar Terminexus Mortalis",
+  "summon vault of souls": "Invocar Cripta de Almas"
+ },
+ "abilities": {
+  "fd66c3ccf8": [
+   "**Declara:** Si esta unidad no está trabada, toma como blanco una unidad de **Noctánimas no Héroe** amiga que no esté trabada y que esté completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Retira esta unidad y el blanco del campo de batalla y luego sitúalos de nuevo en el campo de batalla completamente a 6\" o menos de distancia el uno del otro y a más de 7\" de todas las unidades enemigas."
+  ],
+  "98f22d23bb": [
+   "**Efecto:** Tira un dado. Con 3+, esta unidad puede usar inmediatamente la habilidad ‘Movimiento normal’ o ‘Retirarse’ como si fuera tu fase de movimiento."
+  ],
+  "86c55b1175": [
+   "**Declara:** Toma como blanco una unidad de **Noctánimas** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, suma 1 a las tiradas para herir de los ataques del blanco durante el resto del turno."
+  ],
+  "21d51085dc": [
+   "**Efecto:** Cada vez que esta unidad use una habilidad de **Combatir**, después de que se haya resuelto esa habilidad de **Combatir**, **Cura (X)** a esta unidad, donde **X** es el número de puntos de daño asignados a unidades enemigas por los ataques de combate efectuados como parte de esa habilidad de **Combatir**."
+  ],
+  "d1ac6457ff": [
+   "**Efecto:** Toma como blanco una unidad de **Infantería Noctánimas no Héroe** amiga que no haya usado una habilidad de **Combatir** este turno y que esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad. Si es elegido para ello, suma 1 a las tiradas para impactar de los ataques del blanco durante el resto del turno."
+  ],
+  "f050a408ca": [
+   "**Efecto:** Toma como blanco una unidad de **Caballería Noctánimas no Héroe** o de **Máquina de Guerra** amiga que no haya usado una habilidad de **Combatir** este turno y que esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad. Si es elegido para ello, suma 1 a las tiradas para impactar de los ataques del blanco durante el resto del turno."
+  ],
+  "d1d3b07d1a": [
+   "**Efecto:** Ignora el primer punto de daño que se fuera a asignar a cada unidad de **Noctánimas** amiga completamente a 12\" o menos de esta unidad en cada fase."
+  ],
+  "e85be179f5": [
+   "**Declara:** Si esta unidad ha cargado esta fase, toma como blanco una unidad de **Guardia del Trono Cobarde** amiga que no esté trabada.",
+   "**Efecto:** El blanco puede usar inmediatamente una habilidad de **Disparo** como si fuera tu fase de disparo, pero todos sus ataques deben tomar como blanco a una unidad enemiga trabada con esta unidad. El blanco no puede usar habilidades de **Carga** durante el resto del turno."
+  ],
+  "6cc9c8848c": [
+   "**Efecto:** Tira un dado. Con 3+, a menos que tu oponente gaste 1 punto de mando adicional para usar esa orden, la orden no tiene efecto, sigue contando como usada y los puntos de mando gastados para usarla se pierden igualmente."
+  ],
+  "afcbae7c76": [
+   "**Efecto:** Si la tirada para impactar sin modificar o la tirada para herir sin modificar de un ataque que tome como blanco a esta unidad es de 1-4, el ataque falla y la secuencia de ataque termina."
+  ],
+  "51036bc098": [
+   "**Declara:** Toma como blanco cualquier cantidad de unidades de **Noctánimas** amigas del campo de batalla.",
+   "**Efecto:** Por cada blanco, puedes devolverle una cantidad de miniaturas muertas con un atributo Salud combinado de hasta 1D3+3."
+  ],
+  "b4fa914fed": [
+   "**Declara:** Designa como blanco una unidad enemiga a 18\" o menos de esta unidad y visible para ella, y a continuación haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Ignora los modificadores positivos a la puntuación de control del blanco y a las tiradas para impactar, tiradas para herir y tiradas de salvación del blanco durante el resto del turno."
+  ],
+  "d065a8fe82": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Con 2+, resta 1 al atributo Ataques de las armas de combate del blanco durante el resto del turno. Además, si el blanco es un **Héroe**, resta 5 a la puntuación de control del blanco durante el resto del turno."
+  ],
+  "b9708eaadf": [
+   "**Declara:** Toma como blanco un **Héroe** de **Infantería** o **Caballería** enemigo al que los ataques de esta unidad hayan asignado algún punto de daño este turno.",
+   "**Efecto:** Tira un dado. Suma 1 a la tirada si el blanco es una unidad **Sentenciada**. Con 5+, el blanco es eliminado automáticamente."
+  ],
+  "0f54908991": [
+   "**Declara:** Toma como blanco una unidad enemiga a 10\" o menos de esta unidad.",
+   "**Efecto:** Si los ataques de disparo de esta unidad han infligido daño al blanco este turno, aplica 1 de los siguientes efectos. Si no, tira un dado. Con 3+, aplica 1 de los siguientes efectos:",
+   "**Disolvente Fantasmal:** Si el blanco tiene un atributo Movimiento de ‘-’, inflige 6 daños mortales al blanco.",
+   "**Vaho Ácido:** Inflige 1D3 daños mortales al blanco.",
+   "**Niebla Corrosiva:** Inflige 1 daño mortal a cada unidad enemiga dentro de la zona de combate del blanco.",
+   "**Vapores Asfixiantes:** Si el blanco es un **Mago**, resta 1 a su nivel de poder hasta el inicio de tu siguiente turno.",
+   "**Alucinógeno Cargado de Miedo:** Si el blanco es un **Sacerdote**, retírale 1D3 puntos de ritual.",
+   "**Prescripción Impía:** No se pueden hacer tiradas de salvaguarda por el blanco durante el resto del turno."
+  ],
+  "e2bfcaec67": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, resta 3 a su nivel de poder."
+  ],
+  "4b5c978ef6": [
+   "**Efecto:** Suma 2 a las tiradas de lanzamiento de esta unidad mientras no haya fallado estrepitosamente el lanzamiento de ningún hechizo este turno. Si esta unidad falla estrepitosamente el lanzamiento de un hechizo, ignora la restricción que le impediría lanzar más hechizos este turno."
+  ],
+  "5f7e44a808": [
+   "**Declara:** Toma como blanco un **Héroe** o **Monstruo** enemigo visible trabada con esta unidad.",
+   "**Efecto:** Esconde un dado en una de tus manos o debajo de uno de dos recipientes adecuados. Tu oponente debe elegir una de tus manos o recipientes. Si elige el que esconde el dado, esta habilidad no tiene efecto. Si elige el que está vacío, el blanco es eliminado automáticamente."
+  ],
+  "2c3032c668": [
+   "**Declara:** Esta unidad puede lanzar este hechizo más de una vez por fase. Toma como blanco una unidad visible completamente a 18\" o menos de esta unidad que no haya sido ya blanco de este hechizo este turno y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Si el blanco es una unidad enemiga, inflígele 1D3 daños mortales. Si el blanco es una unidad de **Muerte** amiga, elige 1 de los siguientes efectos:",
+   "• Devuelve a la unidad elegida como blanco una cantidad de miniaturas muertas con un atributo Salud combinado de hasta 3.",
+   "• Si el blanco no ha sido situado este turno y no está trabado, puede mover hasta 3\". No puede quedar trabado al mover."
+  ],
+  "aab3508cb7": [
+   "**Declara:** Toma como blanco una unidad de **Muerte no Héroe no Única** amiga que haya sido eliminada.",
+   "**Efecto:** Sitúa una unidad sustituta idéntica al blanco completamente a 12\" o menos de esta unidad y a más de 9\" de todas las unidades enemigas."
+  ],
+  "6c92b01e1c": [
+   "**Declara:** Designa como blanco una unidad enemiga a 12\" o menos de esta unidad y visible para ella, y a continuación haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Inflige 1D3 daños mortales al blanco. Si alguna miniatura muere como resultado de esta habilidad, inflige otros 1D3 daños mortales al blanco."
+  ],
+  "f4e0b7b9b9": [
+   "**Declara:** Toma como blanco a esta unidad o a una unidad enemiga visible a 12\" o menos de esta unidad.",
+   "**Efecto:** Si elegiste a esta unidad, asígnale 1 punto de daño y suma 1 a las tiradas de lanzamiento de esta unidad durante el resto del turno (no se pueden hacer tiradas de salvaguarda contra ese punto de daño).",
+   "Si elegiste una unidad enemiga, tira un dado. Con 3+, inflige 1 daño mortal a esa unidad enemiga y, durante el resto del turno:",
+   "• Suma 1 a las tiradas de lanzamiento de esta unidad.",
+   "• Suma 1 al nivel de poder de esta unidad."
+  ],
+  "d133bec15d": [
+   "**Efecto:** Suma 1 a las tiradas para impactar y a las tiradas para herir de los ataques efectuados con la **Segadora Funesta** de esta unidad si el blanco es un **Mago** o un **Sacerdote**."
+  ],
+  "bfdfa16ec0": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 18\" o menos de ella.",
+   "**Efecto:** Tira un dado. Con 3+, inflige 1 daño mortal al blanco y el blanco tiene la clave **Sentenciada** durante el resto de la batalla."
+  ],
+  "eee4e87086": [
+   "**Efecto:** Cada vez que una unidad de **Infantería Noctánimas** amiga use una habilidad de **Combatir**, si todos sus ataques toman como blanco a la misma unidad enemiga **Sentenciada**, las armas de combate de esa unidad amiga tienen Crít. (mortal) para esa habilidad de **Combatir**."
+  ],
+  "ee43ef3d06": [
+   "**Efecto:** Cada vez que una unidad de **Noctánimas** amiga completamente a 12\" o menos de esta unidad use la orden ‘Reagruparse’, puedes hacer 3 tiradas de reagrupamiento de 1D6 adicionales."
+  ],
+  "dd4e8cc279": [
+   "**Declara:** Si esta unidad ha cargado durante esta fase, toma como blanco una unidad enemiga a 1\" o menos de ella.",
+   "**Efecto:** Tira 1D3. Con 2+, inflige al blanco una cantidad de daños mortales igual al resultado."
+  ],
+  "1b67e14269": [
+   "**Efecto:** Si esta unidad no está trabada, retírala del campo de batalla y sitúala de nuevo en el campo de batalla a más de 9\" de todas las unidades enemigas."
+  ],
+  "064db5b0b3": [
+   "**Declara:** Si los ataques de combate de esta unidad asignaron algún punto de daño a una unidad enemiga este turno y esa unidad enemiga ha sido eliminada este turno, elige un **Héroe Noctánimas no Único** amigo que haya sido eliminado.",
+   "**Efecto:** Sitúa una unidad sustituta completamente a 12\" o menos de esta unidad. La unidad sustituta solo puede situarse trabada con unidades enemigas que estén trabadas con esta unidad."
+  ],
+  "a1a1c46bed": [
+   "**Efecto:** Mientras esta unidad dispute un objetivo que controles, las unidades enemigas no pueden terminar un movimiento de carga a ½\" o menos de una miniatura de esta unidad a menos que la tirada de carga sin modificar fuera de 7 o más."
+  ],
+  "fd60a190fb": [
+   "**Efecto:** Tira un dado. Suma 1 al resultado si esta unidad está completamente a 12\" o menos de algún **Atormentado** amigo. Con 3+, durante el resto del turno, suma 1 a las tiradas para impactar de los ataques de combate efectuados por unidades de **Noctánimas** amigas mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "e34e12de6c": [
+   "**Declara:** Toma como blanco hasta 3 unidades **Arrastracadenas** amigas.",
+   "**Efecto:** Cada blanco puede mover 6\", pero no puede terminar ese movimiento trabado."
+  ],
+  "a788a83417": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira 1D3. Con 2+, esta unidad usa inmediatamente la habilidad ‘Retirarse’ sin que se le inflija ningún daño mortal. Después, inflige al blanco una cantidad de daños mortales igual al resultado."
+  ],
+  "b480d7bc9d": [
+   "**Efecto:** Si esta unidad ha cargado este turno, suma 3 a las puntuaciones de control de las unidades de **Noctánimas** amigas mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "8e0e5f49c5": [
+   "**Efecto:** Retira esta unidad del campo de batalla y sitúala de nuevo en el campo de batalla a más de 9\" de toda unidad enemiga."
+  ],
+  "e8d838ffc5": [
+   "**Efecto:** Las unidades enemigas no pueden curarse ni se les pueden devolver miniaturas muertas mientras estén trabadas con esta unidad."
+  ],
+  "c41bb60cfd": [
+   "**Declara:** Toma como blanco una unidad enemiga que esté dentro de la zona de combate de 5 o más miniaturas de esta unidad.",
+   "**Efecto:** Tira una cantidad de dados igual al número de miniaturas de la unidad elegida como blanco. Inflige 1 daño mortal al blanco por cada 6. Si la unidad elegida como blanco tiene 20 o más miniaturas, en su lugar inflige 1 daño mortal al blanco por cada 5+."
+  ],
+  "f3f255f317": [
+   "**Efecto:** Si una unidad de **Noctánimas** amiga completamente a 12\" o menos de esta unidad fue elegida como blanco de ese hechizo, esta unidad puede usar la habilidad ‘Disipar’ como si tuviera **Mago** (1). Suma 1 a la tirada de disipación de esa habilidad. Si el hechizo es disipado, inflige 1D3 daños mortales al lanzador."
+  ],
+  "fd3d47757e": [
+   "**Declara:** Si esta unidad está disputando un objetivo, toma como blanco una unidad enemiga visible a 6\" o menos de esta unidad.",
+   "**Efecto:** Tira 1D3. Con 2+:",
+   "• Inflige al blanco una cantidad de daños mortales igual al resultado.",
+   "• Suma una cantidad igual al resultado a la puntuación de control de esta unidad durante el resto del turno."
+  ],
+  "a4c80d835b": [
+   "**Efecto:** Los **Héroes de Infantería Noctánimas** amigos tienen **Salvaguarda** (4+) mientras estén completamente dentro de la zona de combate de esta unidad."
+  ],
+  "e852a634c9": [
+   "**Efecto:** Elige 1 de los siguientes efectos para que se aplique durante el resto del turno:",
+   "**Hoja Noble:** Las armas de combate de esta unidad, incluidas las armas de Acompañante, tienen Crít. (mortal) en vez de Crít. (herida automática).",
+   "**Grial Impío:** Cada vez que una unidad de **Noctánimas** amiga completamente a 12\" o menos de esta unidad use la orden ‘Reagruparse’, recibes 3 puntos de reagrupamiento adicionales.",
+   "**Tomo del Saber No Muerto:** Esta unidad tiene **Mago** (1)."
+  ],
+  "637c9a8595": [
+   "**Declara:** Toma como blanco un objetivo que no controles.",
+   "**Efecto:** Durante el resto del turno, mientras haya unidades enemigas disputando el objetivo elegido, los ataques efectuados por esas unidades no pueden lograr impactos críticos mientras esta unidad también lo esté disputando (trátalos como impactos normales)."
+  ],
+  "98a66d6d19": [
+   "**Efecto:** Durante el resto de la fase, suma 1 al número de dados que se tiran al hacer tiradas de carga por esta unidad, hasta un máximo de 3."
+  ],
+  "6048509f3c": [
+   "**Declara:** Elige una unidad enemiga trabada con esta unidad como blanco enemigo. Después, puedes elegir un **Héroe Noctánimas** amigo trabado con el blanco enemigo como blanco amigo.",
+   "**Efecto:** Puedes gastar 1 **dado de rabia**. Si lo haces:",
+   "Aplica el efecto de abajo.",
+   "• Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7.",
+   "• Si no, tira un dado. Con 3+, aplica el efecto de abajo.",
+   "Durante el resto del turno:",
+   "• Resta 1 a las tiradas para impactar de los ataques efectuados por el blanco enemigo que no tomen como blanco a esta unidad.",
+   "• Ignora los modificadores positivos a las tiradas para impactar de los ataques del blanco enemigo.",
+   "• Si elegiste un blanco amigo, suma 1 al atributo Daño de sus armas de combate en los ataques que tomen como blanco al blanco enemigo."
+  ],
+  "475f3f3f36": [
+   "**Efecto:** Ignora los modificadores negativos a las tiradas de salvación de las unidades de **Noctánimas** amigas, salvo **Nagash**."
+  ],
+  "bdcb1d873e": [
+   "**Declara:** Elige una unidad de **Noctánimas** amiga que no esté trabada para usar esta habilidad.",
+   "**Efecto:** Retira esa unidad del campo de batalla y sitúala de nuevo en el campo de batalla a más de 9\" de todas las unidades enemigas."
+  ],
+  "f261b7a697": [
+   "**Efecto:** Resta el número de la ronda de batalla actual a las puntuaciones de control de las unidades enemigas mientras estén trabadas con alguna unidad de **Noctánimas** amiga."
+  ],
+  "da07190dff": [
+   "**Efecto:** Si hay un **Nexo del Pesar** amigo en el campo de batalla, puedes situar hasta 2 **Nexos del Pesar** adicionales en el campo de batalla. Cada uno debe situarse completamente fuera de territorio enemigo, a más de 3\" de todos los objetivos y demás elementos de terreno y a más de 12\" de todos los demás **Nexos del Pesar** amigos.",
+   "**Nota de los diseñadores:** El **Nexo del Pesar** original se sitúa en el Paso 1 de la fase de despliegue usando la habilidad ‘Desplegar terreno de facción’. Esta habilidad te permite situar un segundo y un tercer elemento de terreno de ese tipo y se usa en el Paso 3 de la fase de despliegue, después de que se hayan desplegado los ejércitos."
+  ],
+  "fe29f473eb": [
+   "**Declara:** Si no hay ninguna unidad enemiga **condenada** en el campo de batalla, elige una unidad enemiga para que quede **condenada**.",
+   "**Efecto:** Durante el resto de la batalla, suma 1 al atributo Perforar de las armas de combate usadas en ataques efectuados por unidades de **Noctánimas** amigas que tomen como blanco a la unidad enemiga **condenada**."
+  ],
+  "d30a457782": [
+   "**Declara:** Elige una unidad de **Noctánimas** amiga que esté trabada para usar esta habilidad.",
+   "**Efecto:** Tira un dado. La unidad que usa esta habilidad puede mover una distancia de hasta su atributo Movimiento más el resultado. Puede pasar a través de otras miniaturas y de la zona de combate de unidades enemigas, y puede terminar ese movimiento trabada."
+  ],
+  "038895e417": [
+   "**Declara:** Toma como blanco hasta 2 unidades **Noctánimas** amigas.",
+   "**Efecto:** Las armas de combate de los blancos tienen **Anti Carga (+1 Perforar)** durante el resto del turno."
+  ],
+  "937442f967": [
+   "**Declara:** Toma como blanco una unidad **Héroe Noctánimas** amiga.",
+   "**Efecto:** Durante el resto del turno, las unidades enemigas no pueden usar habilidades de **Retirarse** mientras estén trabadas con el blanco."
+  ],
+  "bae3887fc5": [
+   "**Efecto:** Si hay menos de 3 Nexos del Pesar amigos en el campo de batalla, sitúa un **Nexo del Pesar** a 3\" o menos de una unidad de **Noctánimas** amiga, a más de 3\" de todos los objetivos y unidades enemigas, a más de 1\" de todos los demás elementos de terreno y a más de 12\" de todos los demás **Nexos del Pesar** amigos."
+  ],
+  "1e9bd765ec": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Durante el resto del turno, si es posible, esta unidad debe ser elegida como blanco de los movimientos de agruparse que haga el blanco."
+  ],
+  "170e24e3c3": [
+   "**Efecto:** Gasta hasta 3 **dados de rabia**. Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7.",
+   "Después, tira **X**1D6, donde **X** es el número de **dados de rabia** gastados. Esta unidad puede mover una distancia en pulgadas de hasta el resultado, pero debe terminar ese movimiento trabada con una unidad enemiga dañada y/o una unidad enemiga que tenga menos miniaturas que su tamaño inicial."
+  ],
+  "e7262a11c1": [
+   "**Declara:** Toma como blanco un **Héroe** enemigo trabado con esta unidad y luego elige otra unidad enemiga dentro de la zona de combate del blanco como víctima.",
+   "**Efecto:** Tira un dado. Con 3+, elige 1 de las armas de combate del blanco. Resuelve inmediatamente los ataques de combate del blanco con esa arma contra la víctima."
+  ],
+  "4f226c88b1": [
+   "**Declara:** Toma como blanco hasta 3 unidades de **Noctánimas no Héroe** amigas completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira 1D3 por cada blanco. Con 2+:",
+   "• Si el blanco está dañado, **Cura (X)** al blanco, donde **X** es una cantidad igual al resultado.",
+   "• Si el blanco no está dañado, devuélvele una cantidad de miniaturas muertas con un atributo Salud combinado de hasta **X**, donde **X** es una cantidad igual al resultado."
+  ],
+  "cfff3307fc": [
+   "**Efecto:** Mientras estén completamente a 6\" o menos de esta unidad, las unidades de **Infantería Noctánimas** y de **Caballería** amigas no son visibles para las unidades enemigas que estén a más de 9\" de ellas."
+  ],
+  "423be18a53": [
+   "**Efecto:** Si sacas 1-3 al determinar la distancia que puede mover esa unidad, puedes usar un valor de 4 en su lugar."
+  ],
+  "cd1a4be5c9": [
+   "**Efecto:** Si esta unidad está trabada, suma 1 al atributo Ataques de las armas de combate usadas por unidades de **Noctánimas** amigas mientras estén completamente a 12\" o menos de esta unidad durante el resto del turno."
+  ],
+  "e130f87d0c": [
+   "**Declara:** Toma como blanco cada **Mago** y **Sacerdote** enemigo a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira 1D3. Con 2+, durante el resto de la fase:",
+   "• Resta 1 a las tiradas de lanzamiento y a las tiradas de cántico de los blancos.",
+   "• Cada vez que alguno de los blancos no logre lanzar un hechizo o entonar una plegaria, inflige 1 daño mortal a ese blanco."
+  ],
+  "51334ebbd4": [
+   "**Efecto:** Suma 1 a las tiradas de lanzamiento de los **Magos Noctánimas** amigos mientras estén completamente a 12\" o menos de esta unidad y sean visibles para ella. En su lugar, suma 2 a las tiradas de lanzamiento si esta unidad está además trabada con un **Mago** o **Sacerdote** enemigo."
+  ],
+  "bf26e66263": [
+   "**Efecto:** Suma 1 al atributo Ataques de las armas de combate de esta unidad mientras esté a más de 12\" de todas las demás unidades de Noctánimas amigas."
+  ],
+  "28649b0079": [
+   "**Efecto:** Después de que se haya resuelto esa habilidad de **Combatir**, tira un dado. Puedes gastar 1 **dado de rabia**. Si lo haces:",
+   "• Suma 1 a la tirada.",
+   "• Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7",
+   ".",
+   "Con 3+, esta unidad puede mover una distancia igual o inferior a su atributo Movimiento. Puede atravesar las zonas de combate de unidades enemigas, pero no puede acabar ese movimiento trabada."
+  ],
+  "55875ba2c8": [
+   "**Declara:** Elige un **Mago Noctánimas** amigo para lanzar este hechizo, toma como blanco una unidad de **Noctánimas** amiga visible completamente a 12\" o menos de él y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, cada vez que el blanco use una habilidad de **Combatir**, si todos sus ataques tomaron como blanco a la misma unidad enemiga, después de que se haya resuelto esa habilidad, resta 1 a las tiradas de salvación de esa unidad enemiga durante el resto del turno."
+  ],
+  "3196759c84": [
+   "**Declara:** Elige un **Mago Noctánimas** amigo para lanzar este hechizo, toma como blanco una unidad de **Infantería Noctánimas no Héroe** amiga visible completamente a 12\" o menos de él y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** El blanco puede usar inmediatamente la habilidad ‘Movimiento normal’ o ‘Retirarse’ como si fuera tu fase de movimiento."
+  ],
+  "e4fa88fb19": [
+   "**Declara:** Elige un **Mago Noctánimas** amigo para lanzar este hechizo, toma como blanco una unidad de **Héroe** enemiga visible a 18\" o menos de él y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** El blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "8fa61b65a5": [
+   "**Declara:** Si no hay ningún **Segador de Shyish** amigo en el campo de batalla, elige un **Mago Noctánimas** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa un **Segador de Shyish** completamente a 12\" o menos del lanzador, visible para él y a más de 9\" de todas las unidades enemigas."
+  ],
+  "188fb49e06": [
+   "**Declara:** Si no hay ningún **Terminexus Mortalis** amigo en el campo de batalla, elige un **Mago Noctánimas** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa un **Terminexus Mortalis** completamente a 18\" o menos del lanzador y visible para él."
+  ],
+  "31d75af71a": [
+   "**Declara:** Si no hay ninguna **Cripta de Almas** amiga en el campo de batalla, elige un **Mago Noctánimas** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa una **Cripta de Almas** completamente a 18\" o menos del lanzador y visible para él."
+  ]
+ },
+ "weapons": {
+  "Deathwood Oar": "Remo de madera de muerte",
+  "Chill Blade": "Hoja gélida",
+  "Sword of Stolen Hours": "Espada de las horas robadas",
+  "Ethereal Steed’s Ghostly Hooves and Teeth": "Cascos y dientes fantasmales de corceles etéreos",
+  "Phantasmal Torture": "Tortura fantasmal",
+  "Talons and Flensing Knives": "Garras y cuchillos desolladores",
+  "Sepulchral Sceptre": "Cetro sepulcral",
+  "Horrifying Visage": "Rostro horripilante",
+  "Staff of Midnight": "Báculo de Medianoche",
+  "Decapitating Greataxe": "Gran hacha decapitadora",
+  "Hurled Vial": "Vial arrojado",
+  "Culler’s Sickle": "Hoz de sacrificador",
+  "Zefet-nebtar, the Mortis Blade": "Zefet-nebtar, la Hoja Mortis",
+  "Alakanash, the Staff of Power": "Alakanash, el Báculo de Poder",
+  "Fellreaper": "Segadora Funesta",
+  "Kyllaron’s Ghostly Hooves and Teeth": "Cascos y dientes fantasmales de Kyllaron",
+  "Malicious Quill": "Pluma maliciosa",
+  "Shacklegheist Chains": "Encadenaespectros",
+  "Soulreach Grasp": "Presa alcanzaalmas",
+  "Relic Bearers’ Claws and Ethereal Steeds’ Hooves": "Garras de los portarreliquias y cascos de corceles etéreos",
+  "Wraith’s Spectral Weapons": "Armas espectrales de espectro",
+  "Tomb Greatblade": "Espadón de la tumba",
+  "Ghastflails": "Manguales espectrales",
+  "Malignant Weapon": "Arma maligna",
+  "Soulhunter’s Crossbow": "Ballesta de cazaalmas",
+  "Wicked Sidearm": "Arma auxiliar perversa",
+  "Dreadblade": "Filoterror",
+  "Scythed Limbs": "Miembros guadaña",
+  "Slasher Scythe": "Guadaña segadora",
+  "Spectral Scythe": "Guadaña espectral",
+  "Chill Dagger": "Daga gélida",
+  "Gout of Balefire": "Chorro de fuego aciago",
+  "Flaming Weapons": "Armas llameantes",
+  "Spectral Claws and Daggers": "Garras y dagas espectrales",
+  "Black Coach’s Iron-shod Wheels": "Ruedas herradas de Carruaje Negro"
+ },
+ "gear": {},
+ "when": {
+  "Once Per Turn, Reaction: Opponent declared a command for a unit within 12\" of this unit": "Una vez por turno, Reacción: El oponente ha declarado una orden con una unidad a 12\" o menos de esta unidad",
+  "Reaction: You declared the ’Redeploy’ command for a friendly NIGHTHAUNT INFANTRY unit wholly within 12\" of this unit": "Reacción: Has declarado la orden ‘Redespliegue’ con una unidad de Infantería Noctánimas amiga completamente a 12\" o menos de esta unidad",
+  "Reaction: Opponent declared a SPELL or PRAYER ability for a WIZARD or PRIEST within 12\" of this unit": "Reacción: El oponente ha declarado una habilidad de Hechizo o de Plegaria con un Mago o Sacerdote a 12\" o menos de esta unidad"
+ }
+}

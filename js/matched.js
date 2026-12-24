@@ -1,0 +1,152 @@
+/* Interfaz del juego equilibrado. Las reglas están en js/roster.js y la maquetación en js/matched-sheet.js. */
+(() => {
+  const D = SH_MATCHED, R = SHRoster, S = SHSheet, $ = id => document.getElementById(id), KEY = 'sh-matched';
+  const UI = {
+    es: { app: 'Hojas de ejército para Spearhead', mApp: 'Juego equilibrado', tab: 'Juego equilibrado', faction: 'Facción', limit: 'Límite de puntos', name: 'Nombre de tu ejército', options: 'Opciones del ejército', enh: 'Mejoras', none: 'Ninguna',
+      picks: { formation: 'Formación de batalla', spell: 'Saber de hechizos', prayer: 'Saber de plegarias', manifestation: 'Saber de manifestaciones', terrain: 'Terreno de facción' },
+      content: 'Contenido del PDF', cards: 'Reglas y fichas de unidad', noCards: 'Las fichas de esta facción aún no están disponibles: el PDF lleva solo la lista.', colors: 'Colores', palette: ['Principal', 'Acento', 'Papel', 'Texto'], reset: 'Colores de la facción', clear: 'Vaciar lista', sure: '¿Vaciar la lista de esta facción?',
+      regiment: 'Regimiento', general: 'General', makeGeneral: 'Es el general', addReg: 'Añadir regimiento', chooseHero: 'Elige un héroe…', addUnit: 'Añadir unidad…', full: 'Regimiento completo', noUnits: 'No quedan unidades que pueda llevar', heroes: 'Héroes', units: 'Unidades', aux: 'Unidades auxiliares', auxHelp: 'Unidades fuera de regimientos. A partir de la segunda, recargo de +20, +40, +60…',
+      addAux: 'Añadir auxiliar…', surcharge: 'recargo', reinforce: 'Reforzar', remove: 'Quitar', models: n => (n === 1 ? '1 miniatura' : `${n} miniaturas`), pts: 'pts', can: 'Puede llevar: ', download: 'Descargar PDF', src: d => `Puntos: Perfiles de batalla, ${d}. Fichas: powered by Wahapedia.`,
+      issue: { over: o => `Te pasas por ${o.n} puntos.`, noRegiment: () => 'Necesitas al menos un regimiento.', regiments: o => `Tienes ${o.n} regimientos y el máximo es 5.`, warmaster: o => `${o.name} es Señor de la guerra: tu general debe ser una unidad con esa clave.`,
+        tooMany: o => `Regimiento ${o.reg + 1}: lleva ${o.n} unidades y el máximo es ${o.cap}.`, options: o => `Regimiento ${o.reg + 1}: ${o.name} no puede llevar esa combinación de unidades.`, required: o => `Regimiento ${o.reg + 1}: ${o.name} debe llevar ${o.needName}.`,
+        clash: o => `Regimiento ${o.reg + 1}: ${o.name} no puede estar en este regimiento.`, half: o => `${o.name} cuesta más de la mitad de los puntos.`, reinforce: o => `${o.name} no se puede reforzar.`, auxiliary: o => `${o.name} no puede ser auxiliar.`, unique: o => `${o.name} es única y está repetida.`,
+        per: o => `${o.name}: solo 1 por cada ${o.needName}.`, together: o => `${o.name} y ${o.needName} no pueden ir en el mismo ejército.`, enhTarget: o => `${o.name} no puede llevar ${o.xName}.`, enhTable: o => `Solo puedes elegir una mejora de tipo ${o.xType}.`,
+        formation: () => 'Falta elegir la formación de batalla.', aux: () => 'Si tu oponente lleva menos auxiliares, recibirá 1 punto de mando extra en cada ronda.', under: o => `Te sobran ${o.n} puntos: recibes 1 punto de mando extra en la primera ronda.` } },
+    en: { app: 'Spearhead army sheets', mApp: 'Matched play', tab: 'Matched play', faction: 'Faction', limit: 'Points limit', name: 'Your army’s name', options: 'Army options', enh: 'Enhancements', none: 'None',
+      picks: { formation: 'Battle formation', spell: 'Spell lore', prayer: 'Prayer lore', manifestation: 'Manifestation lore', terrain: 'Faction terrain' },
+      content: 'PDF content', cards: 'Rules and warscrolls', noCards: 'Warscrolls for this faction are not available yet: the PDF has the roster only.', colors: 'Colours', palette: ['Main', 'Accent', 'Paper', 'Text'], reset: 'Faction colours', clear: 'Clear list', sure: 'Clear this faction’s list?',
+      regiment: 'Regiment', general: 'General', makeGeneral: 'Is the general', addReg: 'Add regiment', chooseHero: 'Pick a hero…', addUnit: 'Add unit…', full: 'Regiment full', noUnits: 'No more units it can take', heroes: 'Heroes', units: 'Units', aux: 'Auxiliary units', auxHelp: 'Units outside regiments. From the second one on, a surcharge of +20, +40, +60…',
+      addAux: 'Add auxiliary…', surcharge: 'surcharge', reinforce: 'Reinforce', remove: 'Remove', models: n => (n === 1 ? '1 model' : `${n} models`), pts: 'pts', can: 'Can take: ', download: 'Download PDF', src: d => `Points: Battle Profiles, ${d}. Warscrolls: powered by Wahapedia.`,
+      issue: { over: o => `You are ${o.n} points over.`, noRegiment: () => 'You need at least one regiment.', regiments: o => `You have ${o.n} regiments and the maximum is 5.`, warmaster: o => `${o.name} is a Warmaster: your general must be a unit with that keyword.`,
+        tooMany: o => `Regiment ${o.reg + 1}: it has ${o.n} units and the maximum is ${o.cap}.`, options: o => `Regiment ${o.reg + 1}: ${o.name} cannot take that combination of units.`, required: o => `Regiment ${o.reg + 1}: ${o.name} must take ${o.needName}.`,
+        clash: o => `Regiment ${o.reg + 1}: ${o.name} cannot be in this regiment.`, half: o => `${o.name} costs more than half of the points.`, reinforce: o => `${o.name} cannot be reinforced.`, auxiliary: o => `${o.name} cannot be an auxiliary unit.`, unique: o => `${o.name} is Unique and is repeated.`,
+        per: o => `${o.name}: only 1 for each ${o.needName}.`, together: o => `${o.name} and ${o.needName} cannot be in the same army.`, enhTarget: o => `${o.name} cannot take ${o.xName}.`, enhTable: o => `You can only pick one enhancement of type ${o.xType}.`,
+        formation: () => 'You have not picked a battle formation.', aux: () => 'If your opponent has fewer auxiliary units, they get 1 extra command point each round.', under: o => `You have ${o.n} points left: you gain 1 extra command point in the first round.` } },
+  };
+  const byId = Object.fromEntries(D.factions.map(f => [f.id, f]));
+  const palette = f => [...(Object.entries(SH_PALETTES).find(([k]) => k.toLowerCase() === f.n[0].toLowerCase()) || [0, SH_PALETTES['Orruk Warclans']])[1]];
+  let st = { mode: 'spearhead', faction: 'stormcast-eternals', cards: true, next: 1, lists: {} };
+  try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && byId[s.faction]) st = { ...st, ...s }; } catch { /* sin almacenamiento */ }
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch { /* sin almacenamiento */ } };
+  const faction = () => byId[st.faction];
+  const blank = () => ({ name: '', limit: 2000, general: 0, regs: [], aux: [], enh: {}, colors: palette(faction()) });
+  /** Los índices de unidad cambian al actualizar los datos: se guarda también su id y aquí se recuperan. */
+  function list() {
+    const f = faction(), l = (st.lists[st.faction] ||= blank());
+    if (l.v !== D.date) {
+      const find = id => f.units.findIndex(u => u.id === id);
+      l.regs = l.regs.map(r => ({ ...r, hero: find(r.id), units: r.units.map(e => ({ ...e, u: find(e.id) })).filter(e => e.u >= 0) })).filter(r => r.hero >= 0);
+      l.aux = l.aux.map(e => ({ ...e, u: find(e.id) })).filter(e => e.u >= 0);
+      l.general = Math.min(l.general, Math.max(0, l.regs.length - 1)); l.v = D.date;
+    }
+    return l;
+  }
+  const entry = u => ({ k: `u${st.next++}`, u, id: faction().units[u].id });
+  const lang = () => SHApp.lang(), ui = () => UI[lang()], li = () => (lang() === 'es' ? 1 : 0);
+  const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids.filter(k => k !== null && k !== undefined && k !== false)); return e; };
+  const option = (value, textContent) => el('option', { value, textContent });
+  const on = (e, type, fn) => { e.addEventListener(type, fn); return e; };
+  const field = (label, input) => el('label', { className: 'field' }, el('span', { textContent: label }), input);
+  const select = (options, value, fn) => { const s = el('select', {}, ...options); s.value = value; return on(s, 'change', () => fn(s.value)); };
+  const byName = is => is.sort((a, b) => faction().units[a].n[li()].localeCompare(faction().units[b].n[li()], lang()));
+  const change = fn => (...a) => { fn(...a); render(); };
+  const priced = (n, p) => `${n}${p ? ` (${p} ${ui().pts})` : ''}`;
+  let pages = [], cardsLoading = {};
+
+  /** Desplegable para añadir unidades, con los puntos de cada una. */
+  function adder(label, ids, fn) {
+    const f = faction(), u = ui(), opt = i => option(i, `${f.units[i].n[li()]} · ${f.units[i].p}`), hs = byName(ids.filter(i => f.units[i].h)), us = byName(ids.filter(i => !f.units[i].h));
+    const s = select([option('', label), ...(hs.length && us.length ? [el('optgroup', { label: u.units }, ...us.map(opt)), el('optgroup', { label: u.heroes }, ...hs.map(opt))] : [...us, ...hs].map(opt))], '', change(v => v !== '' && fn(+v)));
+    s.setAttribute('aria-label', label); s.disabled = !ids.length;
+    return s;
+  }
+  const forget = k => { const e = list().enh; for (const id in e) { e[id] = e[id].filter(x => x !== k); if (!e[id].length) delete e[id]; } };
+
+  function unitRow(e, remove, extra = 0) {
+    const f = faction(), u = f.units[e.u], t = ui(), x2 = on(el('input', { type: 'checkbox', checked: !!e.x2 }), 'change', change(() => { e.x2 = !e.x2; }));
+    const del = on(el('button', { type: 'button', textContent: '×', title: t.remove }), 'click', change(remove));
+    del.setAttribute('aria-label', `${t.remove}: ${u.n[li()]}`);
+    const info = [t.models(u.s * (e.x2 ? 2 : 1)), extra && `${t.surcharge} +${extra}`, u.t && u.t[li()]].filter(Boolean).join(' · ');
+    return el('div', { className: 'unit' }, el('span', { textContent: u.n[li()] }), el('span', { className: 'pts', textContent: R.cost(f, e) + extra }), del, el('small', { textContent: info }), u.r && el('label', { className: 'check' }, x2, t.reinforce));
+  }
+  function regCard(r, i) {
+    const f = faction(), l = list(), t = ui(), hero = f.units[r.hero], ids = f.units.map((_, j) => j).filter(j => R.canJoin(f, l, i, j));
+    const full = R.counted(f, r) >= R.capacity(l, i), keys = [r.k, ...r.units.map(e => e.k)];
+    const sum = hero.p + r.units.reduce((n, e) => n + R.cost(f, e), 0) + R.enhancements(f, l).filter(o => keys.includes(o.entry.key)).reduce((n, o) => n + o.x.p, 0);
+    const gen = on(el('input', { type: 'radio', name: 'general', checked: i === l.general }), 'change', change(() => { l.general = i; }));
+    const drop = () => { keys.forEach(forget); l.regs.splice(i, 1); if (l.general > i || l.general >= l.regs.length) l.general = Math.max(0, l.general - 1); };
+    return el('section', { className: 'reg' }, el('h2', {}, el('span', { textContent: `${t.regiment} ${i + 1}` }), el('span', { textContent: `${sum} ${t.pts}` })),
+      unitRow({ u: r.hero }, drop), el('label', { className: 'check' }, gen, t.makeGeneral), hero.o[li()] && el('p', { textContent: t.can + hero.o[li()] }),
+      ...r.units.map((e, j) => unitRow(e, () => { forget(e.k); r.units.splice(j, 1); })),
+      adder(ids.length ? `${t.addUnit} (${R.counted(f, r)}/${R.capacity(l, i)})` : full ? t.full : t.noUnits, ids, v => r.units.push(entry(v))));
+  }
+  function renderRegs() {
+    const f = faction(), l = list(), t = ui(), all = f.units.map((_, i) => i);
+    const cards = l.regs.map(regCard);
+    if (l.regs.length < R.MAX_REGS) cards.push(el('section', { className: 'reg' }, el('h2', { textContent: t.addReg }), adder(t.chooseHero, all.filter(i => R.canLead(f, l, i)), v => { const e = entry(v); l.regs.push({ k: e.k, id: e.id, hero: v, units: [] }); })));
+    cards.push(el('section', { className: 'reg' }, el('h2', { textContent: t.aux }), el('p', { textContent: t.auxHelp }), ...l.aux.map((e, i) => unitRow(e, () => { forget(e.k); l.aux.splice(i, 1); }, R.surcharge(i))), adder(t.addAux, all.filter(i => R.canAux(f, l, i)), v => l.aux.push(entry(v)))));
+    $('mRegs').replaceChildren(...cards);
+  }
+  function renderSetup() {
+    const f = faction(), l = list(), t = ui(), n = li(), es = R.entries(l);
+    const name = on(el('input', { type: 'text', maxLength: 60, value: l.name, placeholder: f.n[n] }), 'input', () => { l.name = name.value; renderOutput(); });
+    const limit = on(el('input', { type: 'number', min: 100, step: 50, value: l.limit }), 'change', change(() => { l.limit = Math.max(100, +limit.value || 2000); }));
+    limit.setAttribute('list', 'mLimits');
+    const picks = R.PICKS.map(k => [k, [...f.extras.filter(x => x.k === k), ...(k === 'manifestation' ? D.lores : [])]]).filter(p => p[1].length)
+      .map(([k, xs]) => field(t.picks[k], select([option('', t.none), ...xs.map(x => option(x.id, priced(x.n[n], x.p)))], l[k] || '', change(v => { l[k] = v; }))));
+    const tables = {};
+    for (const x of f.extras) if (x.k === 'enh') (tables[x.t[0]] ||= []).push(x);
+    const enh = Object.values(tables).flatMap(xs => {
+      const targets = x => es.filter(e => x.e.includes(e.u)), label = xs[0].t[n];
+      const who = (x, k, fn) => select([option('', '—'), ...targets(x).map(e => option(e.key, f.units[e.u].n[n] + (es.filter(o => o.u === e.u).length > 1 ? ` (${e.reg === undefined ? t.aux : `${t.regiment} ${e.reg + 1}`})` : '')))], k, change(fn));
+      if (xs[0].many) return xs.map(x => field(`${label}: ${priced(x.n[n], x.p)}`, who(x, (l.enh[x.id] || [''])[0], v => { if (v) l.enh[x.id] = [v]; else delete l.enh[x.id]; })));
+      const cur = xs.find(x => l.enh[x.id]), ok = xs.filter(x => targets(x).length);
+      const pick = select([option('', t.none), ...xs.map(x => Object.assign(option(x.id, priced(x.n[n], x.p)), { disabled: !targets(x).length }))], cur ? cur.id : '', change(v => { const k = cur && l.enh[cur.id][0]; xs.forEach(x => delete l.enh[x.id]); if (v) { const x = xs.find(y => y.id === v), ts = targets(x); l.enh[v] = [(ts.find(e => e.key === k) || ts[0]).key]; } }));
+      pick.disabled = !ok.length;
+      const w = cur && who(cur, l.enh[cur.id][0], v => { if (v) l.enh[cur.id] = [v]; else delete l.enh[cur.id]; });
+      if (w) w.setAttribute('aria-label', label);
+      return [el('div', { className: 'field' }, field(label, pick), w)];
+    });
+    const cards = on(el('input', { type: 'checkbox', checked: st.cards && !!f.cards, disabled: !f.cards }), 'change', change(() => { st.cards = cards.checked; }));
+    const reset = on(el('button', { type: 'button', textContent: t.reset }), 'click', change(() => { l.colors = palette(f); }));
+    const clear = on(el('button', { type: 'button', textContent: t.clear }), 'click', () => { if (confirm(t.sure)) { delete st.lists[st.faction]; render(); } });
+    const facs = [...D.factions].sort((a, b) => a.n[n].localeCompare(b.n[n], lang()));
+    const colors = el('div', { id: 'mColors', className: 'row' }, ...l.colors.map((c, i) => { const inp = on(el('input', { type: 'color', value: c }), 'input', () => { l.colors[i] = inp.value; renderOutput(); }); return el('label', {}, t.palette[i], ' ', inp); }));
+    const set = (legend, ...kids) => el('fieldset', {}, el('legend', { textContent: legend }), ...kids);
+    $('mSetup').replaceChildren(field(t.faction, select(facs.map(x => option(x.id, x.n[n])), st.faction, change(v => { st.faction = v; }))), field(t.limit, limit), el('datalist', { id: 'mLimits' }, option(1000, ''), option(2000, '')), field(t.name, name),
+      set(t.options, ...picks), set(t.enh, ...enh), set(t.content, el('label', { className: 'check' }, cards, t.cards), !f.cards && el('small', { textContent: t.noCards })),
+      set(t.colors, colors, el('div', { className: 'row' }, reset, clear)), el('small', { textContent: t.src(D.date) }));
+  }
+  function issues() {
+    const f = faction(), t = ui(), n = li();
+    return R.check(f, D.lores, list()).map(o => ({ level: o.level, text: t.issue[o.code]({ ...o, name: o.u !== undefined && f.units[o.u].n[n], needName: o.need !== undefined && f.units[o.need].n[n], xName: o.x && o.x.n[n], xType: o.x && o.x.t[n] }) }));
+  }
+  function loadCards(f) {
+    if (!f.cards || (window.SH_CARDS && SH_CARDS[f.id]) || cardsLoading[f.id]) return;
+    cardsLoading[f.id] = true;
+    document.head.append(on(el('script', { src: `data/cards/${f.id}.js` }), 'load', renderOutput));
+  }
+  function renderOutput() {
+    const f = faction(), l = list(), t = ui(), pts = R.total(f, D.lores, l), is = issues(), title = l.name.trim() || f.n[li()];
+    loadCards(f); SHApp.theme(l.colors[0]);
+    const cards = st.cards && f.cards && window.SH_CARDS && SH_CARDS[f.id];
+    pages = SHMatchedSheet.build({ faction: f, lores: D.lores, list: l, cards, lang: lang(), colors: l.colors, name: l.name.trim(), date: D.date, issues: is.filter(i => i.level === 'error').map(i => i.text) });
+    const btn = on(el('button', { type: 'button', textContent: t.download }), 'click', () => S.toPDF(pages, title).save(title.replace(/[\\/:*?"<>|]+/g, '').trim() + '.pdf'));
+    $('mBar').replaceChildren(el('strong', { className: pts > l.limit ? 'over' : '', textContent: `${pts} / ${l.limit} ${t.pts}` }), btn);
+    btn.disabled = !l.regs.length && !l.aux.length;
+    $('mIssues').replaceChildren(el('ul', {}, ...is.map(i => el('li', { className: i.level, textContent: i.text }))));
+    $('mPages').replaceChildren(...(btn.disabled ? [] : pages.map((p, i) => el('div', { innerHTML: S.toSVG(p, `${title} ${i + 1}`) }))));
+    save();
+  }
+  function render() { renderSetup(); renderRegs(); renderOutput(); }
+  function show() {
+    const m = st.mode === 'matched';
+    $('spearhead').hidden = m; $('matched').hidden = !m;
+    document.querySelectorAll('[data-mode]').forEach(b => { b.setAttribute('aria-pressed', b.dataset.mode === st.mode); if (b.dataset.mode === 'matched') b.textContent = ui().tab; });
+    if (m) { document.querySelector('h1').textContent = document.title = ui().mApp; render(); }
+  }
+  $('mSetup').addEventListener('submit', e => e.preventDefault());
+  document.querySelectorAll('[data-mode]').forEach(b => b.addEventListener('click', () => { st.mode = b.dataset.mode; save(); if (st.mode === 'spearhead') { show(); SHApp.redraw(); } else show(); }));
+  document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', show));
+  SHApp.ready.then(show);
+})();

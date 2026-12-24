@@ -1,0 +1,562 @@
+{
+ "names": {
+  "guardian of the skies": "Guardián de los Cielos",
+  "dark omens": "Presagios Oscuros",
+  "the stone of tehemundi": "La Piedra de Tehemundi",
+  "tepok’s will": "Voluntad de Tepok",
+  "astral meditations": "Meditaciones Astrales",
+  "dead for innumerable ages": "Muerto Desde Hace Eras",
+  "supreme master of order": "Maestro Supremo del Orden",
+  "might of the old ones": "Poder de los Ancestrales",
+  "scent of blot toad": "Aroma de Sapo Manchado",
+  "toad rage": "Rabia del Sapo",
+  "revivifying energies": "Energías Vivificadoras",
+  "cupped hands of the old ones": "Manos Ahuecadas de los Ancestrales",
+  "wrath of the seraphon": "Ira de los Serafones",
+  "enforcer of the great plan": "Ejecutor del Gran Plan",
+  "bloodroar": "Rugido Sangriento",
+  "inspire carnage": "Inspirar Carnicería",
+  "crimson frenzy": "Frenesí Carmesí",
+  "leaping horror": "Horror Saltarín",
+  "fury of the pack": "Furia de la Manada",
+  "devour": "Devorar",
+  "troglodon regeneration": "Regeneración de Troglodón",
+  "noxious roar": "Rugido Nocivo",
+  "geomantic divination": "Adivinación Geomántica",
+  "wings of tepok": "Alas de Tepok",
+  "scry the stars": "Escrutar las Estrellas",
+  "astral revelation": "Revelación Astral",
+  "priestly attendants": "Ayudantes Sacerdotales",
+  "guided by the stars": "Guiados por las Estrellas",
+  "will of the slann": "Voluntad de los Slann",
+  "call of itzl": "Llamada de Itzl",
+  "thunderous charge": "Carga Atronadora",
+  "starspawned": "Nacido de las Estrellas",
+  "venomites": "Venomitas",
+  "scaled protectors": "Protectores Escamosos",
+  "commander of the skies": "Comandante de los Cielos",
+  "chief’s deadly cargo": "Carga Letal del Cabecilla",
+  "the hunt begins": "Comienza la Caza",
+  "saurian ambush": "Emboscada Saurio",
+  "reptilian instincts": "Instintos Reptilianos",
+  "cometary alignment": "Alineación Cometaria",
+  "celestial unmaking": "Aniquilación Celestial",
+  "arcane aureole": "Aureola Arcana",
+  "invigorated by slaughter": "Vigorizado por la Matanza",
+  "shredding charge": "Carga Desgarradora",
+  "gauntlet of serpents": "Guantelete de Serpientes",
+  "concentrated beam": "Haz Concentrado",
+  "cosmic engine": "Máquina Cósmica",
+  "starlight summons": "Llamada de Luz Estelar",
+  "chameleon ambush": "Emboscada Camaleónica",
+  "hidden hunters": "Cazadores Ocultos",
+  "envenomed and entangled": "Envenenados y Enredados",
+  "thick scales": "Escamas Gruesas",
+  "charge breakers": "Rompecargas",
+  "warspawned": "Nacidos para la Guerra",
+  "residual shocks": "Descargas Residuales",
+  "deadly cohesion": "Cohesión Letal",
+  "blot toad": "Sapo Manchado",
+  "selfless protectors": "Protectores Abnegados",
+  "ordered cohorts": "Cohortes Ordenadas",
+  "cunning skirmishers": "Escaramuzadores Astutos",
+  "sun acolytes": "Acólitos del Sol",
+  "scorching splash": "Salpicadura Abrasadora",
+  "stegadon charge": "Carga de Estegadón",
+  "lead the stampede": "Encabezar la Estampida",
+  "swooping assault": "Asalto en Picado",
+  "deadly cargo": "Carga Letal",
+  "circling terrawings": "Terrapaces en Círculo",
+  "will of the old ones": "Voluntad de los Ancestrales",
+  "heed the stars": "Atender a las Estrellas",
+  "coils of sotek": "Anillos de Sotek",
+  "eye of tepok": "Ojo de Tepok",
+  "rays of chotec": "Rayos de Chotec",
+  "jaws of itzl": "Fauces de Itzl",
+  "expert beasthandlers": "Domadores Expertos",
+  "stealthy stalkers": "Acechadores Sigilosos",
+  "agile skirmishers": "Escaramuzadores Ágiles",
+  "living bastions": "Bastiones Vivientes",
+  "arcane receptivity": "Receptividad arcana",
+  "arcane determination": "Determinación arcana",
+  "calm and collected": "Tranquilo y compuesto",
+  "lord of space and time": "Señor del tiempo y el espacio",
+  "coatl familiar": "Familiar coatl",
+  "crest of chotec": "Cresta de Chotec",
+  "golden almanac": "Almanaque dorado",
+  "empower celestite": "Potenciar Celestita",
+  "celestial reinforcements": "Refuerzos Celestiales",
+  "comet’s call": "Llamada del Cometa",
+  "bite of chotec": "Mordisco de Chotec",
+  "speed of huanchi": "Velocidad de Huanchi",
+  "teachings of tepok": "Enseñanzas de Tepok",
+  "titanic slam": "Golpetazo titánico",
+  "chameleonic camouflage": "Camuflaje camaleónico",
+  "armour cruncher": "Trituraarmaduras"
+ },
+ "abilities": {
+  "a19e11c4ea": [
+   "**Efecto:** Resta 1 a las tiradas para impactar de los ataques de disparo que tomen como blanco a unidades de **Serafones** amigas mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "756e54bf0c": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 12\" o menos de ella.",
+   "**Efecto:** El blanco es un **presagio oscuro** durante el resto del turno."
+  ],
+  "ddf88e9d9d": [
+   "**Declara:** Designa como blanco una unidad enemiga visible a 18\" o menos de esta unidad, y a continuación haz una tirada de cántico de 1D6.",
+   "**Efecto:** Tira un dado. Si el blanco es un **presagio oscuro** o la tirada de cántico fue de 8+, tira 2D6 en su lugar. Si el resultado supera el atributo Salud del blanco, 1 miniatura de la unidad elegida como blanco muere."
+  ],
+  "ca846870c0": [
+   "**Efecto:** Si un **presagio oscuro** enemigo ha sido eliminado este turno, elige 1 de los siguientes **asterismos** para presenciarlo: ‘Anillos de Sotek’, ‘Rayos de Chotec’, ‘Fauces de Itzl’ u ‘Ojo de Tepok’."
+  ],
+  "e059ec2372": [
+   "**Efecto:** Mientras esta unidad esté en el campo de batalla, se considera que has presenciado 1 **asterismo** adicional a efectos de habilidades amigas."
+  ],
+  "480307ecdd": [
+   "**Efecto:** La primera vez que esta unidad fuera a ser eliminada, no es eliminada y los puntos de daño restantes que se le hayan infligido no tienen efecto. Después, **Cura (12)** a esta unidad. Durante el resto de la batalla:",
+   "• Esta unidad no puede usar habilidades que no sean de **Hechizo**, **Disipar** o **Desterrar**.",
+   "• Las unidades enemigas pueden ignorar la zona de combate de esta unidad a efectos de movimiento y carga.",
+   "• Las unidades enemigas pueden ignorar a esta unidad a efectos de situarse en el campo de batalla, pero no pueden situarse sobre esta unidad.",
+   "**Nota de los diseñadores**: Los efectos de las habilidades pasivas de esta unidad se siguen aplicando. Si esta unidad no puede ser curada, en su lugar es eliminada."
+  ],
+  "f4b55f47fd": [
+   "**Efecto:** Suma 2 a las tiradas de lanzamiento de esta unidad. Además, suma 1 a las tiradas de lanzamiento de otros **Magos Serafones** amigos visibles mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "dc564a4fd4": [
+   "**Declara:** Toma como blanco una unidad de **Serafones** amiga visible completamente a 12\" o menos de esta unidad y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Por cada **asterismo** que hayas presenciado, elige 1 de los siguientes efectos para que se aplique hasta el inicio de tu siguiente turno.",
+   "**Presencia Aterradora**: Tu oponente debe gastar un punto de mando adicional para que las unidades enemigas usen una orden mientras estén trabadas con el blanco.",
+   "**Fortaleza Suprema**: El blanco tiene **Salvaguarda** (5+).",
+   "**Persecución Implacable**: Suma 1 a las tiradas de carga del blanco.",
+   "**Vigilancia Inquebrantable**: Mientras el blanco esté completamente a 6\" o menos de un **Slann** amigo visible, suma 3\" a la distancia que el blanco puede mover al hacer movimientos de agruparse."
+  ],
+  "b33157e3b0": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 12\" o menos de ella.",
+   "**Efecto:** Da al blanco una ficha de **Sapo Manchado**"
+  ],
+  "d0c901a4d9": [
+   "**Efecto:** Suma 1 a los atributos Perforar y Ataques de las **Fauces y Garras de Rajadáctilo** de esta unidad que tomen como blanco a unidades enemigas que tengan un **Sapo Manchado**."
+  ],
+  "1213f215e0": [
+   "**Efecto:** Cada vez que una unidad de **Serafones** amiga completamente a 12\" o menos de esta unidad use la orden ‘Reagruparse’, puedes hacer 3 tiradas de reagrupamiento de 1D6 adicionales."
+  ],
+  "8c377d3673": [
+   "**Efecto:** Tira un dado. Suma 1 a la tirada por cada **asterismo** que hayas presenciado. Con 6+, esa habilidad no tiene efecto sobre esa unidad amiga."
+  ],
+  "af3089e907": [
+   "**Efecto:** Cada vez que hagas una tirada de salvación sin modificar de 6 contra un ataque de combate que tome como blanco a una unidad de **Kroxigor** o de **Infantería Saurio no Héroe** amiga que esté completamente a 12\" o menos de esta unidad y sea visible para ella, inflige 1 daño mortal a la unidad atacante después de que se haya resuelto la habilidad de **Combatir**."
+  ],
+  "576498d0d7": [
+   "**Efecto:** Durante el resto del turno:",
+   "• El **Arma reliquia de celestita** de esta unidad tiene **Crít. (2 Impactos)**.",
+   "• Suma **X** al atributo Ataques del **Arma reliquia de celestita** de esta unidad, donde **X** es igual al número de **asterismos** que hayas presenciado."
+  ],
+  "2c0fefa00a": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Fauces y Garras de Carnosaurio** es 4."
+  ],
+  "681ef3ba10": [
+   "**Efecto:** Si esta unidad ha cargado este turno, resta 5 a las puntuaciones de control de las unidades enemigas que no sean **Monstruo** mientras estén trabadas con esta unidad."
+  ],
+  "bd523e830d": [
+   "**Efecto:** Después de que se haya resuelto esa habilidad, toma como blanco hasta 3 otras unidades de **Serafones** amigas visibles que estén trabadas y completamente a 12\" o menos de esta unidad.",
+   "Por cada blanco:",
+   "• Puedes hacer un movimiento de agruparse.",
+   "• Después, elige una unidad enemiga trabada con ese blanco y haz una tirada de 1D3. Con 2+, inflige a esa unidad enemiga tantos daños mortales como el resultado."
+  ],
+  "8f4dac78d1": [
+   "**Efecto:** Durante el resto del turno, suma 1 a las tiradas para impactar de los ataques efectuados con las armas de **Acompañante** de esta unidad mientras alguna unidad enemiga haya sido eliminada este turno."
+  ],
+  "ae38029041": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco un **Héroe** enemigo visible a 12\" o menos de ella.",
+   "**Efecto:** Tira 2D6. Esta unidad puede mover una distancia de hasta el valor de la tirada. Durante ese movimiento, puede pasar a través de miniaturas de unidades de **Infantería** enemigas, pero debe terminar ese movimiento trabada con el blanco."
+  ],
+  "b9c9ee85ac": [
+   "**Declara:** Toma como blanco una unidad de **Lanceros en Agradón** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Durante el resto del turno, suma 1 al atributo Ataques de las armas de **Acompañante** del blanco por cada miniatura de la unidad elegida como blanco que muera. Además, el blanco no puede usar órdenes durante el resto de la fase.",
+   "**Nota de los diseñadores**: Las miniaturas muertas y devueltas a la unidad elegida como blanco no cuentan como muertas a efectos de esta habilidad."
+  ],
+  "9f63302ddd": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Si el blanco tiene 10 o más miniaturas, tira 3 dados en su lugar.",
+   "Por cada resultado que supere el atributo Salud del blanco, 1 miniatura de la unidad elegida como blanco muere.",
+   "Después, **Cura (X)** a esta unidad, donde **X** es el número de miniaturas de la unidad elegida como blanco que hayan muerto."
+  ],
+  "135933522b": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Fauces y Garras de Troglodón** es 3."
+  ],
+  "f809dcec8d": [
+   "**Efecto:** **Cura (1D3)** a esta unidad."
+  ],
+  "f9194e1649": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Suma 1 a la tirada si esa unidad enemiga tiene 10 o más miniaturas. Con 3+, durante el resto del turno, los ataques efectuados por esta unidad que tomen como blanco a esa unidad enemiga logran impactos críticos con tiradas para impactar sin modificar de 5+."
+  ],
+  "3a615d954a": [
+   "**Efecto:** Da a esta unidad 1 punto de ritual si está a 6\" o menos del centro del campo de batalla."
+  ],
+  "04bce56095": [
+   "**Declara:** Toma como blanco una unidad de **Serafones** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 2+, hasta el inicio de tu siguiente turno, el blanco tiene VOLAR."
+  ],
+  "5462870a07": [
+   "**Declara:** Toma como blanco hasta **X** unidades de **Serafones** amigas visibles completamente a 12\" o menos de esta unidad, donde **X** es igual al número de **asterismos** que hayas presenciado.",
+   "**Efecto:** Los blancos tienen **Salvaguarda** (5+) hasta el inicio de tu siguiente turno."
+  ],
+  "4f034cc424": [
+   "**Declara:** Designa como blanco una unidad enemiga visible a 12\" o menos de esta unidad, y a continuación haz una tirada de cántico de 1D6.",
+   "**Efecto:** Si la tirada de cántico fue 6+, puedes tomar como segundo blanco otra unidad que pueda ser elegida. Suma 1 a las tiradas para herir de los ataques de combate que tomen como blanco a esas unidades enemigas hasta el inicio de tu siguiente turno."
+  ],
+  "1e4957902c": [
+   "**Efecto:** Elige un **Sacerdote Serafones** amigo visible a 12\" o menos de esta unidad como blanco y retírale cualquier cantidad de puntos de ritual. Por cada punto de ritual que retires, suma 1 a la tirada de lanzamiento de esa habilidad de **Hechizo**.",
+   "Esta reacción puede usarse varias veces en la misma fase, pero no más de una vez por cada habilidad de **Hechizo**."
+  ],
+  "c7480b46af": [
+   "**Declara:** Solo puedes usar esta habilidad si has presenciado 4 o más **asterismos**. Toma como blanco hasta 3 unidades de **Serafones** amigas que no estén trabadas.",
+   "**Efecto:** Cada blanco puede usar la habilidad ‘Movimiento normal’ como si fuera tu fase de movimiento."
+  ],
+  "4bb90855ca": [
+   "**Declara:** Haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, mientras esta unidad esté disputando un objetivo, las demás unidades de **Serafones** amigas visibles completamente a 9\" o menos de esta unidad también cuentan como si disputaran ese objetivo."
+  ],
+  "234d566663": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Cuernos y Patas de Estegadón** es 4."
+  ],
+  "f5a526542c": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Durante el resto de la fase, suma 1 a las tiradas para impactar de los ataques efectuados con armas de **Acompañante** por **Monstruos Eslizón** amigos que tomen como blanco a esa unidad enemiga."
+  ],
+  "4246c0bba1": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco una unidad enemiga visible a 1\" o menos de ella.",
+   "**Efecto:** Tira 1D3. Con 2+:",
+   "• Inflige al blanco una cantidad de daños mortales igual al resultado.",
+   "• Si el blanco es un **Monstruo**, el blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "f9083c89ec": [
+   "**Efecto:** Ignora el primer punto de daño que se fuera a asignar a las unidades de **Saurio** y **Kroxigor** amigas en cada fase mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "dcf396440a": [
+   "**Efecto:** Los **Venomitas** de esta unidad son una ficha.",
+   "Resta 1 a las tiradas para impactar de los ataques de combate que tomen como blanco a esta unidad mientras tenga una ficha de **Venomitas**. Si haces una tirada de salvación sin modificar de 1 por esta unidad, retira los **Venomitas** de esta unidad del campo de batalla después de que se haya resuelto la habilidad de **Ataque** (el punto de daño se inflige igualmente)."
+  ],
+  "154054febf": [
+   "**Efecto:** Ignora los modificadores a las tiradas de salvación (positivos y negativos) de esta unidad hasta el inicio de tu siguiente turno."
+  ],
+  "fcd23e3cfc": [
+   "**Declara:** Toma como blanco una unidad de **Jinetes de Terradón** o **Jinetes de Rajadáctilo** amiga del campo de batalla.",
+   "**Efecto:** Retira el blanco del campo de batalla y sitúalo completamente a 6\" o menos de esta unidad y a más de 9\" de todas las unidades enemigas."
+  ],
+  "62f73343b3": [
+   "**Efecto:** Después de que se haya resuelto esa habilidad, toma como blanco una unidad enemiga a través de la que haya pasado esta unidad como parte de esa habilidad.",
+   "Tira un dado. Suma 2 a la tirada si esta unidad está dentro de la zona de combate de alguna unidad de **Jinetes de Terradón** amiga. Con 5+:",
+   "• Inflige 1D3 daños mortales al blanco.",
+   "• Si esta habilidad asigna algún punto de daño este turno y el blanco no tiene VOLAR, el blanco no puede usar habilidades de **Correr** hasta el inicio de tu siguiente turno."
+  ],
+  "4419fa29a1": [
+   "**Declara:** Elige a esta unidad y hasta 1 unidad de **Caballería Serafones** amiga si esas unidades no han sido desplegadas.",
+   "**Efecto:** Sitúa esa unidad de **Caballería** amiga en la reserva **acechando a la presa**. Después, sitúa esta unidad en la reserva **acechando a la presa** o bien sitúa esta unidad completamente dentro de territorio amigo y a más de 9\" del territorio enemigo. Esas unidades se consideran ahora desplegadas."
+  ],
+  "ca244eddd6": [
+   "**Declara:** Toma como blanco cada unidad amiga que esté **acechando a la presa**. Esta unidad puede usar esta habilidad aunque esté en la reserva.",
+   "**Efecto:** Sitúa los blancos en el campo de batalla completamente a 7\" o menos del borde del campo de batalla y a más de 9\" de todas las unidades enemigas."
+  ],
+  "162f079181": [
+   "**Efecto:** Esta unidad puede usar esta habilidad aunque esté en la reserva. Toma como blanco cada unidad amiga que esté **acechando a la presa**.",
+   "Después de que se haya resuelto esa habilidad de **Disparo**, sitúa cada blanco en el campo de batalla a más de 9\" de todas las unidades enemigas y a 18\" o menos de la unidad que usó la habilidad de **Disparo**.",
+   "Después, puedes gastar hasta 3 **dados de rabia**. Si lo haces:",
+   "• Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7.",
+   "• Cada blanco puede mover hasta **X**\", donde **X** es el número de **dados de rabia** gastados. No puede terminar ese movimiento más lejos de la unidad que usó la habilidad de **Disparo** de lo que estaba al inicio del movimiento.",
+   "Después, durante el resto del turno, cada vez que un blanco use una habilidad de **Carga**, debe terminar ese movimiento de carga trabada con la unidad que usó la habilidad de **Disparo**"
+  ],
+  "4f11bda280": [
+   "**Efecto:** Elige una ronda de batalla. Al inicio de esa ronda de batalla, tu **nivel de furia** y el de tu oponente pasan a ser 7. Después, al inicio de la ronda de batalla posterior a la que elegiste, tu **nivel de furia** y el de tu oponente pasan a ser 1."
+  ],
+  "f70cdec9ce": [
+   "**Declara:** Designa como blanco una unidad enemiga a 12\" o menos de esta unidad y visible para ella, y a continuación haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, salvo la habilidad de arma **Acompañante**, las habilidades de arma de los ataques del blanco no tienen efecto."
+  ],
+  "5add80bde7": [
+   "**Declara:** Toma como blanco una **Manifestación** amiga completamente a 18\" o menos de esta unidad.",
+   "**Efecto:** Gasta hasta 3 **dados de rabia**. Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7.",
+   "Después, durante el resto del turno, suma **X** al atributo Daño de las armas de combate del blanco, donde **X** es el número de **dados de rabia** gastados."
+  ],
+  "c1667055e5": [
+   "**Efecto:** Cada vez que esta unidad use una habilidad de **Combatir**, después de que se haya resuelto esa habilidad, **Cura (1D3)** a esta unidad."
+  ],
+  "6545cb56ff": [
+   "**Declara:** Si esta unidad ha cargado durante esta fase, toma como blanco una unidad enemiga a 1\" o menos de ella.",
+   "**Efecto:** Tira un dado por cada miniatura de esta unidad que esté a 3\" o menos del blanco. Suma 1 a cada tirada si el blanco está **Infantería**. Inflige 1 daño mortal al blanco por cada 4+."
+  ],
+  "cf347a54ea": [
+   "**Efecto:** Tu oponente debe elegir 1 de los siguientes efectos:",
+   "**Esquivar el Enjambre**: Esa habilidad de **Carga** no tiene efecto.",
+   "**Afrontar las Serpientes**: Tira una cantidad de dados igual a la tirada de carga sin modificar. Inflige 1 daño mortal al blanco por cada 4+."
+  ],
+  "3000ccb174": [
+   "**Efecto:** Retira todos los puntos de **foco solar** de todas las unidades enemigas que no sean blanco de esa habilidad de **Disparo**. Después, da 1 **punto de foco solar** al blanco de todos los ataques efectuados por la **Máquina Solar** de esta unidad. Después, suma **X** al atributo Daño de la **Máquina Solar** de esta unidad durante el resto de la fase, donde **X** es igual al número de **puntos de foco solar** que tenga el blanco de esos ataques."
+  ],
+  "7569c53bcb": [
+   "**Efecto:** Por cada uno de los siguientes **asterismos** que hayas presenciado, aplica el efecto correspondiente a las unidades de **Serafones** amigas mientras estén completamente a 12\" o menos de esta unidad:",
+   "**Anillos de Sotek**: Suma 3 a las puntuaciones de control de esas unidades.",
+   "**Rayos de Chotec**: Suma 1 a las tiradas de correr de esas unidades.",
+   "**Fauces de Itzl**: Suma 1 a las tiradas para herir de los ataques de combate efectuados por esas unidades mientras no hayan cargado en el mismo turno.",
+   "**Ojo de Tepok**: Suma 1 a las tiradas de disipación de esas unidades."
+  ],
+  "4354abf12a": [
+   "**Declara:** Toma como blanco hasta 3 **Sacerdotes Serafones** amigos visibles completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Retira cualquier cantidad de puntos de ritual de los blancos y dáselos a esta unidad. Esta unidad puede tener un máximo de 6 puntos de ritual.",
+   "Después, elige una unidad de **Serafones** amiga completamente a 12\" o menos de esta unidad y devuélvele una cantidad de miniaturas muertas con un atributo Salud combinado de hasta el número de puntos de ritual que tenga esta unidad. Después, retira de esta unidad una cantidad de puntos de ritual igual al atributo Salud combinado de las miniaturas devueltas por esta habilidad."
+  ],
+  "405da00ac2": [
+   "**Declara:** Designa a esta unidad si está **en emboscada**.",
+   "**Efecto:** Sitúa esta unidad en cualquier punto del campo de batalla a más de 9\" de toda unidad enemiga."
+  ],
+  "b4fa3ec6ac": [
+   "**Declara:** Elige a esta unidad si no ha sido desplegada.",
+   "**Efecto:** Sitúa esta unidad en la reserva **en emboscada**. Ya ha sido desplegada."
+  ],
+  "0d0d5d23b1": [
+   "**Declara:** Toma como blanco una unidad enemiga que haya sido blanco de las **Boleadoras o Cerbatanas** de esta unidad este turno.",
+   "**Efecto:** Tira un dado. Con 3+, hasta el inicio de tu siguiente turno, resta 1 al número de dados que se tiran al hacer tiradas de carga por el blanco, hasta un mínimo de 1."
+  ],
+  "0164b4ab83": [
+   "**Efecto:** Resta 1 al atributo Perforar de las armas a distancia usadas en ataques de disparo que tomen como blanco a esta unidad."
+  ],
+  "c3c49aa6fb": [
+   "**Efecto:** Si esta unidad no ha cargado este turno y está trabada con una unidad enemiga que haya cargado este turno, esta unidad puede mover hasta 3\", pero debe terminar ese movimiento trabada con una unidad enemiga que haya cargado este turno. Si lo hace, suma 1 al atributo Daño de las armas de combate de esta unidad durante el resto del turno."
+  ],
+  "e5efb771e9": [
+   "**Efecto:** Si esta unidad ha cargado este turno o está disputando un objetivo que controles, suma 1 al atributo Ataques de las armas de combate de esta unidad durante el resto del turno."
+  ],
+  "dd62d410d1": [
+   "**Efecto:** Después de que se haya resuelto esa habilidad de **Combatir**, toma como blanco una unidad enemiga a la que esa habilidad haya infligido algún daño. Resta 1 a las tiradas para impactar de los ataques de combate del blanco durante el resto del turno."
+  ],
+  "9d9e01f0a9": [
+   "**Declara:** Elige una unidad enemiga que haya sido blanco de todos los ataques de disparo de esta unidad esta fase. Después, elige una unidad de **Asaltadores en Raptadón** amiga trabada con esa unidad enemiga como blanco de esta habilidad.",
+   "**Efecto:** El blanco puede usar inmediatamente la habilidad ‘Retirarse’ como si fuera tu fase de movimiento, y no se le inflige ningún daño mortal al hacerlo. Además, el blanco aún puede usar habilidades de **Carga** este turno aunque haya usado una habilidad de **Retirarse**."
+  ],
+  "03dce38c86": [
+   "**Declara:** Toma como blanco una unidad enemiga.",
+   "**Efecto:** Da al blanco una ficha de **Sapo Manchado**."
+  ],
+  "a5b56fbf01": [
+   "**Efecto:** Mientras algún **Héroe de Infantería Serafones** amigo esté dentro de la zona de combate de esta unidad, tanto esta unidad como esos **Héroes de Infantería Serafones** tienen **Salvaguarda** (5+)."
+  ],
+  "ca90216072": [
+   "**Efecto:** Suma 1 a las tiradas de salvación de esta unidad mientras no haya cargado en el mismo turno."
+  ],
+  "80c3dd68a5": [
+   "**Declara:** Toma como blanco una unidad enemiga que no sea **Monstruo** ni **Máquina de Guerra** trabada con esta unidad.",
+   "**Efecto:** Durante el resto del turno, mientras esa unidad enemiga esté trabada con esta unidad, esa unidad enemiga debe elegir a esta unidad como blanco de sus movimientos de agruparse."
+  ],
+  "a77b724596": [
+   "**Efecto:** Esta unidad tiene una dotación de 3 **Acólitos del Sol** que son fichas. Suma 1 a la puntuación de control de esta unidad por cada **Acólito del Sol** que tenga. Si esta unidad no tiene **Acólitos del Sol**, tiene una puntuación de control máxima de 1.",
+   "Cada vez que saques un 1 sin modificar en una tirada de salvación para esta unidad, retira 1 de sus **Acólitos del Sol** del campo de batalla tras resolver la habilidad de **Ataque** (el punto de daño se inflige igualmente)."
+  ],
+  "dc4188ec56": [
+   "**Declara:** Toma como blanco una unidad enemiga que haya sido blanco de todos los ataques de disparo de esta unidad esta fase.",
+   "**Efecto:** Tira un dado. Suma 1 a la tirada si el blanco tiene 5 o más miniaturas. Con 4+, el blanco tiene la clave **Abrasada** durante el resto de la batalla. Ignora los modificadores positivos a las tiradas para impactar y a las tiradas para herir de los ataques efectuados por unidades enemigas **Abrasadas**, aunque esta unidad haya sido eliminada."
+  ],
+  "d63ca9a858": [
+   "**Efecto:** Durante el resto del turno, suma 1 al número de dados que se tiran al hacer tiradas de carga por esta unidad, hasta un máximo de 3."
+  ],
+  "86e2c0ca9d": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco una unidad enemiga visible a 1\" o menos de ella.",
+   "**Efecto:** Haz una tirada de 1D3 por cada unidad amiga a 1\" o menos del blanco que haya cargado este turno. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "6d3e8b3135": [
+   "**Declara:** Toma como blanco a esta unidad y hasta 1 **Cabecilla en Terradón** amigo.",
+   "**Efecto:** Cada blanco puede usar la habilidad ‘Retirarse’ como si fuera tu fase de movimiento sin que se le inflija ningún daño mortal. Después de que los blancos hayan movido, deben estar a 3\" o menos de distancia el uno del otro."
+  ],
+  "5874201def": [
+   "**Efecto:** Después de que se haya resuelto esa habilidad, toma como blanco una unidad enemiga a través de la que haya pasado esta unidad como parte de esa habilidad.",
+   "Tira 2 dados por cada miniatura de esta unidad. Inflige 1 daño mortal al blanco por cada 5+."
+  ],
+  "efca21e15b": [
+   "**Efecto:** Mientras esta unidad esté completamente dentro de la zona de combate de un **Monstruo Serafones** amigo, ese **Monstruo** tiene **Salvaguarda** (5+). Sin embargo, cada vez que superes una tirada de salvaguarda por ese **Monstruo** mientras alguna unidad de **Terrapaz** amiga esté completamente dentro de su zona de combate, asigna 1 punto de daño a 1 de esas unidades de **Terrapaz** después de que se haya resuelto la secuencia de daño del **Monstruo** (no se pueden hacer tiradas de salvaguarda contra esos puntos de daño)."
+  ],
+  "55af34f5f3": [
+   "**Efecto:** Elige 1 de los siguientes **asterismos** para presenciarlo:",
+   "• Anillos de Sotek",
+   "• Rayos de Chotec",
+   "• Fauces de Itzl",
+   "• Ojo de Tepok"
+  ],
+  "39bbe8c318": [
+   "**Declara:** Puedes usar esta habilidad si se está cumpliendo la condición de una etapa del Gran Plan y aún no has completado esa etapa.",
+   "**Efecto:** Ahora has completado esa etapa del Gran Plan. Elige 1 de los siguientes **asterismos** para presenciarlo:",
+   "• Anillos de Sotek",
+   "• Rayos de Chotec",
+   "• Fauces de Itzl",
+   "• Ojo de Tepok",
+   "**Nota de los diseñadores**: Puedes usar esta habilidad más de una vez por turno."
+  ],
+  "abc32ca5d6": [
+   "**Declara:** Solo puedes usar esta habilidad si has presenciado el **asterismo** ‘Anillos de Sotek’. Toma como blanco una unidad de **Serafones** amiga. Si has presenciado 3 o más **asterismos**, puedes elegir una unidad de **Serafones** amiga adicional como blanco.",
+   "**Efecto:** Por cada blanco, elige una unidad enemiga trabada con ese blanco. Durante el resto del turno, resta 1 al atributo Ataques de las armas de combate usadas por esas unidades enemigas mientras estén trabadas con alguno de los blancos."
+  ],
+  "a029d15eaa": [
+   "**Declara:** Solo puedes usar esta habilidad si has presenciado el **asterismo** ‘Ojo de Tepok’. Toma como blanco una unidad de **Serafones** amiga. Si has presenciado 3 o más **asterismos**, puedes elegir una unidad de **Serafones** amiga adicional como blanco.",
+   "**Efecto:** La próxima vez que cada blanco use una habilidad de **Hechizo** o **Plegaria** este turno, al hacer la tirada de lanzamiento o de cántico, suma 1 al número de dados que se tiran, hasta un máximo de 3, y luego retira 1 dado a tu elección y usa los dados restantes como resultado."
+  ],
+  "347382472e": [
+   "**Declara:** Solo puedes usar esta habilidad si has presenciado el **asterismo** ‘Rayos de Chotec’. Toma como blanco una unidad de **Serafones** amiga. Si has presenciado 3 o más **asterismos**, puedes elegir una unidad de **Serafones** amiga adicional como blanco.",
+   "**Efecto:** Durante el resto del turno, el blanco aún puede usar habilidades de **Disparo** y/o **Carga** aunque haya usado una habilidad de **Correr** en el mismo turno."
+  ],
+  "1ee526c932": [
+   "**Declara:** Solo puedes usar esta habilidad si has presenciado el **asterismo** ‘Fauces de Itzl’. Toma como blanco una unidad de **Serafones** amiga. Si has presenciado 3 o más **asterismos**, puedes elegir una unidad de **Serafones** amiga adicional como blanco.",
+   "**Efecto:** Durante el resto del turno, los siguientes efectos se aplican a cada blanco mientras esté a 6\" o menos de alguna unidad enemiga dañada:",
+   "• Suma 1 al atributo Ataques de sus armas de **Acompañante**.",
+   "• Si es un **Monstruo**, suma 1 al atributo Daño de sus armas de **Acompañante**."
+  ],
+  "b50a4dee7d": [
+   "**Efecto:** Las armas de **Acompañante** usadas por unidades de **Serafones** amigas pueden verse afectadas por habilidades de **Hechizo** y **Plegaria** usadas por unidades de **Serafones** amigas."
+  ],
+  "e5ebd89181": [
+   "**Declara:** Toma como blanco un elemento de terreno.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, mientras todas las miniaturas de una unidad de **Serafones no Monstruo** amiga estén a 1\" o menos del blanco, esa unidad solo es visible para las unidades enemigas que estén dentro de su zona de combate."
+  ],
+  "1fc153c954": [
+   "**Declara:** Toma como blanco hasta 3 unidades de **Serafones** amigas que no estén trabadas.",
+   "**Efecto:** Cada blanco puede mover 1D6\". No puede quedar trabado durante ninguna parte de ese movimiento ni terminar ese movimiento trabado."
+  ],
+  "9656e1351d": [
+   "**Efecto:** Las unidades de **Serafones** amigas tienen **Salvaguarda** (6+) mientras estén completamente a 12\" o menos de un **Monstruo Serafones** amigo."
+  ],
+  "50a9fae74a": [
+   "**Efecto:** Cada vez que una unidad de **Serafones** amiga completamente a 18\" o menos de esta unidad use una habilidad de **Hechizo**, **Disipar** o **Desterrar**, puedes medir el alcance y la visibilidad de esa habilidad desde esta unidad en vez de desde esa unidad amiga. Si lo haces, esta unidad se considera el lanzador a efectos de otras habilidades o efectos de hechizos, como ‘Disipar’."
+  ],
+  "c2905a9cf9": [
+   "**Efecto:** Suma 10 a la puntuación de control de esta unidad mientras esté completamente a 12\" o menos de una **Manifestación** amiga."
+  ],
+  "8686ec4bda": [
+   "**Efecto:** Reduce tu **nivel de furia** y el de tu oponente en hasta 3, hasta un mínimo de 0. Debes reducir el **nivel de furia** de ambos jugadores en la misma cantidad."
+  ],
+  "031705b3b5": [
+   "Esta mejora solo puede darse a **Señores Estelares Slann**.",
+   "**Declara:** Toma como blanco cualquier cantidad de unidades de **Serafones** amigas completamente a 12\" o menos de esta unidad que no hayan usado una habilidad de **Movimiento** este turno.",
+   "**Efecto:** Esta unidad obtiene una cantidad de **puntos de tiempo almacenados** igual al número de blancos elegidos.",
+   "Después, si esta unidad tiene 5 o más **puntos de tiempo almacenados**, puedes elegir hasta 3 unidades enemigas visibles a 18\" o menos de ella. En el siguiente turno de tu oponente, reduce a la mitad el atributo Movimiento de esas unidades enemigas. Si lo haces, esta unidad no puede volver a usar esta habilidad durante el resto de la batalla."
+  ],
+  "11d45535a0": [
+   "**Declara:** Toma como blanco un **Mago Serafones** o **Sacerdote** amigo visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** La próxima vez este turno que el blanco use una habilidad de **Hechizo** o **Plegaria**, en vez de hacer una tirada de lanzamiento o de cántico por el blanco, puedes usar un valor de 7 para la tirada, que no se puede modificar.",
+   "**Nota de los diseñadores**: Si ese valor de 7 se usa para una tirada de cántico, no se pueden sumar puntos de ritual a esa tirada y los puntos de ritual que tenga el blanco se pierden después de resolver la plegaria."
+  ],
+  "c8710147b6": [
+   "**Declara:** Toma como blanco un punto del campo de batalla a 6\" o menos de esta unidad. Suma 2\" al alcance por cada **asterismo** que hayas presenciado.",
+   "**Efecto:** Traza una línea recta entre el blanco y la parte más cercana de la peana de esta unidad. Haz una tirada de 1D3 por cada unidad (amiga y enemiga) por la que pase la línea. Con 2+, inflige a esa unidad tantos daños mortales como el resultado."
+  ],
+  "4f5f40df01": [
+   "**Declara:** Si esta unidad no está trabada, puedes elegir una unidad de **Serafones** amiga visible completamente a 12\" o menos de esta unidad y no trabada como blanco.",
+   "**Efecto:** Retira esta unidad y el blanco del campo de batalla y sitúa de nuevo esta unidad completamente a 9\" o menos de un borde del campo de batalla y a más de 9\" de todas las unidades enemigas. Después, si elegiste un blanco, sitúalo completamente a 6\" o menos de esta unidad y a más de 9\" de todas las unidades enemigas."
+  ],
+  "d8f1c32011": [
+   "**Declara:** Elige un **Mago Serafones** amigo para lanzar este hechizo, toma como blanco una unidad de **Saurio** o **Kroxigor** amiga visible completamente a 12\" o menos de él y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Suma 1 al atributo Perforar de las armas de combate del blanco durante el resto del turno."
+  ],
+  "e7bbd779a5": [
+   "**Declara:** Elige un **Mago Serafones** amigo para lanzar este hechizo, toma como blanco una unidad de **Serafones** amiga que no sea **Héroe** ni **Monstruo** y que haya sido eliminada y luego haz una tirada de lanzamiento de 2D6. Resta 1 a la tirada de lanzamiento si es el turno enemigo.",
+   "**Efecto:** Sitúa una unidad sustituta con la mitad de las miniaturas de la unidad elegida como blanco (redondeando hacia arriba) completamente a 12\" o menos del lanzador y a más de 9\" de todas las unidades enemigas."
+  ],
+  "3e870ac08c": [
+   "**Declara:** Elige un **Mago Serafones** amigo para usar este hechizo, elige un punto del campo de batalla a 18\" o menos de él y luego elige todas las unidades enemigas a 3\" o menos de ese punto como blancos. A continuación, haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Inflige 1D3 daños mortales a cada blanco."
+  ],
+  "d628014e83": [
+   "**Declara:** Elige un **Sacerdote Serafones** amigo para entonar esta plegaria, toma como blanco una unidad de **Serafones** amiga visible completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Si la tirada de cántico fue 8+, puedes tomar como segundo blanco otra unidad que pueda ser elegida. Hasta el inicio de tu próxima fase de héroe, las armas de combate de los blancos tienen **Crít. (2 Impactos)**."
+  ],
+  "b080334295": [
+   "**Declara:** Elige un **Sacerdote Serafones** amigo para entonar esta plegaria, toma como blanco una unidad de **Eslizón** amiga visible completamente a 12\" o menos de él que no haya sido situada este turno y que no esté trabada y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** El blanco puede mover 5\". Si la tirada de cántico fue de 7+, el blanco puede mover 8\" en su lugar. No puede pasar a estar trabada durante ninguna parte de ese movimiento. Además, esa unidad cuenta como si hubiera usado una habilidad de **Correr** este turno."
+  ],
+  "6a2a5cbd07": [
+   "**Declara:** Elige un **Sacerdote Serafones** amigo para entonar esta plegaria, toma como blanco una unidad de **Serafones** amiga visible completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Hasta el inicio del siguiente turno, mientras el blanco esté disputando un objetivo que controles, ignora el efecto de **Carga (+1 Daño)** en los ataques que tomen como blanco a esa unidad amiga. Si la tirada de cántico fue de 7+, en su lugar ignora el efecto de las habilidades de arma, salvo **Acompañante**, en los ataques que tomen como blanco a esa unidad amiga."
+  ],
+  "b3b2ea28bf": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Suma 1 a la tirada si esta unidad ha cargado este turno. Con 3+, el blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "eb5bc808cc": [
+   "**Efecto:** Mientras esta unidad no haya usado una habilidad de **Movimiento** en el mismo turno, no es visible para las unidades enemigas que estén a más de 12\""
+  ],
+  "db5eb0d4cc": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Puedes gastar 1 **dado de rabia**. Si lo haces:",
+   "• Aplica el efecto de abajo.",
+   "• Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7.",
+   "Si no, tira un dado. Si el resultado iguala o",
+   "supera el atributo Salvación del blanco, aplica el efecto de abajo.",
+   "Resta 1 a las tiradas de salvación del blanco durante el resto del turno."
+  ]
+ },
+ "weapons": {
+  "Seerstave of Tepok": "Bastón vidente de Tepok",
+  "Ma’toq’s Beak and Claws": "Pico y garras de Ma'toq",
+  "Gaze of Kroak": "Mirada de Kroak",
+  "Azyrite Force Barrier": "Barrera de fuerza azyrita",
+  "Skyblade": "Hoja celeste",
+  "Ripperdactyl’s Jaws and Talons": "Fauces y garras de rajadáctilo",
+  "Celestite Warclub": "Garrote de guerra de celestita",
+  "Relic Celestite Weapon": "Arma reliquia de celestita",
+  "Sunstone Spear": "Lanza de piedra solar",
+  "Carnosaur’s Jaws and Claws": "Fauces y garras de carnosaurio",
+  "Aggradon’s Jaws and Talons": "Fauces y garras de aggradon",
+  "Troglodon’s Noxious Spittle": "Esputo nocivo de troglodón",
+  "Divining Rod": "Vara de adivinación",
+  "Troglodon’s Jaws and Claws": "Fauces y garras de troglodón",
+  "Serpent Staff": "Báculo serpiente",
+  "Astromancer’s Staff": "Báculo de astromante",
+  "Azure Lightning": "Relámpago azur",
+  "Howdah Heavy Weaponry": "Armamento pesado del castillete",
+  "Skink Handlers’ Javelins": "Jabalinas de los cuidadores eslizones",
+  "Chief’s Warspear": "Lanza de guerra del cabecilla",
+  "Stegadon’s Horns and Feet": "Cuernos y patas de estegadón",
+  "Celestite Weapons": "Armas de celestita",
+  "Terradon’s Beak": "Pico de terradón",
+  "Celestite Spear or Club": "Lanza o garrote de celestita",
+  "Aggradon’s Rending Bites and Striking Talons": "Mordiscos desgarradores y garras de aggradon",
+  "Celestite Cavalry Weapon": "Arma de caballería de celestita",
+  "Handlers’ Javelins": "Jabalinas de los cuidadores",
+  "Ark of Sotek": "Arca de Sotek",
+  "Javelins and Bludgeoning Tail": "Jabalinas y cola contundente",
+  "Solar Engine": "Máquina Solar",
+  "Bolas or Dartpipe": "Boleadoras o cerbatana",
+  "Moonstone Club": "Garrote de piedra lunar",
+  "Drakebite Maul": "Mazo Mordisco de Draco",
+  "Moonstone Hammer": "Martillo de piedra lunar",
+  "Drakefang War-pick": "Pico de guerra Colmillo de Draco",
+  "Starfang War-pick": "Pico de guerra Colmillo Estelar",
+  "Tepok Lance": "Lanza de Tepok",
+  "Raptadon’s Serrated Fangs": "Colmillos serrados de raptadón",
+  "Starstone Atlatl": "Atlatl de piedra estelar",
+  "Weighted Moonstone Club": "Garrote lastrado de piedra lunar",
+  "Moonstone Warspear": "Lanza de guerra de piedra lunar",
+  "Celestite Polearm": "Arma de asta de celestita",
+  "Celestite Weapon": "Arma de celestita",
+  "Javelin or Boltspitter": "Jabalina o escupevirotes",
+  "Moonstone Dagger or Club": "Daga o garrote de piedra lunar",
+  "Glob of Flaming Acid": "Bola de ácido llameante",
+  "Fiery Maw": "Fauces ígneas",
+  "Javelins or Sunleech Bolas": "Jabalinas o boleadoras de sanguijuela solar",
+  "Snapping Beak": "Pico chasqueante"
+ },
+ "gear": {
+  "fc7605dd9d": [
+   "Cada miniatura de esta unidad está armada con un Mazo Mordisco de Draco. 1/3 de las miniaturas puede sustituir su Mazo Mordisco de Draco por un Martillo de piedra lunar."
+  ],
+  "7c49958050": [
+   "Cada miniatura de esta unidad está armada con un Pico de guerra Colmillo de Draco. 1/3 de las miniaturas puede sustituir su Pico de guerra Colmillo de Draco por un Pico de guerra Colmillo Estelar."
+  ]
+ },
+ "when": {
+  "Once Per Turn (Army), Reaction: A visible friendly SERAPHON unit wholly within 12\" of this unit was picked as the target of a non-CORE ability": "Una vez por turno (ejército), Reacción: Una unidad de Serafones amiga visible completamente a 12\" o menos de esta unidad ha sido elegida como blanco de una habilidad no Básica",
+  "Once Per Turn (Army), Reaction: You declared the ‘Fight’ ability for this unit": "Una vez por turno (ejército), Reacción: Has declarado la habilidad ‘Combatir’ con esta unidad",
+  "Reaction: You declared a SPELL ability for this unit in your turn": "Reacción: Has declarado una habilidad de Hechizo con esta unidad en tu turno",
+  "Once Per Phase (Army), Reaction: You declared a MOVE ability for this unit": "Una vez por fase (ejército), Reacción: Has declarado una habilidad de Movimiento con esta unidad",
+  "Reaction: Opponent declared a Shoot ability": "Reacción: El oponente ha declarado una habilidad de Disparo",
+  "Once Per Turn (Army), Reaction: Opponent declared a CHARGE ability for a visible enemy unit within 12\" of this unit": "Una vez por turno (ejército), Reacción: El oponente ha declarado una habilidad de Carga con una unidad enemiga visible a 12\" o menos de esta unidad",
+  "Once Per Turn (Army), Reaction: You declared the ‘Shoot’ ability for this unit and all of the attacks made by this unit’s Solar Engine target the same enemy unit": "Una vez por turno (ejército), Reacción: Has declarado la habilidad ‘Disparar’ con esta unidad y todos los ataques de la Máquina Solar de esta unidad toman como blanco a la misma unidad enemiga"
+ }
+}

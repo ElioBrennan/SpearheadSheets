@@ -1,0 +1,424 @@
+{
+ "names": {
+  "leader of the pack": "Líder de la Manada",
+  "primal aura": "Aura Primigenia",
+  "menhir club": "Garrote Menhir",
+  "fortcrusha flail": "Mangual Machacafuertes",
+  "rip it up and chuck it": "Arráncalo y Tíralo",
+  "primal reckoning": "Castigo Primigenio",
+  "obelisk of tor crania": "Obelisco de Tor Crania",
+  "power of behemat": "Poder de Behemat",
+  "court of creepers": "Corte de Trepadores",
+  "set ’em up, then knock ’em down": "Ponlos en Pie y Túmbalos",
+  "rampaging destruction": "Destrucción Desenfrenada",
+  "avatar of destruction": "Avatar de la Destrucción",
+  "the end of empires": "El Fin de los Imperios",
+  "the shield inviolate": "El Escudo Inviolado",
+  "shipwrecka warclub": "Garrote Rompebarcos",
+  "get orf me land!": "¡Fuera de Mis Tierras!",
+  "greedy show-offs": "Fanfarrones Codiciosos",
+  "creepy cantrips": "Trucos Escalofriantes",
+  "the wandering witch": "La Bruja Errante",
+  "shepherdess": "Pastora",
+  "chooser of the mighty": "Electora de los Poderosos",
+  "don’t stomp those, stomp them!": "¡No Pises Esos, Pisa Aquellos!",
+  "almightier stompin’": "Pisotones Aún Más Poderosos",
+  "titanic boulderclub": "Garrote de Roca Titánico",
+  "it’s goin’ down": "Se Viene Abajo",
+  "off in a huff": "Enfurruñarse y Largarse",
+  "wellspring of life energy": "Manantial de Energía Vital",
+  "quit hogging da fun!": "¡No Acapares la Diversión!",
+  "bet you can’t...": "A Que No Puedes...",
+  "excitable followers": "Seguidores Entusiasmados",
+  "drop, toss or roll": "Dejada, Arqueada o Rodante",
+  "statue tossing": "Lanzamiento de Estatuas",
+  "take a run at it": "Tomar Carrerilla",
+  "argy bargy": "Tira y Afloja",
+  "wrathful rampaging": "Desenfreno Iracundo",
+  "haring back": "Vuelta a la Carrera",
+  "the big one": "El Gordo",
+  "arrogant big ’uns": "Grandullones Arrogantes",
+  "ten-league strides": "Zancadas de Diez Leguas",
+  "brute spirituality": "Espiritualidad Bruta",
+  "get to the goods": "Llegar al Botín",
+  "enchanted portcullis": "Rastrillo encantado",
+  "glowy lantern": "Linterna resplandeciente",
+  "krakenskin sandals": "Sandalias de piel de Kraken",
+  "mantle of the wood-kings": "Manto de los Reyes del Bosque",
+  "massive stuffin’ sack": "La gran saca",
+  "protecty bits": "Cachitos protectores",
+  "that boy’s not right": "Ese tío no está bien",
+  "up for it": "Con ganas",
+  "always on guard": "Siempre en guardia",
+  "always first in": "Siempre el primero",
+  "brute of brutes": "Bruto entre brutos",
+  "one-hit wonder": "K.O. de un solo golpe",
+  "spell-chomper": "Mascahechizos",
+  "thundering titan": "Titán retumbante",
+  "unreasonable tyrant": "Déspota intolerante",
+  "battered shrimp": "Pescado y apaleado",
+  "colossal slam": "Golpe colosal",
+  "earthshaking roar": "Rugido desmesurado",
+  "hammer throw": "Lanzamiento de martillo",
+  "rancid flatulence": "Flatulencia rancia",
+  "windmill walloping": "Aporreo giratorio",
+  "rock bottom": "Tocar Fondo",
+  "the terrible toes": "Los Terribles Dedos",
+  "vocal tectonics": "Tectónica Vocal",
+  "behemat’s vengeance": "Venganza de Behemat",
+  "might of the earth": "Poder de la Tierra",
+  "world titan’s stride": "Zancada del Titán del Mundo",
+  "pipsqueak curse": "Maldición del Alfeñique",
+  "energy surge": "Oleada de Energía",
+  "thornfang’s wrath": "Ira de Colmillo Espinoso"
+ },
+ "abilities": {
+  "d6ce4eeab9": [
+   "**Efecto:** Mientras esta unidad tenga 15 o más puntos de daño, el atributo Ataques de su **Garrote Menhir** es 11 para **Barrido Calamitoso** y 4 para **Golpe Aplastante**."
+  ],
+  "d1a372e99e": [
+   "**Efecto:** Elige otra unidad de **Hijos de Behemat** amiga visible completamente a 12\" o menos de esta unidad como blanco y haz una tirada de acometida de 1D6. Suma 1 a la tirada si el blanco es **Pequeño**. Con 3+, las armas de combate del blanco tienen **Crít. (2 Impactos)** durante el resto del turno."
+  ],
+  "cf1b007456": [
+   "**Efecto:** Haz una tirada de acometida de 1D6. Suma 1 a la tirada por cada otra unidad **Grande** o **Pequeña** amiga que esté trabada y dentro de la zona de combate de esta unidad. Con 3+, resta 1 a las tiradas de salvaguarda contra los puntos de daño infligidos por habilidades usadas por esta unidad durante el resto del turno."
+  ],
+  "53519e6563": [
+   "**Efecto:** Cada vez que esta unidad use una habilidad de **Combatir**, elige los atributos de arma de **Barrido Calamitoso** o los de **Golpe Aplastante** para todos los ataques que haga con sus **Garrote Menhir**."
+  ],
+  "2616374581": [
+   "**Efecto:** Mientras esta unidad tenga 15 o más puntos de daño, el atributo Ataques de su **Mangual Machacafuertes** es 11 para **Barrido Calamitoso** y 4 para **Golpe Aplastante**."
+  ],
+  "54a0f4f21a": [
+   "**Efecto:** Cada vez que esta unidad use una habilidad de **Combatir**, elige los atributos de arma de **Barrido Calamitoso** o los de **Golpe Aplastante** para todos los ataques que haga con sus **Mangual Machacafuertes**."
+  ],
+  "e182c2677f": [
+   "**Declara:** Elige un elemento de terreno a 3\" o menos de esta unidad que no esté **arrancado** y luego elige una unidad de **Hijos de Behemat** amiga a 3\" o menos de ese elemento de terreno como blanco.",
+   "**Efecto:** Haz una tirada de acometida de 1D6. Con 3+:",
+   "• Si el blanco es otra unidad **Grande**, excepto **Megagargantes Abrepuertas**, está armado con una **Roca arrojada** durante el resto del turno (consulta el perfil de arma en la hoja de unidad de esta unidad. Los modificadores a las armas a distancia o a los ataques de disparo de esta unidad no se aplican al blanco).",
+   "• Si el blanco es un **Megagargante Abrepuertas** o una unidad **Pequeña**, suma 1 al atributo Ataques de sus armas a distancia durante el resto del turno.",
+   "• Ese elemento de terreno queda **arrancado** durante el resto de la batalla. Si es **Terreno de facción**, inflígele una cantidad de daños mortales igual a la tirada de acometida."
+  ],
+  "fe1dad8014": [
+   "**Efecto:** Durante el resto del turno, suma 1 al atributo Ataques del **Mangual Machacafuertes: Golpe aplastante** de esta unidad por cada unidad de **Hijos de Behemat** amiga que haya sido eliminada esta batalla, hasta un máximo de 10."
+  ],
+  "4d618f4989": [
+   "**Efecto:** Mientras esta unidad tenga 15 o más puntos de daño, el atributo Ataques del **Obelisco de Tor Crania** de esta unidad es 13 para **Barrido Calamitoso** y 4 para **Golpe Aplastante**."
+  ],
+  "c493cf8535": [
+   "**Efecto:** Cada vez que esta unidad use una habilidad de **Combatir**, elige los atributos de arma de **Barrido Calamitoso** o los de **Golpe Aplastante** para todos los ataques que haga con sus **Obelisco de Tor Crania**."
+  ],
+  "52e5a8d8c1": [
+   "**Declara:** Toma como blanco una unidad **Monstruo Hijos de Behemat** amiga visible y completamente a 12\" o menos de esta unidad, y a continuación haz una tirada de cántico de 1D6.",
+   "**Efecto:** Si la tirada de cántico fue 7+, puedes tomar como segundo blanco otra unidad que pueda ser elegida. Suma 1 al atributo Perforar de las armas de combate de cada blanco durante el resto del turno."
+  ],
+  "9025be453d": [
+   "**Declara:** Toma como blanco un **Héroe** o **Monstruo** enemigo trabado con esta unidad.",
+   "**Efecto:** Tira un dado. Suma 1 a la tirada si esta unidad ha cargado este turno. Con 3+:",
+   "• Suma 1 a las tiradas para impactar de los ataques de combate de esta unidad que tomen como blanco a esa unidad enemiga durante el resto del turno.",
+   "• El blanco no puede usar habilidades de **Acometida** durante el resto del turno.",
+   "• El blanco deja de tener artefactos de poder."
+  ],
+  "c0fcc9a8dc": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 18\" o menos de ella.",
+   "**Efecto:** Si hay 3 o más miniaturas **Grandes** o **Pequeñas** amigas trabadas con el blanco, aplica el efecto de abajo. En caso contrario, haz una tirada de acometida de 1D6. Con 3+, aplica el efecto de abajo.",
+   "Durante el resto del turno, resta 1 a las tiradas para impactar de los ataques de combate del blanco mientras esté trabado con 2 o más miniaturas **Grandes** o **Pequeñas** amigas."
+  ],
+  "a9bf8dc05c": [
+   "**Efecto:** Si esta unidad ha cargado esta fase, elige 1 de los siguientes efectos:",
+   "• Tira un dado por cada unidad enemiga a 1\" o menos de esta unidad. Con 2+, inflige a esa unidad tantos daños mortales como el resultado.",
+   "• Elige un **Monstruo** enemigo trabado con esta unidad y tira 2D6. Con un 7, esta habilidad no tiene efecto. En caso contrario, inflige a esa unidad una cantidad de daños mortales igual a los resultados de los dados usados para la tirada de 2D6 multiplicados entre sí. Por ejemplo, una tirada de 2D6 de 2 y 6 infligiría 12 daños mortales (2 × 6)."
+  ],
+  "b5750857f8": [
+   "**Efecto:** Si esta unidad fuera a ser eliminada automáticamente, no es eliminada automáticamente. En su lugar, asígnale 6 puntos de daño (no se pueden hacer tiradas de salvaguarda contra esos puntos de daño)."
+  ],
+  "f5f66ce1d1": [
+   "**Efecto:** Durante el resto del turno, suma 1 al número de dados que se tiran al hacer tiradas de carga por unidades de **Destrucción** amigas mientras estén completamente a 12\" o menos de esta unidad, hasta un máximo de 3."
+  ],
+  "eb89ae0e13": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de **La Maza del Pavor** es 4 y esta unidad tiene un atributo Control de 10."
+  ],
+  "e9085cdfbb": [
+   "**Efecto:** Si esta unidad fue elegida como blanco de ese hechizo, tira un dado. Con 3+, ignora el efecto de ese hechizo sobre esta unidad. Esta unidad puede usar esta habilidad más de una vez por fase, pero solo una vez por habilidad de **Hechizo**."
+  ],
+  "5b55be4878": [
+   "**Efecto:** Mientras esta unidad tenga 15 o más puntos de daño, el atributo Ataques de su **Garrote Rompebarcos** es 11 para **Barrido Calamitoso** y 4 para **Golpe Aplastante**."
+  ],
+  "d45d6631ea": [
+   "**Efecto:** Cada vez que esta unidad use una habilidad de **Combatir**, elige los atributos de arma de **Barrido Calamitoso** o los de **Golpe Aplastante** para todos los ataques que haga con sus **Garrote Rompebarcos**."
+  ],
+  "8c378160bf": [
+   "**Declara:** Toma como blanco un objetivo o elemento de terreno del campo de batalla.",
+   "**Efecto:** Durante el resto de la batalla, el blanco es el **botín acumulado** de esta unidad. Mientras la unidad que usó esta habilidad esté disputando su **botín acumulado**, suma 10 a su puntuación de control. Mientras la unidad que usó esta habilidad no esté disputando su **botín acumulado**, suma 2 al atributo Ataques de su **Pisotón todopoderoso**."
+  ],
+  "a9ad377289": [
+   "**Declara:** Toma como blanco otra unidad **Grande** o **Pequeña** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Si esta unidad está disputando su **botín acumulado**, aplica el efecto de abajo. En caso contrario, haz una tirada de acometida de 1D6. Con 3+, aplica el efecto de abajo.",
+   "Suma 1 a las tiradas de carga del blanco durante el resto del turno."
+  ],
+  "f31a8e6ac4": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Lanza de Krum Kalda** es 3."
+  ],
+  "5e6b0d3d37": [
+   "**Declara:** Toma como blanco una unidad de **Monstruo Hijos de Behemat** amiga visible completamente a 18\" o menos de esta unidad y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, suma 1 a las tiradas de acometida del blanco y suma 1 a las tiradas para impactar de los ataques de combate del blanco."
+  ],
+  "abcdd51263": [
+   "**Efecto:** Mientras esta unidad esté completamente a 12\" o menos de otro **Monstruo Hijos de Behemat** amigo, esta unidad no es visible para las unidades enemigas que estén a más de 12\" de ella."
+  ],
+  "1f35179926": [
+   "**Declara:** Toma como blanco una unidad de **Ghyrochs Ancianos** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Si el blanco está dentro de la zona de combate de esta unidad, elige 1 de los efectos de abajo. En caso contrario, haz una tirada de acometida de 1D6. Con 3+, elige 1 de los efectos de abajo.",
+   "**¡Sacadles las Tripas!**: Si el blanco está trabado, suma 1 al atributo Daño de los **Poderosos cuernos y pezuñas** del blanco durante el resto del turno.",
+   "**Embestida de Ghyroch**: Si el blanco no está trabado, puede mover 3\". Puede mover hasta quedar trabada.",
+   "**Reservas de Energía de Jade**: Suma 1 al nivel de poder de lanzamiento de esta unidad hasta el inicio de tu siguiente turno."
+  ],
+  "9cabe7af19": [
+   "**Declara:** Elige otra unidad **Pequeña** amiga visible completamente a 12\" o menos de esta unidad para que sea **poderosa**.",
+   "**Efecto:** Elige 1 de los siguientes efectos:",
+   "• Durante el resto del turno, cada vez que hagas una tirada para herir sin modificar de 6 en un ataque de combate efectuado por la unidad poderosa, inflige 1 daño mortal al blanco del ataque después de que se haya resuelto la habilidad de **Combatir**.",
+   "• Elige un punto del campo de batalla a 1\" o menos de la unidad **poderosa** y luego elige una unidad **Grande no Única** amiga que haya sido eliminada como blanco. Sitúa una unidad sustituta idéntica al blanco a 1\" o menos de ese punto y luego asígnale 10 puntos de daño (no se pueden hacer tiradas de salvaguarda contra esos puntos de daño). La unidad sustituta solo puede situarse trabada con unidades con las que la unidad **poderosa** estuviera trabada cuando fue elegida para ser **poderosa**. Después, 1 miniatura de la unidad **poderosa** muere."
+  ],
+  "07d210c307": [
+   "**Efecto:** Mientras esta unidad tenga 15 o más puntos de daño, el atributo Ataques de su **Garrote de Roca Titánico** es 11 para **Barrido Calamitoso** y 4 para **Golpe Aplastante**."
+  ],
+  "7eabc4e4d2": [
+   "**Declara:** Toma como blanco otra unidad **Grande** o **Pequeña** amiga visible completamente a 12\" o menos de esta unidad que no haya sido situada este turno.",
+   "**Efecto:** El blanco puede mover 2D6\". Puede pasar a través de la zona de combate de las unidades enemigas con las que estaba trabada al inicio del movimiento y terminar ese movimiento dentro de ella, pero no de la de otras unidades enemigas. No es obligatorio que termine el movimiento trabada."
+  ],
+  "d524377947": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco una unidad enemiga trabada con ella.",
+   "**Efecto:** Haz una tirada de acometida de 1D3. Durante el resto del turno, suma el resultado al atributo Ataques del **Pisotón todopoderoso** de esta unidad, pero todos los ataques de esta unidad efectuados con esa arma deben tomar como blanco a la unidad elegida.",
+   "Si esos ataques matan alguna miniatura, durante el resto del turno, las unidades enemigas tienen una puntuación de control máxima de 1 mientras estén trabadas con esta unidad."
+  ],
+  "147bc8c041": [
+   "**Efecto:** Cada vez que esta unidad use una habilidad de **Combatir**, elige los atributos de arma de **Barrido Calamitoso** o los de **Golpe Aplastante** para todos los ataques que haga con sus **Garrote de Roca Titánico**."
+  ],
+  "99a5ac464a": [
+   "**Efecto:** Hasta el inicio de tu siguiente turno:",
+   "• Esta unidad tiene un atributo Movimiento de 4D6\".",
+   "• Mientras esta unidad esté a 1\" o menos de un elemento de terreno, el atributo Ataques de su **Roca arrojada** es 1D6 en vez de 1."
+  ],
+  "2d1e8f91c8": [
+   "**Efecto:** Tu oponente y tú debéis hacer una tirada enfrentada. Cada jugador suma su **nivel de furia** a su tirada. Después, esta unidad puede mover una distancia de hasta su atributo Movimiento. Puede mover a través de la zona de combate de unidades enemigas, pero no puede terminar ese movimiento trabada a menos que hayas ganado la tirada enfrentada."
+  ],
+  "f7355240e7": [
+   "**Efecto:** **Cura (3)** a esta unidad."
+  ],
+  "59048818ac": [
+   "**Efecto:** Toma como blanco una unidad **Grande** amiga visible que no haya usado una habilidad de **Combatir** este turno y esté completamente a 12\" o menos de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad."
+  ],
+  "210ae44e21": [
+   "**Declara:** Toma como blanco cada **Gargante Aplastahumanos** amigo del campo de batalla.",
+   "**Efecto:** Elige 1 de los siguientes efectos:",
+   "**...Matar a los Jefazos**: durante el resto de la batalla, suma 1 al atributo Ataques de las armas de combate de cada blanco mientras esté trabado con algún **Héroe** o **Monstruo** enemigo.",
+   "**...¡Llegar Antes que Yo!**: Hasta 3 de los blancos pueden usar cada uno la habilidad Movimiento normal como si fuera tu fase de movimiento.",
+   "**...¡Agarrar Eso!**: Suma 5 a la puntuación de control de cada blanco durante el resto de la batalla."
+  ],
+  "13f4d0c9c3": [
+   "**Efecto:** Mientras esta unidad esté completamente a 12\" o menos de un **Héroe Hijos de Behemat** amigo visible, esta unidad puede usar 2 habilidades de **Combatir** esta fase. Sin embargo, después de usar la primera, esta unidad tiene **Atacar último** durante el resto del turno."
+  ],
+  "2b718a2b59": [
+   "**Efecto:** Designa 1 de los efectos siguientes y aplícalo durante el resto del turno:",
+   "**Soltar**: Las armas a distancia de esta unidad tienen **A bocajarro** y esta unidad puede usar la orden Fuego de cobertura aunque esté trabada.",
+   "**Lanzar**: Suma 6\" al atributo Alcance de las armas a distancia de esta unidad.",
+   "**Rodar**: Suma 1 a las tiradas para impactar de los ataques de disparo de esta unidad."
+  ],
+  "5e144179bd": [
+   "**Efecto:** Durante el resto del turno, el atributo Daño de las **Rocas Arrojadizas** de esta unidad es 3 en vez de 1D3.",
+   "Después, puedes gastar hasta 3 **dados de rabia**. Si lo haces:",
+   "• Por cada **dado de rabia** gastado, suma 2 al atributo Ataques de las **Rocas Arrojadizas** de esta unidad durante el resto del turno.",
+   "• Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7."
+  ],
+  "e6bb8f4826": [
+   "**Declara:** Toma como blanco cualquier cantidad de unidades **Grandes** o **Pequeñas** amigas.",
+   "**Efecto:** Tira un dado y súmale el número de la ronda de batalla actual. Si el resultado es inferior al número de blancos elegidos, esta habilidad no tiene efecto. En caso contrario, elige un efecto para cada blanco. Los efectos deben ser distintos a menos que se especifique lo contrario.",
+   "• Elige una unidad enemiga trabada con el blanco y tira 1D3. Con 2+, inflige a esa unidad enemiga tantos daños mortales como el resultado. Puedes elegir este efecto para varios blancos.",
+   "• El blanco está **tomando carrerilla** durante el resto del turno.",
+   "• Si el blanco está a 3\" o menos de un borde del campo de batalla, retíralo del campo de batalla y sitúalo en la reserva **más allá del horizonte**.",
+   "• Durante el resto de la fase, el blanco puede pasar a través de miniaturas enemigas y elementos de terreno al usar habilidades de **Movimiento** como si tuviera **Volar**."
+  ],
+  "a35e4c5d70": [
+   "**Declara:** Toma como blanco cualquier cantidad de unidades **Grandes** o **Pequeñas** amigas.",
+   "**Efecto:** Tira un dado y súmale el número de la ronda de batalla actual. Si el resultado es inferior al número de blancos elegidos, esta habilidad no tiene efecto. En caso contrario, elige un efecto para cada blanco. Los efectos deben ser distintos a menos que se especifique lo contrario.",
+   "• Elige una unidad enemiga trabada con el blanco y tira 1D3. Con 2+, inflige a esa unidad enemiga tantos daños mortales como el resultado. Puedes elegir este efecto para varios blancos.",
+   "• Si el blanco está **tomando carrerilla**, deja de estar **tomando carrerilla** y en su lugar está **preparándose** durante el resto del turno.",
+   "• Durante el resto del turno, cada vez que el blanco haga un movimiento de agruparse, suma 3\" a la distancia que puede mover."
+  ],
+  "092bc32ba2": [
+   "**Declara:** Toma como blanco cualquier cantidad de unidades de **Hijos de Behemat** amigas.",
+   "**Efecto:** Tira un dado y súmale el número de la ronda de batalla actual. Si el resultado es inferior al número de blancos elegidos, esta habilidad no tiene efecto. En caso contrario, elige un efecto para cada blanco. Los efectos deben ser distintos a menos que se especifique lo contrario.",
+   "• Elige una unidad enemiga trabada con el blanco y tira 1D3. Con 2+, inflige a esa unidad enemiga tantos daños mortales como el resultado. Puedes elegir este efecto para varios blancos.",
+   "• Si el blanco es **Pequeño** y está **preparándose**, deja de estar **preparándose** y en su lugar tiene **Atacar primero** durante el resto del turno.",
+   "• Si el blanco es **Grande** y está **preparándose**, deja de estar **preparándose**. En su lugar, o bien tiene **Atacar primero** durante el resto del turno o bien está **preparando el gordo** durante el resto del turno."
+  ],
+  "6c6c9a2c96": [
+   "**Declara:** Si una unidad amiga está en la reserva **más allá del horizonte**, debes elegir a esa unidad para usar esta habilidad.",
+   "**Efecto:** Sitúa esa unidad a 1\" o menos de un borde del campo de batalla y a más de 9\" de todas las unidades enemigas. Si no es posible situarla, se marcha y es eliminada automáticamente."
+  ],
+  "32e1fa7a1b": [
+   "**Declara:** Toma como blanco cualquier cantidad de unidades **Grandes** o **Pequeñas** amigas.",
+   "**Efecto:** Tira un dado y súmale el número de la ronda de batalla actual. Si el resultado es inferior al número de blancos elegidos, esta habilidad no tiene efecto. En caso contrario, elige un efecto para cada blanco. Los efectos deben ser distintos a menos que se especifique lo contrario.",
+   "• Elige una unidad enemiga trabada con el blanco y tira 1D3. Con 2+, inflige a esa unidad enemiga tantos daños mortales como el resultado. Puedes elegir este efecto para varios blancos.",
+   "• Si el blanco está **preparando el gordo**, elige una unidad enemiga trabada con él y tira cualquier cantidad de dados. Si alguno de los resultados es un 1, el blanco deja de estar **preparando el gordo**. En caso contrario, suma los resultados y luego inflige a esa unidad enemiga una cantidad de daños mortales igual al total."
+  ],
+  "fbd3a5d5e8": [
+   "**Efecto:** En la primera ronda de batalla, resta 1 a las tiradas para impactar de los ataques de combate que tomen como blanco a unidades **Grandes** y **Pequeñas** amigas que no hayan cargado en el mismo turno."
+  ],
+  "64fd6e87dd": [
+   "**Efecto:** Cada vez que una unidad **Grande** o **Pequeña** amiga use la orden ‘Redespliegue’ o la habilidad ‘Correr’, si sacas 1-2 al determinar la distancia que puede mover esa unidad, puedes usar un valor de 3 en su lugar."
+  ],
+  "919260d60d": [
+   "**Declara:** Elige una unidad **Grande** o **Pequeña** amiga para usar esta habilidad y luego elige un **Mago** o **Sacerdote** enemigo a 18\" o menos de ella como blanco.",
+   "**Efecto:** Haz una tirada de acometida de 1D6. Si el resultado es igual o superior al atributo Control del blanco:",
+   "• El blanco tiene un nivel de poder máximo de 1 hasta el inicio de tu siguiente turno.",
+   "• Todas las **Manifestaciones** invocadas por el blanco son desterradas y retiradas del juego."
+  ],
+  "dc433f4df4": [
+   "**Efecto:** Cada vez que una unidad **Grande** o **Pequeña** amiga que haya cargado en el mismo turno haga un movimiento de agruparse, esa unidad puede pasar a través de miniaturas enemigas de unidades que no sean **Monstruo**."
+  ],
+  "278d7c918a": [
+   "**Efecto:** Ignora los modificadores a las tiradas de salvación contra los ataques de disparo que tomen como blanco a esta unidad (positivos y negativos)."
+  ],
+  "14cb33e936": [
+   "**Efecto:** Si esta unidad es un **Mago** o **Sacerdote**, suma 1 a su nivel de poder durante el resto de la batalla. En caso contrario, elige la clave **Mago** (1) o la clave **Sacerdote** (1). Esta unidad tiene esa clave durante el resto de la batalla."
+  ],
+  "cb60b7084e": [
+   "**Efecto:** Suma 1 a los atributos Ataques, Perforar y Daño del **Pisotón todopoderoso** de esta unidad."
+  ],
+  "7326c40e93": [
+   "**Efecto:** Si esta unidad ha cargado en el mismo turno, mientras esté trabada con 2 o más unidades enemigas, suma 1 a las tiradas para impactar de sus ataques de combate durante el resto del turno."
+  ],
+  "89f975f374": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira 3 dados. Por cada resultado que sea al menos el doble del atributo Salud del blanco, 1 miniatura de la unidad elegida como blanco muere automáticamente."
+  ],
+  "c98dd671c6": [
+   "**Efecto:** Ignora el primer punto de daño que se fuera a asignar a esta unidad en cada fase."
+  ],
+  "e48d324f7b": [
+   "**Efecto:** Tira un dado. Con 5+, esta unidad puede usar una habilidad de Plegaria del saber de plegarias que elegiste al componer tu ejército como si tuviera **Sacerdote** (1). En vez de hacer una tirada de cántico para esa plegaria, la tirada de cántico es de 5 y no se puede modificar."
+  ],
+  "7424a813db": [
+   "**Efecto:** Las armas de combate de esta unidad tienen **Carga (+1 Daño)**."
+  ],
+  "ffe670af81": [
+   "**Efecto:** Esta unidad tiene **Salvaguarda** (5+) mientras esté completamente a 12\" o menos de una unidad **Grande** amiga y sea visible para ella."
+  ],
+  "971099e320": [
+   "**Efecto:** Esta unidad puede moverse 2D6\". Debe terminar ese movimiento a más de 9\" de todas las unidades enemigas."
+  ],
+  "864e14078e": [
+   "**Efecto:** Ignora los modificadores negativos a las tiradas para impactar y a las tiradas para herir de los ataques de combate de esta unidad."
+  ],
+  "3361aaea1b": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Esta unidad puede hacer un movimiento de agruparse. A continuación, tira un dado. Suma 1 a la tirada por cada ronda de batalla en la que esta unidad haya estado en el campo de batalla en ambas fases de combate y no haya usado ninguna habilidad de **Combatir**. Con 6+, inflige 4D6 daños mortales al blanco."
+  ],
+  "c4541eb0a7": [
+   "**Efecto:** Esta unidad puede usar habilidades de **Disipar** y **Desterrar** como si tuviera **Mago** (1). Además, cada vez que una **Manifestación** enemiga dentro de la zona de combate de esta unidad sea desterrada, **Cura (1D3)** a esta unidad."
+  ],
+  "fc4043ceaa": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco una unidad enemiga que no sea **Héroe** trabada con ella.",
+   "**Efecto:** Haz una tirada de acometida de 1D6. Si el resultado es igual o superior al atributo Control del blanco, esta unidad no puede ser elegida como blanco de los movimientos de agruparse que haga el blanco mientras haya otras unidades de **Hijos de Behemat** amigas trabadas con el blanco."
+  ],
+  "2fdf51da0c": [
+   "**Declara:** Toma como blanco otra unidad de **Monstruo Hijos de Behemat** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Suma 1 a las tiradas de carga del blanco durante el resto del turno."
+  ],
+  "5f19fc3f9f": [
+   "**Declara:** Toma como blanco un **Héroe no Monstruo** enemigo trabado con esta unidad",
+   "**Efecto:** Ambos jugadores hacen una tirada enfrentada. Si ganas la tirada enfrentada, haced otra. Seguid haciendo tiradas enfrentadas de este modo hasta que pierdas una. Después, inflige al blanco una cantidad de daños mortales igual al número de tiradas enfrentadas hechas como parte de esta habilidad que hayas ganado este turno."
+  ],
+  "b3cf1bff1e": [
+   "**Declara:** Toma como blanco un **Monstruo** o una **Máquina de Guerra** enemigos que no tengan más de 1 miniatura y estén trabados con esta unidad.",
+   "**Efecto:** Si hay 2 o más unidades **Grandes** o **Pequeñas** amigas trabadas con el blanco, aplica el efecto de abajo. En caso contrario, haz una tirada de acometida de 1D6. Resta 1 a la tirada si el blanco tiene un atributo Salud superior al de esta unidad. Con 3+, aplica el efecto de abajo.",
+   "Retira el blanco del campo de batalla y sitúalo de nuevo trabada con esta unidad. Después, inflige 1D3 daños mortales al blanco."
+  ],
+  "2d4f3cdaf1": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Haz una tirada de acometida de 1D6. Con 3+, el blanco no puede usar órdenes durante el resto del turno."
+  ],
+  "e02f7a9211": [
+   "**Declara:** Si esta unidad no está trabada, toma como blanco un **Gargante Aplastahumanos** amigo dentro de su zona de combate.",
+   "**Efecto:** Tira 3D6. Con 4+, retira el blanco del campo de batalla y sitúalo de nuevo completamente a una cantidad de pulgadas de esta unidad igual o inferior al resultado y visible para esta unidad. Puede situarse trabado. El blanco no puede usar habilidades de **Carga** durante el resto del turno.",
+   "Si el blanco se sitúa trabado:",
+   "• Inflige 1D3 daños mortales al blanco.",
+   "• Inflige 1 daño mortal a cada unidad enemiga trabada con el blanco.",
+   "• El blanco ha cargado este turno."
+  ],
+  "cfa6130ca6": [
+   "**Efecto:** Durante el resto del turno, las unidades enemigas tienen una puntuación de control máxima de 1 mientras estén trabadas con esta unidad."
+  ],
+  "f43672b572": [
+   "**Declara:** Toma como blanco un **Monstruo** o **Máquina de Guerra** enemigo trabado con esta unidad.",
+   "**Efecto:** Tira una cantidad de dados igual al atributo Salud del blanco. Suma 1 a cada tirada por cada turno consecutivo en el que el blanco haya sido elegido como blanco de esta habilidad. Por cada 6+, asigna 1 daño mortal al blanco (no se pueden hacer tiradas de salvaguarda contra esos puntos de daño)."
+  ],
+  "5c316056d9": [
+   "**Declara:** Elige un **Sacerdote Hijos de Behemat** amigo para entonar esta plegaria, toma como blanco una unidad de **Hijos de Behemat** amiga visible completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Si la tirada de cántico fue 6+, puedes tomar como segundo blanco otra unidad que pueda ser elegida. Hasta el inicio de tu siguiente turno:",
+   "• Ignora los efectos de la habilidad ‘Dañado en Batalla’ en cada blanco.",
+   "• Cada blanco tiene **Salvaguarda** (5+)."
+  ],
+  "e1502d654d": [
+   "**Declara:** Elige un **Sacerdote Hijos de Behemat** amigo para entonar esta plegaria, toma como blanco una unidad enemiga visible a 18\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Tira un dado por cada miniatura de la unidad blanco. Si la tirada de cántico fue de 8+, suma 1 a la tirada. Inflige 1 daño mortal al blanco por cada 6+. Después, si esta habilidad mata alguna miniatura enemiga, reduce a la mitad el atributo Movimiento del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "19b9ea6166": [
+   "**Declara:** Elige un **Sacerdote Hijos de Behemat** amigo para entonar esta plegaria, toma como blanco una unidad enemiga visible a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Si la tirada de cántico fue 10+, puedes tomar como segundo blanco otra unidad que pueda ser elegida. Hasta el inicio de tu siguiente turno, cada blanco tiene **Atacar último**."
+  ],
+  "7d0addebad": [
+   "**Declara:** Elige un **Sacerdote Hijos de Behemat** amigo para entonar esta plegaria, toma como blanco una unidad de **Monstruo Hijos de Behemat** amiga visible completamente a 18\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Si la tirada de cántico fue 8+, puedes tomar como segundo blanco otra unidad que pueda ser elegida. Suma 1 al atributo Ataques de las armas de combate de cada blanco durante el resto del turno."
+  ],
+  "7c244342fb": [
+   "**Declara:** Elige un **Sacerdote Hijos de Behemat** amigo para entonar esta plegaria, toma como blanco cada unidad de **Hijos de Behemat** amiga del campo de batalla y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** **Cura (1D3)** a cada blanco. Si la tirada de cántico fue de 8+, en su lugar **Cura (3)** a cada blanco."
+  ],
+  "7b5cefe0e1": [
+   "**Declara:** Elige un **Sacerdote Hijos de Behemat** amigo para entonar esta plegaria, toma como blanco una unidad de **Monstruo Hijos de Behemat** amiga visible completamente a 18\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Durante el resto del turno, suma 3\" al atributo Movimiento del blanco y las miniaturas de la unidad elegida como blanco pueden pasar a través de miniaturas enemigas y elementos de terreno como si tuviera **Volar**. Además, si la tirada de cántico fue de 6+, durante el resto del turno, cada vez que el blanco use la habilidad ‘Movimiento normal’ o ‘Correr’, después de que se haya resuelto esa habilidad, inflige 1D3 daños mortales a cada unidad enemiga a través de la que haya pasado el blanco como parte de ese movimiento."
+  ],
+  "cb8810c10a": [
+   "**Declara:** Designa un **Mago Hijos de Behemat** amigo para que lance este hechizo, toma como blanco una unidad enemiga visible a 18\" o menos de él y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Resta 1 a las tiradas para herir de los ataques del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "f494870eb1": [
+   "**Declara:** Elige un **Mago Hijos de Behemat** amigo para lanzar este hechizo, toma como blanco una unidad de **Monstruo Hijos de Behemat** amiga visible completamente a 12\" o menos de él y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Si el blanco es **Grande**, suma 1 a sus tiradas de acometida hasta el inicio de tu siguiente turno. Si el blanco es **Pequeño**, hasta el inicio de tu siguiente turno, puede usar habilidades de **Carga** aunque haya usado una habilidad de **Correr** en el mismo turno."
+  ],
+  "9cfb83dac7": [
+   "**Declara:** Elige un **Mago Hijos de Behemat** amigo para lanzar este hechizo, toma como blanco una unidad de **Monstruo Hijos de Behemat** amiga visible completamente a 12\" o menos de él y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Las armas de combate del blanco tienen **Crít. (mortal)** durante el resto del turno."
+  ]
+ },
+ "weapons": {
+  "Menhir Club: Calamitous Sweep": "Garrote Menhir: Barrido calamitoso",
+  "Menhir Club: Crushing Blow": "Garrote Menhir: Golpe aplastante",
+  "Almighty Stomp": "Pisotón todopoderoso",
+  "Hurled Boulder": "Roca arrojada",
+  "Fortcrusha Flail: Calamitous Sweep": "Mangual Machacafuertes: Barrido calamitoso",
+  "Fortcrusha Flail: Crushing Blow": "Mangual Machacafuertes: Golpe aplastante",
+  "Obelisk of Tor Crania: Calamitous Sweep": "Obelisco de Tor Crania: Barrido calamitoso",
+  "Obelisk of Tor Crania: Crushing Blow": "Obelisco de Tor Crania: Golpe aplastante",
+  "Hooves of Wrack and Ruin": "Pezuñas de la Ruina y la Destrucción",
+  "The Dread Mace": "La Maza del Pavor",
+  "Tuskbreaker": "Rompecolmillos",
+  "Shipwrecka Warclub: Calamitous Sweep": "Garrote Rompebarcos: Barrido calamitoso",
+  "Shipwrecka Warclub: Crushing Blow": "Garrote Rompebarcos: Golpe aplastante",
+  "Spear of Krum Kalda": "Lanza de Krum Kalda",
+  "Titanic Boulderclub: Calamitous Sweep": "Garrote de Roca Titánico: Barrido calamitoso",
+  "Titanic Boulderclub: Crushing Blow": "Garrote de Roca Titánico: Golpe aplastante",
+  "Mighty Horns and Hooves": "Poderosos cuernos y pezuñas",
+  "Stomper’s Clubs": "Garrotes de pisoteador",
+  "’Eadbutt": "Cabezazo",
+  "Throwin’ Rocks": "Arrojar rocas",
+  "Gigantic Weapon": "Arma gigantesca",
+  "Hurlin’ Rocks": "Lanzar peñascos",
+  "Massive Club and Rocks": "Garrote enorme y rocas",
+  "Mighty Kick": "Fuerte patada",
+  "Massive Club": "Garrote enorme"
+ },
+ "gear": {},
+ "when": {}
+}

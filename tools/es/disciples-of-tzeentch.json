@@ -1,0 +1,485 @@
+{
+ "names": {
+  "locus of command": "Locus de Mando",
+  "weapon curse": "Maldición de Armas",
+  "with spell and sword": "Con Hechizo y Espada",
+  "armour-bane curse": "Maldición Perdición de Armaduras",
+  "long in the planning": "Largamente Planeado",
+  "bound retinue": "Séquito Vinculado",
+  "spread the inferno": "Propagar el Infierno",
+  "fuel for the flames": "Combustible para las Llamas",
+  "masters of the silver towers": "Amos de las Torres de Plata",
+  "all belongs to tzeentch": "Todo Pertenece a Tzeentch",
+  "leaden limbs": "Miembros de Plomo",
+  "arcane imprisonment": "Prisión Arcana",
+  "master of destiny": "Amo del Destino",
+  "mastery of magic": "Dominio de la Magia",
+  "beacon of sorcery": "Faro de Hechicería",
+  "fateful reverse": "Revés del Destino",
+  "summon daemons of tzeentch": "Invocar Daemons de Tzeentch",
+  "temporal manipulation": "Manipulación Temporal",
+  "locus of impossibility": "Locus de Imposibilidad",
+  "spellmaster": "Maestro de Hechizos",
+  "imbued with arcane fire": "Imbuido de Fuego Arcano",
+  "fates converge": "Convergencia de Destinos",
+  "thaumaturgic hunger": "Hambre Taumatúrgica",
+  "arcane absorption": "Absorción Arcana",
+  "puckish misdirection": "Engaño Travieso",
+  "arch-deceiver": "Archiembaucador",
+  "whispers of treachery": "Susurros de Traición",
+  "avian swiftness": "Celeridad Aviar",
+  "wit of beasts": "Ingenio de las Bestias",
+  "soul-deep devotion": "Devoción hasta el Alma",
+  "wrath of the thaumaturge": "Ira del Taumaturgo",
+  "split again": "Dividirse Otra Vez",
+  "immolation": "Inmolación",
+  "fiery death from above": "Muerte Ardiente desde lo Alto",
+  "a twisted fate": "Un Destino Retorcido",
+  "waves of mutation": "Oleadas de Mutación",
+  "heart of the inferno": "Corazón del Infierno",
+  "unnatural heat": "Calor Antinatural",
+  "capricious wyrdflame": "Llama del Cambio Caprichosa",
+  "lingering burns": "Quemaduras Persistentes",
+  "idolarc": "Idolarco",
+  "silver monoliths": "Monolitos de Plata",
+  "chosen by the stone": "Elegidos por la Piedra",
+  "driven by destiny": "Impulsados por el Destino",
+  "lunatic demise": "Final Lunático",
+  "drawn to magic": "Atraídos por la Magia",
+  "all too predictable": "Demasiado Predecible",
+  "vicious protectors": "Protectores Crueles",
+  "guided by the future": "Guiados por el Futuro",
+  "destined quarry": "Presa Predestinada",
+  "eldritch raiders": "Incursores Arcanos",
+  "imperilling slashes": "Tajos Amenazantes",
+  "eldritch illusions": "Ilusiones Arcanas",
+  "smoke and mirrors": "Humo y Espejos",
+  "silver simulacrum": "Simulacro de Plata",
+  "all part of the plan": "Todo Forma Parte del Plan",
+  "destined to serve": "Destinados a Servir",
+  "destined arcana": "Arcanos Predestinados",
+  "destined for battle": "Destinados a la Batalla",
+  "cometh the hour": "Llega la Hora",
+  "inevitable ending": "Final Inevitable",
+  "twist of fate": "Giro del Destino",
+  "hideous unpredictability": "Imprevisibilidad Atroz",
+  "tome of scorched insight": "Tomo de la comprensión calcinada",
+  "the five verses of volarian": "Los cinco versos de Volarian",
+  "the searing eye": "El ojo abrasador",
+  "silver summoner": "Invocador plateado",
+  "grand illusionist": "Ilusionista supremo",
+  "devolving aura": "Aura involutiva",
+  "fate slicer": "Sajadestinos",
+  "cloaked in wyrdflame": "Envuelto en llamasalvaje",
+  "kairic tome": "Tomo kaírica",
+  "vision of defiant supremacy": "Visión de supremacía desafiante",
+  "vision of destined conquest": "Visión de conquista destinada",
+  "vision of arcane sacrifice": "Visión de sacrificio arcano",
+  "infernal gateway": "Portal Infernal",
+  "wyrdflame haze": "Bruma de Llama del Cambio",
+  "shield of fate": "Escudo del Destino",
+  "bolt of tzeentch": "Rayo de Tzeentch",
+  "fold reality": "Plegar la Realidad",
+  "transformed to spawn": "Transformados en Engendro",
+  "summon burning sigil of tzeentch": "Invocar Sigilo Ardiente de Tzeentch",
+  "summon daemonic simulacrum": "Invocar Simulacro Daemónico",
+  "summon tome of eyes": "Invocar Tomo de Ojos"
+ },
+ "abilities": {
+  "96d87bb2a5": [
+   "**Efecto:** Cada vez que una unidad de **Daemon Discípulos de Tzeentch** amiga completamente a 12\" o menos de esta unidad use la orden ‘Reagruparse’, puedes hacer 3 tiradas de reagrupamiento de 1D6 adicionales."
+  ],
+  "a1566fb50a": [
+   "**Declara:** Toma como blanco una unidad de **Daemon Discípulos de Tzeentch** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Suma 1 a la tirada si el blanco ha sido situado este turno. Con 3+, hasta el inicio de tu siguiente turno, salvo la habilidad de arma Acompañante, las habilidades de arma de los ataques que tomen como blanco a esa unidad no tienen efecto."
+  ],
+  "b8a9265fb0": [
+   "**Efecto:** Si esta unidad está trabada, puede usar una habilidad de **Hechizo que no sea de Invocar** como si fuera tu fase de héroe, como si esa habilidad tuviera la clave **Ilimitado** y como si esta unidad no hubiera lanzado ningún hechizo este turno."
+  ],
+  "d63ec77925": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 12\" o menos de ella. A continuación, haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Resta 1 a las tiradas de salvación contra los ataques de combate que tomen como blanco a esa unidad hasta el inicio de tu siguiente turno."
+  ],
+  "08b4d5c5f1": [
+   "**Declara:** Gasta 2 **puntos de destino**. Después, toma como blanco una unidad **Arcanita** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Durante el resto del turno, la primera vez que una unidad enemiga termine un movimiento de carga a 3\" o menos del blanco, puedes retirar el blanco del campo de batalla y situarlo en la reserva **oculto por la ilusión**."
+  ],
+  "52299a1d7f": [
+   "**Declara:** Esta unidad solo puede usar esta habilidad si está **oculta por la ilusión**. Toma como blanco hasta 1 otra unidad amiga que esté **oculta por la ilusión**.",
+   "**Efecto:** Sitúa esta unidad en el campo de batalla a más de 9\" de todas las unidades enemigas. Después, sitúa el blanco completamente a 6\" o menos de esta unidad y a más de 9\" de todas las unidades enemigas."
+  ],
+  "d3289a2b79": [
+   "**Efecto:** Las armas de Acompañante usadas por unidades de **Discípulos de Tzeentch** amigas tienen **Crít. (2 Impactos)** mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "bf840f9440": [
+   "**Declara:** Toma como blanco una unidad de **Discípulos de Tzeentch** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Si el blanco es eliminado este turno, antes de retirarlo del juego, obtienes 1 **punto de destino**."
+  ],
+  "67b544b8c2": [
+   "**Efecto:** Cualquier cantidad de **Esquirlas argénteas** amigas puede usar la habilidad ‘Duplicación Hechicera’ en la misma fase."
+  ],
+  "7c56fa5ddd": [
+   "**Declara:** Toma como blanco un objetivo que no controles y que hayas controlado antes en la batalla.",
+   "**Efecto:** Controlas el objetivo elegido."
+  ],
+  "2b87bf50d4": [
+   "**Declara:** Designa como blanco una unidad enemiga a 18\" o menos de esta unidad y visible para ella, y a continuación haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno:",
+   "• Reduce a la mitad el atributo Movimiento del blanco.",
+   "• Los efectos de la habilidad ‘Volar’ no se aplican al blanco."
+  ],
+  "2129294b7d": [
+   "**Declara:** Toma como blanco un **Héroe** enemigo trabado con esta unidad y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Si la tirada de lanzamiento sin modificar supera el atributo Salud del blanco, este es eliminado automáticamente y no puede ser sustituido durante el resto de la batalla."
+  ],
+  "3f7d11139b": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, resta 1 a su nivel de poder."
+  ],
+  "c390470499": [
+   "**Efecto:** Si esta unidad aún no ha **amañado el resultado** en esta ronda de batalla, en vez de hacer una tirada de lanzamiento, de disipación, de destierro, para impactar, para herir o de salvación por una unidad de **Discípulos de Tzeentch** amiga visible completamente a 12\" o menos de esta unidad, esta unidad puede **amañar el resultado**.",
+   "Si la tirada fuera a ser una tirada de 1D6, puedes usar para ella un valor de 6, que no se puede modificar. Si la tirada fuera a ser una tirada de 2D6, puedes usar para ella un valor de 9, que no se puede modificar."
+  ],
+  "672ebbf72d": [
+   "**Efecto:** Cuando hagas una tirada de lanzamiento por esta unidad, puedes cambiar el 1D6 más bajo para que iguale al 1D6 más alto."
+  ],
+  "38d4281ea1": [
+   "**Efecto:** Suma 1 a las tiradas de lanzamiento y a las tiradas de disipación de los **Magos Discípulos de Tzeentch** amigos mientras estén completamente a 12\" o menos de esta unidad.",
+   "Además, si un **Mago Discípulos de Tzeentch** amigo completamente a 12\" o menos de esta unidad disipa un hechizo, no se gastan puntos de mando para que ese **Mago** use la orden ‘Intervención Mágica’ en esa fase."
+  ],
+  "aa633c9050": [
+   "**Declara:** Designa como blanco una unidad enemiga a 18\" o menos de esta unidad y visible para ella, y a continuación haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno:",
+   "• Si el blanco ha cargado en el mismo turno, las unidades de **Discípulos de Tzeentch** amigas trabadas con el blanco tienen **Atacar primero**.",
+   "• Las armas del blanco no pueden verse afectadas por la habilidad de arma **Carga (+1 Daño)**."
+  ],
+  "e85e57a1e1": [
+   "**Declara:** Toma como blanco una unidad **Daemon Discípulos de Tzeentch no Héroe** amiga que haya sido eliminada.",
+   "**Efecto:** Sitúa una unidad sustituta con la mitad de las miniaturas de la unidad elegida como blanco (redondeando hacia arriba) completamente a 12\" o menos de esta unidad y a más de 9\" de todas las unidades enemigas."
+  ],
+  "37e11fbea0": [
+   "**Declara:** Toma como blanco otra unidad de **Discípulos de Tzeentch** amiga visible que no haya sido situada este turno y que esté completamente a 18\" o menos de esta unidad. A continuación, haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** El blanco puede usar la habilidad ‘Movimiento normal’ como si fuera tu fase de movimiento, pero debe terminar ese movimiento más cerca de esta unidad."
+  ],
+  "d979dfca77": [
+   "**Efecto:** Suma 1 a las tiradas de lanzamiento de esta unidad. Además, resta 1 a las tiradas para impactar de los ataques que tomen como blanco a unidades **Daemon Discípulos de Tzeentch** amigas mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "1d73c34546": [
+   "**Efecto:** Haz una tirada de disipación de 2D6. Si el resultado supera la tirada de lanzamiento del hechizo, el hechizo es disipado y su efecto no se resuelve.",
+   "Si el hechizo es disipado, suma 1 a las tiradas de lanzamiento de esta unidad durante el resto de la fase."
+  ],
+  "2d3d48203e": [
+   "**Declara:** Toma como blanco una unidad de **Arcanita** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Las armas de combate del blanco tienen **Crít. (mortal)** hasta el inicio de tu siguiente turno."
+  ],
+  "0a391b1fac": [
+   "**Efecto:** Mientras tengas 6 o más **puntos de destino**, suma 1 al atributo Ataques de las armas de combate usadas por unidades **Arcanitas** amigas mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "3dd647f083": [
+   "**Efecto:** Esta unidad puede moverse 6\". Puede mover hasta quedar trabada y debe terminar ese movimiento más cerca del lanzador. Si esta unidad estaba trabada al inicio del movimiento, debe terminar ese movimiento trabada."
+  ],
+  "3d6932c254": [
+   "**Efecto:** Si los ataques de esta unidad asignaron algún punto de daño a un **Mago** o **Sacerdote** enemigo este turno y esa unidad enemiga ha sido eliminada:",
+   "• **Cura (7)** a esta unidad.",
+   "• Suma 1 al nivel de poder de esta unidad durante el resto de la batalla.",
+   "Esta unidad puede verse afectada por esta habilidad varias veces y los efectos son acumulativos."
+  ],
+  "142612db15": [
+   "**Efecto:** Mientras estén completamente a 12\" o menos de esta unidad, las unidades de **Discípulos de Tzeentch** amigas pueden usar la orden ‘Redespliegue’ aunque hayan sido situadas en el mismo turno."
+  ],
+  "b5f8b9da98": [
+   "**Declara:** Esta unidad solo puede usar esta habilidad si está **oculta por la ilusión**. Toma como blanco una miniatura de una unidad de **Discípulos de Tzeentch** amiga.",
+   "**Efecto:** Esta unidad puede usar inmediatamente una habilidad de **Hechizo**. Cuando lo haga, mide el alcance y la visibilidad de esa habilidad de **Hechizo** desde el blanco. El blanco se considera el lanzador a efectos de otras habilidades, como ‘Disipar’."
+  ],
+  "1b681a6c87": [
+   "**Declara:** Designa como blanco una unidad enemiga a 18\" o menos de esta unidad y visible para ella, y a continuación haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Tira un dado por cada miniatura de la unidad blanco. Inflige 1 daño mortal al blanco por cada 5+."
+  ],
+  "4b8a9fa409": [
+   "**Declara:** Toma como blanco una unidad de **Arcanita** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, hasta el inicio de tu siguiente turno, el blanco puede usar habilidades de **Carga** aunque haya usado una habilidad de **Correr** en el mismo turno."
+  ],
+  "598d749aab": [
+   "**Declara:** Toma como blanco un **Monstruo** o una unidad de **Caballería** enemigos visibles a 6\" o menos de esta unidad.",
+   "**Efecto:** Las armas de combate del blanco tienen la habilidad de arma **Acompañante** durante el resto del turno."
+  ],
+  "a18dd64a28": [
+   "**Efecto:** Mientras esta unidad esté dentro de la zona de combate de una unidad **Arcanita no Héroe** amiga:",
+   "• Esta unidad tiene **Salvaguarda** (4+).",
+   "• Cada vez que superes una tirada de salvaguarda por esta unidad, asigna 1 punto de daño a una unidad Arcanita no Héroe amiga dentro de la zona de combate de esta unidad después de que se haya resuelto la secuencia de daño de esta unidad (no se pueden hacer tiradas de salvaguarda contra esos puntos de daño)."
+  ],
+  "8e224f7542": [
+   "**Declara:** Si esta unidad no está trabada, toma como blanco una unidad **Arcanita** amiga trabada.",
+   "**Efecto:** Retira esta unidad del campo de batalla y sitúala de nuevo a 1\" o menos del blanco y trabada. Esta unidad ha cargado."
+  ],
+  "1ddc7a1294": [
+   "**Efecto:** Tira un dado por cada miniatura de **Horror Azul** de esta unidad que muera. Por cada 3+, si hay menos miniaturas de **Horrores de Azufre** en esta unidad que su tamaño inicial, puedes añadir 1 miniatura de **Horrores de Azufre** a esta unidad.",
+   "**Nota de los diseñadores:** Solo se tiran dados por las miniaturas de Horror Azul que estén muertas en ese momento; las miniaturas muertas y devueltas a esta unidad no cuentan hasta que mueran de nuevo. Al añadir Horrores de Azufre a esta unidad, no cuentes los Horrores de Azufre muertos para el máximo."
+  ],
+  "8b2aafc598": [
+   "**Efecto:** Los **Horrores de Azufre** muertos no pueden ser devueltos a esta unidad. Al situar una unidad sustituta de esta unidad, ignora las miniaturas de **Horror de Azufre** al determinar el número de miniaturas de esta unidad; no puedes elegirlas para situarlas."
+  ],
+  "894bfd68b9": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco una unidad enemiga visible a 1\" o menos de ella.",
+   "**Efecto:** Tira 1D3. Con un 1, obtienes 1 **punto de destino**. Con 2+:",
+   "• Inflige al blanco una cantidad de daños mortales igual al resultado.",
+   "• Esta unidad puede usar inmediatamente una habilidad de **Retirarse** como si fuera tu fase de movimiento. Esa habilidad de **Retirarse** no inflige daños mortales a esta unidad."
+  ],
+  "b5ba4e6555": [
+   "**Declara:** Esta unidad debe desplegarse usando esta habilidad",
+   "**Efecto:** Sitúa esta unidad en la reserva **oculta por la ilusión**. Ya ha sido desplegada."
+  ],
+  "94fd6b60b3": [
+   "**Efecto:** Cada vez que esta unidad o la sustituta de esta unidad sea eliminada, sitúa una unidad sustituta en la reserva **oculta por la ilusión**. Cada unidad de **Engendro del Caos de Tzeentch** amiga puede ser sustituida cualquier número de veces."
+  ],
+  "4ec3e8d2ae": [
+   "**Declara:** Toma como blanco hasta 2 unidades de **Incineradores de Tzeentch** amigas visibles y completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Suma 1 a las tiradas para herir de los ataques de disparo de los blancos durante el resto del turno."
+  ],
+  "f4f7a96b14": [
+   "**Declara:** Toma como blanco una unidad enemiga que haya sido blanco de los ataques de disparo de esta unidad esta fase.",
+   "**Efecto:** Tira un dado. Suma a la tirada el número de puntos de daño asignados al blanco esta fase por los ataques de disparo de esta unidad. Con 5+, resta 1 a las tiradas de salvación del blanco durante el resto del turno."
+  ],
+  "f780505809": [
+   "**Declara:** Toma como blanco una unidad enemiga a la que se hayan asignado daños en este turno por los ataques de disparo de esta unidad.",
+   "**Efecto:** El blanco tiene la clave **Ardiendo** durante el resto de la batalla."
+  ],
+  "7981b93841": [
+   "**Declara:** Esta unidad puede usar esta habilidad aunque haya sido eliminada o esté en la reserva. Toma como blanco cualquier número de unidades enemigas con **Ardiendo**.",
+   "**Efecto:** Tira 1D3 por cada blanco. Con un 1, el blanco pierde la clave **Ardiendo**. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "22c65f4e0c": [
+   "**Efecto:** El **Idolarco** de esta unidad es un marcador. Después de situar esta unidad en el campo de batalla por primera vez, sitúa su **Idolarco** junto a ella."
+  ],
+  "844683aa00": [
+   "**Efecto:** Resta 1 al atributo Perforar de las armas usadas en ataques que tomen como blanco a esta unidad mientras esté completamente a 12\" o menos de una **Esquirla Argéntea** amiga."
+  ],
+  "8a0aadb937": [
+   "**Declara:** Si esta unidad tiene alguna miniatura con un **Arco Antítesis**, toma como blanco una unidad enemiga visible a 18\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, sitúa los **Idolarcos** de todas las demás unidades de **Obelisco de Jade** amigas junto a sus respectivas unidades. Después, sitúa el **Idolarco** de esta unidad junto al blanco.",
+   "Mientras un **Idolarco** amigo esté junto a una unidad enemiga, resta 1\" al atributo Movimiento de esa unidad enemiga por cada **punto de destino** que tengas. Esta habilidad no puede reducir el atributo Movimiento de una unidad enemiga por debajo de la mitad de su valor sin modificar."
+  ],
+  "08e452367d": [
+   "**Efecto:** Si esta unidad está a más de 6\" de todas las unidades enemigas, puede mover X\", donde X es el número de **puntos de destino** que tengas. No puede pasar a estar trabada durante ninguna parte de ese movimiento."
+  ],
+  "fe75c278e7": [
+   "**Efecto:** Cada vez que una miniatura de esta unidad muera, antes de retirar la miniatura del juego, elige 1 de los siguientes efectos:",
+   "**Dividirse:** Elige una unidad de **Horrores Azules y Horrores de Azufre** amiga visible a 12\" o menos de esta unidad. Devuelve hasta 2 miniaturas de **Horror Azul** muertas a esa unidad.",
+   "**Venganza Mezquina:** Elige una unidad enemiga trabada con esta unidad como blanco y luego tira un dado. Con 5+, inflige 1 daño mortal al blanco."
+  ],
+  "4e56859861": [
+   "**Declara:** Si esta unidad no está trabada, toma como blanco una **Manifestación** enemiga. Después, haz una tirada de carga de 3D6.",
+   "**Efecto:** Esta unidad puede mover una distancia de hasta el valor de la tirada de carga. Puede mover a través de la zona de combate de unidades enemigas y debe terminar ese movimiento a 1/2\" o menos del blanco. Si lo hace, esta unidad ha cargado.",
+   "Después, si esta unidad ha cargado este turno, inflige 1D3 daños mortales a cada **Manifestación** enemiga trabada con esta unidad."
+  ],
+  "a182089655": [
+   "**Efecto:** Si esta unidad ha cargado este turno, elige 1 de los siguientes efectos para que se aplique durante el resto del turno:",
+   "• El **Lanza tzeentchiana y pico cruel** de esta unidad tiene **Crít. (2 Impactos)**.",
+   "• Suma 1 al atributo Perforar de la **Lanza tzeentchiana y pico cruel** de esta unidad."
+  ],
+  "dd9625cfec": [
+   "**Efecto:** Mientras haya un **Héroe Arcanita** amigo visible dentro de la zona de combate de esta unidad:",
+   "• Resta 1 a las tiradas para impactar de los ataques de combate que tomen como blanco a ese **Héroe Arcanita** amigo.",
+   "• Suma 1 a las tiradas para impactar de los ataques de combate de esta unidad."
+  ],
+  "e4fb611f09": [
+   "**Efecto:** Ignora los modificadores negativos a las tiradas para impactar y a las tiradas para herir de los ataques de disparo de esta unidad."
+  ],
+  "8bf2fd4f8a": [
+   "**Declara:** Toma como blanco una unidad enemiga a la que los ataques de esta unidad hayan asignado algún punto de daño esta fase.",
+   "**Efecto:** Suma 1 a las tiradas para impactar de los ataques de combate efectuados por unidades de **Bandada de Guerra** amigas que tomen como blanco a esa unidad enemiga durante el resto del turno."
+  ],
+  "647f75de5d": [
+   "**Efecto:** Suma 1 a las tiradas para herir de los ataques de esta unidad mientras esté completamente dentro de territorio enemigo."
+  ],
+  "a39d181bf4": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco una unidad enemiga trabada con ella.",
+   "**Efecto:** Resta 1 a las tiradas de salvación del blanco durante el resto del turno."
+  ],
+  "f65fef75c2": [
+   "**Declara:** Toma como blanco hasta 3 unidades de **Discípulos de Tzeentch no Monstruo** amigas del campo de batalla.",
+   "**Efecto:** Retira los blancos del campo de batalla y sitúalos en la reserva **ocultos por la ilusión**.",
+   "Las unidades amigas que estén **ocultas por la ilusión** son eliminadas al final de la quinta ronda de batalla y no al inicio de la cuarta ronda de batalla."
+  ],
+  "5753434dd3": [
+   "**Declara:** Toma como blanco una unidad de **Discípulos de Tzeentch no Monstruo** amiga que no haya sido situada en el campo de batalla este turno y que no haya sido situada en el campo de batalla usando esta habilidad en el turno anterior y luego elige una unidad amiga que esté **oculta por la ilusión** como sustituta.",
+   "**Efecto:** Sitúa la unidad sustituta completamente a 6\" o menos del blanco y no trabada. Después, retira el blanco del campo de batalla y sitúalo en la reserva **oculto por la ilusión**."
+  ],
+  "69b69b51be": [
+   "**Efecto:** Si hay una Esquirla argéntea amiga en el campo de batalla, puedes situar 1 **Esquirla Argéntea** adicional en el campo de batalla. Debe situarse completamente dentro de territorio amigo y a más de 3\" de todos los objetivos y demás elementos de terreno.",
+   "**Nota de los diseñadores:** La Esquirla argéntea original se sitúa en el Paso 1 de la fase de despliegue usando la habilidad ‘Desplegar terreno de facción’. Esta habilidad te permite situar un segundo elemento de terreno de ese tipo y se usa en el Paso 3 de la fase de despliegue, después de que se hayan desplegado los ejércitos."
+  ],
+  "b4afdc3ac8": [
+   "**Efecto:** Empiezas la batalla con 0 **puntos de destino**. Puedes tener un máximo de 9 **puntos de destino**.",
+   "Obtienes 1 **punto de destino** cada vez que:",
+   "• Pierdes la tirada de prioridad.",
+   "• Un hechizo lanzado por una unidad de **Discípulos de Tzeentch** amiga es disipado.",
+   "• Una unidad de **Discípulos de Tzeentch** amiga falla estrepitosamente el lanzamiento de un hechizo.",
+   "• Tu oponente obtiene el control de un objetivo que controlabas al inicio del turno.",
+   "• Una **Esquirla Argéntea** amiga es **demolida**."
+  ],
+  "c519946c2c": [
+   "**Efecto:** Antes de asignar puntos de daño a una unidad de **Discípulos de Tzeentch** amiga, puedes gastar cualquier cantidad de **puntos de destino**. Por cada **punto de destino** que gastes, retira 1 punto de daño de la reserva de daño de esa unidad."
+  ],
+  "5cefa91a30": [
+   "**Usada por:** La unidad que usa esa habilidad de **Hechizo**.",
+   "**Efecto:** Gasta cualquier cantidad de **puntos de destino**. Por cada **punto de destino** que gastes, suma 1 a la tirada de lanzamiento de ese hechizo."
+  ],
+  "5b7d716dfe": [
+   "**Usada por:** La unidad que usa esa habilidad de **Carga**.",
+   "**Efecto:** Gasta cualquier cantidad de **puntos de destino**. Por cada punto de destino que gastes, suma 1 a la tirada de carga de esa habilidad de **Carga**."
+  ],
+  "923264fa83": [
+   "**Efecto:** Si haces una tirada de carga de 9+ por una unidad de **Discípulos de Tzeentch** amiga, suma 1 al atributo Ataques de las armas de combate de esa unidad durante el resto del turno."
+  ],
+  "2d5ef97e23": [
+   "**Declara:** Toma como blanco una unidad (amiga o enemiga).",
+   "**Efecto:** Si el blanco es eliminado este turno, obtienes 1 **punto de destino**."
+  ],
+  "e4b49556dd": [
+   "**Efecto:** Cada vez que una unidad de **Discípulos de Tzeentch** amiga use una habilidad que requiera gastar 1 o más **puntos de destino**, después de que se haya resuelto esa habilidad, tira un dado. Con 4+, obtienes 1 punto de destino.",
+   "Si retiras 1 o más puntos de daño de la reserva de daño de una unidad de **Discípulos de Tzeentch** amiga como resultado de la habilidad ‘Destinados a Servir’, después de que se haya resuelto la secuencia de daño de esa unidad, tira un dado. Con 4+, obtienes 1 punto de destino."
+  ],
+  "40dfafee63": [
+   "**Declara:** Toma como blanco una unidad amiga que esté **oculta por la ilusión**.",
+   "**Efecto:** Sitúa el blanco completamente a 6\" o menos de un borde del campo de batalla y a más de 9\" de todas las unidades enemigas."
+  ],
+  "81765cca05": [
+   "**Efecto:** Cambia la tirada de lanzamiento de ese hechizo a un valor de 12, que no se puede modificar. Ese hechizo no puede ser disipado y esta unidad no puede volver a usar esa habilidad de **Hechizo** durante el resto de la batalla."
+  ],
+  "56f1ffc059": [
+   "**Efecto:** Esta unidad tiene un atributo Movimiento de 14\" y tiene VOLAR."
+  ],
+  "58bc68a603": [
+   "**Efecto:** Gasta 1 **dados de rabia**. Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7.",
+   "A continuación, tira un dado. Si el resultado es igual al de alguno de los dados de la tirada de lanzamiento, el lanzamiento de ese hechizo falla estrepitosamente. En caso contrario, suma el resultado a la tirada de lanzamiento."
+  ],
+  "3945f8ca1b": [
+   "**Declara:** Toma como blanco una unidad **Arcanita que no sea Bandada de Guerra** amiga que haya sido eliminada.",
+   "**Efecto:** Sitúa una unidad sustituta con la mitad de las miniaturas de la unidad elegida como blanco (redondeando hacia arriba) a más de 9\" de todas las unidades enemigas y completamente a 12\" o menos de una **Esquirla Argéntea** amiga que sea visible para esta unidad."
+  ],
+  "e48bb492a5": [
+   "**Efecto:** Si esta unidad ha sido situada este turno, puede mover 1D3\". Ese movimiento no puede pasar a través de la zona de combate de una unidad enemiga ni terminar dentro de él."
+  ],
+  "48da7f6a1e": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 12\" o menos de ella.",
+   "**Efecto:** Tira un dado. Suma 1 a la tirada si se ha asignado algún punto de daño al blanco esta fase. Con 3+, el blanco tiene una puntuación de control máxima de 1 hasta el inicio de tu siguiente turno."
+  ],
+  "537b8a3fd3": [
+   "**Efecto:** Obtienes 1 **punto de destino** si esta unidad ha matado alguna miniatura este turno."
+  ],
+  "6763d7dd60": [
+   "**Efecto:** Resta 1 a las tiradas para herir de los ataques que tomen como blanco a esta unidad."
+  ],
+  "8f3a431160": [
+   "**Efecto:** Suma 1 o resta 1 a la tirada de lanzamiento de ese hechizo. Esta unidad puede usar esta habilidad más de una vez por fase, pero solo una vez por habilidad de **Hechizo**."
+  ],
+  "31964a2aa7": [
+   "**Efecto:** Si has ganado la tirada de prioridad en esta ronda de batalla y has elegido que tu oponente juegue el primer turno, o si tu oponente ha tomado la iniciativa en esta ronda de batalla, esta unidad tiene **Atacar primero** durante el resto del turno."
+  ],
+  "5b7e3fa6d9": [
+   "**Efecto:** Si esta unidad está disputando un objetivo que controlas y que está completamente fuera de territorio amigo:",
+   "• Si eres el **jugador en desventaja**, obtienes 1 **punto de destino** por cada punto de mando que tengas.",
+   "• Si no eres el **jugador en desventaja**, tira un dado por cada punto de mando que tengas. Por cada 3+, obtienes 1 **punto de destino**."
+  ],
+  "09bd81bf6d": [
+   "**Efecto:** Mientras haya unidades (amigas o enemigas) a 6\" o menos de esta unidad:",
+   "• Suma 1 a las tiradas de disipación de esas unidades.",
+   "• El lanzamiento de los hechizos de esas unidades falla estrepitosamente con una tirada de lanzamiento sin modificar de 4 o menos.",
+   "La primera vez que esta unidad sea eliminada, obtienes 1D6 **puntos de destino**."
+  ],
+  "14bdaa7e5f": [
+   "**Declara:** Elige un **Mago Discípulos de Tzeentch** amigo para lanzar este hechizo, elige una unidad enemiga visible a 18\" o menos de él que no haya sido elegida como blanco de este hechizo este turno como blanco y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Tira 5 dados o bien una cantidad de dados igual al número de **puntos de destino** que tengas. Inflige 1 daño mortal al blanco por cada 4+."
+  ],
+  "f47410dd4d": [
+   "**Declara:** Elige un **Mago Discípulos de Tzeentch** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, las unidades de **Discípulos de Tzeentch** amigas no son visibles para las unidades enemigas que estén a más de 12\" de ellas mientras esas unidades amigas estén completamente a 12\" o menos de una unidad de **Discípulos de Tzeentch** amiga que haya sido situada en el mismo turno."
+  ],
+  "de739f791f": [
+   "**Declara:** Elige un **Mago Discípulos de Tzeentch** amigo para lanzar este hechizo, toma como blanco una unidad de **Discípulos de Tzeentch** amiga visible completamente a 12\" o menos de él y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno:",
+   "• El blanco tiene **Salvaguarda** (5+).",
+   "• Resta 1 a las tiradas para impactar de los ataques que tomen como blanco a esa unidad."
+  ],
+  "eaaa48fa2a": [
+   "**Declara:** Elige un **Mago Discípulos de Tzeentch** amigo para lanzar este hechizo, elige una unidad enemiga visible a 18\" o menos de él que no haya sido elegida como blanco de este hechizo este turno como blanco y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Inflige 1D3 daños mortales al blanco. Resta 1 a las tiradas para herir de los ataques del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "5825d19114": [
+   "**Declara:** Toma como blanco un **Mago Discípulos de Tzeentch** para lanzar este hechizo; después puedes elegir una unidad de **Discípulos de Tzeentch no Monstruo** amiga completamente a 12\" o menos del lanzador. A continuación, haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa el blanco en la reserva **oculto por la ilusión**. Después, puedes elegir una unidad amiga que esté **oculta por la ilusión** y situarla completamente a 12\" o menos del lanzador o de una **Esquirla Argéntea** amiga y a más de 9\" de todas las unidades enemigas.",
+   "**Nota de los diseñadores:** Ambas partes del efecto son opcionales; puedes llevar a cabo cualquiera de las dos o ambas."
+  ],
+  "a577e63e9d": [
+   "**Declara:** Designa un **Mago Discípulos de Tzeentch** amigo para que lance este hechizo, toma como blanco una unidad enemiga visible a 18\" o menos de él y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Inflige 1D3 daños mortales al blanco. Si esta habilidad mata alguna miniatura, puedes elegir una unidad de Engendro del Caos de Tzeentch amiga que esté **oculta por la ilusión** y situarla en el campo de batalla trabada con el blanco y no trabada con ninguna otra unidad enemiga."
+  ],
+  "444f167cca": [
+   "**Declara:** Si no hay ningún **Sigilo Ardiente de Tzeentch** amigo en el campo de batalla, elige un **Mago Discípulos de Tzeentch** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa un **Sigilo Ardiente de Tzeentch** completamente a 18\" o menos del lanzador y visible para él."
+  ],
+  "3516db948f": [
+   "**Declara:** Si no hay ningún **Simulacro Daemónico** amigo en el campo de batalla, elige un **Mago Discípulos de Tzeentch** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa un **Simulacro Daemónico** completamente a 12\" o menos del lanzador, visible para él y a más de 9\" de todas las unidades enemigas."
+  ],
+  "8e99c34eca": [
+   "**Declara:** Si no hay ningún **Tomo de Ojos** amigo en el campo de batalla, elige un **Mago Discípulos de Tzeentch** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa un **Tomo de Ojos** completamente a 18\" o menos del lanzador, visible para él y a más de 9\" de todas las unidades enemigas."
+  ]
+ },
+ "weapons": {
+  "Staff of Change and Ritual Dagger": "Báculo del Cambio y daga ritual",
+  "Hurled Arcane Energy": "Energía arcana arrojada",
+  "Staff of Tzeentch and Blazing Sword": "Báculo de Tzeentch y espada llameante",
+  "Cursewrought Glaive": "Guja forjada con maldiciones",
+  "Screamers’ Lamprey Bites": "Mordiscos de lamprea de los Aulladores",
+  "Changestaff": "Báculo del cambio",
+  "Warptongue Blade": "Hoja de lengua bruja",
+  "Disc’s Teeth and Horns": "Dientes y cuernos del disco",
+  "Staff of Tomorrow": "Báculo del Mañana",
+  "Curved Beaks": "Picos curvos",
+  "Storm of Wyrdfire": "Tormenta de fuego del cambio",
+  "Eldritch Weapons": "Armas arcanas",
+  "Tzeentchian Runestaff": "Bastón rúnico tzeentchiano",
+  "Warpsteel Sword": "Espada de acero brujo",
+  "Thaumaturge Staff": "Báculo de taumaturgo",
+  "Great Horns and Cloven Hooves": "Grandes cuernos y pezuñas hendidas",
+  "The Trickster’s Staff": "El Báculo del Embustero",
+  "Arcane Flames": "Llamas arcanas",
+  "Spiteful Talons": "Garras rencorosas",
+  "Wyrdflame Blast": "Ráfaga de llama del cambio",
+  "Flaming Maws and Blue Horrors’ Jabs": "Fauces llameantes y golpes de Horrores Azules",
+  "Freakish Mutations": "Mutaciones monstruosas",
+  "Flaming Maws": "Fauces llameantes",
+  "Warping Flames": "Llamas deformadoras",
+  "Mason’s Tools": "Herramientas de albañil",
+  "Kairic Blades": "Hojas káiricas",
+  "Taloned Hands": "Manos con garras",
+  "Lamprey Bite": "Mordisco de lamprea",
+  "Tzeentchian Spear and Vicious Beak": "Lanza tzeentchiana y pico cruel",
+  "Arrow of Fate": "Flecha del Destino",
+  "Bow Stave and Vicious Beak": "Vara de arco y pico cruel",
+  "Savage Blades and Vicious Beak": "Hojas salvajes y pico cruel"
+ },
+ "gear": {
+  "7cf187ef92": [
+   "Esta unidad empieza la batalla con 10 miniaturas de Horror Azul o, si es una unidad reforzada, con 20 miniaturas de Horror Azul.",
+   "Se pueden añadir miniaturas de Horrores de Azufre a esta unidad usando la habilidad ‘Dividirse Otra Vez’."
+  ],
+  "772385d519": [
+   "Cada miniatura de esta unidad está armada con Herramientas de albañil.",
+   "• 4/9 de las miniaturas pueden llevar un Arco Antítesis.",
+   "• El campeón no puede llevar un Arco Antítesis."
+  ]
+ },
+ "when": {
+  "Once Per Turn (Army), Reaction: You declared a Spell ability for a Wizard within 30\" of this unit and the casting roll equalled or exceeded the spell’s casting value and that spell has not been unbound": "Una vez por turno (ejército), Reacción: Has declarado una habilidad de Hechizo con un Mago a 30\" o menos de esta unidad, la tirada de lanzamiento ha igualado o superado el valor de lanzamiento del hechizo y ese hechizo no ha sido disipado",
+  "Reaction: Opponent declared a SPELL ability for a unit within 30\" of this unit": "Reacción: El oponente ha declarado una habilidad de Hechizo con una unidad a 30\" o menos de esta unidad",
+  "Reaction: You declared a SPELL ability for a DISCIPLES OF TZEENTCH unit": "Reacción: Has declarado una habilidad de Hechizo con una unidad de Discípulos de Tzeentch",
+  "Reaction: You declared a CHARGE ability for a DISCIPLES OF TZEENTCH unit in your turn": "Reacción: Has declarado una habilidad de Carga con una unidad de Discípulos de Tzeentch en tu turno",
+  "Reaction: You declared a non-Summon Spell ability for this unit": "Reacción: Has declarado una habilidad de Hechizo que no sea de Invocar con esta unidad",
+  "Reaction: You declared a Spell ability for a Disciples of Tzeentch unit wholly within 12\" of this unit": "Reacción: Has declarado una habilidad de Hechizo con una unidad de Discípulos de Tzeentch completamente a 12\" o menos de esta unidad",
+  "Reaction: You declared a SPELL ability for a DISCIPLES OF TZEENTCH unit wholly within 6\" of this unit": "Reacción: Has declarado una habilidad de Hechizo con una unidad de Discípulos de Tzeentch completamente a 6\" o menos de esta unidad",
+  "Once Per Battle, Start of Your Turn": "Una vez por batalla, Inicio de tu turno"
+ }
+}

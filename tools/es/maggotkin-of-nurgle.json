@@ -1,0 +1,562 @@
+{
+ "names": {
+  "ruptured cysts": "Quistes Reventados",
+  "scry the filth": "Escrutar la Inmundicia",
+  "miasma of pestilence": "Miasma de Pestilencia",
+  "daemon flies": "Moscas Daemónicas",
+  "utter defilement": "Profanación Absoluta",
+  "from the tainted earth": "De la Tierra Corrupta",
+  "entropy endures": "La Entropía Perdura",
+  "the leechlord's curse": "La Maldición del Señor de las Sanguijuelas",
+  "vile poisons and debilitating toxins": "Venenos Viles y Toxinas Debilitantes",
+  "annelid engorgement": "Atracón de Anélidos",
+  "master contaminator": "Maestro Contaminador",
+  "polluting aura": "Aura Contaminante",
+  "grin of the grandfather": "Sonrisa del Abuelo",
+  "parasitic infestation": "Infestación Parasitaria",
+  "plague wind": "Viento de Plaga",
+  "locus of nurgle": "Locus de Nurgle",
+  "bloated with corruption": "Hinchado de Corrupción",
+  "master of the slime fleet": "Amo de la Flota de Limo",
+  "pestilential beachhead": "Cabeza de Playa Pestilente",
+  "flailing tentacles": "Tentáculos Agitados",
+  "knell of doom": "Toque de Difuntos",
+  "omens of decay": "Augurios de Descomposición",
+  "cultivating the garden of nurgle": "Cultivar el Jardín de Nurgle",
+  "beast handler": "Cuidador de Bestias",
+  "gnarlmaw whisperer": "Susurrador de Fauces Retorcidas",
+  "vectors of foulest contagion": "Vectores del Contagio Más Inmundo",
+  "master of rot flies": "Amo de las Moscas de la Podredumbre",
+  "thrice-ripened death’s heads": "Cabezas de Muerte Tres Veces Maduradas",
+  "festering bulwark": "Baluarte Purulento",
+  "lord of the infected legions": "Señor de las Legiones Infectadas",
+  "sevenfold slaughter": "Matanza Séptuple",
+  "lord of nurglings": "Señor de los Nurgletes",
+  "tide of nurglings": "Marea de Nurgletes",
+  "gigantic nurgling-kin": "Nurglete Gigantesco",
+  "acid ichor": "Icor Ácido",
+  "grasping tongue": "Lengua Prensil",
+  "captain of the plague legions": "Capitán de las Legiones de Plaga",
+  "tainted sorceries": "Hechicerías Corruptas",
+  "bringer of plenty": "Portador de Abundancia",
+  "mountain of loathsome flesh": "Montaña de Carne Repugnante",
+  "deluge of nurgle": "Diluvio de Nurgle",
+  "purulent profusion": "Profusión Purulenta",
+  "rampant defilement": "Profanación Desenfrenada",
+  "jolly gutpipes": "Alegres Gaitas de Tripa",
+  "keep counting, i’m watching you": "Tú No Pares, Que Te Estoy Vigilando",
+  "stupefying sneezes": "Estornudos Pasmosos",
+  "overgrowth of flesh": "Exceso de Carne",
+  "horrific opponent": "Oponente Horripilante",
+  "blighted stampede": "Estampida Infecta",
+  "tentacle trap": "Trampa de Tentáculos",
+  "attention seekers": "En Busca de Atención",
+  "endless swarm": "Enjambre Interminable",
+  "bestial desecration": "Profanación Bestial",
+  "ripe pastures": "Pastos Fértiles",
+  "cloud of flies": "Nube de Moscas",
+  "mire kelpies": "Kelpies del Fango",
+  "contagious catarrh": "Catarro Contagioso",
+  "relentless attackers": "Atacantes Implacables",
+  "discomfiting stench": "Hedor Desconcertante",
+  "virulent concoctions": "Brebajes Virulentos",
+  "sweat-soaked and reeking": "Sudorosos y Hediondos",
+  "pall of exhaustion": "Manto de Agotamiento",
+  "putrescent piety": "Piedad Putrefacta",
+  "disgustingly devoted": "Repugnantemente Devotos",
+  "indolent bludgeoning": "Garrotazos Indolentes",
+  "blighted regrowth": "Rebrote Infecto",
+  "blessed by the plaguefather": "Bendecido por el Padre de la Plaga",
+  "wracked with disease": "Atormentados por la Enfermedad",
+  "ceaseless infectors": "Infectadores Incesantes",
+  "burst pustules": "Reventar Pústulas",
+  "desperate remedies": "Remedios Desesperados",
+  "plague progenitor": "progenitor de plaga",
+  "denizens of the garden": "Moradores del Jardín",
+  "vectors of contagion": "Vectores de Contagio",
+  "filth-laden daemonic blooms": "Flores Daemónicas Cargadas de Inmundicia",
+  "gift of febrile frenzy": "Don del Frenesí Febril",
+  "grandfather’s blessing": "Bendición del Abuelo",
+  "overpowering stench": "Hedor sofocante",
+  "snuggling sickness": "Mal de los mimitos",
+  "chuckling murrain": "Peste jocosa",
+  "the weeping flux": "El flujo supurante",
+  "the witherstave": "El Báculo marchitador",
+  "rustfang": "Colmillo oxidado",
+  "the carrion dirge": "El cuerno de la carroña",
+  "fleshy abundance": "Abundancia Carnosa",
+  "crippling despair": "Desesperación Paralizante",
+  "cloying quagmire": "Lodazal Pegajoso",
+  "gift of disease": "Don de la Enfermedad",
+  "favoured poxes": "Viruelas Predilectas",
+  "bloated with sickness": "Hinchado de Enfermedad",
+  "febrile advance": "Avance Febril",
+  "blunting blight": "Plaga Embotadora",
+  "agonising vomiting": "Vómito Agónico"
+ },
+ "abilities": {
+  "45f6c45ac0": [
+   "**Declara:** Toma como blanco una unidad enemiga **Enferma** visible a 18\" o menos de esta unidad y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Inflige 1D3 daños mortales al blanco. Después, inflige 1 daño mortal a cada otra unidad enemiga **Enferma** a 3\" o menos del blanco. Si la tirada de cántico fue de 9+, también puedes elegir una unidad de **Portadores de Plaga** amiga a 12\" o menos del blanco. Por cada miniatura de **Infantería** enemiga muerta por esta habilidad este turno, puedes devolver 1 miniatura muerta a esa unidad amiga."
+  ],
+  "f50e77f649": [
+   "**Efecto:** Designa 1 de los efectos siguientes y aplícalo durante el resto del turno:",
+   "• Suma 1 a las tiradas de lanzamiento de los **Magos Agusanados de Nurgle** amigos mientras estén a 3\" o menos de esta unidad.",
+   "• Suma 1 a las tiradas de cántico de los **Sacerdotes Agusanados de Nurgle** amigos mientras estén a 3\" o menos de esta unidad."
+  ],
+  "7309f8d6fe": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de las **Garras de Escupebilis** es 3."
+  ],
+  "e97157b5c4": [
+   "**Declara:** Toma como blanco una unidad amiga visible completamente a 12\" o menos de esta unidad y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, salvo la habilidad de arma Acompañante, las habilidades de arma de los ataques que tomen como blanco a esa unidad amiga no tienen efecto."
+  ],
+  "b49166260d": [
+   "**Declara:** Toma como blanco un **Monstruo** enemigo trabado con esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, resta 1 al atributo Ataques de las armas de combate del blanco durante el resto del turno."
+  ],
+  "7bccb2fde8": [
+   "**Declara:** Los **Contaminantes Pestilentes** de esta unidad son marcadores. Esta unidad tiene 2 **Contaminantes Pestilentes**. Toma como blanco un objetivo o elemento de terreno a 12\" o menos de esta unidad.",
+   "**Efecto:** Sitúa 1 de los **Contaminantes Pestilentes** de esta unidad junto al blanco. Si los dos **Contaminantes Pestilentes** de esta unidad ya están en el campo de batalla, elige 1 de ellos, retíralo del campo de batalla y sitúalo junto al blanco en su lugar."
+  ],
+  "12c7a237f0": [
+   "**Efecto:** Retira esta unidad del campo de batalla y sitúala de nuevo a más de 9\" de todas las unidades enemigas y completamente a 3\" o menos de:",
+   "• Un objetivo o elemento de terreno que tenga un **Contaminante Pestilente** amigo, o",
+   "• Un elemento de terreno **Contaminado** (consulta la hoja de unidad de Gelgus Pust), o",
+   "• Un objetivo que controles."
+  ],
+  "879b47d6ac": [
+   "**Efecto:** Si esta unidad tiene 2 miniaturas y fuera a ser eliminada automáticamente, no es eliminada automáticamente. En su lugar, 1 miniatura de esta unidad muere."
+  ],
+  "b38527960e": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de las **Fauces Colmilludas de Gathoblyt** es 3."
+  ],
+  "3fb134dbfa": [
+   "**Declara:** Designa como blanco una unidad enemiga a 18\" o menos de esta unidad y visible para ella, y a continuación haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Esta unidad obtiene 1 **punto de sanguijuela** durante el resto de la batalla. Hasta el inicio de tu siguiente turno, cada vez que el blanco use una habilidad **Básica** o una orden, después de que se haya resuelto esa habilidad, tira un dado. Con 3+, inflige 1 daño mortal al blanco. Después, si esta habilidad asignó algún punto de daño al blanco, **Cura (1)** a esta unidad."
+  ],
+  "73cdee4ddc": [
+   "**Declara:** Si esta unidad no cargó en este turno, toma como blanco una unidad enemiga trabada con ella. No puedes elegir una **Manifestación** ni un elemento de terreno.",
+   "**Efecto:** Tu oponente y tú debéis hacer una tirada enfrentada. Suma el atributo Control de esta unidad a tu tirada y el atributo Control del blanco a la tirada de tu oponente. Si tu resultado es superior, aplica el efecto correspondiente:",
+   "• Si el blanco es un **Héroe** o **Monstruo**, inflige al blanco una cantidad de daños mortales igual a la diferencia entre tu resultado y el de tu oponente.",
+   "• Si el blanco es una unidad que no es **Héroe** ni **Monstruo**, 1 miniatura de la unidad elegida como blanco muere."
+  ],
+  "9ca0e31bc9": [
+   "**Efecto:** Por cada unidad enemiga que haya estado trabada con esta unidad este turno y haya sido eliminada este turno, esta unidad obtiene 1D3 **puntos de sanguijuela** durante el resto de la batalla. Hasta el final del siguiente turno, suma 1 al atributo Control de esta unidad por cada **punto de sanguijuela** que tenga en ese momento."
+  ],
+  "b23246122c": [
+   "**Declara:** Toma como blanco un elemento de terreno a 6\" o menos de esta unidad.",
+   "**Efecto:** Consideras que el blanco está **Contaminado** durante el resto de la batalla."
+  ],
+  "746ff26bdb": [
+   "**Efecto:** Mientras una unidad de **Agusanados de Nurgle** amiga esté completamente a 6\" o menos de un elemento de terreno **Contaminado**, cada vez que esa unidad use una habilidad que fuera a curar 1 o más puntos de daño, o sea el blanco de una, suma 1 al número de puntos de daño curados.",
+   "Mientras una unidad enemiga esté a 6\" o menos de un elemento de terreno **Contaminado**, cada vez que esa unidad use una habilidad que fuera a curar 1 o más puntos de daño, o sea el blanco de una, resta 1 al número de puntos de daño curados, hasta un mínimo de 0."
+  ],
+  "3f8c8288c5": [
+   "**Declara:** Toma como blanco cada unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira 1D6 por cada blanco. Si el resultado iguala o supera el atributo Control del blanco, elige 1 de los siguientes efectos para que se aplique durante el resto del turno:",
+   "• Resta 1 a las tiradas para impactar de los ataques de combate del blanco.",
+   "• Resta 1 a las tiradas para herir de los ataques de combate del blanco.",
+   "• Resta 1 al atributo Control del blanco."
+  ],
+  "fc61394598": [
+   "**Declara:** Toma como blanco cada unidad enemiga que haya cargado este turno y esté trabada con esta unidad.",
+   "**Efecto:** Tira 1D3 por cada blanco. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "0d0c9d8c5c": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Armas colosales de plaga** es 3."
+  ],
+  "0eb01874e2": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 12\" o menos de ella. No puedes elegir una **Manifestación** ni un elemento de terreno. A continuación, haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** El blanco tiene la clave **Enfermo**."
+  ],
+  "c4ac244fbe": [
+   "**Declara:** Toma como blanco una unidad **Daemon Agusanados de Nurgle** amiga que haya empezado la batalla con 3 o más miniaturas y que haya sido eliminada.",
+   "**Efecto:** Sitúa una unidad sustituta con la mitad de las miniaturas de la unidad elegida como blanco (redondeando hacia arriba) completamente a 6\" o menos de esta unidad o de unas Fauces Feculentas amigas y a más de 9\" de todas las unidades enemigas."
+  ],
+  "7ca8cec435": [
+   "**Declara:** Si esta unidad está dañada, toma como blanco hasta 3 unidades enemigas trabadas con esta unidad.",
+   "**Efecto:** Tira 1D3 por cada blanco. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "91cee87e49": [
+   "**Declara:** Elige un regimiento liderado por esta unidad como blanco si no se ha desplegado ninguna unidad de ese regimiento.",
+   "**Efecto:** Cada unidad del regimiento elegido se sitúa en la reserva **a bordo de la Flota de Limo**. Esas unidades se consideran ahora desplegadas."
+  ],
+  "df8312fcb3": [
+   "**Declara:** Designa a esta unidad si está **a bordo de la Flota de Limo**.",
+   "**Efecto:** Sitúa esta unidad en el campo de batalla, completamente a 7\" o menos de un borde del campo de batalla y a más de 9\" de todas las unidades enemigas. Después, sitúa cada otra unidad amiga que esté **a bordo de la Flota de Limo** en el campo de batalla completamente a 7\" o menos de esta unidad, completamente a 7\" o menos de un borde del campo de batalla y a más de 9\" de todas las unidades enemigas."
+  ],
+  "cfc359b4e9": [
+   "**Declara:** Toma como blanco un **Héroe de Infantería** enemigo trabado con esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, el blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "0cc681a434": [
+   "**Declara:** Toma como blanco una unidad enemiga a 18\" o menos de esta unidad.",
+   "**Efecto:** Tira 1D3. Si el blanco está a 6\" o menos de una unidad de **Caballeros Desgarbados** amiga, puedes tirar 1D6 en su lugar. Si el resultado iguala o supera el atributo Control del blanco, resta 1 a las tiradas para herir de los ataques del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "4a4bbd7ef7": [
+   "**Declara:** Designa como blanco una unidad enemiga visible a 12\" o menos de esta unidad, y a continuación haz una tirada de cántico de 1D6.",
+   "**Efecto:** Resta el doble del número de la ronda de batalla actual a la puntuación de control del blanco durante el resto del turno. Si la tirada de cántico fue de 10+, esta habilidad afecta a todas las unidades enemigas a 12\" o menos de esta unidad."
+  ],
+  "4d3bda50b0": [
+   "**Efecto:** Si no hay más de 1 **Fauces Feculentas** amigas en el campo de batalla, puedes situar unas **Fauces Feculentas** completamente a 12\" o menos de esta unidad y a más de 3\" de todas las unidades enemigas, objetivos y demás elementos de terreno."
+  ],
+  "cb1bc2ce6b": [
+   "**Declara:** Designa una unidad **Bestia de Nurgle** amiga que haya sido eliminada.",
+   "**Efecto:** Tira un dado. Con 3+, sitúa una unidad sustituta completamente a 12\" o menos de esta unidad y a más de 9\" de todas las unidades enemigas."
+  ],
+  "74ecf84bc1": [
+   "**Declara:** Toma como blanco una unidad **Fauces Feculentas** amiga.",
+   "**Efecto:** Retira el blanco del campo de batalla y sitúalo de nuevo completamente a 12\" o menos de esta unidad y a más de 3\" de todas las unidades enemigas, objetivos y demás elementos de terreno."
+  ],
+  "983c800822": [
+   "**Declara:** Toma como blanco hasta 3 unidades enemigas trabadas con esta unidad.",
+   "**Efecto:** Tira 1D3 por cada blanco. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "fa6dcf8773": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco a esta unidad y hasta 2 unidades de **Dominaplagas Gargolapús** amigas completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Suma 1 al atributo Perforar de las **Piezas Bucales y Aguijón de Mosca de la Podredumbre** de los blancos durante el resto del turno."
+  ],
+  "23ce747cc5": [
+   "**Declara:** Toma como blanco una unidad enemiga que haya cargado este turno y esté trabada con esta unidad o con una unidad de **Zánganos de Plaga** amiga completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira 1D3. Con 2+, inflige al blanco una cantidad de daños mortales igual al resultado."
+  ],
+  "50fa5ac549": [
+   "**Declara:** Toma como blanco a esta unidad y a una unidad de **Reyesplaga Pútridos** amiga a 3\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, ignora los modificadores negativos a las tiradas de salvación de los blancos durante el resto del turno."
+  ],
+  "131127b965": [
+   "**Efecto:** Suma 1 a las tiradas para herir de los ataques de combate efectuados por unidades de **Espadas Pútridas** amigas que no hayan cargado este turno mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "315d2813ac": [
+   "**Declara:** Toma como blanco una unidad de Espadas Pútridas amiga que no haya cargado este turno y esté completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 2+, suma 1 al atributo Ataques de las **Armas magistrales arruinadas** del blanco durante el resto del turno."
+  ],
+  "757747641a": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de las **Garras de Tripelengua** es 3."
+  ],
+  "7dd4800d74": [
+   "**Efecto:** Mientras una unidad de **Nurgletes** amiga esté completamente a 12\" o menos de esta unidad:",
+   "• Ignora el primer punto de daño que se fuera a asignar a esa unidad de **Nurgletes** en cada fase.",
+   "• Esa unidad de **Nurgletes** puede ignorar el efecto de la habilidad ‘Bestia’."
+  ],
+  "7ffdb12cde": [
+   "**Declara:** Toma como blanco hasta 2 unidades **Nurgletes** amigas completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira 1D6 por cada blanco. Con 2+:",
+   "• Si el blanco no está trabado, puede mover una cantidad de pulgadas igual al resultado, pero no puede terminar ese movimiento trabado.",
+   "• Si el blanco está trabado, puede hacer un movimiento de agruparse."
+  ],
+  "9dc7b271b6": [
+   "**Efecto:** **Cura (X)** a esta unidad, donde **X** es la mitad del número de puntos de daño que tiene esta unidad (redondeando hacia arriba)."
+  ],
+  "3eea8222d2": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de las **Garras de Azotafauces** es 3."
+  ],
+  "59b89b312a": [
+   "**Efecto:** Cada vez que saques un 1 sin modificar en una tirada de salvación para un ataque de combate que tome como blanco a esta unidad, inflige 1 daño mortal a la unidad atacante tras resolver la habilidad de **Combatir**."
+  ],
+  "73e00471a6": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, suma 1 a las tiradas para herir de los ataques de combate efectuados por unidades de **Agusanados de Nurgle** amigas que tomen como blanco a esa unidad enemiga durante el resto del turno."
+  ],
+  "7a5a4b5eb9": [
+   "**Efecto:** Toma como blanco una unidad de **Portadores de Plaga** amiga que no haya usado una habilidad de **Combatir** este turno y esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad. Si es elegida para ello, suma 1 al atributo Ataques de las armas de combate del blanco durante el resto del turno."
+  ],
+  "3ebb2af9c9": [
+   "**Declara:** Elige una unidad enemiga que haya sido elegida como blanco de un hechizo lanzado con éxito por esta unidad esta fase como blanco.",
+   "**Efecto:** Tira un dado. Con 2+, resta 1 a las tiradas de salvaguarda del blanco durante el resto del turno."
+  ],
+  "f6bcb95141": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Vara Retorcida** es 3."
+  ],
+  "4f9067f1d1": [
+   "**Efecto:** Suma 1 a las tiradas de lanzamiento de las unidades de **Agusanados de Nurgle** amigas mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "bb5854f386": [
+   "**Declara:** Si esta unidad ha cargado este turno, tira un dado. Con 3+, toma como blanco una unidad enemiga visible a 1\" o menos de ella.",
+   "**Efecto:** Tira una cantidad de dados igual al número de miniaturas de la unidad elegida como blanco. Inflige 1 daño mortal al blanco por cada 5+."
+  ],
+  "f941a70f33": [
+   "**Declara:** Elige cada unidad enemiga a 18\" o menos de esta unidad como blancos enemigos y luego elige cada unidad de **Agusanados de Nurgle** amiga a 18\" o menos de esta unidad como blancos amigos. A continuación, haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Inflige 1 daño mortal a cada blanco enemigo y **Cura (1)** a cada blanco amigo.",
+   "Después, hasta el inicio de tu siguiente turno, si una habilidad fuera a curar a una unidad enemiga o devolverle miniaturas muertas mientras esté a 18\" o menos de esta unidad, esa habilidad no cura ningún punto de daño ni le devuelve ninguna miniatura muerta."
+  ],
+  "5b022f7da9": [
+   "**Declara:** Designa como blanco una unidad enemiga a 18\" o menos de esta unidad y visible para ella, y a continuación haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Resta 1 al atributo Perforar de las armas de combate del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "2ced1937f7": [
+   "**Declara:** Designa como blanco una unidad **Pestigores** amiga completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, suma 1 al atributo Ataques de las armas de combate del blanco durante el resto del turno."
+  ],
+  "cf18034157": [
+   "**Declara:** Toma como blanco una unidad **Daemon Agusanados de Nurgle** amiga visible completamente a 12\" o menos de esta unidad o una unidad enemiga visible a 12\" o menos de esta unidad.",
+   "**Efecto:** Si elegiste una unidad amiga como blanco, tira un dado. Si el resultado iguala o supera el atributo Control del blanco, suma 2 a las tiradas de correr y a las tiradas de carga del blanco hasta el inicio de tu siguiente turno.",
+   "Si elegiste una unidad enemiga como blanco, tira un dado. Si el resultado iguala o supera el atributo Control del blanco, hasta el inicio de tu siguiente turno, mientras esta unidad esté en el campo de batalla, inflige 1D3 daños mortales al blanco:",
+   "• Cada vez que el blanco termine un movimiento más lejos de esta unidad de lo que estaba al inicio del movimiento, después de que se haya resuelto la habilidad usada por el blanco.",
+   "• Cada vez que el blanco sea retirado del campo de batalla y situado de nuevo en el campo de batalla más lejos de esta unidad de lo que estaba antes de ser retirado, después de que se haya resuelto la habilidad usada por el blanco."
+  ],
+  "7b6532948b": [
+   "**Declara:** Designa como blanco una unidad **Portadores de Plaga** amiga completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira 1D6. Con 2+, elige 1 de los siguientes efectos para que se aplique hasta el inicio de tu siguiente turno:",
+   "**Recuento de Golpes:** Suma 1 a las tiradas para herir de los ataques de combate del blanco.",
+   "**Aguante Registrado:** Suma 5 a la puntuación de control del blanco."
+  ],
+  "62d817c7ad": [
+   "**Declara:** Toma como blanco un **Monstruo** enemigo al que los ataques de disparo de esta unidad hayan asignado algún punto de daño esta fase.",
+   "**Efecto:** El blanco no puede usar habilidades de **Acometida** hasta el inicio de tu siguiente turno."
+  ],
+  "348eaa9e9f": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de las **Tentáculo de Ghurk** es 3."
+  ],
+  "ae8624f9e9": [
+   "**Declara:** Designa como blanco una unidad enemiga a 12\" o menos de esta unidad y visible para ella, y a continuación haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Tira una cantidad de dados igual al atributo Salud del blanco. Por cada 5+, inflige 1 daño mortal al blanco, hasta un máximo de 7 daños mortales. Si se ha infligido algún daño mortal al blanco y el blanco no era una **Manifestación** ni un elemento de terreno, obtiene la clave **Enfermo**."
+  ],
+  "28c8e0a7cc": [
+   "**Efecto:** Resta 5 a las puntuaciones de control de las unidades enemigas mientras estén trabadas con esta unidad."
+  ],
+  "09565ffa84": [
+   "**Efecto:** Toma como blanco hasta 2 unidades **Agusanados de Nurgle** amigas completamente a 12\" o menos de esta unidad. Después de que se haya resuelto la orden ‘Contracarga’ de esta unidad, si esta unidad ha cargado, cada blanco puede usar inmediatamente la orden ‘Contracarga’ en el orden que elijas sin gastar puntos de mando."
+  ],
+  "692cd4f626": [
+   "**Declara:** Toma como blanco un **Héroe** o **Monstruo** enemigo trabado con esta unidad",
+   "**Efecto:** Tira un dado. Con 4+, durante el resto del turno:",
+   "• El blanco no puede mover ni ser retirado del campo de batalla por una habilidad que permita situarlo en otro lugar del campo de batalla.",
+   "• Suma 1 a las tiradas para impactar de los ataques de combate que tomen como blanco a esa unidad enemiga."
+  ],
+  "f36b7ab139": [
+   "**Declara:** Si esta unidad no está trabada, toma como blanco la unidad enemiga más cercana a ella. Si 2 o más unidades enemigas están empatadas como la más cercana, puedes elegir cuál es el blanco. Después, haz una tirada de carga de 2D6.",
+   "**Efecto:** Esta unidad puede mover una distancia de hasta el valor de la tirada de carga. Puede mover a través de la zona de combate de unidades enemigas y debe terminar ese movimiento a 1/2\" o menos del blanco. Después, inflige 1D3 daños mortales al blanco. Si lo hace, esta unidad ha cargado."
+  ],
+  "e4930562f8": [
+   "**Declara:** Esta unidad solo puede usar esta habilidad si ha sido eliminada.",
+   "**Efecto:** Sitúa una unidad sustituta completamente a 6\" o menos de unas **Fauces Feculentas** amigas y a más de 9\" de todas las unidades enemigas."
+  ],
+  "aeacc9acbb": [
+   "**Efecto:** Suma 1 al atributo Perforar de las armas de combate de esta unidad mientras no esté dentro de territorio enemigo."
+  ],
+  "98282df696": [
+   "**Efecto:** Esta unidad puede usar habilidades de **Carga** aunque haya usado una habilidad de **Retirarse** en el mismo turno. Además, las habilidades de **Retirarse** no infligen daños mortales a esta unidad."
+  ],
+  "bbc746e798": [
+   "**Efecto:** Resta 1 a las tiradas para impactar de los ataques que tomen como blanco a esta unidad mientras esté disputando un objetivo que controles."
+  ],
+  "ffb20ade18": [
+   "**Efecto:** Los **Kelpies del Fango** de esta unidad son marcadores. Hay 6 **Kelpies del Fango** por cada 14 miniaturas de esta unidad."
+  ],
+  "b7bc94ab43": [
+   "**Declara:** Si esta unidad tiene **Kelpies del Fango**, toma como blanco una unidad enemiga trabada con esta unidad. No puedes elegir una **Manifestación** ni un elemento de terreno.",
+   "**Efecto:** Elige cualquier cantidad de los **Kelpies del Fango** de esta unidad y retíralos del campo de batalla. Después, tira un dado y suma 1 a la tirada por cada **Kelpie del Fango** que hayas retirado esta fase. Con un resultado sin modificar de 1, esta habilidad no tiene efecto. Con 6+, el blanco obtiene la clave **Enfermo**."
+  ],
+  "eb42b5226b": [
+   "**Efecto:** Suma 1 al atributo Perforar del **Arsenal de Jinetes de Mosca** de esta unidad en los ataques que tomen como blanco a unidades enemigas que estén disputando un objetivo."
+  ],
+  "db34920f0c": [
+   "**Declara:** Toma como blanco un **Mago** o **Sacerdote** enemigo visible a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado.",
+   "• Si el blanco es un **Mago** y el resultado supera el nivel de poder del blanco, hasta el inicio de tu siguiente turno, cada vez que una tirada de lanzamiento del blanco incluya 2 o más resultados de 1, 2 o más resultados de 2 o 2 o más resultados de 3, el lanzamiento del hechizo falla estrepitosamente.",
+   "• Si el blanco es un **Sacerdote** y el resultado supera el nivel de poder del blanco, hasta el inicio de tu siguiente turno, cada vez que tu oponente haga una tirada de cántico sin modificar de 1 o 2 por el blanco, la plegaria falla, su efecto no se resuelve y tu oponente debe retirar 1D3 puntos de ritual del blanco. Además, tu oponente no puede dar a ese **Sacerdote** ningún punto de ritual durante el resto de la fase."
+  ],
+  "2f69989a15": [
+   "**Efecto:** Al elegir una unidad enemiga como blanco del efecto ‘Infectar’ de la habilidad ‘Bendecido por el Padre de la Plaga’, puedes elegir como blanco una unidad enemiga a la que los ataques de disparo de esta unidad hayan asignado algún punto de daño este turno, aunque esa unidad no esté a 7\" o menos de ninguna unidad de **Agusanados de Nurgle** amiga. No puedes elegir una **Manifestación** ni un elemento de terreno."
+  ],
+  "4bc3339cf5": [
+   "**Declara:** Toma como blanco una unidad enemiga que haya cargado este turno y esté trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, el blanco no puede usar órdenes durante el resto del turno."
+  ],
+  "f1d9c0ac49": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Suma 1 a la tirada si el blanco está trabado con alguna otra unidad de **Putrefactores** amiga. Con 3+, el blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "672c019df1": [
+   "**Efecto:** Esta unidad tiene **Sacerdote** (1) durante el resto de la batalla"
+  ],
+  "70b369fddc": [
+   "**Efecto:** Gasta 1 **dados de rabia**. Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7. Después, da a esta unidad 1D3 puntos de ritual."
+  ],
+  "9995d88771": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Durante el resto del turno, mientras el blanco esté trabado tanto con esta unidad como con otra unidad de **Agusanados de Nurgle** amiga, suma 1 al atributo Daño de las armas de combate de esta unidad en los ataques que tomen como blanco a esa unidad enemiga"
+  ],
+  "b15ad14340": [
+   "**Declara:** Puedes usar esta habilidad si no hay **Fauces Feculentas** amigas en el campo de batalla.",
+   "**Efecto:** Sitúa unas **Fauces Feculentas** en el campo de batalla completamente a 12\" o menos de un objetivo que controles y a más de 3\" de todas las unidades enemigas, objetivos y demás elementos de terreno."
+  ],
+  "cf5d04f9b7": [
+   "**Efecto:** Elige 1 de los siguientes efectos:",
+   "**Infectar:** Elige una unidad enemiga a 7\" o menos de alguna unidad de **Agusanados de Nurgle** amiga como blanco. No puedes elegir una **Manifestación** ni un elemento de terreno.",
+   "• Si el blanco está trabado con alguna unidad de **Agusanados de Nurgle** amiga, obtiene la clave **Enfermo**.",
+   "• Si el blanco no está trabado con ninguna unidad de **Agusanados de Nurgle** amiga, tira un dado. Con 4+, el blanco obtiene la clave **Enfermo**.",
+   "**Propagar:** Elige una unidad enemiga **Enferma** como blanco. Cada otra unidad enemiga dentro de la zona de combate del blanco, salvo **Manifestaciones** y elementos de terreno, obtiene la clave **Enfermo**.",
+   "**Mutar:** Si todas las unidades enemigas del campo de batalla, salvo **Manifestaciones** y elementos de terreno, tienen la clave **Enfermo**, inflige 1 daño mortal a cada una de ellas."
+  ],
+  "7d71f45f39": [
+   "**Declara:** Toma como blanco cada unidad enemiga **Enferma**.",
+   "**Efecto:** Inflige 1D3 daños mortales a cada blanco."
+  ],
+  "d9c401cf33": [
+   "**Declara:** Toma como blanco una unidad enemiga que haya estado trabada con una unidad de **Putrefactores** amiga eliminada este turno. No puedes elegir una **Manifestación** ni un elemento de terreno.",
+   "**Efecto:** Tira un dado. Con 3+, el blanco obtiene la clave **Enfermo**."
+  ],
+  "1d115131c2": [
+   "**Efecto:** Cada vez que una unidad enemiga **Enferma** sea eliminada, antes de retirar del juego la última miniatura de la unidad, tira un dado. Con 3+, toma como blanco otra unidad enemiga a 9\" o menos de esa miniatura. No puedes elegir una **Manifestación** ni un elemento de terreno. El blanco tiene la clave **Enfermo**."
+  ],
+  "1fa54493e4": [
+   "**Efecto:** Si una habilidad fuera a curar a una unidad enemiga **Enferma** o devolverle miniaturas muertas, esa habilidad no la cura ni le devuelve ninguna miniatura muerta. En su lugar, pierde la clave **Enfermo**."
+  ],
+  "c544376580": [
+   "**Declara:** Elige una unidad enemiga del campo de batalla para que sea el **progenitor de plaga** durante el resto de la batalla. No puedes elegir una **Manifestación** ni un elemento de terreno.",
+   "**Efecto:** Tira 2D3. Con un 6, o si el resultado iguala o supera el atributo Salud del progenitor de plaga, este obtiene la clave **Enfermo**.",
+   "En la primera ronda de batalla, si una habilidad fuera a curar a un **progenitor de plaga Enfermo** o devolverle miniaturas muertas, esa habilidad no cura ningún punto de daño ni le devuelve ninguna miniatura muerta.",
+   "Cada vez que el **progenitor de plaga** sea elegido como blanco del efecto ‘Propagar’ de la habilidad ‘Bendecido por el Padre de la Plaga’, inflige 1D3 daños mortales a cada otra unidad enemiga dentro de su zona de combate, salvo **Manifestaciones** y elementos de terreno, además del efecto de esa habilidad."
+  ],
+  "ad606db560": [
+   "**Efecto:** Elige una unidad de **Caballería Agusanados de Nurgle** o **Bestia** amiga para que esté **retozando**. Después de que se haya resuelto esa orden ‘Arrollar’, la unidad que está **retozando** puede usar inmediatamente la orden ‘Arrollar’ sin gastar puntos de mando. Cuando lo haga, no es necesario que el blanco de esa orden tenga un atributo Salud inferior."
+  ],
+  "9c8b65836f": [
+   "**Declara:** Toma como blanco una unidad enemiga **Enferma** que esté trabada tanto con una unidad de **Putrefactores** amiga como con una unidad **Daemon Agusanados de Nurgle** amiga.",
+   "**Efecto:** Durante el resto del turno, el blanco tiene una puntuación de control máxima de 1."
+  ],
+  "8aeea89575": [
+   "**Usada por:** La unidad que usa esa habilidad de **Correr**.",
+   "**Efecto:** Si sacas 1-3 al determinar la distancia que puede mover esa unidad, puedes usar un valor de 4 en su lugar."
+  ],
+  "4b3fc7c94e": [
+   "**Declara:** Toma como blanco una unidad de **Agusanados de Nurgle no Héroe** amiga visible que esté completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, suma 1 al atributo Ataques de las armas de combate del blanco durante el resto del turno."
+  ],
+  "b8e3b8defb": [
+   "**Efecto:** Si esta unidad está trabada con una unidad enemiga **Enferma**, **Cura (1D3)** a esta unidad."
+  ],
+  "137dc0488a": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tu oponente y tú debéis hacer una tirada enfrentada. Si tu resultado es superior, elige 1 de los siguientes efectos para que se aplique durante el resto del turno:",
+   "• Ignora los modificadores positivos a las tiradas de salvación del blanco.",
+   "• Resta 1 a las tiradas de salvaguarda del blanco."
+  ],
+  "fe76f5d024": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Durante el resto del turno:",
+   "• Cada vez que el blanco use una habilidad de **Retirarse**, si está trabada con esta unidad, tira 2D6 como reacción y suma el atributo Control del blanco a la tirada. Con 8+, esa habilidad de **Retirarse** no tiene efecto.",
+   "• El blanco no puede ser retirado del campo de batalla por una habilidad que permita situarlo en otro lugar del campo de batalla o en la reserva."
+  ],
+  "8f1002b0ba": [
+   "**Efecto:** Tu oponente debe gastar 1 **dado de rabia** adicional para que una unidad use la habilidad ‘Erupción de furia’ mientras esté trabada con esta unidad.",
+   "Al resolver la secuencia de daño de las unidades enemigas trabadas con esta unidad, cada vez que tu oponente fuera a gastar **dados de rabia** como parte de la habilidad ‘Luchar pese al dolor’, debe gastar 1 **dado de rabia** adicional.",
+   "En ambos casos, ese dado adicional no cuenta para el número de **dados de rabia** gastados a efectos de la habilidad."
+  ],
+  "edd062cb9a": [
+   "**Efecto:** Cada vez que un ataque de combate mate una miniatura de esta unidad, tira una cantidad de dados igual al atributo Salud de esta unidad. Por cada 6, inflige 1 daño mortal a la unidad atacante."
+  ],
+  "2f932abaef": [
+   "**Declara:** Toma como blanco una unidad enemiga que haya cargado este turno y esté trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, resta 1 al atributo Daño de las armas de combate del blanco durante el resto del turno."
+  ],
+  "33be6c626d": [
+   "**Declara:** Toma como blanco un **Héroe** o **Monstruo** enemigo trabado con esta unidad.",
+   "**Efecto:** Resta 1 a las tiradas de salvación del blanco durante el resto del turno."
+  ],
+  "e65c60fdb8": [
+   "**Declara:** Toma como blanco hasta 3 unidades enemigas a 18\" o menos de esta unidad.",
+   "**Efecto:** Resta 5 a las puntuaciones de control de los blancos hasta el inicio de tu siguiente turno."
+  ],
+  "cce9213429": [
+   "**Declara:** Elige un **Mago Agusanados de Nurgle** amigo para lanzar este hechizo, toma como blanco una unidad de **Agusanados de Nurgle** amiga visible completamente a 12\" o menos de él y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Elige 1 de los siguientes efectos:",
+   "• **Cura (1D3)** al blanco.",
+   "• Resta 1 a las tiradas para herir de los ataques que tomen como blanco a esa unidad amiga hasta el inicio de tu siguiente turno."
+  ],
+  "d944ca299b": [
+   "**Declara:** Designa un **Mago Agusanados de Nurgle** amigo para que lance este hechizo, toma como blanco una unidad enemiga visible a 18\" o menos de él y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** El blanco no puede usar órdenes durante el resto del turno."
+  ],
+  "262da6bc29": [
+   "**Declara:** Designa un **Mago Agusanados de Nurgle** amigo para que lance este hechizo, toma como blanco una unidad enemiga visible a 18\" o menos de él y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno:",
+   "• Reduce a la mitad el atributo Movimiento del blanco.",
+   "• Si el atributo Salvación del blanco es 3+ o mejor, resta 1 a las tiradas de correr y a las tiradas de carga del blanco."
+  ],
+  "f0ccf4ced9": [
+   "**Declara:** Elige un **Sacerdote Agusanados de Nurgle** amigo para entonar esta plegaria y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, resta 1 a las tiradas para herir de los ataques efectuados por unidades enemigas mientras estén trabadas con el orador. Además, si la tirada de cántico fue de 10+, cada unidad enemiga trabada con el orador, salvo **Manifestaciones** y elementos de terreno, obtiene la clave **Enfermo**."
+  ],
+  "a7234e456c": [
+   "**Declara:** Elige un **Sacerdote Agusanados de Nurgle** amigo para entonar esta plegaria, toma como blanco una unidad enemiga visible a 18\" o menos del orador y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, resta 2 a las tiradas de carga del blanco. Si la tirada de cántico fue de 10+, en su lugar, hasta el inicio de tu siguiente turno, resta 1 al número de dados que se tiran al hacer tiradas de carga por el blanco, hasta un mínimo de 1."
+  ],
+  "a73279b958": [
+   "**Declara:** Elige un **Sacerdote Agusanados de Nurgle** amigo para entonar esta plegaria, toma como blanco una unidad de **Agusanados de Nurgle no Monstruo** amiga visible completamente a 12\" o menos del orador y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, ignora el primer punto de daño que se fuera a asignar al blanco en cada fase. Si la tirada de cántico fue 10+, puedes tomar como segundo blanco otra unidad que pueda ser elegida."
+  ],
+  "5a704e1e96": [
+   "**Declara:** Elige un **Sacerdote Agusanados de Nurgle** amigo para entonar esta plegaria, toma como blanco una unidad de **Agusanados de Nurgle** amiga visible completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Si la tirada de cántico fue 6+, puedes tomar como segundo blanco otra unidad que pueda ser elegida. Hasta el inicio de tu siguiente turno, suma 3\" a la distancia que puede mover cada blanco al hacer movimientos de agruparse."
+  ],
+  "2dfbaef469": [
+   "**Declara:** Elige un **Sacerdote Agusanados de Nurgle** amigo para entonar esta plegaria, toma como blanco una unidad enemiga visible a 18\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Si la tirada de cántico fue 10+, puedes tomar como segundo blanco otra unidad que pueda ser elegida. Hasta el inicio de tu siguiente turno, los ataques de los blancos no pueden lograr impactos críticos (trátalos como impactos normales)."
+  ],
+  "dfcb4254a8": [
+   "**Declara:** Elige un **Sacerdote Agusanados de Nurgle** amigo para entonar esta plegaria, toma como blanco una unidad enemiga visible a 18\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Tira 7 dados. Si el blanco está **Enfermo**, suma 1 a cada tirada. Si la tirada de cántico fue de 7+, suma 1 a cada tirada. Inflige 1 daño mortal al blanco por cada 5+."
+  ]
+ },
+ "weapons": {
+  "Thrice-tainted Staff": "Báculo tres veces corrupto",
+  "Bilespurter’s Vile Bile": "Bilis vil de Escupebilis",
+  "Harvestman’s Scythe": "Guadaña de segador",
+  "Bilespurter’s Claws": "Garras de Escupebilis",
+  "Blightblades": "Hojas de plaga",
+  "Gnarled Plague Staff": "Báculo de plaga retorcido",
+  "Gathoblyt’s Fanged Maw": "Fauces colmilludas de Gathoblyt",
+  "Malady and Contagion": "Dolencia y Contagio",
+  "Noxious Bile": "Bilis nociva",
+  "Colossal Blight Weapons": "Armas colosales de plaga",
+  "Rot-pocked Axe": "Hacha picada de podredumbre",
+  "Grim Rotsword or Plague Scythe": "Espada podrida sombría o guadaña de plaga",
+  "Daemonic Mount’s Flyblown Bite": "Mordisco infestado de la montura daemónica",
+  "Lopping Shears": "Cizallas de poda",
+  "Mulch’s Slime-encrusted Jaws": "Fauces cubiertas de limo de Mulch",
+  "Festerspike": "Pincho Purulento",
+  "Rot Fly’s Mouthparts and Sting": "Mandíbulas y aguijón de Moscarroña",
+  "Bubotic Hammer": "Martillo bubónico",
+  "Plague-ridden Great Blade": "Gran hoja plagada",
+  "Tripletongue’s Slabrous Tongues": "Lenguas babosas de Tripelengua",
+  "Fleshreaper Scythe": "Guadaña segacarne",
+  "Tripletongue’s Claws": "Garras de Tripelengua",
+  "Whippermaw’s Grasping Tongue": "Lengua prensil de Azotafauces",
+  "The Rotaxes": "Las Hachas Podridas",
+  "Whippermaw’s Claws": "Garras de Azotafauces",
+  "Corrupted Balesword": "Espada funesta corrupta",
+  "Rotwood Staff": "Báculo de madera podrida",
+  "Fanged Maws": "Fauces colmilludas",
+  "Gnarlrod": "Vara Retorcida",
+  "Rotstave": "Bastón podrido",
+  "Marotter": "Marotter",
+  "Disgusting Sneezes": "Esputos asquerosos",
+  "Distended Maw": "Fauces distendidas",
+  "Ghurk’s Tentacle": "Tentáculo de Ghurk",
+  "Ghurk’s Lamprey Maw": "Fauces de lamprea de Ghurk",
+  "Otto’s Scythe": "Guadaña de Otto",
+  "Filthy Claws and Slobbering Maw": "Garras mugrientas y fauces babeantes",
+  "Tiny Razor-sharp Teeth": "Dientecillos afilados",
+  "Corroded Weapons": "Armas corroídas",
+  "Noxious Plaguesword": "Espada de plaga nociva",
+  "Plaguesword": "Espada de plaga",
+  "Decaying Weapons": "Armas en descomposición",
+  "Flyrider’s Arsenal": "Arsenal de jinete de mosca",
+  "Pox-blighted Weapons": "Armas infectadas de viruela",
+  "Contagion Blowpipes": "Cerbatana contagiadora",
+  "Bilewood Weapons": "Armas de saviabilis",
+  "Ruined Master-crafted Weapons": "Armas magistrales arruinadas",
+  "Entropic Bludgeons": "Porras entrópicas",
+  "Foetid Nag’s Hooves": "Cascos de jamelgo fétido"
+ },
+ "gear": {},
+ "when": {
+  "Once Per Turn (Army), Reaction: You declared the ‘Counter-charge’ command for this unit": "Una vez por turno (ejército), Reacción: Has declarado la orden ‘Contracarga’ con esta unidad",
+  "Once Per Turn (Army), Reaction: You declared the ‘Power Through’ command for a friendly MAGGOTKIN OF NURGLE unit": "Una vez por turno (ejército), Reacción: Has declarado la orden ‘Arrollar’ con una unidad de Agusanados de Nurgle amiga",
+  "Reaction: You declared a RUN ability for a friendly MAGGOTKIN OF NURGLE unit": "Reacción: Has declarado una habilidad de Correr con una unidad de Agusanados de Nurgle amiga"
+ }
+}

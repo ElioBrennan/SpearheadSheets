@@ -1,0 +1,672 @@
+{
+ "names": {
+  "overseers of the enginecovens": "Capataces de los Ingeniaquelarres",
+  "cornered rat": "Rata Acorralada",
+  "gnash-gnaw on their bones!": "¡Roed-Roed sus Huesos!",
+  "cruel commander": "Comandante Cruel",
+  "shadowy killers": "Asesinos en las Sombras",
+  "running death": "Muerte a la Carrera",
+  "master of assassins": "Maestro de Asesinos",
+  "diversionary assault": "Asalto de Distracción",
+  "shadowblood cloak": "Capa de Sangre Sombría",
+  "warpstone shards": "Esquirlas de Piedra Bruja",
+  "altar of the horned rat": "Altar de la Rata Cornuda",
+  "peal of doom": "Tañido de Perdición",
+  "cracks call": "Llamada de la Grieta",
+  "doomfang": "Colmillo de Perdición",
+  "a reputation for cunning": "Fama de Astuto",
+  "foster competition": "Fomentar la Competencia",
+  "the thirteen-headed one": "El de las Trece Cabezas",
+  "the dreaded thirteenth spell": "El Temido Decimotercer Hechizo",
+  "terrifying monstrosity": "Monstruosidad Aterradora",
+  "lord of flesh-grafting": "Señor de los Injertos de Carne",
+  "tyrannical packmaster": "Señor de la Jauría Tiránico",
+  "altar of the great corruptor": "Altar del Gran Corruptor",
+  "corrupting influence": "Influencia Corruptora",
+  "staff of the horned rat": "Báculo de la Rata Cornuda",
+  "terrible madness": "Locura Terrible",
+  "boneripper rampage": "Desenfreno de Destripahuesos",
+  "warp-amulet": "Amuleto Brujo",
+  "lord of great plagues": "Señor de las Grandes Plagas",
+  "plaguemaster": "Maestro de Plaga",
+  "lord of assassins": "Señor de los Asesinos",
+  "burst from the shadows": "Surgir de las Sombras",
+  "killing blow": "Golpe Mortal",
+  "tyrant of battle": "Tirano de la Batalla",
+  "tectonic splintering": "Fractura Tectónica",
+  "divine the future": "Adivinar el Futuro",
+  "hurl scry-orb": "Lanzar Orbe Vidente",
+  "arch-manipulator": "Archimanipulador",
+  "the death frenzy": "El Frenesí de la Muerte",
+  "prophet of the horned rat": "Profeta de la Rata Cornuda",
+  "gaze of the gnaw": "Mirada de la Roedura",
+  "fissures in reality": "Fisuras en la Realidad",
+  "explosive payload": "Carga Explosiva",
+  "more-more doom!": "¡Más-Más Perdición!",
+  "sniper-master": "Maestro Francotirador",
+  "more-more warp energy!": "¡Más-Más Energía Bruja!",
+  "lightning master": "Maestro del Relámpago",
+  "more-more warpvolt doom!": "¡Más-Más Perdición de Brujovoltios!",
+  "the bell tolls": "Dobla la Campana",
+  "pealing portal": "Portal Repicante",
+  "echoes of the vermindoom": "Ecos de la Perdición Alimaña",
+  "foetid features": "Rasgos Fétidos",
+  "seething blight": "Plaga Bullente",
+  "gas clouds": "Nubes de Gas",
+  "hidden weapon team": "Arma de Equipo Oculta",
+  "regenerating terror": "Terror Regenerador",
+  "warpstone fumes": "Vapores de Piedra Bruja",
+  "seething swarm": "Horda Interminable",
+  "whirling doom": "Perdición Giratoria",
+  "rolling doom": "Perdición Rodante",
+  "bomb rats": "Ratas Bomba",
+  "detonate": "Detonar",
+  "regenerating monstrosity": "Monstruosidad Regeneradora",
+  "avalanche of flesh": "Avalancha de Carne",
+  "too horrible to die": "Demasiado Horrible para Morir",
+  "grappling hooks": "Garfios",
+  "smoke bombs": "Bombas de Humo",
+  "spreaders of filth and disease": "Propagadores de Inmundicia y Enfermedad",
+  "bubonic barrage": "Andanada Bubónica",
+  "enshrouding fumes": "Vapores Envolventes",
+  "plague rat": "Rata de plaga",
+  "unleashed warp-fury": "Furia Bruja Desatada",
+  "overwhelming fire": "Fuego Abrumador",
+  "more-more warpstone bullets!": "¡Más-Más Balas de Piedra Bruja!",
+  "grinderfist tunnellers": "Tuneladores de Puños Trituradores",
+  "shock gauntlets": "Guanteletes de Choque",
+  "elite bodyguard": "Guardaespaldas de Élite",
+  "tunnel skulkers": "Merodeadores de Túneles",
+  "warp-ambush": "Emboscada Bruja",
+  "more-more warp lightning!": "¡Más-Más Relámpagos Brujos!",
+  "warp lightning blast": "Descarga de Relámpagos Brujos",
+  "warpstone snipers": "Francotiradores de Piedra Bruja",
+  "the lurking vermintide": "Marealimañas Acechante",
+  "always three clawsteps ahead": "Siempre Tres Pasos por Delante",
+  "too quick to hit-hit": "Demasiado Rápidos-Rápidos para Impactarles",
+  "splinters of the vermindoom": "Astillas de la Perdición Alimaña",
+  "gnawhole ambush": "Emboscada Desde Madriguera",
+  "skryre prototypes": "Prototipos Skryre",
+  "prized creations": "Creaciones Preciadas",
+  "corrupted earth": "Tierra Corrupta",
+  "claw-picked": "Escogida a Garra",
+  "masterclan connections": "Conexiones con el Clan Maestro",
+  "master of the swarm": "Señor del Enjambre",
+  "essence of the gnaw": "Esencia de El Roer",
+  "scurry away": "Ponerse a Salvo",
+  "short-tempered": "De mecha corta",
+  "skilled manipulator": "Hábil Manipulador",
+  "transplanted brains": "Sesos transplantados",
+  "anabolic accelerators": "Aceleradores anabólicos",
+  "serrated bone protrusions": "Protuberancias óseas aserradas",
+  "foulhide": "Piel asquerosa",
+  "warpstone charm": "Amuleto de Piedra Bruja",
+  "skavenbrew": "Bebedizo skaven",
+  "skitterleap": "Salto Escabullidor",
+  "wither": "Marchitar",
+  "warpgale": "Vendaval Brujo",
+  "filth-crust": "Costra de Inmundicia",
+  "bile-torrent": "Torrente de Bilis",
+  "rabid-tough": "Dureza Rabiosa",
+  "summon warp lightning vortex": "Invocar Vórtice de Relámpagos Brujos",
+  "summon vermintide": "Invocar Marea Alimaña",
+  "summon bell of doom": "Invocar Campana de Perdición"
+ },
+ "abilities": {
+  "489e363638": [
+   "**Efecto:** Si una unidad **Skryre** amiga completamente a 13\" o menos de esta unidad usa la orden ‘Fuego de cobertura’, no se gastan puntos de mando."
+  ],
+  "1eb2254b0a": [
+   "**Efecto:** Mientras esta unidad esté dañada, suma 3 al atributo Ataques de su **Alabarda forjabruja**."
+  ],
+  "814ff2ede1": [
+   "**Efecto:** Toma como blanco una unidad de **Infantería Verminus no Héroe** amiga que no haya usado una habilidad de **Combatir** este turno y que esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad. Si es elegido para ello, suma 1 a las tiradas para impactar de los ataques del blanco durante el resto del turno."
+  ],
+  "6e02751078": [
+   "**Declara:** Designa como blanco una unidad amiga que no sea **Héroe de Infantería Verminus** completamente a 13\" o menos de esta unidad.",
+   "**Efecto:** Inflige 1 daño mortal al blanco. Después, suma 5 a la puntuación de control del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "bb98ce0b39": [
+   "**Efecto:** Si el resultado de la tirada para impactar sin modificar del ataque que toma como blanco a esta unidad es de 1-4, ese ataque fracasa y la secuencia de ataque termina."
+  ],
+  "92177225e6": [
+   "**Efecto:** Mientras las unidades **Eshin** amigas estén completamente a 13\" o menos de esta unidad, pueden usar habilidades de **Disparo** y/o **Carga** aunque hayan usado una habilidad de **Correr** en el mismo turno."
+  ],
+  "f859365950": [
+   "**Efecto:** Duplica el atributo Daño de las armas de combate de esta unidad en los ataques que tomen como blanco a un **Héroe** enemigo."
+  ],
+  "be0f939c17": [
+   "**Declara:** Toma como blanco una unidad de **Corredores de Alcantarilla** amiga visible completamente a 13\" o menos de esta unidad.",
+   "**Efecto:** Suma 2 a las tiradas de carga del blanco durante el resto del turno"
+  ],
+  "0ac127c7f2": [
+   "**Declara:** Toma como blanco una unidad **Eshin** amiga visible que tenga 2 o más miniaturas y que esté completamente a 18\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, retira esta unidad del campo de batalla y sitúala de nuevo completamente a 6\" o menos del blanco. Esta unidad puede situarse trabada."
+  ],
+  "c947d1f63c": [
+   "**Efecto:** La próxima vez que hagas una tirada de lanzamiento por esta unidad esta fase, tira 3D6 en vez de 2D6. Esta tirada no se puede repetir ni modificar.",
+   "Si la tirada de lanzamiento es 13, el hechizo se lanza con éxito y no puede ser disipado. Después de que se haya resuelto el efecto de ese hechizo, inflige 1D3 daños mortales a esta unidad.",
+   "Si la tirada de lanzamiento no es 13, retira 1 dado a tu elección de la tirada de lanzamiento y usa los 2D6 restantes como tirada de lanzamiento."
+  ],
+  "5f7b15e65f": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Mole aplastante** es 4."
+  ],
+  "199775f06e": [
+   "**Efecto:** Las unidades de **Infantería Skaven** amigas tienen **Salvaguarda** (6+) mientras estén completamente a 13\" o menos de esta unidad."
+  ],
+  "28ddcc0b7f": [
+   "**Efecto:** Tira un dado y aplica el efecto correspondiente:",
+   "• **1 Reacción Mágica:** Inflige 1D3 daños mortales a esta unidad.",
+   "• **2-4 Muro de Sonido Impío:** hasta el inicio de tu siguiente turno, resta 1 a las tiradas para impactar de los ataques de combate efectuados por unidades enemigas mientras estén a 13\" o menos de esta unidad.",
+   "• **5-6 Perdición Apocalíptica:** Haz una tirada de 1D3 por cada unidad enemiga a 13\" o menos de esta unidad. Con 2+, inflige a esa unidad tantos daños mortales como el resultado."
+  ],
+  "fac3f6273b": [
+   "**Declara:** Toma como blanco una unidad enemiga visible que no tenga **Volar** y que esté a 13\" o menos de esta unidad y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Si la tirada de lanzamiento supera el atributo Movimiento del blanco, inflige al blanco una cantidad de daños mortales igual a la diferencia entre la tirada de lanzamiento y su atributo Movimiento."
+  ],
+  "e614889997": [
+   "**Efecto:** Esta unidad tiene **Atacar primero** durante el resto del turno, pero no puede usar órdenes esta fase."
+  ],
+  "82f999a02e": [
+   "**Efecto:** Puedes elegir 2 unidades distintas que cumplan los requisitos para usar la habilidad ‘Siempre Tres Pasos por Delante’ esta fase en vez de 1, pero al menos 1 de esas unidades debe tener la clave **Verminus**."
+  ],
+  "369df791ea": [
+   "**Efecto:** Suma 1 a las tiradas para herir de las unidades de **Alimañas** amigas mientras estén completamente a 13\" o menos de esta unidad."
+  ],
+  "dedab5d4c9": [
+   "**Efecto:** Elige 1 de los siguientes efectos para que se aplique hasta el inicio de tu siguiente turno. No puedes elegir el mismo efecto más de una vez por batalla.",
+   "**Amo de la Hechicería Funesta:** Suma 1 a las tiradas de lanzamiento de los **Magos Clan Maestro** amigos mientras estén completamente a 13\" o menos de esta unidad.",
+   "**Comandante de Alimañas:** Suma 1 a las tiradas de carga de las unidades **Verminus** amigas mientras estén completamente a 13\" o menos de esta unidad.",
+   "**Conocedor de la Tecnobrujería:** Suma 1 a las tiradas para impactar de los ataques de disparo efectuados por unidades **Skryre** amigas mientras estén completamente a 13\" o menos de esta unidad.",
+   "**Portador de Hojas Supurantes:** Suma 1 al atributo Perforar de las armas de combate usadas por unidades **Eshin** amigas mientras estén completamente a 13\" o menos de esta unidad.",
+   "**Portador de Plagas:** Suma 1 a las tiradas de cántico de los **Sacerdotes Pestilens** amigos mientras estén completamente a 13\" o menos de esta unidad.",
+   "**Moldeador de Carne: Cura (1D3)** a cada unidad **Moulder** amiga completamente a 13\" o menos de esta unidad."
+  ],
+  "4596489314": [
+   "**Declara:** Toma como blanco una unidad enemiga visible a 13\" o menos y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Tira 13 dados. Por cada 5+:",
+   "• Inflige 1 daño mortal al blanco.",
+   "• Puedes devolver 1 miniatura muerta a una unidad de **Guerreros de Clan** amiga completamente a 13\" o menos de esta unidad."
+  ],
+  "63707e2753": [
+   "**Declara:** Toma como blanco una unidad de **Infantería** enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+:",
+   "• El blanco no puede usar órdenes durante el resto del turno.",
+   "• Resta una cantidad igual al resultado a la puntuación de control del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "a657755601": [
+   "**Declara:** Toma como blanco otra unidad **Moulder** amiga completamente a 13\" o menos de esta unidad.",
+   "**Efecto:** **Cura (3)** al blanco."
+  ],
+  "89df3998ee": [
+   "**Declara:** Toma como blanco otra unidad **Moulder** amiga dentro de la zona de combate de esta unidad.",
+   "**Efecto:** Suma 1 a las tiradas de carga del blanco durante el resto del turno."
+  ],
+  "a661b339ed": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Gran incensario de plaga** es 2."
+  ],
+  "75f82ff141": [
+   "**Efecto:** Las unidades de **Pestilens** amigas tienen **Salvaguarda** (6+) mientras estén completamente a 13\" o menos de esta unidad."
+  ],
+  "a075e83b90": [
+   "**Efecto:** Resta 1 a las tiradas de salvaguarda de las unidades enemigas mientras estén a 13\" o menos de esta unidad."
+  ],
+  "8067cd0a39": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Braseros de fuego brujo** es 4."
+  ],
+  "ed25bf5c51": [
+   "**Efecto:** Suma 1 a las tiradas de lanzamiento de esta unidad."
+  ],
+  "25cddb6b3c": [
+   "**Declara:** Designa como blanco una unidad enemiga a 13\" o menos de esta unidad y visible para ella, y a continuación haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** El blanco no puede usar órdenes hasta el inicio de tu siguiente turno. Además, tira una cantidad de dados igual al número de miniaturas de la unidad elegida como blanco. Inflige 1 daño mortal al blanco por cada 6."
+  ],
+  "4eee65b0f0": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Con 3-5, inflige 1D3 daños mortales al blanco. Con un 6, inflige 2D3 daños mortales al blanco."
+  ],
+  "f809dcec8d": [
+   "**Efecto:** **Cura (1D3)** a esta unidad."
+  ],
+  "3551b2101e": [
+   "**Efecto:** Si la tirada de cántico sin modificar de un **Sacerdote Pestilens** amigo esta fase fue 6, elige 1 de los siguientes efectos para que se aplique:",
+   "**Maldición de la Llaga Carmesí:** Elige una unidad enemiga a 13\" o menos de esta unidad como blanco. Durante el resto de la batalla, cada vez que el blanco use una habilidad de **Movimiento**, inflígele 1D3 daños mortales después de que se haya resuelto la habilidad de **Movimiento**.",
+   "**La Nuncaplaga:** durante el resto de la batalla, puedes repetir las tiradas de cántico de los **Sacerdotes Pestilens** amigos.",
+   "**Azote Ondulante:** Elige una unidad enemiga visible a 13\" o menos de esta unidad como blanco. Inflige 2D3 daños mortales al blanco."
+  ],
+  "1925526a3d": [
+   "**Declara:** Toma como blanco hasta 3 unidades enemigas trabadas con esta unidad.",
+   "**Efecto:** Tira 1D3 por cada blanco. Con 2+:",
+   "• Inflige al blanco una cantidad de daños mortales igual al resultado.",
+   "• Da a esta unidad 1 punto de ritual."
+  ],
+  "423be18a53": [
+   "**Efecto:** Si sacas 1-3 al determinar la distancia que puede mover esa unidad, puedes usar un valor de 4 en su lugar."
+  ],
+  "18f59e9cb0": [
+   "**Efecto:** Si esta unidad está trabada, tira un dado. Con 4+, puedes elegir un punto del campo de batalla a 13\" o menos de esta unidad y a 1\" o menos de alguna unidad enemiga. Retira esta unidad del campo de batalla y sitúala de nuevo a 1\" o menos de ese punto.",
+   "**Nota de los diseñadores:** Esta habilidad permite situar la unidad trabada con una unidad enemiga nueva."
+  ],
+  "b23a73bd30": [
+   "**Declara:** Toma como blanco una unidad enemiga dañada trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Si el resultado es inferior al número de puntos de daño que tiene el blanco, inflige al blanco una cantidad de daños mortales igual al resultado."
+  ],
+  "5e00a6d7b0": [
+   "**Declara:** Toma como blanco hasta 2 unidades **Infantería Verminus** amigas completamente a 13\" o menos de esta unidad.",
+   "**Efecto:** Cada uno de los blancos puede usar la orden ‘Ataque total’ o ‘Defensa total’ esta fase aunque una unidad amiga ya haya usado esa ordesta fase."
+  ],
+  "ba73fbe1ba": [
+   "**Declara:** Toma como blanco una unidad enemiga visible a 18\" o menos y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, resta 1 al número de dados que se tiran al hacer tiradas de carga para el blanco, hasta un mínimo de 1."
+  ],
+  "776eee0d41": [
+   "**Efecto:** Mientras esta unidad esté en el campo de batalla, suma 2\" a la distancia que las unidades amigas pueden mover al usar la habilidad ‘Siempre Tres Pasos por Delante’."
+  ],
+  "ea94438dc5": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Esta unidad no puede usar la habilidad ‘Adivinar el Futuro’ durante el resto de la batalla. Tira un dado. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "5a84168b7d": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Con 4+, el blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "41c352a572": [
+   "**Declara:** Toma como blanco una unidad enemiga visible a 13\" o menos de esta unidad o una unidad de **Infantería Skaven** amiga visible a 13\" o menos de esta unidad y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Si el blanco es una unidad enemiga, resta 1 al atributo Ataques de las armas de combate del blanco hasta el inicio de tu siguiente turno.",
+   "Si el blanco es una unidad amiga, puede usar 2 habilidades de **Combatir** este turno. Sin embargo, tras usar la primera, el blanco tiene **Atacar último** durante el resto del turno.",
+   "Si la tirada de cántico fue de 12+, puedes elegir 2 blancos en vez de 1."
+  ],
+  "b5fc232466": [
+   "**Efecto:** Puedes repetir las tiradas de cántico de esta unidad hasta el inicio de tu siguiente turno."
+  ],
+  "0da8bac329": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Con 2+, durante el resto del turno:",
+   "• Si esta unidad está trabada con el blanco cuando el blanco sea elegido para usar una habilidad de **Combatir**, todos los ataques del blanco deben tomar como blanco a esta unidad.",
+   "• Resta 1 a las tiradas para impactar y a las tiradas para herir de los ataques de combate del blanco que tomen como blanco a esta unidad."
+  ],
+  "39cdf23dae": [
+   "**Declara:** Toma como blanco cada unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira 1D3 por cada blanco. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "70b4f8c0e2": [
+   "**Efecto:** Suma 1 a las tiradas para impactar de los ataques de disparo de esta unidad que tomen como blanco a una unidad enemiga que tenga 10 o más miniaturas."
+  ],
+  "5acbbd1a53": [
+   "**Efecto:** Tira un dado. Con 2+, el atributo Daño de su Cohete Brujo pasa a ser 1D3+3 durante el resto del turno. Con un 1, inflige 1D3 daños mortales a esta unidad."
+  ],
+  "7095343acc": [
+   "**Declara:** Toma como blanco un **Héroe** enemigo visible.",
+   "**Efecto:** Durante el resto del turno, esta unidad y las unidades de **Mosquetes Jezzails** amigas completamente a 13\" o menos de esta unidad pueden ignorar los efectos de la habilidad ‘Héroe protegido’ al elegir el blanco de sus ataques de disparo."
+  ],
+  "4e55c70bf9": [
+   "**Efecto:** Tira un dado. Con 2+, el atributo Daño del **Mosquete brujo** de esta unidad pasa a ser 3 durante el resto del turno. Con un 1, inflige 1D3 daños mortales a esta unidad."
+  ],
+  "2c1b46924d": [
+   "**Declara:** Toma como blanco una unidad de **Escuperrayos Brujos** amiga dentro de la zona de combate de esta unidad.",
+   "**Efecto:** El atributo Ataques de los **Escuperrayos Brujos** del blanco pasa a ser 10 durante el resto del turno."
+  ],
+  "8adf4a31db": [
+   "**Declara:** Toma como blanco una unidad enemiga a la que se hayan asignado puntos de daño este turno por ataques realizados con las **Aniquilador de brujovoltios** de esta unidad.",
+   "**Efecto:** Haz una tirada de 1D3 por cada otra unidad enemiga dentro de la zona de combate del blanco. Con 2+, inflige a esa unidad enemiga tantos daños mortales como el resultado."
+  ],
+  "9275190d64": [
+   "**Efecto:** Si el número de la ronda de batalla actual es impar, suma 2\" al atributo Movimiento de las unidades **Skaven** amigas mientras estén completamente a 13\" o menos de esta unidad. Si el número de la ronda de batalla actual es par, resta 1 a las tiradas para impactar de los ataques efectuados por unidades enemigas que tomen como blanco a una unidad **Skaven** amiga mientras esté completamente a 13\" o menos de esta unidad."
+  ],
+  "af3e5394c6": [
+   "**Declara:** Haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, esta unidad cuenta como una **Madriguera** amiga a efectos de las habilidades ‘Emboscada Desde Madriguera’, ‘Túneles a Través de la Realidad’ y ‘La Marea Alimaña Interminable’."
+  ],
+  "40bcecd782": [
+   "**Declara:** Toma como blanco hasta 3 unidades de **Skaven** amigas visibles y completamente a 13\" o menos de esta unidad.",
+   "**Efecto:** **Cura (1D3)** a cada blanco."
+  ],
+  "8fa2517fc1": [
+   "**Efecto:** Elige 1 de los siguientes efectos para que se aplique durante el resto de la batalla:",
+   "**Halitosis Nauseabunda:** Suma 1 al atributo Daño del **Aliento de plaga** de esta unidad.",
+   "**Supuración Pestilente:** Mientras esta unidad esté dañada, puedes repetir las tiradas de cántico de los **Sacerdotes Pestilens** amigos mientras estén completamente a 13\" o menos de esta unidad.",
+   "**Miasma Cuajado:** Mientras estén a 6\" o menos de esta unidad, las unidades enemigas no son visibles para otras unidades enemigas que estén a más de 3\" de ellas."
+  ],
+  "e778d057ff": [
+   "**Declara:** Gasta 1 **dados de rabia**. Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7. Después, toma como blanco una unidad visible (amiga o enemiga) completamente a 13\" o menos de esta unidad.",
+   "**Efecto:** Durante el resto de la batalla:",
+   "• Suma 1 al atributo Ataques de las armas de combate del blanco.",
+   "• Si una habilidad fuera a curar a la unidad elegida como blanco o devolverle miniaturas muertas, esa habilidad no cura ningún punto de daño ni le devuelve ninguna miniatura muerta.",
+   "• Si el blanco es sustituido y la unidad sustituta tiene 1 miniatura, asigna a esa unidad sustituta una cantidad de puntos de daño igual a la mitad de **X** (redondeando hacia arriba), donde **X** es su atributo Salud menos el número de puntos de daño que tenga asignados (si los hay).",
+   "• Si el blanco es sustituido y la unidad sustituta tiene más de 1 miniatura, la mitad de las miniaturas de esa unidad sustituta (redondeando hacia arriba) mueren automáticamente."
+  ],
+  "addf6a3882": [
+   "**Efecto:** Suma 1 al atributo Daño de los **Globos de viento envenenado** de esta unidad en los ataques que tomen como blanco una unidad enemiga con 10 o más miniaturas."
+  ],
+  "1fc52653d0": [
+   "**Efecto:** Mientras esta unidad esté dentro de la zona de combate de una unidad de **Guerreros de Clan** amiga que tenga 5 o más miniaturas, y no haya otras unidades de **Equipo de arma** amigas dentro de la zona de combate de esa unidad, esta unidad no es visible para las unidades enemigas que estén a más de 13\"."
+  ],
+  "bc812ec831": [
+   "**Efecto:** **Cura (1D6)** a esta unidad."
+  ],
+  "25b0fa5a54": [
+   "**Efecto:** Tira un dado. Con 2+, durante el resto del turno, resta 1 a las tiradas para impactar de los ataques efectuados por unidades enemigas mientras estén a 6\" o menos de esta unidad."
+  ],
+  "975031a0fd": [
+   "**Efecto:** Puedes devolver 1D3 miniaturas muertas a esta unidad."
+  ],
+  "5487c1d207": [
+   "**Declara:** Si esta unidad ha cargado esta fase, toma como blanco una unidad enemiga a 1\" o menos de esta unidad.",
+   "**Efecto:** Tira 1D3. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "d77d856c7e": [
+   "**Efecto:** Esta unidad puede mover una distancia igual a su atributo Movimiento como máximo. Esta unidad puede pasar a través de otras miniaturas y de la zona de combate de unidades enemigas, pero no puede terminar ese movimiento trabada.",
+   "Después, toma como blanco hasta 3 unidades enemigas a través de las que haya pasado esta unidad durante ese movimiento. Tira 1D3 por cada blanco. Con 2+, inflige al blanco tantos daños mortales como el resultado.",
+   "**Nota de los diseñadores:** Esta unidad puede usar esta habilidad aunque esté trabada."
+  ],
+  "ac08472818": [
+   "**Declara:** Los **Ratas Bomba** de esta unidad son marcadores. Si hay menos de 2 **Ratas Bomba** amigas junto a unidades enemigas, toma como blanco una unidad enemiga trabada con esta unidad que no tenga una **Rata bomba** amiga junto a ella. Hay 1 **Rata bomba** por cada 10 miniaturas de esta unidad.",
+   "**Efecto:** Sitúa 1 de los **Ratas Bomba** de esta unidad junto al blanco."
+  ],
+  "569236bb93": [
+   "**Declara:** Esta unidad puede usar esta habilidad aunque haya sido eliminada. Toma como blanco cada unidad enemiga que tenga una ficha de **Rata bomba** amiga.",
+   "**Efecto:** Haz una tirada de 1D3 por cada unidad enemiga dentro de la zona de combate de un blanco. Con 2+, inflige a esa unidad enemiga tantos daños mortales como el resultado. Después, retira la **Rata bomba** del blanco."
+  ],
+  "b4d2efe158": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Dientes rechinantes y puños agitados** es 8."
+  ],
+  "20910377ac": [
+   "**Declara:** Toma como blanco una unidad de **Infantería** enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, tira un dado por cada miniatura de la unidad blanco. Inflige 1 daño mortal al blanco por cada 5+."
+  ],
+  "94368824ec": [
+   "**Efecto:** La primera vez que esta unidad fuera a ser eliminada, antes de retirarla del campo de batalla, tira un dado y aplica el efecto correspondiente:",
+   "• **1 Muerta:** Esta unidad es eliminada.",
+   "• **2-4 Surgen las Ratas:** Haz una tirada de 1D3 por cada unidad enemiga trabada con esta unidad. Con 2+, inflige a esa unidad tantos daños mortales como el resultado. Después, esta unidad es eliminada.",
+   "• **5-6 ¡Está Viva!:** Esta unidad no es eliminada y los puntos de daño restantes que se le hayan infligido no tienen efecto. Después, **Cura (1D6)** a esta unidad."
+  ],
+  "2f87d84041": [
+   "**Declara:** Si esta unidad no ha sido situada este turno, toma como blanco un elemento de terreno a 3\" o menos de esta unidad.",
+   "**Efecto:** Retira esta unidad del campo de batalla y sitúala de nuevo completamente a 3\" o menos del blanco y a más de 3\" de todas las unidades enemigas."
+  ],
+  "7ac0cbaca4": [
+   "**Declara:** Si esta unidad está trabada o ha cargado este turno, puede llevar a cabo un movimiento de agruparse. A continuación, si esta unidad está trabada, debes designar 1 o más unidades enemigas como blanco(s) de los ataques de esta unidad.",
+   "**Efecto:** Resuelve los ataques de combate contra la(s) unidad(es) blanco. Después, si esta unidad está trabada, tira un dado. Con 3+, esta unidad puede mover una distancia igual o inferior a su atributo Movimiento. Puede pasar a través de la zona de combate de unidades enemigas, pero solo puede terminar ese movimiento trabada con unidades con las que estuviera trabada al inicio de ese movimiento. No es obligatorio que termine el movimiento trabada."
+  ],
+  "bd9732673e": [
+   "**Efecto:** Cada vez que una miniatura de esta unidad muera debido a un ataque de combate y estuviese trabada con la unidad atacante, tira 1D6. Por cada 6+, inflige 1 daño mortal a la unidad atacante una vez resuelta la habilidad **Combatir**."
+  ],
+  "fd3abc8cc9": [
+   "**Efecto:** Cada vez que esta unidad use una habilidad de **Disparo**, si todos sus ataques tomaron como blanco a la misma unidad enemiga, después de que se haya resuelto esa habilidad, tira un dado. Si el resultado es igual o inferior al número de miniaturas de esa unidad enemiga muertas por los ataques de la **Catapulta Garrapulta** de esta unidad esta fase, esa unidad enemiga tiene **Atacar último** durante el resto del turno."
+  ],
+  "4ea61d8f3c": [
+   "**Efecto:** Resta 1 a las tiradas para impactar de los ataques de disparo que tomen como blanco esta unidad."
+  ],
+  "7e47985f42": [
+   "**Efecto:** El **Rata de plaga** de esta unidad es un marcador. Si haces una tirada de cántico sin modificar de 1 por esta unidad mientras su **Rata de plaga** esté en el campo de batalla, puedes retirar su **Rata de plaga** del campo de batalla y luego repetir esa tirada de cántico."
+  ],
+  "d28d267b8f": [
+   "**Efecto:** Inflige 1D3 daños mortales a esta unidad. Después, suma 1 al atributo Ataques de las armas de combate de esta unidad durante el resto del turno."
+  ],
+  "24f4a3e006": [
+   "**Efecto:** Si esta unidad está dentro de la zona de combate de un **Héroe Skryre** amigo, la **Lluvia de balas de piedra bruja** de esta unidad tiene un atributo Ataques de 6D6+3 en vez de 3D6+3 durante el resto del turno.",
+   "Sin embargo, por cada tirada para impactar sin modificar de 1 en un ataque efectuado con la **Lluvia de balas de piedra bruja** de esta unidad, inflige 1 daño mortal a esta unidad después de que se haya resuelto la habilidad de **Disparo**."
+  ],
+  "16aff6fefe": [
+   "**Declara:** Elige a esta unidad si está **en los túneles** e incluye alguna miniatura armada con **Puños trituradores**.",
+   "**Efecto:** Sitúa esta unidad en cualquier punto del campo de batalla a más de 9\" de toda unidad enemiga."
+  ],
+  "4dcbf9ae9d": [
+   "**Efecto:** Cada vez que un ataque efectuado con los **Guanteletes de Choque** de esta unidad logre un impacto crítico, ese ataque logra 1D6 impactos contra la unidad elegida como blanco en vez de 1. Haz una tirada para herir por cada impacto."
+  ],
+  "c162ade2e3": [
+   "**Efecto:** Los **Héroes de Infantería Skaven** amigos tienen **Salvaguarda** (5+) mientras estén dentro de la zona de combate de esta unidad."
+  ],
+  "7e0b87f97f": [
+   "**Declara:** Elige a esta unidad y hasta 1 unidad **Skaven no Monstruo** amiga si esas unidades no han sido desplegadas.",
+   "**Efecto:** Sitúa esas unidades en la reserva **en los túneles**. Ahora se consideran desplegadas."
+  ],
+  "4ccff9fcdb": [
+   "**Declara:** Solo puedes usar esta habilidad si esta unidad está **en los túneles**.",
+   "**Efecto:** Tira un dado y elige uno de los siguientes efectos.",
+   "• Con 4+, elige una unidad enemiga que esté a más de 6\" de todas las demás unidades enemigas. Puedes situar esta unidad en el campo de batalla trabada con esa unidad enemiga y no trabada con ninguna otra unidad enemiga. Después, si otra unidad amiga se situó **en los túneles** con la habilidad ‘Merodeadores de Túneles’, puedes situar esa unidad completamente a 6\" o menos de esta unidad, trabada con esa unidad enemiga y no trabada con ninguna otra unidad enemiga.",
+   "• Puedes situar esta unidad en cualquier lugar del campo de batalla a más de 9\" de todas las unidades enemigas. Después, si otra unidad amiga se situó **en los túneles** con la habilidad ‘Merodeadores de Túneles’, puedes situar esa unidad completamente a 6\" o menos de esta unidad y a más de 9\" de todas las unidades enemigas."
+  ],
+  "07154e5d69": [
+   "**Efecto:** Si esta unidad está dentro de la zona de combate de un **Héroe Skryre** amigo, suma 6 al atributo Ataques de la **Descarga de Relámpagos Brujos** de esta unidad durante el resto del turno.",
+   "Sin embargo, por cada tirada para impactar sin modificar de 1 en un ataque efectuado con la **Descarga de Relámpagos Brujos** de esta unidad, inflige 1D3 daño mortal a esta unidad después de que se haya resuelto la habilidad de **Disparo**."
+  ],
+  "cda2518725": [
+   "**Efecto:** Cada ataque realizado con esta arma en una única fase debe tomar como blanco a la misma unidad enemiga. Cada impacto inflige 1 daño mortal al blanco y la secuencia de ataque termina."
+  ],
+  "06779cc95f": [
+   "**Efecto:** Si esta unidad no ha usado una habilidad de **Movimiento** este turno y no ha sido situada este turno, suma 6\" al atributo Alcance de los **Mosquetes Jezzails** de esta unidad durante el resto del turno."
+  ],
+  "44ebb6c988": [
+   "**Declara:** Elige una unidad **Skaven** amiga que no haya sido desplegada.",
+   "**Efecto:** Sitúa esa unidad en la reserva, **en los túneles**. Ya ha sido desplegada."
+  ],
+  "74bea9a33e": [
+   "**Declara:** Elige una unidad **Skaven no Monstruo** amiga que no esté trabada y no haya sido situada este turno para usar esta habilidad.",
+   "**Efecto:** Esa unidad puede usar la habilidad ‘Movimiento normal’ como si fuera tu fase de movimiento."
+  ],
+  "72a2c3d868": [
+   "**Efecto:** Las habilidades de **Retirarse** no infligen daños mortales a las unidades de **Infantería Skaven** y **Caballería** amigas."
+  ],
+  "0e3f9b708f": [
+   "**Declara:** Puedes usar esta habilidad si hay menos de 3 **Madrigueras** amigas en el campo de batalla.",
+   "**Efecto:** Sitúa una **Madriguera** en el campo de batalla a más de 9\" de todas las unidades enemigas, a más de 3\" de todos los objetivos y a más de 1\" de todos los demás elementos de terreno."
+  ],
+  "75f638116e": [
+   "**Declara:** Elige una unidad **Skaven** amiga que esté **en los túneles** para usar esta habilidad.",
+   "**Efecto:** Sitúa esa unidad completamente a 6\" o menos de una **Madriguera** amiga y a más de 9\" de todas las unidades enemigas."
+  ],
+  "614cb4d446": [
+   "**Declara:** Toma como blanco hasta 3 unidades **Skryre** amigas.",
+   "**Efecto:** Tira un dado por cada blanco y aplica el efecto correspondiente:",
+   "• **1 ¡Kabúm!:** Inflige 1D3 daños mortales al blanco.",
+   "• **2-5 ¡Más Potencia!:** Suma 1 a las tiradas para herir de los ataques de disparo del blanco durante el resto del turno.",
+   "• **6 ¡Más-más Potencia!:** Además del efecto de ‘¡Más Potencia!’, suma 1 al atributo Perforar de las armas a distancia del blanco durante el resto del turno."
+  ],
+  "d7801ef5cc": [
+   "**Declara:** Toma como blanco hasta 3 unidades **Moulder no Héroe** amigas.",
+   "**Efecto:** Tira un dado por cada blanco y aplica el efecto correspondiente:",
+   "• **1-2 Furia Autodestructiva:** Inflige 1D3 daños mortales al blanco.",
+   "• **3-4 Infusión Rabiosa:** Suma 1 al atributo Ataques de las armas de combate del blanco hasta el inicio de tu siguiente turno.",
+   "• **5-6 Cegada por el Frenesí:** Además del efecto de ‘Infusión Rabiosa’, el blanco tiene **Salvaguarda** (5+) hasta el inicio de tu siguiente turno."
+  ],
+  "1a5e77dd11": [
+   "**Declara:** Toma como blanco hasta 3 unidades **Pestilens** amigas que estén trabadas.",
+   "**Efecto:** Por cada blanco:",
+   "• Haz un movimiento de agruparse.",
+   "• Después, elige una unidad enemiga trabada con el blanco y haz una tirada de 1D3. Con 2+, inflige a esa unidad enemiga tantos daños mortales como el resultado."
+  ],
+  "1cf4def567": [
+   "**Declara:** Toma como blanco hasta 3 unidades **Verminus** amigas que hayan cargado este turno.",
+   "**Efecto:** Suma 1 al atributo Perforar de las armas de combate de los blancos durante el resto del turno."
+  ],
+  "f6785288b1": [
+   "**Efecto:** Suma 1D3 a esa tirada de lanzamiento o de disipación."
+  ],
+  "2c7788fe55": [
+   "**Efecto:** Cada vez que una habilidad devuelva 1 o más miniaturas muertas a una unidad **Skaven** amiga completamente a 13\" o menos de esta unidad, después de que se haya resuelto esa habilidad, puedes devolverle 1 miniatura muerta adicional."
+  ],
+  "c361554877": [
+   "**Declara:** Toma como blanco otra unidad **Skaven** amiga visible completamente a 13\" o menos de esta unidad y trabada.",
+   "**Efecto:** Durante el resto del turno, esta unidad tiene **Atacar primero** y el blanco tiene **Atacar último**."
+  ],
+  "3ea6ebbc59": [
+   "**Efecto:** Si esta unidad está trabada, tira un dado. Con 3+, esta unidad puede usar inmediatamente la habilidad ‘Retirarse’ como si fuera tu fase de movimiento."
+  ],
+  "fa833917a6": [
+   "**Efecto:** Suma 1 a las tiradas de correr y a las tiradas de carga de las unidades **Skaven** amigas mientras estén completamente a 13\" o menos de esta unidad."
+  ],
+  "8e853977bc": [
+   "**Efecto:** Mientras esta unidad esté dentro de la zona de combate de una unidad de **Infantería Skaven no Héroe** amiga:",
+   "• Esta unidad tiene **Salvaguarda** (4+).",
+   "• Cada vez que superes una tirada de salvaguarda por esta unidad, asigna 1 punto de daño a una unidad de **Infantería Skaven no Héroe** amiga dentro de la zona de combate de esta unidad después de que se haya resuelto la secuencia de daño de esta unidad (no se pueden hacer tiradas de salvaguarda contra esos puntos de daño)."
+  ],
+  "d120e26e13": [
+   "**Efecto:** Elige 1 de los siguientes cerebros. Sus efectos se aplican durante el resto del turno:",
+   "**Cerebro de Adicto a la Piedra Bruja:**",
+   "• Suma 1 a las tiradas para impactar de los ataques de combate de esta unidad.",
+   "• Esta unidad tiene una puntuación de control máxima de 1.",
+   "**Cerebro de Cachorro Brujo:** Suma 10 a la puntuación de control de esta unidad"
+  ],
+  "a915898528": [
+   "**Efecto:** Si esta unidad ha sido situada este turno, al hacer tiradas de carga por esta unidad, suma 1 al número de dados que se tiran, hasta un máximo de 3; luego retira 1 dado a tu elección y usa los dados restantes como tirada de carga."
+  ],
+  "6aa8e041fd": [
+   "**Efecto:** Por cada tirada para impactar sin modificar de 1 en un ataque de combate efectuado por una unidad enemiga que tome como blanco a esta unidad, inflige 1 daño mortal a la unidad atacante después de que se haya resuelto la habilidad de **Combatir**."
+  ],
+  "2a53e7940f": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, resta 1 a las tiradas de salvación del blanco durante el resto del turno."
+  ],
+  "9de71143cf": [
+   "**Declara:** Designa como blanco una unidad amiga que no sea **Héroe de Infantería Skaven** completamente a 13\" o menos de esta unidad.",
+   "**Efecto:** Inflige 1D3 daños mortales al blanco. Después, suma 1 al atributo Ataques de las armas de combate del blanco durante el resto del turno."
+  ],
+  "f1923b1637": [
+   "**Declara:** Elige un **Mago Skaven** amigo para lanzar este hechizo, toma como blanco un **Héroe Skaven** amigo visible completamente a 13\" o menos de él y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Retira el blanco del campo de batalla y sitúalo de nuevo en el campo de batalla a más de 9\" de toda unidad enemiga."
+  ],
+  "28abb9b74d": [
+   "**Declara:** Designa un **Mago Skaven** amigo para que lance este hechizo, toma como blanco una unidad enemiga visible a 13\" o menos de él y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Inflige 1D3 daños mortales al blanco."
+  ],
+  "cf0e314e2a": [
+   "**Declara:** Designa un **Mago Skaven** amigo para que lance este hechizo, toma como blanco una unidad enemiga visible a 18\" o menos de él y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** El blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "3be8da99fc": [
+   "**Declara:** Elige un **Sacerdote Skaven** amigo para entonar esta plegaria, toma como blanco una unidad de **Infantería Skaven** amiga visible completamente a 13\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Suma 1 a las tiradas para herir de los ataques de combate del blanco hasta el inicio de tu siguiente turno. Además, si la tirada de cántico fue de 8+, las armas de combate del blanco tienen Crít. (mortal) hasta el inicio de tu siguiente turno."
+  ],
+  "ca8723c2f2": [
+   "**Declara:** Elige un **Sacerdote Skaven** amigo para entonar esta plegaria, toma como blanco una unidad enemiga visible a 13\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Tira una cantidad de dados igual al número de miniaturas de la unidad elegida como blanco. Inflige 1 daño mortal al blanco por cada 5+. Si la tirada de cántico fue de 8+, en su lugar inflige 1 daño mortal al blanco por cada 4+."
+  ],
+  "a1e5a9a0e3": [
+   "**Declara:** Elige un **Sacerdote Skaven** amigo para entonar esta plegaria, toma como blanco una unidad de **Infantería Skaven** amiga visible completamente a 13\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Resta 1 a las tiradas para herir de los ataques que tomen como blanco a esa unidad hasta el inicio de tu siguiente turno. Además, si la tirada de cántico fue de 8+, suma 1 a las tiradas de salvación del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "80865c2d04": [
+   "**Declara:** Si no hay ningún **Vórtice de Relámpagos Brujos** amigo en el campo de batalla, elige un **Mago Skaven** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa la primera parte del **Vórtice de Relámpagos Brujos** a 18\" o menos del lanzador y visible para él; después sitúa la segunda y la tercera parte exactamente a 7\" de la primera y exactamente a 7\" la una de la otra, de modo que formen un triángulo."
+  ],
+  "036dc41b4d": [
+   "**Declara:** Si no hay ninguna **Marea Alimaña** amiga en el campo de batalla, elige un **Mago Skaven** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa una **Marea Alimaña** completamente a 13\" o menos del lanzador, visible para él y a más de 9\" de todas las unidades enemigas."
+  ],
+  "37eb1967d5": [
+   "**Declara:** Si no hay ninguna **Campana de Perdición** amiga en el campo de batalla, elige un **Mago Skaven** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa una **Campana de Perdición** completamente a 13\" o menos del lanzador, visible para él y a más de 9\" de todas las unidades enemigas."
+  ]
+ },
+ "weapons": {
+  "Warpfire Gauntlet": "Guantelete de fuego brujo",
+  "Stormcage Halberd": "Alabarda de jaula de tormenta",
+  "Crushing Piston-claw": "Garra de pistón aplastante",
+  "Warpforged Blade": "Hoja forjada en piedra bruja",
+  "Ratling Pistol": "Pistola amerratadora",
+  "Warpforged Halberd": "Alabarda forjabruja",
+  "Gnaw-beast’s Chisel Fangs": "Colmillos cinceles de Roebestia",
+  "Eshin Throwing Stars": "Estrellas arrojadizas Eshin",
+  "Weeping Blade": "Espada supurante",
+  "The Blades of Thirteen Cuts": "Los Filos de los trece cortes",
+  "Warpstone Staff": "Báculo de piedra bruja",
+  "Rat Ogor’s Tearing Claws": "Garras desgarradoras de Rata Ogro",
+  "Crushing Bulk": "Mole aplastante",
+  "Warplock Pistol": "Pistola bruja",
+  "Doomfang": "Colmillo de Perdición",
+  "Glaive of the Rat King": "Guja del Rey Rata",
+  "Warpsyringe Pistol": "Pistola jeringa bruja",
+  "Arsenal of Mutation": "Arsenal de mutación",
+  "Great Plague Censer": "Gran incensario de plaga",
+  "Warpstone-tipped Staff": "Báculo con punta de piedra bruja",
+  "Foetid Blades": "Hojas fétidas",
+  "Staff of the Horned Rat": "Báculo de la Rata Cornuda",
+  "Warpfire Braziers": "Braseros de fuego brujo",
+  "Custom Warpfire Projectors": "Proyectores de fuego brujo personalizados",
+  "Plaguereapers": "Segaplagas",
+  "Doomstar": "Estrella de perdición",
+  "Warpstiletto": "Estilete brujo",
+  "Doom Glaive and Spike-fist": "Guja de perdición y puño de pinchos",
+  "Doom Glaive": "Guja de perdición",
+  "Unholy Gnawstaff": "Bastón roedor impío",
+  "Host of Vermin": "Hueste de alimañas",
+  "Firing Pole": "Pértiga de disparo",
+  "Doomrocket": "Cohete de perdición",
+  "Warplock Musket": "Mosquete brujo",
+  "Warpforged Dagger": "Daga forjabruja",
+  "Warpvolt Obliterator": "Aniquilador de brujovoltios",
+  "Rusted Blade": "Hoja oxidada",
+  "Plague Breath": "Aliento de plaga",
+  "Poisoned Wind Globes": "Globos de viento envenenado",
+  "Rusty Knife": "Cuchillo oxidado",
+  "Warpflame Scourger": "Azote de llama bruja",
+  "Chain-flail": "Mayal de cadena",
+  "Bladed Limbs": "Extremidades con cuchillas",
+  "Rusty Weapon": "Arma oxidada",
+  "Whirling Blades": "Cuchillas giratorias",
+  "Warp Bolts": "Rayos brujos",
+  "Grinding Wheels": "Ruedas trituradoras",
+  "Saboteur Bombs": "Bombas de saboteador",
+  "Punch Dagger and Blade": "Daga de puño y hoja",
+  "Gnashing Teeth and Flailing Fists": "Dientes rechinantes y puños agitados",
+  "Slings and Poisoned Stars": "Hondas y estrellas envenenadas",
+  "Poisoned Blades": "Cuchillos envenenados",
+  "Foetid Weapons": "Armas fétidas",
+  "Plagueclaw Catapult": "Catapulta Garrapulta",
+  "Crew’s Teeth and Knives": "Dientes y cuchillos de la dotación",
+  "Weapons of Corruption": "Armas de corrupción",
+  "Plague Censer": "Incensario de plaga",
+  "Warpfire Gun": "Trabuco brujo",
+  "Claws, Blades and Fangs": "Zarpas, cuchillas y colmillos",
+  "Rusty Knives": "Cuchillos oxidados",
+  "Ratling Gun": "Amerratadora",
+  "Hail of Warpstone Bullets": "Lluvia de balas de piedra bruja",
+  "Thrall-rats’ Claws": "Garras de ratas esclavas",
+  "Ratling Cannons": "Amerratadoras automatizadas",
+  "Windlaunchers": "Lanzadores de viento envenenado",
+  "Warpfire Projectors": "Proyectores de fuego brujo",
+  "Doomflayer Gauntlets": "Guanteletes desolladores",
+  "Grinderfists": "Puños trituradores",
+  "Shock Gauntlets": "Guanteletes de choque",
+  "Clubbing Blows": "Cachiporrazos",
+  "Stormvermin Weapons": "Armas de Alimaña de Tormenta",
+  "Warpstone Drill-fang": "Colmillo taladro de piedra bruja",
+  "Warp Lightning Blast": "Descarga de relámpagos brujos",
+  "Warpfire Thrower": "Lanzallamas brujo",
+  "Warplock Jezzail": "Mosquete Jezzail",
+  "Warpvolt Scourger": "Azote de brujovoltios"
+ },
+ "gear": {
+  "0853c4c6db": [
+   "Cada miniatura de esta unidad está armada con Daga de puño y hoja.",
+   "1/10 de las miniaturas de esta unidad puede estar armada con Bombas de saboteador además de sus otras armas",
+   "El campeón no puede estar armado con Bombas de saboteador."
+  ],
+  "db383673ef": [
+   "Cada miniatura de esta unidad está armada con Armas de corrupción.",
+   "• 1/5 de las miniaturas es un Portador de Incensario de Plaga y está armada con un Incensario de plaga en vez de Armas de corrupción.",
+   "• El campeón no puede sustituir sus armas."
+  ],
+  "11674cac8d": [
+   "Cada miniatura de esta unidad está armada con Zarpas, cuchillas y colmillos.",
+   "• 1/3 de las miniaturas está armada con un Trabuco brujo además de sus otras armas."
+  ],
+  "efb3113511": [
+   "1/3 de las miniaturas debe estar armada con 1 de las opciones siguientes:",
+   "• Proyectores de fuego brujo y Cachiporrazos",
+   "• Lanzadores de viento envenenado y Cachiporrazos",
+   "1/3 de las miniaturas debe estar armada con 1 de las opciones siguientes:",
+   "• Amerratadoras automatizadas y Cachiporrazos",
+   "• Puños trituradores",
+   "1/3 de las miniaturas debe estar armada con 1 de las opciones siguientes:",
+   "• Guanteletes desolladores",
+   "• Guanteletes de choque"
+  ]
+ },
+ "when": {
+  "Reaction: You declared the ‘Redeploy’ command for a friendly Eshin Infantry unit wholly within 13\" of this unit": "Reacción: Has declarado la orden ‘Redespliegue’ con una unidad de Infantería Eshin amiga completamente a 13\" o menos de esta unidad",
+  "Reaction: You declared a Shoot ability for this unit, it was not set up this turn and it has not used a Move ability this turn": "Reacción: Has declarado una habilidad de Disparo con esta unidad, que no ha sido situada este turno ni ha usado una habilidad de Movimiento este turno",
+  "Reaction: You declared a Spell or Unbind ability for a visible Skaven unit wholly within 13\" of this unit": "Reacción: Has declarado una habilidad de Hechizo o de Disipar con una unidad de Skaven visible completamente a 13\" o menos de esta unidad"
+ }
+}

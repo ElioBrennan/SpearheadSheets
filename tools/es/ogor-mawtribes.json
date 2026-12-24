@@ -1,0 +1,576 @@
+{
+ "names": {
+  "biggest-game hunter": "Cazador de la Pieza Más Grande",
+  "the first shot’s mine": "El Primer Disparo es Mío",
+  "trogg-guts": "Tripas de Trogg",
+  "more meat for the pot": "Más Carne para la Olla",
+  "torrent of flame": "Torrente de Llamas",
+  "stone skeleton": "Esqueleto de Piedra",
+  "enraged roar": "Rugido Enfurecido",
+  "earth-shattering charge": "Carga Sacudetierras",
+  "blessed of the old ice": "Bendecido por el Hielo Antiguo",
+  "sweeping tusks": "Barrido de Colmillos",
+  "ogor-made ammunition": "Munición Hecha por Ogors",
+  "thunderous diversion": "Distracción Atronadora",
+  "oi! pay attention, slobs!": "¡Eh! ¡Atended, Patanes!",
+  "primal bellow": "Bramido Primigenio",
+  "winter’s cruelty": "Crueldad del Invierno",
+  "freezing aura": "Aura Congelante",
+  "masters of ambush": "Maestros de la Emboscada",
+  "the hunt is on": "La Caza Ha Comenzado",
+  "rampaging destruction": "Destrucción Desenfrenada",
+  "the end of empires": "El Fin de los Imperios",
+  "the shield inviolate": "El Escudo Inviolado",
+  "avatar of destruction": "Avatar de la Destrucción",
+  "mantrapper’s accomplices": "Cómplices del Trampero",
+  "just a little closer...": "Solo un Poquito Más Cerca...",
+  "trapped!": "¡Atrapado!",
+  "an ogor’s ogor": "Un Ogor entre Ogors",
+  "a light snack": "Un Tentempié",
+  "the right motivation": "La Motivación Adecuada",
+  "been there, ate that": "Estuve Allí, Me Comí Aquello",
+  "son of the hungering one": "Hijo del Hambriento",
+  "from the depths of the cauldron": "De las Profundidades del Caldero",
+  "the maw opens": "Las Fauces se Abren",
+  "fill the pot": "Llenar la Olla",
+  "great cauldron": "Gran Caldero",
+  "big name": "Gran Nombre",
+  "brawlerguts": "Tripas de Camorrista",
+  "pitiless warlord": "Señor de la Guerra Despiadado",
+  "glutthorn stampede": "Estampida de Cornivoraz",
+  "snow plough": "Quitanieves",
+  "cold fury": "Furia Fría",
+  "everwinter’s ire": "Ira del Invierno Eterno",
+  "cool tempers": "Temperamento Frío",
+  "arcane appetite": "Apetito Arcano",
+  "gutless": "Sin Agallas",
+  "hunters of the frozen wilds": "Cazadores de los Páramos Helados",
+  "wall of meat": "Muro de Carne",
+  "rain of scrap": "Lluvia de Restos",
+  "nasty traps and tricks": "Trampas y Trucos Sucios",
+  "troglodytic lurkers": "Merodeadores Trogloditas",
+  "frenzied hunters": "Cazadores Frenéticos",
+  "arcane contortions": "Contorsiones Arcanas",
+  "conduits of gut magic": "Conductos de Magia Gástrica",
+  "through the frosts": "A Través de las Heladas",
+  "ferocious sabrefangs": "Colmillosables Feroces",
+  "bounding leaps": "Grandes Saltos",
+  "obliterating blast": "Descarga Aniquiladora",
+  "personal enforcers": "Matones Personales",
+  "displays of might": "Demostraciones de Poder",
+  "ravenous counter-attack": "Contraataque Voraz",
+  "shock and gore": "Conmoción y Vísceras",
+  "relentless predators": "Depredadores Implacables",
+  "powder gnoblars": "Gnoblars de Pólvora",
+  "firing from the belly": "Disparar Desde la Panza",
+  "been there, done that": "Ya lo Hemos Visto Todo",
+  "alpha cavalry": "Caballería Alfa",
+  "stonehorn avalanche": "Avalancha de Cuernos Pétreos",
+  "plough the icepath": "Surcar la Senda de Hielo",
+  "chilling onslaught": "Embestida Gélida",
+  "eat ’em alive": "Comérselos Vivos",
+  "jaws of the beast": "Fauces de la Bestia",
+  "bull charge": "Carga de Toros",
+  "closing the jaws": "Cerrar las Fauces",
+  "feast of bloodshed": "Festín Sangriento",
+  "smash and grab": "Machacar y Agarrar",
+  "prowling predators": "Depredadores al Acecho",
+  "grub’s up, mateys!": "¡A Comer, Compadres!",
+  "a choice cut": "Corte de primera",
+  "rusty grater": "Rallador oxidado",
+  "key to the larder": "La llave de la despensa",
+  "leave not a morsel": "Ni una migaja",
+  "dreaded far and wide": "Temido en todas partes",
+  "the crusherguts": "El Aplastatripas",
+  "trophy rack": "Perchero de trofeos",
+  "carvalox hide": "Piel de carvalox",
+  "mantle of entrails": "Manto de entrañas",
+  "extremely obstinate": "Extremadamente obstinada",
+  "horn toss": "Cornear por los aires",
+  "grumpy alpha": "Alfa gruñón",
+  "blood feast": "Festín de Sangre",
+  "shincruncher": "Machacaespinillas",
+  "tallowflage": "Camuflaje de Sebo",
+  "freezing tailwinds": "Vientos de Cola Helados",
+  "pulverising hailstorm": "Granizada Pulverizadora",
+  "fortifying hoarfrost": "Escarcha Fortificante"
+ },
+ "abilities": {
+  "3a7e24d602": [
+   "**Efecto:** El atributo Daño de la **Ballesta Rompecráneos y Lanza Empaladora** de esta unidad es 4 si el blanco es un **Monstruo**."
+  ],
+  "ec6f2548a6": [
+   "**Declara:** Toma como blanco una unidad enemiga a la que se hayan asignado daños en este turno por los ataques de disparo de esta unidad.",
+   "**Efecto:** Durante el resto de la fase, suma 1 a las tiradas para impactar de los ataques de disparo efectuados por unidades de **Garrabestias** amigas que tomen como blanco a esa unidad enemiga."
+  ],
+  "1df5f82354": [
+   "**Declara:** Toma como blanco una unidad de **Mascatribus Ogor** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, el blanco tiene **Salvaguarda** (6+) hasta el inicio de tu siguiente turno. Si elegiste una unidad de **Buscafauces**, en su lugar tiene **Salvaguarda** (5+) hasta el inicio de tu siguiente turno."
+  ],
+  "c36591a4ff": [
+   "**Efecto:** Si los ataques de combate de esta unidad o los de una **Manifestación** invocada por esta unidad asignaron algún punto de daño a una unidad enemiga este turno y esa unidad enemiga ha sido eliminada, suma 1 al nivel de poder de esta unidad durante el resto de la batalla."
+  ],
+  "ec1f84d041": [
+   "**Efecto:** Suma 1 al atributo Daño del **Aliento de fuego** de esta unidad si el blanco es **Infantería**."
+  ],
+  "8ac13b9af8": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Cuernos y Pezuñas Pétreos de Cuernos Pétreos** es 4."
+  ],
+  "c98dd671c6": [
+   "**Efecto:** Ignora el primer punto de daño que se fuera a asignar a esta unidad en cada fase."
+  ],
+  "b5b9e64b62": [
+   "**Efecto:** Mientras esta unidad esté dañada, suma 1 al atributo Ataques de las armas de **Acompañante** usadas por otras unidades de **Mascatribus Ogor** amigas mientras estén dentro de la zona de combate de esta unidad."
+  ],
+  "5b498064c4": [
+   "**Declara:** Si esta unidad ha cargado este turno y no ha usado la habilidad ‘Carga de Toros’ este turno, toma como blanco una unidad enemiga visible a 1\" o menos de ella.",
+   "**Efecto:** Inflige 1D3 daños mortales al blanco y luego tira 2D6. Esta unidad puede mover una distancia en pulgadas de hasta el valor de la tirada. Puede pasar a través de miniaturas de la unidad elegida como blanco, pero debe terminar ese movimiento trabada."
+  ],
+  "ae2a0e8c96": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de sus Colmillos colosales de Colmillo de Trueno es 2."
+  ],
+  "d383626ae8": [
+   "**Declara:** Toma como blanco una unidad de **Mascatribus Ogor** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, durante el resto del turno, el blanco puede usar habilidades de **Disparo** y/o de **Carga** aunque haya usado una habilidad de **Retirarse** o de **Correr** en el mismo turno."
+  ],
+  "88c720bd32": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 6\" o menos de ella.",
+   "**Efecto:** Durante el resto de la fase:",
+   "• Todos los ataques de disparo de esta unidad deben tomar como blanco a esa unidad enemiga.",
+   "• El atributo Ataques del **Eructo explosivo** de esta unidad es 1D6+2 en vez de 1D3+2."
+  ],
+  "4b891c3f2a": [
+   "**Declara:** Toma como blanco una unidad de **Mascatribus Ogor** amiga que esté trabada con una unidad enemiga a la que los ataques de disparo de esta unidad hayan infligido algún daño este turno.",
+   "**Efecto:** El blanco puede usar inmediatamente una habilidad de **Retirarse** como si fuera tu fase de movimiento y aun así puede usar habilidades de **Carga** más adelante en el turno. Esa habilidad de **Retirarse** no inflige ningún daño mortal al blanco."
+  ],
+  "7d5a93b327": [
+   "**Efecto:** Debes asignar 1D3 puntos de daño a otra unidad de **Mascatribus Ogor** amiga visible a 3\" o menos de esta unidad (no se pueden hacer tiradas de salvaguarda contra esos puntos de daño). Después, esa orden no tiene efecto y sigue contando como usada, pero tu oponente recupera los puntos de mando gastados para usarla."
+  ],
+  "0534dbfe1f": [
+   "**Declara:** Elige una unidad de **Mascatribus Ogor** amiga dentro de la zona de combate de esta unidad como blanco o elige una unidad enemiga trabada con esta unidad como blanco.",
+   "**Efecto:** Tira un dado. Suma 2 a la tirada si esta unidad ha cargado este turno. Con 4+:",
+   "• Si el blanco es una unidad amiga, sus armas de **Acompañante** tienen **Crít. (2 Impactos)** durante el resto del turno.",
+   "• Si el blanco es una unidad enemiga, resta 1 a las tiradas para impactar de los ataques del blanco durante el resto del turno."
+  ],
+  "86454ece80": [
+   "**Declara:** Toma como blanco una unidad enemiga visible.",
+   "**Efecto:** Tira un dado. Si el resultado es igual o inferior al número de puntos de daño asignados al blanco por ataques efectuados con la Ráfaga de Hielo de esta unidad esta fase, resta 1 al atributo Daño de las armas del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "1f2bc3dac4": [
+   "**Declara:** Si esta unidad no cargó en este turno, toma como blanco una unidad enemiga trabada con ella.",
+   "**Efecto:** Tira un dado. Con 3+, resta 1 al atributo Ataques de las armas de combate del blanco durante el resto del turno."
+  ],
+  "a1c561f104": [
+   "**Declara:** Elige a esta unidad y hasta 2 unidades de **Dientes de Sable Gélidos** amigas del regimiento de esta unidad si ninguna de esas unidades ha sido desplegada.",
+   "**Efecto:** Sitúa esas unidades en la reserva **flanqueando a la presa**. Ahora se consideran desplegadas."
+  ],
+  "d34fad582c": [
+   "**Declara:** Designa a esta unidad si está **flanqueando a la presa**.",
+   "**Efecto:** Sitúa esta unidad completamente a 9\" o menos de un borde del campo de batalla y a más de 9\" de todas las unidades enemigas. Después, sitúa cada unidad de **Dientes de Sable Gélidos** que se situó **flanqueando a la presa** con esta unidad completamente a 12\" o menos de ella y a más de 9\" de todas las unidades enemigas."
+  ],
+  "eb89ae0e13": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de **La Maza del Pavor** es 4 y esta unidad tiene un atributo Control de 10."
+  ],
+  "a9bf8dc05c": [
+   "**Efecto:** Si esta unidad ha cargado esta fase, elige 1 de los siguientes efectos:",
+   "• Tira un dado por cada unidad enemiga a 1\" o menos de esta unidad. Con 2+, inflige a esa unidad tantos daños mortales como el resultado.",
+   "• Elige un **Monstruo** enemigo trabado con esta unidad y tira 2D6. Con un 7, esta habilidad no tiene efecto. En caso contrario, inflige a esa unidad una cantidad de daños mortales igual a los resultados de los dados usados para la tirada de 2D6 multiplicados entre sí. Por ejemplo, una tirada de 2D6 de 2 y 6 infligiría 12 daños mortales (2 × 6)."
+  ],
+  "f5f66ce1d1": [
+   "**Efecto:** Durante el resto del turno, suma 1 al número de dados que se tiran al hacer tiradas de carga por unidades de **Destrucción** amigas mientras estén completamente a 12\" o menos de esta unidad, hasta un máximo de 3."
+  ],
+  "e9085cdfbb": [
+   "**Efecto:** Si esta unidad fue elegida como blanco de ese hechizo, tira un dado. Con 3+, ignora el efecto de ese hechizo sobre esta unidad. Esta unidad puede usar esta habilidad más de una vez por fase, pero solo una vez por habilidad de **Hechizo**."
+  ],
+  "b5750857f8": [
+   "**Efecto:** Si esta unidad fuera a ser eliminada automáticamente, no es eliminada automáticamente. En su lugar, asígnale 6 puntos de daño (no se pueden hacer tiradas de salvaguarda contra esos puntos de daño)."
+  ],
+  "f10fdd0086": [
+   "**Efecto:** El **Colmillosable**, los **Gnoblars** y la **trampa** de esta unidad son fichas de **cómplice de trampero**. Después de situar esta unidad en el campo de batalla por primera vez, sitúa todas sus fichas junto a ella.",
+   "Si una unidad enemiga es eliminada o retirada del campo de batalla mientras alguno de los **cómplices de trampero** de esta unidad esté junto a ella, retira esos **cómplices de trampero** del campo de batalla."
+  ],
+  "ec25d46814": [
+   "**Declara:** Si alguno de los **cómplices de trampero** de esta unidad está junto a esta unidad, toma como blanco una unidad enemiga visible.",
+   "**Efecto:** Sitúa 1 de los **cómplices de trampero** de esta unidad junto al blanco."
+  ],
+  "d27fed88e2": [
+   "**Declara:** Toma como blanco una unidad enemiga a la que se hayan asignado daños en este turno por los ataques de disparo de esta unidad.",
+   "**Efecto:** Haz una **tirada de trampa** de 1D6. Resta 1 a la tirada por cada **cómplice de trampero** amigo junto al blanco. Si el resultado es inferior al atributo Salvación del blanco, hasta el inicio de tu siguiente turno:",
+   "• Resta 1 al número de dados que se tiran al hacer tiradas de carga por el blanco, hasta un mínimo de 1.",
+   "• El blanco no tiene VOLAR."
+  ],
+  "818a576a35": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques del **Cuerno y Pezuñas de Grutta** es 5"
+  ],
+  "531a48de5b": [
+   "**Efecto:** Se puede aplicar más de 1 efecto de la habilidad ‘Comérselos Vivos’ a esta unidad al mismo tiempo; sin embargo, cada efecto solo puede aplicarse una vez a esta unidad."
+  ],
+  "20028d0976": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Si el resultado supera el atributo Salud del blanco, 1 miniatura de la unidad elegida como blanco muere automáticamente."
+  ],
+  "cf08653b4d": [
+   "**Declara:** Toma como blanco una unidad de **Infantería Mascatribus Ogor** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Durante el resto del turno, se aplican los siguientes efectos:",
+   "• Mientras no se haya asignado ningún punto de daño al blanco esta fase, cada vez que la tirada para impactar sin modificar de un ataque de combate que lo tome como blanco sea de 1, inflige 1 daño mortal a la unidad atacante después de que se haya resuelto la habilidad de **Combatir**.",
+   "• Si se ha asignado algún punto de daño al blanco esta fase, suma 1 al atributo Ataques de las armas de combate del blanco."
+  ],
+  "54c24f8deb": [
+   "**Efecto:** Elige 1 de los siguientes efectos:",
+   "• Si los ataques de combate de esta unidad han matado alguna miniatura enemiga que no sea **Monstruo** este turno, **Cura (1D3)** a esta unidad.",
+   "• Si los ataques de combate de esta unidad asignaron algún punto de daño a una unidad de **Monstruo** enemiga este turno y ese **Monstruo** enemigo ha sido eliminado, **Cura (1D3+3)** a esta unidad."
+  ],
+  "6fb9f30fc1": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Hojas de Acólito Buscafauces y Garras de Gargantúa** es 5."
+  ],
+  "e3b600ef8a": [
+   "**Efecto:** Mientras estén completamente a 12\" o menos de esta unidad:",
+   "• Las unidades de **Infantería Mascatribus Ogor no Buscafauces** amigas tienen **Salvaguarda** (6+).",
+   "• Las unidades de **Buscafauces** amigas tienen **Salvaguarda** (5+)."
+  ],
+  "16a0beb395": [
+   "**Declara:** Toma como blanco una unidad de **Mascatribus Ogor no Héroe** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** El blanco puede usar inmediatamente la habilidad ‘Comérselos Vivos’ como si fuera el final del turno y pudiera hacerlo."
+  ],
+  "775c3e1eb3": [
+   "**Declara:** Toma como blanco una unidad de **Mascatribus Ogor** amiga visible completamente a 12\" o menos de esta unidad y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Si el blanco no está trabado, puede mover hasta 1D3+3\", pero no puede terminar ese movimiento más lejos de la unidad enemiga más cercana que sea visible para él. No puede pasar a estar trabada durante ninguna parte de ese movimiento.",
+   "Si el blanco está trabado, inflige 1D3 daños mortales a cada unidad enemiga trabada con el blanco y luego **Cura (1D3)** al blanco. Si el blanco es una unidad de **Buscafauces**, en su lugar inflige 3 daños mortales a cada unidad enemiga trabada con el blanco y luego **Cura (3)** al blanco."
+  ],
+  "5ab5e18236": [
+   "**Efecto:** El caldero de esta unidad está **lleno de restos espeluznantes** o **vacío**. Empieza la batalla **vacía**. Si una unidad enemiga que estuviera trabada con esta unidad este turno es eliminada y el caldero de esta unidad está **vacío**, pasa a estar **lleno de restos espeluznantes**."
+  ],
+  "de88877d9e": [
+   "**Declara:** Si el caldero de esta unidad está lleno de restos espeluznantes, toma como blanco una unidad de **Buscafauces** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** El caldero de esta unidad pasa a estar vacío. Elige 1 de los siguientes efectos:",
+   "**Gachas de Sangre:** El blanco tiene **Salvaguarda** (5+) durante el resto del turno.",
+   "**Médula Espinal:** Suma 1 al atributo Ataques de las armas de combate del blanco durante el resto del turno."
+  ],
+  "65e7ee6bd9": [
+   "**Efecto:** Elige 1 de los siguientes efectos para que se aplique durante el resto de la batalla. No puedes elegir un efecto que ya se haya elegido para otro **Déspota** amigo.",
+   "• **Retuercecuellos:** Las unidades de **Infantería** enemigas que tengan un atributo Salud de 1 o 2 no pueden disputar objetivos mientras estén trabadas con esta unidad.",
+   "• **Comecorceles:** Las unidades de **Caballería** enemigas no pueden usar habilidades de **Retirarse** mientras estén trabadas con esta unidad.",
+   "• **Luchagigantes:** Los **Monstruos** enemigos no pueden usar habilidades de **Acometida** mientras estén trabados con esta unidad."
+  ],
+  "a7660fc5ed": [
+   "**Efecto:** Toma como blanco una unidad de **Infantería Mascatribus Ogor no Héroe** amiga visible que no haya usado una habilidad de **Combatir** este turno y que esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad. Si es elegido para ello, suma 1 a las tiradas para impactar de los ataques de combate del blanco durante el resto del turno."
+  ],
+  "60f376fda8": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Cuerno y Pezuñas de Cornivoraz** es 5."
+  ],
+  "e2dcc8025a": [
+   "**Efecto:** Repite 1 dado de esa tirada de carga."
+  ],
+  "65ff242e3d": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco una unidad enemiga trabada con ella.",
+   "**Efecto:** Tira un dado. Suma 1 a la tirada si el blanco es **Infantería**. Con 4+, el blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "2faa82eafa": [
+   "**Efecto:** Esta unidad puede usar habilidades de **Carga** este turno aunque esté trabada. Si la tirada de carga es de 2 o menos cuando lo hace, no cuenta como que haya cargado."
+  ],
+  "87fe1be9e4": [
+   "**Efecto:** Al resolver los ataques como parte de esa habilidad:",
+   "• Por cada tirada para impactar sin modificar de 6, inflige 3 daños mortales adicionales a cada unidad enemiga trabada con esta unidad en vez de 1D3.",
+   "• Por cada tirada para impactar sin modificar de 1, asigna 1 daño mortal a esta unidad en vez de 1D3 (no se pueden hacer tiradas de salvaguarda contra ese punto de daño)."
+  ],
+  "db30c12475": [
+   "**Efecto:** Durante el resto del turno:",
+   "• Mientras el **nivel de furia** de tu oponente sea igual o hasta 2 niveles inferior a tu **nivel de furia**, suma 1 a las tiradas de cántico de esta unidad.",
+   "• Mientras el **nivel de furia** de tu oponente sea 3 o más niveles inferior a tu **nivel de furia**, suma 2 a las tiradas de cántico de esta unidad."
+  ],
+  "ced64f9c71": [
+   "**Efecto:** Si esta unidad está completamente fuera de territorio amigo y no está trabada, tu oponente debe reducir su **nivel de furia** en 1, hasta un mínimo de 0."
+  ],
+  "be7e124db4": [
+   "**Efecto:** Si hay un **Mago** o **Sacerdote** amigo o enemigo a 6\" o menos de esta unidad, tira un dado. Con 3+, elige 1 de los siguientes efectos para que se aplique durante el resto del turno:",
+   "• Las armas de combate de esta unidad tienen **Crít. (2 Impactos)**.",
+   "• Si las armas de combate de esta unidad ya tienen **Crít. (2 Impactos)**, tienen **Crít. (mortal)**."
+  ],
+  "2b0ffec1b3": [
+   "**Efecto:** Esta unidad no puede usar la habilidad ‘Carga de Toros’."
+  ],
+  "aaea4942e6": [
+   "**Efecto:** Esta unidad no es visible para las unidades enemigas mientras esté a 3\" o menos de un elemento de terreno y a más de 9\" de todas las unidades enemigas."
+  ],
+  "5e0ba43135": [
+   "**Efecto:** Suma 1 a las tiradas de salvación de esta unidad si no ha cargado en el mismo turno."
+  ],
+  "c6df1eb383": [
+   "**Declara:** Toma como blanco una unidad enemiga a la que los ataques de disparo de esta unidad hayan asignado algún punto de daño esta fase.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, resta **X**\" al atributo Movimiento del blanco (hasta un atributo Movimiento mínimo de 1\"), donde **X** es el número de puntos de daño asignados al blanco esta fase por los ataques de disparo de esta unidad.",
+   "A continuación, tira un dado. Con 3+, hasta el inicio de tu siguiente turno, el blanco no puede usar habilidades de **Correr** ni de **Retirarse** y no puede usar ni ser elegido como blanco de habilidades que permitan situarlo en el campo de batalla."
+  ],
+  "56e83249a2": [
+   "**Declara:** Toma como blanco una unidad enemiga que haya cargado este turno y esté trabada con esta unidad.",
+   "**Efecto:** Tira 1D3. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "28f9507a79": [
+   "**Declara:** Elige a esta unidad si no ha sido desplegada.",
+   "**Efecto:** Sitúa esta unidad en la reserva **merodeando por los márgenes**. Ha sido desplegada."
+  ],
+  "e5cc1afe4d": [
+   "**Declara:** Elige a esta unidad si está acechando en los límites.",
+   "**Efecto:** Sitúa esta unidad en el campo de batalla completamente a 9\" o menos de un borde del campo de batalla y a más de 9\" de todas las unidades enemigas."
+  ],
+  "2b396bc82a": [
+   "**Efecto:** Resta 1 a las tiradas de lanzamiento y a las tiradas de cántico de las unidades enemigas visibles mientras estén a 12\" o menos de esta unidad.",
+   "Suma 1 a las tiradas de lanzamiento de los **Magos Buscafauces** amigos visibles mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "944d480d65": [
+   "**Efecto:** Mide el alcance y la visibilidad de la próxima habilidad de **Hechizo** usada por un **Mago Mascatribus Ogor** amigo que esté completamente a 12\" o menos de esta unidad y sea visible para ella desde esta unidad en vez de desde ese **Mago**. Se considera que esta unidad es el lanzador a efectos de otras habilidades o efectos de hechizos, como ‘Disipar’."
+  ],
+  "6a25e41f36": [
+   "**Efecto:** Retira esta unidad del campo de batalla y sitúala de nuevo completamente a 3\" o menos de un elemento de terreno y a más de 9\" de todas las unidades enemigas. Esta unidad no puede usar habilidades de **Movimiento** en el primer turno de la primera ronda de batalla."
+  ],
+  "2c01422279": [
+   "**Declara:** Toma como blanco una unidad enemiga que haya cargado este turno y esté trabada con esta unidad.",
+   "**Efecto:** Tira 2 dados por cada Colmillosable de esta unidad. Inflige 1 daño mortal al blanco por cada 3+."
+  ],
+  "d8cd00dd52": [
+   "**Efecto:** Esta unidad puede mover hasta 3\". Puede mover a través de la zona de combate de unidades enemigas y terminar ese movimiento trabada."
+  ],
+  "a9bbc4685c": [
+   "**Declara:** Si esta unidad no ha usado una habilidad de **Correr** o **Retirarse** este turno, toma como blanco una unidad enemiga visible a 18\" o menos de ella. Después, traza una línea recta entre los puntos más cercanos de las peanas de esta unidad y del blanco. Cada otra unidad (amiga o enemiga) por la que pase la línea es un **blanco de daños colaterales**.",
+   "**Efecto:** Tira un dado. Con 3+:",
+   "• Inflige al blanco una cantidad de daños mortales igual al resultado.",
+   "• Inflige 1D3 daños mortales a cada **blanco de daños colaterales**."
+  ],
+  "e26cb38035": [
+   "**Efecto:** Mientras esta unidad esté dentro de la zona de combate de algún **Héroe de Infantería Mascatribus Ogor** amigo, tanto esta unidad como esos **Héroes** tienen **Salvaguarda** (5+)."
+  ],
+  "568c894f26": [
+   "**Efecto:** Esta unidad puede usar la habilidad ‘Carga de Toros’ aunque otra unidad amiga la haya usado este turno."
+  ],
+  "9e0f1732d4": [
+   "**Efecto:** Las unidades enemigas no cuentan como que hayan cargado mientras estén trabadas con esta unidad."
+  ],
+  "9b7531fcc6": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco una unidad enemiga trabada con ella.",
+   "**Efecto:** Tira un dado. Con 3+, durante el resto del turno, resta 1 a las tiradas para herir de los ataques del blanco."
+  ],
+  "925b7c7093": [
+   "**Efecto:** Si esta unidad está a más de 9\" de todas las unidades enemigas, puede mover hasta 1D6\". No puede pasar a estar trabada durante ninguna parte de ese movimiento."
+  ],
+  "812d81441c": [
+   "**Efecto:** Los **Gnoblars de Pólvora** de esta unidad son marcadores. Hay 2 **Gnoblars de Pólvora** por cada 4 miniaturas de esta unidad.",
+   "Cada vez que esta unidad use una habilidad de **Disparo**, por cada uno de los **Gnoblars de Pólvora** de esta unidad que esté en el campo de batalla, puedes repetir 1 tirada para impactar de 1, pero si ese ataque falla, retira 1 de los **Gnoblars de Pólvora** de esta unidad del campo de batalla después de que se haya resuelto esa habilidad de **Disparo**."
+  ],
+  "aff752023e": [
+   "**Efecto:** Si esta unidad no ha usado una habilidad de **Movimiento** este turno y no ha sido situada este turno, suma 1 a las tiradas para impactar de los ataques de disparo de esta unidad durante el resto del turno."
+  ],
+  "971ea0492c": [
+   "**Efecto:** Tira un dado. Con 4+, esa habilidad no afecta a esta unidad."
+  ],
+  "f0cddedb0c": [
+   "**Efecto:** La habilidad de arma **Carga (+1 Daño)** no tiene efecto en los ataques que tomen como blanco a esta unidad."
+  ],
+  "0eb6daf856": [
+   "**Declara:** Si esta unidad ha cargado este turno y no ha usado la habilidad ‘Carga de Toros’ este turno, toma como blanco una unidad enemiga trabada con esta unidad o un elemento de terreno de facción enemigo dentro de la zona de combate de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+:",
+   "• Si el blanco es una unidad, inflígele 3 daños mortales.",
+   "• Si el blanco es un elemento de terreno de facción, inflígele 6 daños mortales."
+  ],
+  "7e3fa28c75": [
+   "**Efecto:** Toma como blanco una unidad de **Infantería Mascatribus Ogor** amiga que no esté reforzada, que esté completamente a 6\" o menos de esta unidad y que no haya sido situada este turno. Retira el blanco del campo de batalla. Después de que esta unidad termine su movimiento, debes situar la unidad elegida como blanco completamente a 6\" o menos de esta unidad y no trabada. El blanco no puede usar habilidades de **Carga** durante el resto del turno."
+  ],
+  "aff281d236": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco una unidad enemiga trabada con ella.",
+   "**Efecto:** Tira un dado. Con 4+, resta 1 a las tiradas para impactar de los ataques del blanco durante el resto del turno."
+  ],
+  "d406fe9258": [
+   "**Declara:** Elige una unidad de **Ogor** amiga que haya usado este turno una habilidad de **Combatir** que tomara como blanco a una unidad (excepto **Terreno de facción** y **Manifestaciones**) para usar esta habilidad. Después, puedes elegir una unidad enemiga trabada con ella como blanco. No se puede elegir a la misma unidad enemiga como blanco de esta habilidad más de una vez por turno.",
+   "**Efecto:** Inflige 1D3 daños mortales al blanco (si lo hay). Después, elige 1 de los siguientes efectos para que se aplique a esa unidad de **Ogor** amiga durante el resto de la batalla. Si ya se le aplica alguno de estos efectos, puedes elegir un efecto distinto para sustituir el efecto actual.",
+   "• **Carne Cruda y Sangrienta:** Resta 1 al atributo Perforar de las armas usadas en ataques que tomen como blanco a esa unidad.",
+   "• **Menudillos Exóticos:** Resta 1 a las tiradas de salvaguarda contra los puntos de daño infligidos por los ataques de combate de esa unidad efectuados con armas que no sean de **Acompañante**.",
+   "• **Sesos Humeantes:** Suma 2 al atributo Control de esa unidad.",
+   "• **Huesos Crujientes:** Las armas de combate de esa unidad tienen **Crít. (2 Impactos)**. Si las armas de combate de esa unidad ya tienen **Crít. (2 Impactos)**, en su lugar tienen **Crít. (mortal)**.",
+   "• **Entrañas Resbaladizas:** Esa unidad puede usar habilidades de **Carga** aunque haya usado una habilidad de **Correr** en el mismo turno.",
+   "• **Carne Misteriosa:** Resta 1 al nivel de poder de las unidades enemigas mientras estén trabadas con esa unidad, hasta un mínimo de 0.",
+   "**Nota de los diseñadores:** Solo puede aplicarse 1 de estos efectos a la misma unidad al mismo tiempo, a menos que se especifique lo contrario. Ten en cuenta también que Sesos Humeantes afecta al atributo Control, no a la puntuación de control."
+  ],
+  "2dcd956381": [
+   "**Declara:** Elige un **Héroe Garrabestias** amigo que lidere un regimiento y que no haya sido desplegado, y luego elige una unidad que no sea **Héroe** del regimiento de ese **Héroe** que no haya sido desplegada.",
+   "**Efecto:** Sitúa esas unidades en la reserva **rastreando a la presa**. Ahora se consideran desplegadas."
+  ],
+  "4ded3f0921": [
+   "**Declara:** Elige una unidad de **Mascatribus Ogor** amiga que haya cargado este turno y no haya usado una habilidad de **Acometida** este turno para usar esta habilidad y luego elige una unidad enemiga trabada con ella como blanco.",
+   "**Efecto:** Tu oponente debe mover el blanco hasta 3\". Puede mover a través de la zona de combate de tus unidades y puede terminar ese movimiento trabado.",
+   "Después de que tu oponente lo haya hecho, tira un dado por cada miniatura de la unidad que usa esta habilidad que esté a 3\" o menos del blanco. Suma 1 a la tirada si la unidad que usa esta habilidad es una unidad de **Rompetripas**. Inflige 1 daño mortal al blanco por cada 3+.",
+   "Después, la unidad que usa esta habilidad puede hacer un movimiento de agruparse. Si el blanco de esta habilidad sigue trabado con la unidad que usa esta habilidad, el blanco de esta habilidad debe ser elegido como blanco del movimiento de agruparse.",
+   "**Nota de los diseñadores:** Puede que tu oponente no sea capaz de mover las miniaturas de la unidad elegida como blanco (o que decida dejarlas donde están), pero el blanco cuenta igualmente como que ha movido a efectos de las reglas."
+  ],
+  "893706dae3": [
+   "**Declara:** Elige un **Héroe Garrabestias** amigo que esté **rastreando a la presa**.",
+   "**Efecto:** Sitúa a ese **Héroe** completamente a 9\" o menos de un borde del campo de batalla y a más de 9\" de todas las unidades enemigas. Después, sitúa la otra unidad amiga que esté **rastreando a la presa** completamente a 9\" o menos de un borde del campo de batalla, completamente a 9\" o menos de ese **Héroe** y a más de 9\" de todas las unidades enemigas."
+  ],
+  "2de6a718ce": [
+   "**Declara:** Por cada unidad enemiga que haya sido eliminada este turno, toma como blanco una unidad de **Mascatribus Ogor** amiga que no esté trabada y no haya usado la orden ‘Arrollar’ este turno.",
+   "**Efecto:** Cada blanco puede mover hasta 3\". Puede mover a través de la zona de combate de unidades enemigas y puede terminar ese movimiento trabada."
+  ],
+  "3aecb63486": [
+   "**Declara:** Toma como blanco cada unidad de **Mascatribus Ogor** amiga que haya cargado este turno y cuya tirada de carga sin modificar fuera de 8+.",
+   "**Efecto:** Cada blanco puede mover hasta 3\". Puede mover a través de la zona de combate de unidades enemigas, pero debe terminar ese movimiento trabada con las unidades con las que estaba trabada al inicio del movimiento."
+  ],
+  "093c58f113": [
+   "**Efecto:** Resta 1 a las tiradas para impactar de los ataques que tomen como blanco a unidades de **Mascatribus Ogor** amigas mientras estén completamente a 9\" o menos de un borde del campo de batalla y no hayan cargado este turno."
+  ],
+  "a3bde3dff7": [
+   "**Declara:** Toma como blanco cada unidad de **Mascatribus Ogor** amiga que haya usado la habilidad ‘Comérselos Vivos’ este turno.",
+   "**Efecto:** **Cura (1D3)** a cada blanco."
+  ],
+  "5b721f88e6": [
+   "**Efecto:**",
+   "• Esta unidad no puede usar habilidades de **Correr**.",
+   "• Ignora el primer punto de daño que se fuera a asignar a cada unidad de **Infantería Ogor** amiga en cada fase mientras estén completamente a 12\" o menos de esta unidad y sean visibles para ella."
+  ],
+  "4fd024df77": [
+   "**Efecto:** Cada vez que esta unidad use la habilidad ‘Erupción de furia’, después de que se haya resuelto esa habilidad, **Cura (1D3)** a esta unidad."
+  ],
+  "8b03b9fe5d": [
+   "**Declara:** Toma como blanco una unidad de **Infantería Ogor** amiga del campo de batalla.",
+   "**Efecto:** Durante el resto de la batalla, ignora los modificadores negativos a las tiradas para impactar y a las tiradas para herir de los ataques de combate del blanco mientras esté completamente a 12\" o menos de esta unidad y sea visible para ella."
+  ],
+  "81f42b8429": [
+   "**Efecto:** Mientras estén a 6\" o menos de esta unidad y sean visibles para ella, las unidades enemigas no pueden ser curadas ni recibir miniaturas muertas."
+  ],
+  "f97d94dade": [
+   "**Efecto:** Ignora los modificadores negativos a:",
+   "• La puntuación de control de esta unidad.",
+   "• Las tiradas para impactar y las tiradas para herir de los ataques de esta unidad que no sean de **Acompañante**.",
+   "• Las tiradas de carga de esta unidad.",
+   "• El número de dados que se tiran al hacer tiradas de carga por esta unidad."
+  ],
+  "91b4bf0591": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco una unidad enemiga trabada con ella.",
+   "**Efecto:** Tira un dado. Si el resultado supera el atributo Salud del blanco, 1 miniatura de la unidad elegida como blanco muere automáticamente y el blanco no puede hacer movimientos de agruparse durante el resto del turno."
+  ],
+  "90e8bab445": [
+   "**Efecto:** Elige 1 de los siguientes trofeos. Durante el resto de la batalla, las armas de combate usadas por otras unidades de **Mascatribus Ogor** amigas tienen la habilidad de arma correspondiente mientras estén completamente a 6\" o menos de esta unidad y sean visibles para ella:",
+   "• **Cabeza Estrujada:** **Anti Monstruo** **(+1 Perforar)**",
+   "• **Escombros de Ciudad Machacada:** **Anti Máquina de guerra** **(+1 Perforar)**",
+   "• **Apéndices Arrancados:** **Anti Caballería** **(+1 Perforar)**"
+  ],
+  "e01267b2a8": [
+   "**Efecto:** Esta unidad tiene **Salvaguarda** (6+). También tiene **Salvaguarda** (4+) contra los puntos de daño infligidos por habilidades de **Hechizo**, habilidades de **Plegaria** y habilidades usadas por **Manifestaciones**."
+  ],
+  "a6dcb2f71c": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 12\" o menos de ella.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, cada vez que el blanco use una orden, tira un dado como reacción. Con 3+, esa orden no tiene efecto, sigue contando como usada y los puntos de mando gastados para usarla se pierden igualmente."
+  ],
+  "c66bf8cf8a": [
+   "**Efecto:** Esta unidad tiene un atributo Control de 15."
+  ],
+  "c6cd9a06cd": [
+   "**Declara:** Toma como blanco una unidad enemiga que no tenga más de 1 miniatura, que esté trabada con esta unidad y que haya cargado este turno.",
+   "**Efecto:** Retira el blanco del campo de batalla y sitúalo de nuevo a 1\" o menos de esta unidad. Después, tira 1D3. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "0f4a487013": [
+   "**Declara:** Si esta unidad está trabada, toma como blanco otro **Monstruo Ogor** amigo visible completamente a 12\" o menos de esta unidad que no esté trabado.",
+   "**Efecto:** Gasta 1 **dados de rabia**. Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su nivel de furia en 1, hasta un máximo de 7.",
+   "A continuación, tira un dado. El blanco puede mover una distancia en pulgadas de hasta el resultado. Puede terminar ese movimiento trabada. Si lo hace, el blanco ha cargado."
+  ],
+  "500ddb1403": [
+   "**Declara:** Elige un **Mago Mascatribus Ogor** amigo para lanzar este hechizo, toma como blanco una unidad de **Mascatribus Ogor** amiga visible completamente a 12\" o menos de él y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, suma 1 a las tiradas para impactar de los ataques de combate del blanco."
+  ],
+  "7beea39328": [
+   "**Declara:** Designa un **Mago Mascatribus Ogor** amigo para que lance este hechizo, toma como blanco una unidad enemiga visible a 12\" o menos de él y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, cada vez que el blanco termine un movimiento o sea situado en el campo de batalla, inflige 1D3 daños mortales al blanco después de que se haya resuelto la habilidad.",
+   "**Nota de los diseñadores:** La habilidad ‘Carga de Toros’ de los atributos de batalla obliga a una unidad enemiga a mover."
+  ],
+  "77b0314475": [
+   "**Declara:** Elige un **Mago Mascatribus Ogor** amigo para lanzar este hechizo, toma como blanco una unidad de **Mascatribus Ogor** amiga visible completamente a 12\" o menos de él y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, el blanco no es visible para las unidades enemigas que estén a más de 12\" de él."
+  ],
+  "829e9d929b": [
+   "**Declara:** Elige un **Sacerdote Mascatribus Ogor** amigo para entonar esta plegaria, toma como blanco una unidad de **Mascatribus Ogor** amiga visible completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, suma 1 a las tiradas de correr y a las tiradas de carga del blanco. Suma 2 en su lugar si la tirada de cántico fue de 6+."
+  ],
+  "a88558ace4": [
+   "**Declara:** Elige un **Sacerdote Mascatribus Ogor** amigo para entonar esta plegaria, toma como blanco una unidad enemiga visible a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Si la tirada de cántico fue 8+, puedes tomar como segundo blanco otra unidad que pueda ser elegida. Después, inflige 3 daños mortales a los blancos."
+  ],
+  "b71e816296": [
+   "**Declara:** Elige un **Sacerdote Mascatribus Ogor** amigo para entonar esta plegaria, toma como blanco una unidad de **Mascatribus Ogor** amiga visible completamente a 12\" o menos de él y luego haz una tirada de cántico de 1D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, resta 1 a las tiradas para herir de los ataques que tomen como blanco a esa unidad amiga. Además, si la tirada de cántico fue de 8+, hasta el inicio de tu siguiente turno, resta 1 al atributo Perforar de las armas usadas en ataques que tomen como blanco a esa unidad amiga."
+  ]
+ },
+ "weapons": {
+  "Skullshatter Crossbow and Impaling Spear": "Ballesta Rompecráneos y Lanza Empaladora",
+  "Hacker-axe and Meatblade": "Hacha tajadora y hoja para carne",
+  "Butcher’s Tools": "Herramientas de carnicero",
+  "Fire Breath": "Aliento de fuego",
+  "Basalt Hammer": "Martillo de basalto",
+  "Frost Spear": "Lanza de escarcha",
+  "Stonehorn’s Rock-hard Horns and Hooves": "Cuernos y pezuñas pétreos de Cuernos Pétreos",
+  "Ice Blast": "Ráfaga de hielo",
+  "Thundertusk’s Colossal Tusks": "Colmillos colosales de Colmillo de Trueno",
+  "Blastbelch": "Eructo explosivo",
+  "Maneater Cleaver": "Cuchilla de Comehombres",
+  "Chaintrap, Harpoon Launcher or Blood Vulture": "Cepo de cadena, lanzaarpones o buitre sangriento",
+  "Huskard’s Punches and Kicks": "Puñetazos y patadas del despellejador",
+  "Great Throwing Spear and Crossbow": "Gran lanza arrojadiza y ballesta",
+  "Culling Club": "Garrote de sacrificio",
+  "The Dread Mace": "La Maza del Pavor",
+  "Tuskbreaker": "Rompecolmillos",
+  "Hooves of Wrack and Ruin": "Pezuñas de la Ruina y la Destrucción",
+  "Mantrap Launcher": "Lanzacepos",
+  "Mantrapper’s Hunting Knife": "Cuchillo de caza de trampero",
+  "The Meatfist Masher": "El Machacador Puño de Carne",
+  "Grutta’s Horn and Hooves": "Cuerno y pezuñas de Grutta",
+  "Redd’s Ladle": "Cucharón de Redd",
+  "Mawseeker Acolytes’ Blades and Gorger’s Claws": "Hojas de acólito Buscafauces y garras de gargantúa",
+  "Stump Blades": "Muñones con hojas",
+  "Tyrant’s Meatcleavers": "Cuchillas para carne de déspota",
+  "Glutthorn’s Horn and Hooves": "Cuerno y pezuñas de cornivoraz",
+  "Chaintrap": "Cepo de cadena",
+  "Harpoon Launcher": "Lanzaarpones",
+  "Blood Vulture": "Buitre sangriento",
+  "Punches and Kicks": "Puñetazos y patadas",
+  "Cleaver’s Tools": "Herramientas de cuchillero",
+  "Tusks and Claws": "Colmillos y garras",
+  "Glutton Weapons": "Armas de Glotón",
+  "Piles of Old Scrap": "Pilas de chatarra",
+  "Rhinox’s Sharp Horns and Crew’s Weapons": "Cuernos afilados del rinobuey y armas de la dotación",
+  "Sharp Stuff": "Pincho",
+  "Motley Assortment of Weapons": "Surtido variado de armas",
+  "Club, Claws and Jaws": "Garrote, garras y fauces",
+  "Gutseer’s Tools": "Herramientas de vidente de tripas",
+  "Hunter’s Crossbow": "Ballesta de cazador",
+  "Skinning Blades": "Hojas de desollar",
+  "Sabrefang’s Tusks and Claws": "Colmillos y garras de colmillosable",
+  "Claws and Ice‑encrusted Weapons": "Garras y armas cubiertas de hielo",
+  "Ironblaster Cannon Shot": "Disparo de cañón escupehierros",
+  "Clubbers": "Porras",
+  "Rhinox’s Sharp Horns": "Cuernos afilados de rinobuey",
+  "Irongut Weapon": "Arma de Tripasduras",
+  "Gutbiter Weapons": "Armas muerdetripas",
+  "Maulbeast’s Horns and Fangs": "Cuernos y colmillos de bestia mazo",
+  "Hunter Crossbow and Blood Vulture": "Ballesta de cazador y buitre sangriento",
+  "Leadbelcher Gun": "Cañón eructaplomo",
+  "Bludgeoning Blows": "Golpes contundentes",
+  "Pistols or Throwing Weapons": "Pistolas o armas arrojadizas",
+  "Maneater Weapons": "Armas de Comehombres",
+  "Mournfang Rider Weapon": "Arma de jinete de Dientesmartirio",
+  "Mournfang’s Tusks": "Colmillos de Dientesmartirio"
+ },
+ "gear": {
+  "64b1bcef28": [
+   "Esta unidad está armada con Ráfaga de hielo, Puñetazos y patadas, Colmillos colosales de Colmillo de Trueno y 1 de las opciones siguientes:",
+   "• Cepo de cadena",
+   "• Lanzaarpones",
+   "• Buitre sangriento"
+  ],
+  "c79a7d68be": [
+   "3/5 de las miniaturas de esta unidad son Cazadores y están armadas con Ballesta de cazador y Hojas de desollar.",
+   "2/5 de las miniaturas de esta unidad son Colmillosables y están armadas con Colmillos y garras de colmillosable.",
+   "Un Colmillosable no puede ser el campeón de la unidad."
+  ]
+ },
+ "when": {
+  "Once Per Turn (Army), Reaction: Opponent declared a command for a visible enemy unit within 6\" of this unit": "Una vez por turno (ejército), Reacción: El oponente ha declarado una orden con una unidad enemiga visible a 6\" o menos de esta unidad",
+  "Once Per Turn (Army), Reaction: You declared a CHARGE ability for an OGOR MAWTRIBES unit wholly within 12\" of this unit": "Una vez por turno (ejército), Reacción: Has declarado una habilidad de Carga con una unidad de Mascatribus Ogor completamente a 12\" o menos de esta unidad",
+  "Reaction: You declared the ‘Eruption of Fury’ ability for this unit": "Reacción: Has declarado la habilidad ‘Erupción de furia’ con esta unidad",
+  "Once Per Turn (Army), Reaction: You declared a non-CHARGE MOVE ability for this unit in your movement phase": "Una vez por turno (ejército), Reacción: Has declarado una habilidad de Movimiento que no sea de Carga con esta unidad en tu fase de movimiento"
+ }
+}

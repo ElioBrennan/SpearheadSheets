@@ -1,0 +1,377 @@
+{
+ "names": {
+  "wave rider": "Jinete de las Olas",
+  "crest of the wave": "Cresta de la Ola",
+  "akhelian insights": "Perspicacia Akheliana",
+  "thrallmaster": "Contramaestre",
+  "dormant energies": "Energías Durmientes",
+  "tsunami of terror": "Tsunami de Terror",
+  "vengeful waves": "Olas Vengativas",
+  "tranquility of the abyss": "Tranquilidad del Abismo",
+  "crashing upon the foe": "Romper sobre el Enemigo",
+  "pulled into the depths": "Arrastrado a las Profundidades",
+  "drench with hate": "Empapar de Odio",
+  "whirlpool’s fury": "Furia del Remolino",
+  "storm of blades": "Tormenta de Hojas",
+  "rapid approach": "Aproximación Rápida",
+  "the surging sea": "El Mar Embravecido",
+  "hangman’s knot": "Nudo del Ahorcado",
+  "lurelight": "Luz Señuelo",
+  "finder of ways": "Buscador de Caminos",
+  "master of the ethersea": "Amo del Mar Etéreo",
+  "catalogue of souls": "Catálogo de Almas",
+  "fount of willpower": "Fuente de Voluntad",
+  "empowered by memory": "Fortalecido por el Recuerdo",
+  "crushing pressure": "Presión Aplastante",
+  "siren song of the abyss": "Canto de Sirena del Abismo",
+  "cealith, the high king’s shield": "Cealith, el Escudo del Rey Supremo",
+  "first among akhelians": "Primero entre los Akhelianos",
+  "supreme lord of tides": "Señor Supremo de las Mareas",
+  "bloodthirsty predators": "Depredadores Sedientos de Sangre",
+  "ensnared": "Atrapado",
+  "galv-shields": "Galvescudos",
+  "biovoltaic barrier": "Barrera Biovoltaica",
+  "void drum": "Tambor del Vacío",
+  "crushing charge": "Carga Aplastante",
+  "biovoltaic blast": "Descarga Biovoltaica",
+  "strike on the move": "Golpear en Movimiento",
+  "sweeping blows": "Golpes de Barrido",
+  "merciless hunters": "Cazadores Despiadados",
+  "concealing tide": "Marea Ocultadora",
+  "twin tides": "Mareas Gemelas",
+  "unpredictable tide": "Marea Impredecible",
+  "swift tide": "Marea Veloz",
+  "inexorable tide": "Marea Inexorable",
+  "sea’s embrace": "Abrazo del Mar",
+  "storm's wrath": "Ira de la Tormenta",
+  "surge forward": "Avance Impetuoso",
+  "ferocious predators": "Depredadores Feroces",
+  "wisdom of the deep": "Sabiduría de las Profundidades",
+  "fade like mist": "Desvanecerse como la Niebla",
+  "abyssal dweller": "Morador abisal",
+  "cursed lineage": "Linaje maldito",
+  "adherent of kir-nadarr": "Seguidor del Kir-Nadarr",
+  "form of the fangmora": "Forma de la colmimora",
+  "hunter of souls": "Cazador de almas",
+  "nightmare legacy": "Legado de pesadilla",
+  "ironshell barnacles": "Bálanos conchahierro",
+  "stonefoot anemone": "Anémona patapiedra",
+  "aqshian sea nettles": "Ortiga de mar aqshiana",
+  "armour of the cythai": "Armadura de los Cythai",
+  "lifekelp pod": "Vaina de vitalgas",
+  "dritchleech": "Sanguiarcana",
+  "steed of tides": "Corcel de las Mareas",
+  "counter-current": "Contracorriente",
+  "pressure of the deep": "Presión de las Profundidades",
+  "summon incarnate of the deep": "Invocar Encarnación de las Profundidades"
+ },
+ "abilities": {
+  "153f3aecde": [
+   "**Declara:** Si esta unidad ha cargado durante esta fase, toma como blanco una unidad enemiga a 1\" o menos de ella.",
+   "**Efecto:** Tira 1D3. Con 2+:",
+   "• Inflige al blanco una cantidad de daños mortales igual al resultado.",
+   "• Suma 1 al atributo Perforar de las **Armas reales Akhelianas** de esta unidad en los ataques que tomen como blanco a esa unidad enemiga durante el resto del turno."
+  ],
+  "4b43474a15": [
+   "**Efecto:** Si esta unidad ha cargado este turno, suma 1 al atributo Perforar de las armas de combate usadas por otras unidades de **Profundos Idoneth** amigas en los ataques que tomen como blanco a unidades enemigas trabadas con esta unidad."
+  ],
+  "9251828dc7": [
+   "**Efecto:** Las armas de combate usadas por unidades **Namarti** amigas tienen Crít. (2 Impactos) mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "037a194733": [
+   "**Efecto:** Toma como blanco una unidad de **Siervos Namarti** amiga que no haya usado una habilidad de **Combatir** este turno y esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad."
+  ],
+  "ed25bf5c51": [
+   "**Efecto:** Suma 1 a las tiradas de lanzamiento de esta unidad."
+  ],
+  "9d76bf8495": [
+   "**Declara:** Toma como blanco hasta 3 unidades enemigas visibles distintas a 12\" o menos de esta unidad y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Resta 1 a las tiradas de salvación contra los ataques de combate que tomen como blanco a esas unidades hasta el inicio de tu siguiente turno."
+  ],
+  "519db3f1bc": [
+   "**Declara:** Si esta unidad no cargó en este turno, toma como blanco una unidad enemiga trabada con ella.",
+   "**Efecto:** Tira un dado. Con 3+, el blanco no puede usar órdenes durante el resto del turno."
+  ],
+  "bff7656291": [
+   "**Efecto:** Ignora los modificadores negativos a la puntuación de control de las unidades **Profundos Idoneth** amigas mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "98282df696": [
+   "**Efecto:** Esta unidad puede usar habilidades de **Carga** aunque haya usado una habilidad de **Retirarse** en el mismo turno. Además, las habilidades de **Retirarse** no infligen daños mortales a esta unidad."
+  ],
+  "a9c79aebdd": [
+   "**Declara:** Toma como blanco un **Héroe** enemigo trabado con esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, el blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "d435cbd740": [
+   "**Efecto:** Suma 1 a las tiradas para herir de los ataques de combate efectuados por unidades de **Profundos Idoneth** amigas mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "43c2da4796": [
+   "**Efecto:** Las unidades enemigas no pueden usar habilidades de **Retirarse** mientras estén trabadas con esta unidad.",
+   "Las unidades amigas que usen una habilidad de **Retirarse** mientras estén completamente a 12\" o menos de esta unidad aun así pueden usar habilidades de **Disparo** y/o **Carga** más adelante en el turno.",
+   "Las habilidades de **Retirarse** no infligen daños mortales a las unidades de **Profundos Idoneth** amigas mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "16bc642409": [
+   "**Efecto:** Esta unidad puede usar 2 habilidades de **Combatir** esta fase. Sin embargo, después de usar la primera, esta unidad tiene **Atacar último** durante el resto del turno."
+  ],
+  "1a57f2f0a4": [
+   "**Efecto:** Esta unidad puede usar una habilidad de **Correr** y aun así usar habilidades de **Carga** más adelante en el turno."
+  ],
+  "b44eb7c317": [
+   "**Declara:** Toma como blanco a esta unidad y hasta 1 unidad de **Profundos Idoneth** amiga dentro de la zona de combate de esta unidad.",
+   "**Efecto:** Durante el resto del turno, suma 1 al número de dados que se tiran al hacer tiradas de carga por los blancos, hasta un máximo de 3."
+  ],
+  "028493477b": [
+   "**Declara:** Toma como blanco un **Héroe** enemigo trabado con esta unidad.",
+   "**Efecto:** Tira 2D6. Si el resultado supera el atributo Salud del blanco, este es eliminado automáticamente."
+  ],
+  "e706146e14": [
+   "**Declara:** Toma como blanco hasta 3 unidades **Namarti** amigas distintas completamente a 12\" o menos de esta unidad. No puedes elegir la misma unidad como blanco de esta habilidad más de una vez por turno.",
+   "**Efecto:** Haz una tirada de luz señuelo de 1D3 por cada unidad elegida como blanco. Con 2+, devuelve a la unidad elegida como blanco una cantidad de miniaturas muertas igual al resultado."
+  ],
+  "b66fa9091a": [
+   "**Efecto:** En vez de situar los blancos como se describe en la habilidad usada, sitúalos en el campo de batalla completamente a 12\" o menos de esta unidad y a más de 7\" de todas las unidades enemigas."
+  ],
+  "c7b30f507e": [
+   "**Declara:** Haz una tirada de ritual Isharann de 1D6.",
+   "**Efecto:** Con 3+, elige 1 de los siguientes efectos para que se aplique hasta el inicio de tu siguiente turno:",
+   "**Niebla Reptante:** Las unidades de **Profundos Idoneth** amigas no pueden ser blanco de ataques de disparo a menos que la miniatura atacante esté a 12\" o menos de ellas.",
+   "**Corriente Impetuosa:** Suma 1 a las tiradas de correr y a las tiradas de carga de las unidades de **Profundos Idoneth** amigas.",
+   "**Resaca Rencorosa:** Cada vez que una unidad enemiga use una habilidad de **Retirarse**, después de que se haya resuelto el efecto de esa habilidad, inflige 1D3 daños mortales a esa unidad."
+  ],
+  "5d83ecf806": [
+   "**Efecto:** Cada vez que una unidad enemiga sea eliminada, da a esta unidad una **ficha de cuota de almas**."
+  ],
+  "e1ba5e35f4": [
+   "**Efecto:** Retira 1 de las **fichas de cuota de almas** de esta unidad. Después, puedes repetir la tirada de lanzamiento."
+  ],
+  "2b5e6e6610": [
+   "**Declara:** Toma como blanco una unidad de **Profundos Idoneth** amiga visible completamente a 18\" o menos de esta unidad y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Las armas de combate del blanco tienen Crít. (herida automática) durante el resto del turno."
+  ],
+  "d599d07586": [
+   "**Declara:** Designa como blanco una unidad enemiga a 18\" o menos de esta unidad y visible para ella, y a continuación haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Tira una cantidad de dados igual al atributo Salud del blanco, hasta un máximo de 10. Inflige 1 daño mortal al blanco por cada 4+."
+  ],
+  "fddf688c18": [
+   "**Declara:** Toma como blanco hasta 3 unidades **Profundos Idoneth** amigas completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Durante el resto del turno, suma 1 al atributo Ataques de las armas de Acompañante de los blancos."
+  ],
+  "6e17e8d549": [
+   "**Efecto:** Esta unidad tiene **Salvaguarda** (3+) contra los daños mortales infligidos por habilidades de **Hechizo**, habilidades de **Plegaria** o habilidades usadas por **Manifestaciones**."
+  ],
+  "c4998603c5": [
+   "**Efecto:** Suma 1 a las tiradas para impactar de los ataques de combate efectuados por otras unidades de **Akhelianos** amigas mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "1a26cf55c1": [
+   "**Declara:** Toma como blanco hasta 3 otras unidades de **Profundos Idoneth** amigas completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Suma 1 al atributo Ataques de las armas de combate de los blancos durante el resto del turno."
+  ],
+  "325f56be75": [
+   "**Declara:** Toma como blanco una unidad de **Profundos Idoneth** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Si el blanco es **Namarti**, elige 1 de los siguientes efectos para que se aplique hasta el inicio de tu siguiente turno. En caso contrario, haz una tirada de ritual Isharann de 1D6. Con 3+, elige 1 de los siguientes efectos para que se aplique hasta el inicio de tu siguiente turno.",
+   "**Torrente de Golpes:** Elige 1 de las armas de combate del blanco. Esa arma tiene **Crít. (2 Impactos)**.",
+   "**Protección de las Olas:** Mientras esta unidad esté a 3\" o menos del blanco y sea visible para él, ambas unidades tienen **Salvaguarda** (5+).",
+   "**Frenesí del Etermar:** Por cada tirada para impactar sin modificar de 1 en un ataque de combate que tome como blanco a esa unidad amiga, inflige 1 daño mortal a la unidad atacante después de que se haya resuelto la habilidad de **Combatir**."
+  ],
+  "b9f5821a61": [
+   "**Efecto:** Suma 1 al atributo Ataques de la **Mordedura feroz de Alopex** de esta unidad mientras esté a 6\" o menos de alguna unidad enemiga dañada o mientras esté a 6\" o menos de alguna unidad enemiga que haya perdido alguna miniatura en el mismo turno."
+  ],
+  "d8430083f2": [
+   "**Declara:** Toma como blanco un **Monstruo** o una unidad de **Caballería** enemigos a los que los ataques de disparo de esta unidad hayan asignado algún punto de daño este turno.",
+   "**Efecto:** Tira un dado. Con 3+, hasta el inicio de tu siguiente turno, resta 1 al número de dados que se tiran al hacer tiradas de carga por el blanco, hasta un mínimo de 1."
+  ],
+  "512c6bca74": [
+   "**Efecto:** Esta unidad tiene **Salvaguarda** (5+) si ha cargado en el mismo turno."
+  ],
+  "8d3d03217a": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, resta 1 al atributo Ataques de las armas del blanco durante el resto del turno."
+  ],
+  "dcce536c31": [
+   "**Efecto:** Las unidades de **Profundos Idoneth** amigas tienen **Salvaguarda** (5+) mientras estén completamente a 6\" o menos de esta unidad."
+  ],
+  "5a692f2f13": [
+   "**Declara:** Si esta unidad ha cargado esta fase, toma como blanco una unidad de **Infantería** enemiga a 1\" o menos de ella.",
+   "**Efecto:** Tira un dado. Suma 1 a la tirada si la unidad elegida como blanco tiene más de 10 miniaturas. Con 3+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "efdbcf493a": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Aletas Segadoras y Fauces Trituradoras de Leviadón** es 5."
+  ],
+  "5d755ca9f2": [
+   "**Declara:** Si esta unidad ha cargado durante esta fase, toma como blanco una unidad enemiga a 1\" o menos de ella.",
+   "**Efecto:** Tira una cantidad de dados igual al número de miniaturas de esta unidad. Suma 1 a cada tirada si hay más miniaturas en la unidad blanco que en esta unidad. Inflige 1 daño mortal al blanco por cada 3+."
+  ],
+  "44b520f295": [
+   "**Efecto:** Esta unidad puede usar habilidades de **Disparo** aunque haya usado una habilidad de **Correr** o **Retirarse** en el mismo turno."
+  ],
+  "72a017de5d": [
+   "**Efecto:** Si se asigna a alguna unidad enemiga algún punto de daño infligido por ataques efectuados como parte de esa habilidad de **Combatir**, resta 1 a las tiradas para herir de los ataques efectuados por esas unidades enemigas durante el resto del turno."
+  ],
+  "2892de8c46": [
+   "**Efecto:** Después de que se haya resuelto esa habilidad de **Disparo**, si todos los ataques de esta unidad tomaron como blanco a la misma unidad enemiga y mataron alguna miniatura de esa unidad, elige 1 de los efectos de abajo para que se aplique durante el resto del turno. Si todos los ataques de esta unidad tomaron como blanco a la misma unidad enemiga y no mataron ninguna miniatura de esa unidad, tira un dado. Con 3+, elige 1 de los efectos de abajo para que se aplique durante el resto del turno:",
+   "• Resta 1 a las tiradas de salvaguarda del blanco.",
+   "• Ignora los modificadores positivos a las tiradas de salvación del blanco."
+  ],
+  "ebb7c85a32": [
+   "**Declara:** Solo puedes usar esta habilidad si no la usaste en la ronda de batalla anterior y no has usado ninguna otra habilidad de **Marea** en esta ronda de batalla.",
+   "**Efecto:** Durante el resto de la ronda de batalla, resta 1 a las tiradas para impactar de los ataques que tomen como blanco a unidades de **Profundos Idoneth** amigas que no hayan usado ninguna habilidad de **Carga** en el mismo turno."
+  ],
+  "3b7f6313df": [
+   "**Usada por:** La unidad de **Akhelianos** amiga que usa esa habilidad de **Ataque**.",
+   "**Efecto:** Inmediatamente después de que se haya resuelto esa habilidad de **Ataque**, toma como blanco una unidad **Namarti** amiga visible completamente a 12\" o menos de esa unidad de **Akhelianos** que no haya usado una habilidad de **Ataque** esta fase.",
+   "• Si esta unidad ha usado una habilidad de **Disparo**, el blanco puede ser elegido para usar una habilidad de **Disparo** como si fuera tu fase de disparo.",
+   "• Si esta unidad ha usado una habilidad de **Combatir**, el blanco puede ser elegido para usar una habilidad de **Combatir**.",
+   "Si el blanco lo hace, durante el resto de la fase, suma 1 al atributo Ataques de sus armas, pero todos sus ataques deben tomar como blanco a unidades enemigas que hayan sido blanco de los ataques de esa unidad de **Akhelianos** esta fase."
+  ],
+  "c4f395815d": [
+   "**Declara:** Solo puedes usar esta habilidad si no la usaste en la ronda de batalla anterior y no has usado ninguna otra habilidad de **Marea** en esta ronda de batalla. Toma como blanco una unidad de **Profundos Idoneth** amiga que no esté trabada.",
+   "**Efecto:** Retira el blanco del campo de batalla y sitúalo de nuevo completamente a 7\" o menos de un borde del campo de batalla y a más de 9\" de toda unidad enemiga."
+  ],
+  "a103bc26fc": [
+   "**Declara:** Solo puedes usar esta habilidad si usaste la habilidad ‘Marea Ocultadora’ en la ronda de batalla anterior y no has usado ninguna otra habilidad de **Marea** en esta ronda de batalla.",
+   "**Efecto:** Durante el resto de la ronda de batalla, las unidades de **Profundos Idoneth** amigas pueden usar habilidades de **Correr** y aun así usar habilidades de **Disparo** y/o **Carga** más adelante en el turno."
+  ],
+  "d2c50a1903": [
+   "Declara: Solo puedes usar esta habilidad si usaste la habilidad ‘Marea Impredecible’ en la ronda de batalla anterior y no has usado ninguna otra habilidad de **Marea** en esta ronda de batalla.",
+   "Efecto: Resta 1 al atributo Perforar de las armas usadas en ataques que tomen como blanco a unidades de **Profundos Idoneth** amigas durante el resto de la ronda de batalla."
+  ],
+  "f0f3cd86b6": [
+   "**Declara:** Solo puedes usar esta habilidad si usaste la habilidad ‘Marea Veloz’ en la ronda de batalla anterior y no has usado ninguna otra habilidad de **Marea** en esta ronda de batalla.",
+   "**Efecto:** Las unidades de **Profundos Idoneth** amigas tienen **Atacar primero** durante el resto del turno."
+  ],
+  "21892c3937": [
+   "Declara: Solo puedes usar esta habilidad si usaste la habilidad ‘Marea Inexorable’ en la ronda de batalla anterior y no has usado ninguna otra habilidad de **Marea** en esta ronda de batalla.",
+   "Efecto: Las armas de combate de las unidades de **Profundos Idoneth** amigas tienen Crít. (mortal) durante el resto del turno."
+  ],
+  "73b4c4ff50": [
+   "**Efecto:** Puedes repetir las tiradas de correr y las tiradas de carga de las unidades **Namarti** amigas mientras estén completamente a 12\" o menos de una unidad de **Akhelianos** amiga."
+  ],
+  "194e5c1410": [
+   "**Efecto:** Suma 1 a las tiradas para impactar de los ataques de combate efectuados con armas de Acompañante por unidades de **Akhelianos** amigas."
+  ],
+  "65f66052be": [
+   "**Efecto:** Suma 1 a las tiradas de lanzamiento, a las tiradas de ritual Isharann y a las tiradas de luz señuelo de las unidades de **Isharannos** amigas mientras estén dentro de la zona de combate de otras unidades de **Isharannos** amigas."
+  ],
+  "e829b8010b": [
+   "**Efecto:** Al usar la habilidad ‘Marea Impredecible’, puedes elegir hasta 2 blancos que cumplan los requisitos en vez de 1."
+  ],
+  "ea17e8b3ce": [
+   "**Declara:** Toma como blanco un objetivo a 18\" o menos de esta unidad.",
+   "**Efecto:** Durante el resto de la batalla, mientras haya unidades enemigas disputando el objetivo elegido:",
+   "• Esas unidades no pueden usar habilidades de **Correr**, **Retirarse** ni **Carga**."
+  ],
+  "b54adde21f": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 12\" o menos de ella.",
+   "**Efecto:** Tira una cantidad de dados igual al **nivel de furia** de tu oponente. Inflige 1 daño mortal al blanco por cada 3+."
+  ],
+  "6760c536f1": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 12\" o menos de ella.",
+   "**Efecto:** Puedes gastar 1 **dado de rabia**. Si lo haces:",
+   "• Aplica el efecto de abajo.",
+   "• Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7.",
+   "Si no, tira un dado. Con 3+, aplica el efecto de abajo.",
+   "Durante el resto del turno, ignora los modificadores negativos a las tiradas para impactar y a las tiradas para herir de los ataques de combate efectuados por unidades de **Profundos Idoneth** amigas que tomen como blanco a esa unidad enemiga."
+  ],
+  "3f20c32026": [
+   "**Efecto:** Si el resultado de la tirada para impactar sin modificar del ataque que toma como blanco a esta unidad es de 1-3, ese ataque fracasa y la secuencia de ataque termina."
+  ],
+  "facdc0ecb7": [
+   "**Efecto:** Elige 1 de las siguientes habilidades de arma para que la tengan las armas de combate de esta unidad esta batalla:",
+   "• Anti **Caballería** (+1 Perforar)",
+   "• Anti **Infantería** (+1 Perforar)",
+   "• Anti **Monstruo** (+1 Perforar)"
+  ],
+  "01b7c187ea": [
+   "**Efecto:** Resta 3 a las puntuaciones de control de las unidades enemigas mientras estén a 6\" o menos de esta unidad."
+  ],
+  "be98e0762f": [
+   "**Efecto:**",
+   "• Si esta unidad es **Infantería**, resta 1 al atributo Daño de las armas usadas en ataques que la tomen como blanco.",
+   "• Si esta unidad es **Caballería**, resta 1 al atributo Perforar de las armas usadas en ataques que la tomen como blanco.",
+   "• Si esta unidad es un **Monstruo**, ignora los modificadores negativos a sus tiradas de correr y a sus tiradas de carga."
+  ],
+  "a698dc4d9b": [
+   "**Declara:** Toma como blanco una unidad enemiga visible para esta unidad y a 12\" o menos de ella.",
+   "**Efecto:** Tira un dado. Con 3+, el blanco no puede usar habilidades de **Movimiento** durante el resto del turno."
+  ],
+  "d8f3a9b7dc": [
+   "**Declara:** Toma como blanco una unidad enemiga que haya cargado este turno y esté trabada con esta unidad.",
+   "**Efecto:** Gasta 1 **dados de rabia**. Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7.",
+   "Después, durante el resto del turno:",
+   "• Las demás unidades enemigas no pueden usar habilidades de **Combatir** si el blanco cumple los requisitos para ser elegido.",
+   "• Si es posible, esta unidad debe ser elegida como blanco de los movimientos de agruparse que haga el blanco.",
+   "• Todos los ataques efectuados por miniaturas de la unidad elegida como blanco que estén dentro de la zona de combate de esta unidad deben tomar como blanco a esta unidad.",
+   "**Nota de los diseñadores:** Esta habilidad no anula las restricciones de **Atacar primero** ni de **Atacar último**."
+  ],
+  "8965511d79": [
+   "**Efecto:** Si esta unidad no ha cargado este turno, resta 1 a las tiradas para impactar de los ataques de combate efectuados por unidades enemigas mientras estén trabadas con esta unidad."
+  ],
+  "5194b7db0b": [
+   "**Efecto:** **Cura (1D3)** a cada unidad **Caballería Profundos Idoneth** amiga dentro de la zona de combate de esta unidad."
+  ],
+  "07f46d02e7": [
+   "**Efecto:** Resta 1 a las tiradas de lanzamiento de los **Magos** enemigos mientras estén a 18\" o menos de esta unidad. Además, cada vez que falle un hechizo enemigo, después de que se haya resuelto esa habilidad, **Cura (1)** a esta unidad."
+  ],
+  "21ca20a48b": [
+   "**Declara:** Elige un **Mago Profundos Idoneth** amigo para lanzar este hechizo, toma como blanco una unidad de **Profundos Idoneth** amiga visible completamente a 12\" o menos de él y no trabada y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Retira el blanco del campo de batalla y sitúalo de nuevo en el campo de batalla a más de 9\" de toda unidad enemiga."
+  ],
+  "c46d2104ce": [
+   "**Declara:** Designa un **Mago Profundos Idoneth** amigo para que lance este hechizo, toma como blanco una unidad enemiga visible a 18\" o menos de él y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, reduce a la mitad las tiradas de correr y las tiradas de carga del blanco."
+  ],
+  "0b6653bae5": [
+   "**Declara:** Designa un **Mago Profundos Idoneth** amigo para que lance este hechizo, toma como blanco una unidad enemiga visible a 18\" o menos de él y haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Tira un dado por cada miniatura de la unidad blanco. Inflige 1 daño mortal al blanco por cada 5+."
+  ],
+  "1608f8f5a7": [
+   "**Declara:** Si no hay ninguna **Encarnación de las Profundidades** amiga en el campo de batalla, elige un **Mago Profundos Idoneth** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa una **Encarnación de las Profundidades** completamente a 12\" o menos del lanzador, visible para él y a más de 9\" de todas las unidades enemigas."
+  ]
+ },
+ "weapons": {
+  "Akhelian Royal Weapons": "Armas reales Akhelianas",
+  "Deepmare’s Fangs, Talons and Lashing Tails": "Colmillos, garras y colas restallantes de yegua abisal",
+  "Esoteric Weapons": "Armas esotéricas",
+  "Blasts of Abyssal Energy": "Ráfagas de energía abisal",
+  "Psi-trident and Deep‑sea Sceptre": "Psitridente y cetro de aguas profundas",
+  "Spear of Repressed Fury and Crulhook": "Lanza de la Furia Reprimida y crulhook",
+  "Maelstrom Blades": "Hojas de la Vorágine",
+  "Tidal Glaive": "Guja de las mareas",
+  "Talúnhook": "Talúnhook",
+  "Rakerdart’s Serrated Bill": "Pico serrado de rakerdart",
+  "Pelagic Staff": "Báculo pelágico",
+  "Meloch’s Tentacles and Weapons": "Tentáculos y armas de Meloch",
+  "Riptide Blast": "Ráfaga de resaca",
+  "Staff of the Abyss": "Báculo del Abismo",
+  "Dark Shoal’s Ferocious Bites": "Mordiscos feroces del banco oscuro",
+  "Uasall’s Fangs, Talons and Lashing Tails": "Colmillos, garras y colas restallantes de Uasall",
+  "The Astra Solus": "El Astra Solus",
+  "Razorshell Harpoon": "Arpón de concha navaja",
+  "Retarius Net Launcher": "Lanzarredes retarius",
+  "Allopex’s Ferocious Bite": "Mordedura feroz de Alopex",
+  "Barbed Hooks and Blades": "Filos y garfios dentados",
+  "Helsabre": "Sable yelmo",
+  "Fangmora’s Fangs and Lashing Tail": "Colmillos y cola azotadora de Colmimora",
+  "Razorshell Harpoon Launchers": "Lanzaarpones de concha navaja",
+  "Leviadon’s Scythed Fins and Crushing Jaws": "Aletas segadoras y fauces trituradoras de leviadón",
+  "Crew’s Spears and Harpoons": "Lanzas y arpones de la tripulación",
+  "Voltspear": "Lanza voltaica",
+  "Whisperbow": "Arco susurrante",
+  "Keening Blade": "Hoja plañidera",
+  "Lanmari": "Lanmari"
+ },
+ "gear": {
+  "c721016173": [
+   "Esta unidad está armada con Filos y garfios dentados, Mordedura feroz de Alopex y 1 de las opciones siguientes:",
+   "• Arpón de concha navaja",
+   "• Lanzarredes retarius"
+  ]
+ },
+ "when": {
+  "Reaction: You declared the ‘Unpredictable Tide’ ability or the ‘Steed of Tides’ ability": "Reacción: Has declarado la habilidad ‘Marea Impredecible’ o la habilidad ‘Corcel de las Mareas’",
+  "Once Per Turn, Reaction: You declared a SPELL ability for a friendly ISHARANN unit wholly within 12\" of this unit": "Una vez por turno, Reacción: Has declarado una habilidad de Hechizo con una unidad de Isharanno amiga completamente a 12\" o menos de esta unidad",
+  "Once Per Turn (Army), Reaction: You declared a Shoot ability for this unit": "Una vez por turno (ejército), Reacción: Has declarado una habilidad de Disparo con esta unidad",
+  "Once Per Turn (Army), Any Shooting Phase or Any Combat Phase, Reaction: You declared an Attack ability for a friendly Akhelian unit": "Una vez por turno (ejército), Cualquier fase de disparo o cualquier fase de combate, Reacción: Has declarado una habilidad de Ataque con una unidad de Akheliano amiga"
+ }
+}

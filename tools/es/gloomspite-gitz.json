@@ -1,0 +1,560 @@
+{
+ "names": {
+  "greater regeneration": "Regeneración Superior",
+  "magical resistance": "Resistencia Mágica",
+  "shepherd of destruction": "Pastor de la Destrucción",
+  "da frazzlefangz": "Loz Kolmilloz Karabrillantez",
+  "time ta scarper": "Hora de Zalir por Pataz",
+  "rip ’em ta bits": "Hazedloz Pedazoz",
+  "gimme all da light": "Dadme Toda la Luz",
+  "frazzlemist": "Brillaniebla",
+  "deffcap mushroom": "Zeta Kapamuerte",
+  "rampaging destruction": "Destrucción Desenfrenada",
+  "the end of empires": "El Fin de los Imperios",
+  "the shield inviolate": "El Escudo Inviolado",
+  "avatar of destruction": "Avatar de la Destrucción",
+  "let’s get stabbin’!": "¡A Apuñalar!",
+  "i’m da boss": "Zoy el Jefe",
+  "let’s get bouncin’!": "¡A Botar!",
+  "squig rage": "Rabia Garrapata",
+  "ker-splat!": "¡Kechof!",
+  "watch out!": "¡Kuidado!",
+  "bite da moon!": "¡Muerde la Luna!",
+  "secret tunnels": "Túneles Secretos",
+  "emerge from the depths": "Emerger de las Profundidades",
+  "’neh neh na-neh neh! can’t catch me!’": "¡Ña Ña Ña-Ña Ña! ¡No Me Pillaz!",
+  "the loonking’s entreaty": "La Súplica del Lunarka",
+  "fangz of da bad moon": "Kolmilloz de la Luna Malvada",
+  "babbling wand": "Varita Parlanchina",
+  "boss snarlfang": "Gran Colmibramante",
+  "vicious snarls and great howls": "Gruñidos Feroces y Grandes Aullidos",
+  "keepin’ up wiv da boss": "Al Ritmo del Jefe",
+  "da glare of frazzlegit": "El Rezplandor de Karabrillante",
+  "frazzlegit’s flame stream": "Chorro de Llamas de Karabrillante",
+  "feedin’ time": "Hora de Komer",
+  "malfunctioning leystone": "Piedra Ley Averiada",
+  "crushing grip": "Presa Aplastante",
+  "speed of the spider god": "Velocidad del Dios Araña",
+  "web slingshot": "Tirachinas de Telaraña",
+  "wall crawler": "Trepamuros",
+  "catchweb spidershrine": "Santuario Atrapatelas",
+  "ensnaring webbing": "Telaraña Atrapadora",
+  "flinger": "Katapulta",
+  "beast-binding webbing": "Telaraña Atrapabestias",
+  "voracious predator": "Depredador Voraz",
+  "boing! smash!": "¡Boing! ¡Aplazta!",
+  "regeneration": "Regeneración",
+  "wade and smash": "Avanzar y Aplazta",
+  "shoddy wing-like gizmos": "Kacharroz kon Alaz Chapuceroz",
+  "noxious vomit": "Vómito nocivo",
+  "hallucinogenic fungus brews": "Brebajez de Hongoz Alucinógenoz",
+  "gobbapalooza know-wotz": "Chanchulloz del Grotchondeo",
+  "hidden loons": "Lokoz Ezkondidoz",
+  "release the fanatics!": "¡Soltad a loz Fanátikoz!",
+  "whirling death": "Muerte Giratoria",
+  "giant boing!": "¡Boing Gigante!",
+  "netters": "Ekipoz de Redez",
+  "realmweb lurker": "Merodeador de la Red del Reino",
+  "ambush from beyond": "Emboscada desde el Más Allá",
+  "scuttling terror": "Terror Correteante",
+  "can’t catch us": "No Noz Pillaréiz",
+  "markin’ territory": "Markar Territorio",
+  "frazzleburned scrap": "Chatarra Brillante",
+  "looncap mushrooms": "Zetaz Kapaloka",
+  "a prod in the right direction": "Un Empujonzito en la Buena Direkzión",
+  "puffshroom frenzy": "Frenesí de Zetasoplo",
+  "herding squigs": "Pastorear Garrapatos",
+  "squigs gone wild": "Garrapatoz Dezatadoz",
+  "boing! boing! boing!": "¡Boing! ¡Boing! ¡Boing!",
+  "careening destruction": "Deztrukzión a Tope",
+  "i got dis, boss": "Eztamoz en Ello, Jefe",
+  "gut-wrenching stench": "Peste Revuelvetripas",
+  "slice and soar": "Tajo y Vuelo",
+  "the faces of the bad moon": "Las Caras de la Luna Malvada",
+  "creeping gloom": "Penumbra Reptante",
+  "under the light of the bad moon": "Bajo la Luz de la Luna Malvada",
+  "spreading loonacy": "Propagar la Lokura",
+  "git and run": "Golpear y Correr",
+  "bouncing fury": "Furia Saltarina",
+  "herd healing": "Kurar la Manada",
+  "fizzcap": "Zeta burbujeante",
+  "spoofshrooms": "Zetaengaño",
+  "glitzy bitz rolla": "Rodadorez pompozoz",
+  "the clammy hand": "Manopringoza",
+  "loontouched": "Algo \"tokado\"",
+  "fight another day": "Luchar Otro Día",
+  "the clammy cowl": "Capuchavizkoza",
+  "backstabber’s blade": "Puñal pa puñalar",
+  "leering gitshield": "Ezkudo burlón",
+  "bad portents": "Malos Presagios",
+  "spore maws": "Fauces de Esporas",
+  "the hand of gork": "La Mano de Gorko",
+  "itchy nuisance": "Molesto Picor",
+  "loonshrine glow": "Resplandor del Temploloko",
+  "puffballoons": "Zetaglobos",
+  "summon mork’s mighty mushroom": "Invocar Poderoza Zeta de Morko",
+  "summon scuttletide": "Invocar Marea Correteante",
+  "summon scrapskuttle’s arachnacauldron": "Invocar Arañakaldero de Scrapskuttle",
+  "summon malevolent moon": "Invocar Luna Malévola"
+ },
+ "abilities": {
+  "bc812ec831": [
+   "**Efecto:** **Cura (1D6)** a esta unidad."
+  ],
+  "337da87082": [
+   "**Efecto:** Si esta unidad fue elegida como blanco de ese hechizo, tira un dado. Con 4+, ignora el efecto de ese hechizo sobre esta unidad."
+  ],
+  "20cc95bde3": [
+   "**Efecto:** Tira un dado. Con 4+, durante el resto del turno, suma 1 al atributo Ataques de las armas de combate usadas por unidades de **Troggoth** amigas mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "2c6a35b4d0": [
+   "**Efecto:** Mientras una unidad enemiga esté a 6\" o menos de esta unidad:",
+   "• Resta 1 a las tiradas para impactar de los ataques de esa unidad enemiga.",
+   "• Esa unidad enemiga no puede usar la orden ‘Ataque total’."
+  ],
+  "309efebe03": [
+   "**Efecto:** Tira un dado. Con 4+, la unidad que usa esa habilidad de **Combatir** puede mover 2D6\" después de que se haya resuelto esa habilidad de **Combatir**. Puede mover a través de la zona de combate de cualquier unidad enemiga, pero no puede terminar ese movimiento trabada."
+  ],
+  "774aab85f8": [
+   "**Efecto:** Toma como blanco una unidad de **Muchachejoz** amiga que no haya usado una habilidad de **Combatir** este turno y esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad."
+  ],
+  "17a7e81b75": [
+   "**Efecto:** Las unidades de **Muchachejoz** amigas que no sean **Chamanes Karabrillantes en Karrobramantes** no pueden ser elegidas como blanco de ataques de disparo mientras estén completamente a 6\" o menos de esta unidad."
+  ],
+  "5a8c328c7a": [
+   "**Declara:** Toma como blanco hasta 3 unidades enemigas visibles a 9\" o menos de esta unidad.",
+   "**Efecto:** Tira 1D3 por cada blanco. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "bcbc86d251": [
+   "**Efecto:** Suma 1 al nivel de poder de esta unidad durante el resto del turno."
+  ],
+  "eb89ae0e13": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de La Maza del Pavor es 4 y esta unidad tiene un atributo Control de 10."
+  ],
+  "a9bf8dc05c": [
+   "**Efecto:** Si esta unidad ha cargado esta fase, elige 1 de los siguientes efectos:",
+   "• Tira un dado por cada unidad enemiga a 1\" o menos de esta unidad. Con 2+, inflige a esa unidad tantos daños mortales como el resultado.",
+   "• Elige un **Monstruo** enemigo trabado con esta unidad y tira 2D6. Con un 7, esta habilidad no tiene efecto. En caso contrario, inflige a esa unidad una cantidad de daños mortales igual a los resultados de los dados usados para la tirada de 2D6 multiplicados entre sí. Por ejemplo, una tirada de 2D6 de 2 y 6 infligiría 12 daños mortales (2 × 6)."
+  ],
+  "f5f66ce1d1": [
+   "**Efecto:** Durante el resto del turno, suma 1 al número de dados que se tiran al hacer tiradas de carga por unidades de **Destrucción** amigas mientras estén completamente a 12\" o menos de esta unidad, hasta un máximo de 3."
+  ],
+  "e9085cdfbb": [
+   "**Efecto:** Si esta unidad fue elegida como blanco de ese hechizo, tira un dado. Con 3+, ignora el efecto de ese hechizo sobre esta unidad. Esta unidad puede usar esta habilidad más de una vez por fase, pero solo una vez por habilidad de **Hechizo**."
+  ],
+  "b5750857f8": [
+   "**Efecto:** Si esta unidad fuera a ser eliminada automáticamente, no es eliminada automáticamente. En su lugar, asígnale 6 puntos de daño (no se pueden hacer tiradas de salvaguarda contra esos puntos de daño)."
+  ],
+  "4c0ca406d9": [
+   "**Efecto:** Toma como blanco una unidad de **Infantería Klan Lunar no Héroe** amiga que no haya usado una habilidad de **Combatir** este turno y que esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad."
+  ],
+  "815b86b8ff": [
+   "**Declara:** Toma como blanco una unidad de **Zajadorez de Klan Lunar** amiga visible completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 2+, elige 1 de los efectos siguientes:",
+   "**¡Volved Akí!:** Si el blanco no está trabado, puedes devolverle 1D6 miniaturas muertas.",
+   "**¡Apuñaladloz Bien!:** Suma 1 a las tiradas para herir de los ataques del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "321fa67e30": [
+   "**Efecto:** Toma como blanco una unidad de **Caballería Klan Lunar no Héroe** amiga que no haya usado una habilidad de **Combatir** este turno y que esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad.",
+   "Si es elegido para ello, suma 1 a las tiradas para herir de los ataques de combate del blanco durante el resto del turno."
+  ],
+  "0b9dd31593": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, el atributo Ataques de sus Bocazas Gigantescas Llenas de Colmillos es 6."
+  ],
+  "a34e3287a8": [
+   "**Declara:** Si esta unidad ha cargado durante esta fase, toma como blanco una unidad enemiga a 1\" o menos de ella.",
+   "**Efecto:** Tira un dado por cada miniatura de la unidad elegida como blanco, hasta un máximo de 10. Inflige 1 daño mortal al blanco por cada 4+."
+  ],
+  "5ff7dc09ed": [
+   "**Efecto:** Si esta unidad es eliminada, antes de retirarla del juego, tira un dado por cada unidad enemiga dentro de la zona de combate de esta unidad. Con 4+, inflige 1D3 daños mortales a esa unidad."
+  ],
+  "8d69a8e6d4": [
+   "**Declara:** Toma como blanco a esta unidad y a todas las unidades de **Garrapato** amigas completamente a 12\" o menos de esta unidad.",
+   "**Efecto:** Suma 1 a las tiradas para impactar de los ataques efectuados con las **Bocazas Llenas de Colmillos**, **Bocazas Enormes Llenas de Colmillos** y **Bocazas gigantescas llenas de colmillos** de los blancos durante el resto del turno."
+  ],
+  "a732b47323": [
+   "**Declara:** Elige a esta unidad si no ha sido desplegada.",
+   "**Efecto:** Sitúa esta unidad en la reserva **en un túnel secreto**. Ya ha sido desplegada."
+  ],
+  "09544d6efc": [
+   "**Declara:** Designa a esta unidad si está **en un túnel secreto**.",
+   "**Efecto:** Sitúa esta unidad en cualquier punto del campo de batalla a más de 9\" de toda unidad enemiga."
+  ],
+  "954abec359": [
+   "**Declara:** Toma como blanco una unidad de **Monstruo** o **Bestia** amiga visible.",
+   "**Efecto:** Durante el resto del turno, el blanco puede usar habilidades de **Carga** aunque haya usado una habilidad de **Correr** en el mismo turno, pero cada vez que use una habilidad de **Movimiento**, debe terminar el movimiento más cerca de esta unidad. Además, durante el resto del turno, la primera vez que el blanco termine un movimiento dentro de la zona de combate de esta unidad, inflige 1D6 daños mortales a esta unidad."
+  ],
+  "33f93f02c7": [
+   "**Efecto:** La cara de la Luna Malvada permanece en su posición actual esta ronda de batalla en vez de pasar a la siguiente cara de la secuencia."
+  ],
+  "1b82e87eb3": [
+   "**Declara:** Designa como blanco una unidad enemiga a 18\" o menos de esta unidad y visible para ella, y a continuación haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Tira una cantidad de dados igual a la tirada de lanzamiento sin modificar. Inflige 1 daño mortal al blanco por cada 3+."
+  ],
+  "5e58ebad1e": [
+   "**Efecto:** Cada vez que una unidad de **Klan Lunar** amiga completamente a 12\" o menos de esta unidad use la orden ‘Redespliegue’, no se gasta ningún punto de mando."
+  ],
+  "86c70ca26d": [
+   "**Efecto:** Suma 2 a las tiradas de carga de las unidades de **Caballería Muchachejoz** amigas mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "140b9f5911": [
+   "**Declara:** Si esta unidad ha cargado este turno, toma como blanco a esta unidad y hasta 2 unidades de **Caballería Muchachejoz** amigas dentro de la zona de combate de esta unidad.",
+   "**Efecto:** Durante el resto del turno, suma 1 al atributo Ataques de las armas de combate de Acompañante de los blancos."
+  ],
+  "114a40f4c5": [
+   "**Efecto:** Toma como blanco una unidad de **Karrobramantez Robazolez** amiga que no haya usado una habilidad de **Combatir** este turno y esté dentro de la zona de combate de esta unidad. El blanco puede ser elegido para usar una habilidad de **Combatir** inmediatamente después de resolver la habilidad de **Combatir** usada por esta unidad."
+  ],
+  "acb7bd16a7": [
+   "**Efecto:** Durante el resto del turno:",
+   "• Resta 1 a las tiradas para impactar de los ataques efectuados por unidades enemigas mientras estén trabadas con algunas **Karrobramantez Robazolez** amigas.",
+   "• Suma 6\" al atributo Movimiento de esta unidad y de las **Karrobramantez Robazolez** amigas."
+  ],
+  "a53034465e": [
+   "**Efecto:** Esta unidad puede mover una distancia igual a su atributo Movimiento como máximo. Puede atravesar otras miniaturas y las zonas de combate de las unidades enemigas pero no puede acabar el movimiento trabada. A continuación, toma como blanco 1 unidad **Infantería** enemiga a la que esta unidad atravesó en ese movimiento. Inflige 1D6 daños mortales al blanco.",
+   "**Nota de los diseñadores:** Esta unidad puede usar esta habilidad aunque esté trabada."
+  ],
+  "0f2b78d757": [
+   "**Declara:** Toma como blanco una unidad de **Garrapato** amiga dentro de la zona de combate de esta unidad.",
+   "**Efecto:** Tira un dado. Con 2+, elige 1 de los siguientes efectos para que se aplique durante el resto del turno:",
+   "**Kapamuerte Carmesí:** Suma 3\" al atributo Movimiento del blanco.",
+   "**Acechadora Amarilla:** Las **Bocazas Llenas de Colmillos**, **Bocazas gigantescas llenas de colmillos** o **Bocazas Enormes Llenas de Colmillos** del blanco tienen Crít. (mortal)."
+  ],
+  "d53a7195d2": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más puntos de daño, cuando use la habilidad ‘Piedra Ley Averiada’, tira 1 dado en vez de 3."
+  ],
+  "e5507189f6": [
+   "**Efecto:** Tira 3 dados. Debes elegir 1 de esos dados y aplicar el efecto que corresponda a su valor. Los efectos 2-6 duran hasta el inicio de tu siguiente turno.",
+   "**1 - Glifo de Shyish:** Inflige 1D3 daños mortales a esta unidad.",
+   "**2 - Glifo de Ghur:** Suma 1 al atributo Ataques de las armas de combate usadas por unidades de **Troggoth** amigas mientras estén completamente a 12\" o menos de esta unidad.",
+   "**3 - Glifo de Aqshy:** Suma 1 al atributo Perforar de las armas de combate usadas por unidades **Troggoth** amigas mientras estén completamente a 12\" o menos de esta unidad.",
+   "**4 - Glifo de Hysh:** Esta unidad puede usar habilidades de **Disipar** como si tuviera **Mago** (1).",
+   "**5 - Glifo de Ulgu:** Resta 1 a las tiradas para impactar de los ataques de disparo que tomen como blanco a unidades de **Troggoth** amigas mientras estén completamente a 12\" o menos de esta unidad.",
+   "**6 - Glifo de Chamon:** Esta unidad tiene **Salvaguarda** (5+)."
+  ],
+  "9144b94846": [
+   "**Declara:** Toma como blanco una unidad enemiga a 1\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Si el resultado es igual o superior al atributo Salud del blanco, 1 miniatura de la unidad elegida como blanco muere."
+  ],
+  "9c0d6911bc": [
+   "**Declara:** Toma como blanco una unidad de **Kolmilloaraña** amiga visible completamente a 12\" o menos de esta unidad y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** El blanco puede usar una habilidad de **Correr** este turno y aun así usar habilidades de **Disparo** y/o de **Carga** más adelante en el turno."
+  ],
+  "7d4f81cbdd": [
+   "**Declara:** Toma como blanco una unidad o elemento de terreno de **Kolmilloaraña** amigos a 18\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 2+, retira esta unidad del campo de batalla y sitúala de nuevo completamente a 3\" o menos del blanco y a más de 9\" de todas las unidades enemigas."
+  ],
+  "a4b375e751": [
+   "**Efecto:** Mientras esta unidad tenga 10 o más daños, el atributo Ataques de sus **Patas quitinosas** es 6."
+  ],
+  "d96f3bcd29": [
+   "**Efecto:** Esta unidad puede pasar por encima de elementos de terreno como si tuviera VOLAR."
+  ],
+  "f84ea41f73": [
+   "**Efecto:** Suma 1 a las tiradas de lanzamiento de los **Magos Kolmilloaraña** amigos mientras estén completamente a 12\" o menos de esta unidad."
+  ],
+  "b80cd4c7c9": [
+   "**Declara:** Toma como blanco un **Héroe de Infantería** enemigo a 1\" o menos de esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, el blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "a75651b82f": [
+   "**Efecto:** Si algún ataque efectuado con la **Katapulta** de esta unidad logra un impacto, después de que se haya resuelto la habilidad de **Disparo**, tira un dado. Con 2+, reduce a la mitad el atributo Movimiento de la unidad elegida como blanco hasta el inicio de tu siguiente turno."
+  ],
+  "438f2393ac": [
+   "**Declara:** Toma como blanco una unidad enemiga que haya cargado este turno y esté trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, resta 1 al atributo Ataques de las armas de **Acompañante** del blanco durante el resto del turno."
+  ],
+  "557c704662": [
+   "**Declara:** Toma como blanco hasta 3 unidades enemigas a 1\" o menos de esta unidad.",
+   "**Efecto:** Tira 1D3 por cada blanco. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "f2bd53e238": [
+   "**Declara:** Si esta unidad ha cargado durante esta fase, toma como blanco una unidad enemiga a 1\" o menos de ella.",
+   "**Efecto:** Tira un dado por cada miniatura de esta unidad. Inflige 1 daño mortal al blanco por cada 4+."
+  ],
+  "f809dcec8d": [
+   "**Efecto:** **Cura (1D3)** a esta unidad."
+  ],
+  "843f03fe4b": [
+   "**Efecto:** Esta unidad puede mover 6\", pero debe terminar ese movimiento trabada. Después, tira 1D3 por cada unidad enemiga a 1\" o menos de esta unidad. Con 2+, inflige a esa unidad tantos daños mortales como el resultado."
+  ],
+  "fd7f0d3907": [
+   "**Efecto:** Puedes repetir las tiradas para impactar de los ataques de disparo de esta unidad este turno, pero por cada tirada para impactar que repitas, resta 1 al atributo Perforar del **Pinchagarrapatoz Volador** de esta unidad durante el resto del turno."
+  ],
+  "952c809c76": [
+   "**Efecto:** Si los ataques efectuados con el **Vómito nocivo** de esta unidad asignan algún punto de daño a una unidad enemiga, esa unidad queda **empapada de vómito** hasta el inicio de tu siguiente turno.",
+   "Mientras una unidad esté **empapada de vómito**:",
+   "• Resta 1 a las tiradas de salvación de esa unidad.",
+   "• Ignora los modificadores positivos a las tiradas de salvación de esa unidad."
+  ],
+  "f172bf7246": [
+   "**Efecto:** En la primera ronda de batalla, esta unidad tiene **Salvaguarda** (4+). En la segunda ronda de batalla, esta unidad tiene **Salvaguarda** (5+). En la tercera ronda de batalla y las siguientes, esta unidad tiene **Salvaguarda** (6+)."
+  ],
+  "1b1d1065e5": [
+   "**Efecto:** Tira un dado. Con 3+, elige 1 de los efectos siguientes:",
+   "**Danza del Karabrillante:** Elige una unidad de **Tipejoz Nokturnoz** amiga dentro de la zona de combate de esta unidad. Suma 1 a las tiradas de correr y a las tiradas de carga de esa unidad hasta el inicio de tu siguiente turno.",
+   "**Venenoz Chungoz:** Elige una unidad de **Tipejoz Nokturnoz** amiga dentro de la zona de combate de esta unidad. Suma 1 al atributo Perforar de las armas de esa unidad hasta el inicio de tu siguiente turno.",
+   "**Hipnotizar:** Elige una unidad enemiga visible a 12\" o menos de esta unidad. Hasta el inicio de tu siguiente turno, esa unidad no puede usar órdenes."
+  ],
+  "6aec5ed698": [
+   "**Declara:** Elige a esta unidad si no ha sido desplegada.",
+   "**Efecto:** Sitúa esta unidad en la reserva **escondidos entre la turba**. Ya ha sido desplegada."
+  ],
+  "b1651650da": [
+   "**Declara:** Designa a esta unidad si está **escondidos entre la turba**. Después, toma como blanco una unidad de **Arkeroz de Klan Lunar** o **Zajadorez de Klan Lunar** amiga que tenga 10 o más miniaturas.",
+   "**Efecto:** Sitúa esta unidad en cualquier parte del campo de batalla completamente a 6\" o menos del blanco y a más de 9\" de todas las unidades enemigas."
+  ],
+  "e253aaf96b": [
+   "**Efecto:** Esta unidad tiene **Atacar primero**."
+  ],
+  "d8c299f1cc": [
+   "**Efecto:** Si esta unidad ha cargado este turno, tira un dado. Con 3+, esta unidad puede mover 3D6\", pero debe terminar ese movimiento trabada."
+  ],
+  "6d5fe108e2": [
+   "**Declara:** Toma como blanco una unidad de **Infantería** enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Con 3+, resta 1 a las tiradas para impactar de los ataques del blanco durante el resto del turno."
+  ],
+  "16b4f455e3": [
+   "**Declara:** Elige a esta unidad si no ha sido desplegada.",
+   "**Efecto:** Sitúa esta unidad en la reserva **correteando por túneles en la realidad**. Ya ha sido desplegada."
+  ],
+  "2869507dea": [
+   "**Declara:** Designa a esta unidad si está **correteando por túneles en la realidad**.",
+   "**Efecto:** Sitúa esta unidad en cualquier punto del campo de batalla a más de 9\" de toda unidad enemiga."
+  ],
+  "7e8a33b3ac": [
+   "**Efecto:** Si esta unidad ha cargado este turno, tira un dado. Con 3+, esta unidad puede mover 2D6\". Puede pasar a través de la zona de combate de unidades enemigas y a través de miniaturas de unidades de **Infantería** enemigas, pero debe terminar ese movimiento trabada.",
+   "Después, elige una unidad de **Infantería** enemiga a través de la que haya pasado esta unidad durante ese movimiento. Inflige 1D3 daños mortales a esa unidad enemiga."
+  ],
+  "8748210e2f": [
+   "**Efecto:** Si esta unidad no está trabada, puede mover 1D6\". No puede terminar ese movimiento trabada."
+  ],
+  "ae8f3bd73a": [
+   "**Efecto:** Si esta unidad ha cargado este turno, suma 5 a su puntuación de control durante el resto del turno."
+  ],
+  "0d1febffac": [
+   "**Efecto:** Si esta unidad ha cargado este turno, tiene **Atacar primero** durante el resto del turno."
+  ],
+  "ba17948cc1": [
+   "**Declara:** Si esta unidad no está trabada, toma como blanco una unidad de **Klan Lunar** amiga completamente a 12\" o menos de ella y visible para ella.",
+   "**Efecto:** Tira un dado. Suma 1 a la tirada si la cara de la Luna Malvada es **Carcajeante** este turno. Con 3+, el blanco tiene **Salvaguarda** (5+) hasta el inicio de tu siguiente turno. Con 6+, suma además 1 al atributo Ataques de las armas de combate del blanco hasta el inicio de tu siguiente turno."
+  ],
+  "4e0f1e7291": [
+   "**Efecto:** Esta unidad puede usar la habilidad ‘Movimiento normal’ como si fuera tu fase de movimiento."
+  ],
+  "4d77d1e2f3": [
+   "**Efecto:** Suma 1 al atributo Ataques de las armas de combate usadas por otras unidades de **Klan Lunar** amigas mientras estén completamente a 12\" o menos de esta unidad.",
+   "Resta 1 al atributo Ataques de las armas de combate usadas por unidades enemigas mientras estén trabadas con esta unidad."
+  ],
+  "952bc82287": [
+   "**Efecto:** Tira un dado por cada **Pastor de Garrapatos** de esta unidad. Por cada 2+, puedes devolver 1D3 **Garrapatos Kaverníkolas** muertos a esta unidad. Por cada 1, 1 **Pastor de Garrapatos** de esta unidad muere."
+  ],
+  "1a9573ed9f": [
+   "**Efecto:** Cada vez que una miniatura de esta unidad muera debido a un ataque de combate y estuviese trabada con la unidad atacante, tira 1D6. Por cada 5+, inflige 1 daño mortal a la unidad atacante una vez resuelta la habilidad **Combatir**."
+  ],
+  "406fb9a5b4": [
+   "**Declara:** Toma como blanco una unidad enemiga a través de la que haya pasado esta unidad esta fase.",
+   "**Efecto:** Tira un dado por cada miniatura de esta unidad que haya pasado a través del blanco. Inflige 1 daño mortal al blanco por cada 4+."
+  ],
+  "d755d4b10d": [
+   "**Efecto:** Si esta unidad está trabada, puede mover una distancia de hasta su atributo Movimiento. Puede atravesar otras miniaturas y las zonas de combate de las unidades enemigas pero no puede acabar el movimiento trabada. Después, toma como blanco hasta 1 unidad de **Infantería** o de **Caballería** enemiga a través de la que haya pasado esta unidad durante ese movimiento. Inflige 1D3 daños mortales al blanco. Suma 1 a la cantidad de daños mortales infligidos por cada miniatura de esta unidad",
+   "**Nota de los diseñadores:** Esta unidad puede usar esta habilidad aunque esté trabada."
+  ],
+  "191ed63f17": [
+   "**Efecto:** Mientras un **Jefe Gruñón** amigo esté dentro de la zona de combate de esta unidad, tanto esta unidad como ese **Jefe Gruñón** tienen **Salvaguarda** (5+)."
+  ],
+  "3e84d036f6": [
+   "**Declara:** Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado. Puedes gastar hasta 3 **dados de rabia**. Si lo haces:",
+   "• Suma **X** a la tirada, donde **X** es el número de **dados de rabia** gastados.",
+   "• Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7.",
+   "Después, con 5+, el blanco tiene **Atacar último** durante el resto del turno."
+  ],
+  "72af0baeff": [
+   "**Declara:** Esta unidad solo puede usar esta habilidad si ha cargado este turno. Toma como blanco una unidad enemiga trabada con esta unidad.",
+   "**Efecto:** Tira un dado por cada miniatura de la unidad blanco. Si hay 2 miniaturas en esta unidad, suma 1 a cada tirada. Si hay 3 o más miniaturas en esta unidad, suma 2 a cada tirada. Inflige 1 daño mortal al blanco por cada 6+.",
+   "Después, puedes gastar 1 **dado de rabia**. Si lo haces:",
+   "• Tira 2D6. Esta unidad puede mover una distancia en pulgadas de hasta el valor de la tirada. Puede atravesar las zonas de combate de unidades enemigas, pero no puede acabar ese movimiento trabada.",
+   "• Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7."
+  ],
+  "80dd96417a": [
+   "**Declara:** Debes usar esta habilidad al inicio de la ronda de batalla. Si varios jugadores comandan un ejército de Tipejoz Nokturnoz, entonces, al inicio de la ronda de batalla, esos jugadores hacen una tirada enfrentada y solo el ganador declara y usa esta habilidad esta ronda de batalla.",
+   "**Efecto:** Si es la primera ronda de batalla, elige la cara inicial de la Luna Malvada (**Sonriente**, **Ceñuda**, **Enfurruñada** o **Carcajeante**). Si no es la primera ronda de batalla, la cara de la Luna Malvada pasa a la siguiente cara de la secuencia."
+  ],
+  "ee00cc88f4": [
+   "**Declara:** Toma como blanco un elemento de terreno.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, mientras las unidades de **Tipejoz Nokturnoz** amigas que no sean **Monstruo** ni **Máquina de guerra** estén completamente a 3\" o menos de ese elemento de terreno, no son visibles para las unidades enemigas que estén a más de 9\""
+  ],
+  "5c7090da2e": [
+   "**Efecto:** Durante la batalla, los efectos de abajo se aplican a las unidades de **Tipejoz Nokturnoz** amigas según la cara actual de la Luna Malvada:",
+   "**Fanátikoz Babeantez:** Mientras la Luna Malvada esté **Carcajeante** o **Sonriente**, suma 5 a las puntuaciones de control de las unidades de **Klan Lunar no Garrapato** amigas.",
+   "**Veneno de Kolmilloaraña:** Mientras la Luna Malvada esté **Carcajeante** o **Sonriente**, los ataques de combate efectuados por unidades de **Kolmilloaraña** amigas logran impactos críticos con tiradas para impactar sin modificar de 5+. Esto también afecta a las armas de **Acompañante**.",
+   "**Pellejo a la Luz de la Luna:** Mientras la Luna Malvada esté **Sonriente** o **Ceñuda**, resta 1 al atributo Perforar de los ataques de combate que tomen como blanco a unidades de **Troggoth** amigas.",
+   "**Garrapatoz Lunarez:** Mientras la Luna Malvada esté **Ceñuda** o **Enfurruñada**, en vez de tirar los dados para determinar el atributo Movimiento de una unidad de **Garrapato** amiga, puedes usar un valor de 4.",
+   "**Gruñozoz Zigilozoz:** Mientras la Luna Malvada esté **Enfurruñada** o **Carcajeante**, las unidades de **Muchachejoz** amigas pueden usar habilidades de **Carga** y de **Disparo** aunque hayan usado una habilidad de **Retirarse** en el mismo turno."
+  ],
+  "85e0dd95c6": [
+   "**Declara:** Toma como blanco hasta 3 unidades de **Klan Lunar no Garrapato** o **Kolmilloaraña** amigas trabadas.",
+   "**Efecto:** Por cada blanco:",
+   "• Haz un movimiento de agruparse con el blanco.",
+   "• Después, elige una unidad enemiga trabada con el blanco y haz una tirada de 1D3. Con 2+, inflige a esa unidad enemiga tantos daños mortales como el resultado."
+  ],
+  "352afeccb1": [
+   "**Declara:** Elige una unidad de **Muchachejoz** amiga que esté trabada para usar esta habilidad. Después, puedes elegir una unidad enemiga trabada con esa unidad de **Muchachejoz** como blanco. No se puede elegir a la misma unidad enemiga como blanco de esta habilidad más de una vez por fase.",
+   "**Efecto:** Si elegiste un blanco, tira 1D3. Con 2+, inflige al blanco tantos daños mortales como el resultado. Después, la unidad que usa esta habilidad puede mover una distancia de hasta su atributo Movimiento. Puede atravesar las zonas de combate de unidades enemigas, pero no puede acabar ese movimiento trabada."
+  ],
+  "3b9af466f7": [
+   "**Efecto:** Cada vez que una unidad de **Garrapato** amiga cargue, suma 1 al atributo Ataques de sus **Bocazas Llenas de Colmillos**, **Bocazas Enormes Llenas de Colmillos** o **Bocazas gigantescas llenas de colmillos** durante el resto del turno."
+  ],
+  "11c68e1999": [
+   "**Efecto:** Cada vez que una unidad de **Troggoth** amiga use una habilidad de **Combatir**, después de que se haya resuelto esa habilidad, **Cura (1D3)** a esa unidad."
+  ],
+  "4b32deab59": [
+   "**Efecto:** Esta unidad puede usar una habilidad de **Invocar Hechizo** del saber de manifestaciones que elegiste al componer tu ejército como si tuviera **Mago** (1). En vez de hacer una tirada de lanzamiento para ese hechizo, la tirada de lanzamiento es de 12 y no se puede modificar. Ese hechizo no puede ser disipado. Después, si esta unidad no es **Klan Lunar**, tira un dado. Con 1-4, 1 miniatura de esta unidad muere automáticamente."
+  ],
+  "887879b664": [
+   "**Efecto:** Tira un dado. Si esta unidad es **Muchachejoz**, tira 1D3+3 en su lugar. Esta unidad puede mover una distancia en pulgadas de hasta el resultado. Puede atravesar las zonas de combate de unidades enemigas, pero no puede acabar ese movimiento trabada."
+  ],
+  "344001da1a": [
+   "**Efecto:** Gasta 1 **dados de rabia**. Si el **nivel de furia** de tu oponente es inferior al tuyo, debe aumentar su **nivel de furia** en 1, hasta un máximo de 7.",
+   "Si esta unidad no es una unidad de **Troggoth**, suma 1 a las tiradas para herir de sus ataques durante el resto del turno.",
+   "Si esta unidad es un **Troggoth**, elige 1 de los siguientes efectos para que se aplique durante el resto del turno:",
+   "• El atributo Daño del **Garrote de roca colosal** de esta unidad pasa a ser 6.",
+   "• El atributo Daño de las **Piedras pa’ lanzar** de esta unidad pasa a ser 3.",
+   "• El atributo Ataques del **Vómito nocivo** de esta unidad pasa a ser 3."
+  ],
+  "50c4213622": [
+   "**Efecto:** Cada vez que una unidad de **Tipejoz Nokturnoz** amiga completamente a 12\" o menos de esta unidad use la orden ‘Reagruparse’, puedes hacer 3 tiradas de reagrupamiento de 1D6 adicionales."
+  ],
+  "74a03a5db0": [
+   "**Efecto:** Si esta unidad no es un **Mago**, tiene **Mago** (1). En caso contrario, suma 1 a las tiradas de lanzamiento de esta unidad."
+  ],
+  "49f5343a87": [
+   "**Efecto:** Si esta unidad está trabada, tira un dado. Con 3+, esta unidad puede usar inmediatamente la habilidad ‘Retirarse’ como si fuera tu fase de movimiento sin que se le inflija ningún daño mortal."
+  ],
+  "90f12683d1": [
+   "**Efecto:** Resta 1 a las tiradas para impactar de los ataques que tomen como blanco a tu general."
+  ],
+  "640ded5a9a": [
+   "**Declara:** Toma como blanco un **Héroe** enemigo trabado con esta unidad.",
+   "**Efecto:** Tira un dado. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "60c44e48bb": [
+   "**Efecto:** Cada vez que la tirada para impactar sin modificar de un ataque que tome como blanco a esta unidad sea de 1, inflige 1 daño mortal a la unidad atacante después de que se haya resuelto la habilidad de **Ataque**."
+  ],
+  "fbceb5af60": [
+   "**Declara:** Elige un **Mago Tipejoz Nokturnoz** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Tira un dado. Con 1-2, no pasa nada. Con 3-5, la cara de la Luna Malvada pasa a la siguiente cara. Con un 6, elige una nueva cara de la Luna Malvada para esta ronda de batalla."
+  ],
+  "9936dc8958": [
+   "**Declara:** Elige un **Mago Tipejoz Nokturnoz** amigo para lanzar este hechizo, toma como blanco hasta 3 unidades enemigas visibles a 12\" o menos de él y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Tira 1D3 por cada blanco. Con 2+, inflige al blanco tantos daños mortales como el resultado."
+  ],
+  "b841ee9c63": [
+   "**Declara:** Elige un **Mago Tipejoz Nokturnoz** amigo para lanzar este hechizo, toma como blanco una unidad de **Tipejoz Nokturnoz** amiga visible completamente a 12\" o menos de él y no trabada y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Retira el blanco del campo de batalla y sitúalo de nuevo en el campo de batalla completamente a 24\" o menos del lanzador y a más de 9\" de todas las unidades enemigas."
+  ],
+  "484d3fbe91": [
+   "**Declara:** Elige un **Mago Tipejoz Nokturnoz** amigo para lanzar este hechizo, toma como blanco un objetivo a 18\" o menos de esta unidad y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, resta 1 a las tiradas para herir de los ataques efectuados por unidades enemigas mientras estén disputando el objetivo elegido."
+  ],
+  "eac7b8d1a3": [
+   "**Declara:** Elige un **Mago Tipejoz Nokturnoz** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Durante el resto del turno, si un **Temploloko de la Luna Malvada** amigo usa la habilidad ‘Guaridas del Klan Lunar’, puedes situar la unidad sustituta completamente a 6\" o menos de esta unidad y a más de 3\" de todas las unidades enemigas en vez de completamente a 12\" o menos de ese **Temploloko de la Luna Malvada**."
+  ],
+  "b6d5263367": [
+   "**Declara:** Elige un **Mago Tipejoz Nokturnoz** amigo para lanzar este hechizo, toma como blanco una unidad de **Tipejoz Nokturnoz** amiga visible completamente a 12\" o menos de él y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Hasta el inicio de tu siguiente turno, cada vez que una habilidad inflija puntos de daño al blanco, después de que se haya resuelto la habilidad, el blanco puede mover hasta 3\". Puede mover a través de la zona de combate de unidades enemigas, pero solo puede terminar ese movimiento trabada con unidades con las que estuviera trabada al inicio de ese movimiento. No es obligatorio que termine el movimiento trabada."
+  ],
+  "ffc852ff12": [
+   "**Declara:** Si no hay ninguna **Poderoza Zeta de Morko** amiga en el campo de batalla, elige un **Mago Tipejoz Nokturnoz** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa una **Poderoza Zeta de Morko** completamente a 12\" o menos del lanzador y visible para él."
+  ],
+  "5bcae23af1": [
+   "**Declara:** Si no hay ninguna **Marea Correteante** amiga en el campo de batalla, elige un **Mago Tipejoz Nokturnoz** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa una **Marea Correteante** completamente a 12\" o menos del lanzador, visible para él y a más de 9\" de todas las unidades enemigas."
+  ],
+  "429ce339b0": [
+   "**Declara:** Si no hay ningún **Arañakaldero de Scrapskuttle** amigo en el campo de batalla, elige un **Mago Tipejoz Nokturnoz** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa un **Arañakaldero de Scrapskuttle** completamente a 12\" o menos del lanzador, visible para él y a más de 9\" de todas las unidades enemigas."
+  ],
+  "f84a19d1a2": [
+   "**Declara:** Si no hay ninguna **Luna Malévola** amiga en el campo de batalla, elige un **Mago Tipejoz Nokturnoz** amigo para lanzar este hechizo y luego haz una tirada de lanzamiento de 2D6.",
+   "**Efecto:** Sitúa una **Luna Malévola** completamente a 12\" o menos del lanzador, visible para él y a más de 9\" de todas las unidades enemigas."
+  ]
+ },
+ "weapons": {
+  "Boulder Club": "Garrote de roca",
+  "Da Metal Toof": "El Kolmillo Metáliko",
+  "Jaggedsnarl’s Jaws": "Fauces de Jaggedsnarl",
+  "Wheela Slicers": "Rajadorez de karro",
+  "Snarlfang’s Frothing Jaws": "Fauces espumeantes de kolmibramante",
+  "Moon-sickle": "Hoz lunar",
+  "Spore Squig’s Vicious Teeth": "Dientes crueles de garrapato de esporas",
+  "The Dread Mace": "La Maza del Pavor",
+  "Tuskbreaker": "Rompecolmillos",
+  "Hooves of Wrack and Ruin": "Pezuñas de la Ruina y la Destrucción",
+  "Moon-slicer": "Kortador lunar",
+  "Moon-cutta or Loonboss Stabba": "Rajalunaz o pincho de Jerarkaloko",
+  "Massive Fang-filled Gob": "Bocaza enorme llena de colmillos",
+  "Moon-cutta": "Rajalunaz",
+  "Huge Fang-filled Gobs": "Bocazas gigantescas llenas de colmillos",
+  "Balls and Chains": "Bolaz y kadenaz",
+  "Bat Squigs": "Garrapatos murciélago",
+  "Moon-sickle and Basha": "Hoz lunar y machakador",
+  "Da Moon Onna Stikk": "La Luna en un Palo",
+  "Boss Loppa": "Ezpada del jefe",
+  "Snarlfang’s Slavering Jaws": "Fauces babeantes de Colmibramante",
+  "Chain Basha": "Machakador de kadena",
+  "Snarlfangs’ Frothing Jaws": "Fauces espumeantes de los kolmibramantes",
+  "Squig-krook": "Kayado para garrapatos",
+  "Fang-filled Gob": "Bocaza llena de colmillos",
+  "Ironshell Club": "Garrote de caparazón de hierro",
+  "Mighty Antlers": "Cornamenta poderosa",
+  "Spider God Staff": "Báculo del Dios Araña",
+  "Spider-bows": "Arcos araña",
+  "Crooked Spears": "Lanzas torcidas",
+  "Monstrous Spider Fangs": "Colmillos de araña monstruosos",
+  "Chitinous Legs": "Patas quitinosas",
+  "Flinger": "Katapulta",
+  "Pokin’ Lance": "Lanza pinchadora",
+  "Colossal Boulder Club": "Garrote de roca colosal",
+  "Doom Diver": "Pinchagarrapatoz Volador",
+  "Catapult Crew Tools": "Herramientas de la dotación de la katapulta",
+  "Slicers and Krag‑smasha’s Paws": "Rajadorez y zarpas de Krag-smasha",
+  "Noxious Vomit": "Vómito nocivo",
+  "Spiked Club": "Garrote de pinchos",
+  "Staff, Stikka or Jaggedy Blade": "Báculo, pincho o hoja zerrada",
+  "Ball and Chain": "Bola y kadena",
+  "Bashin’ Stikks": "Paloz de machakar",
+  "Moonclan Bow": "Arco del Klan Lunar",
+  "Stabba": "Zajadora",
+  "Throwin’ Boulders": "Piedras pa’ lanzar",
+  "Stone Maul or Craggy Hands": "Mazo de piedra o manos rocosas",
+  "Grot Bow": "Arko grot",
+  "Stabbin’ Stikka": "Pincho pa' pinchá",
+  "Pointy Skewas": "Matalanzaz puntiagudaz",
+  "Giant Snarlfang’s Jaws": "Fauces de Colmibramante gigante",
+  "Loonfungus Sickle": "Hoz de hongoloko",
+  "Snufflesquig’s Gnashers": "Dientes de garrapato husmeador",
+  "Spider-bow": "Arco araña",
+  "Crooked Spear": "Lanza torcida",
+  "Spider Fangs": "Colmillos de araña",
+  "Spore-ball and Chain": "Bola de ezporaz y kadena",
+  "Squig Prodder": "Pinchagarrapatos",
+  "Slitta": "Kortakuelloz",
+  "Wheela Slicers and Stabbin’ Stikka": "Kuchillaz de rueda y pincho pa' pinchá"
+ },
+ "gear": {
+  "87e5e06bc5": [
+   "Cada miniatura de esta unidad está armada con una Bocaza llena de colmillos.",
+   "• 1/6 de las miniaturas es un Pastor de Garrapatos y está armada con un Pinchagarrapatos en vez de una Bocaza llena de colmillos."
+  ],
+  "5ad938d938": [
+   "1 miniatura está armada con Arko grot y Fauces babeantes de Colmibramante, y 1 miniatura está armada con Pincho pa' pinchá y Fauces babeantes de Colmibramante."
+  ]
+ },
+ "when": {
+  "Once Per Turn (Army), Reaction: You declared a Fight ability for a unit wholly within 9\" of this unit": "Una vez por turno (ejército), Reacción: Has declarado una habilidad de Combatir con una unidad completamente a 9\" o menos de esta unidad",
+  "Once Per Battle (Army), Reaction: You declared the ‘The Faces of the Bad Moon’ ability": "Una vez por batalla (ejército), Reacción: Has declarado la habilidad ‘Las Caras de la Luna Malvada’"
+ }
+}
