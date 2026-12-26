@@ -6,18 +6,18 @@ window.SHInventory = (() => {
     es: { title: 'Inventario', add: 'Añadir unidades', search: 'Buscar unidad', faction: 'Facción', all: 'Todas', others: 'Otros', addAs: 'Añadir como', custom: s => `Añadir «${s}» como entrada propia`, noHits: 'Ninguna unidad coincide.', more: n => `Hay ${n} más: escribe algo más del nombre.`,
       states: ['Wishlist', 'Por montar', 'Por pintar', 'Pintada'], filter: 'Filtrar el inventario', state: 'Estado', anyState: 'Todos', text: 'Nombre o nota', backup: 'Copia de seguridad', backupHelp: 'El inventario se guarda solo en este navegador. Exporta una copia para no perderlo o para llevarlo a otro dispositivo.',
       export: 'Exportar', import: 'Importar', sureImport: (a, b) => `La copia tiene ${a} entradas y sustituirá a las ${b} actuales. ¿Continuar?`, badFile: 'El archivo no es una copia válida del inventario.', imported: n => `Copia importada: ${n} entradas.`, saveError: 'El navegador no ha podido guardar los cambios. Exporta una copia antes de cerrar.',
-      added: (n, s, q) => `${n}: ${q} en «${s}».`, owned: n => (n === 1 ? '1 unidad en propiedad' : `${n} unidades en propiedad`), pct: p => `${p} % pintado`, unit: 'Unidad', edit: 'Editar', close: 'Cerrar', note: 'Nota', remove: 'Quitar del inventario', sureRemove: n => `¿Quitar ${n} del inventario?`,
+      added: (n, s, q) => `${n}: ${q} en «${s}».`, owned: n => (n === 1 ? '1 unidad en propiedad' : `${n} unidades en propiedad`), pct: p => `${p} % pintado`, pts: n => `${n} pts`, ptsDone: (n, d) => `${n} pts (${d} pintados)`, unit: 'Unidad', edit: 'Editar', close: 'Cerrar', note: 'Nota', remove: 'Quitar del inventario', sureRemove: n => `¿Quitar ${n} del inventario?`,
       less: 'Restar una', plus: 'Sumar una', move: (a, b) => `Pasar una de «${a}» a «${b}»`, empty: 'Aún no hay nada en el inventario. Busca una unidad para añadirla.', noMatch: 'Nada coincide con los filtros.', clear: 'Quitar filtros' },
     en: { title: 'Inventory', add: 'Add units', search: 'Search unit', faction: 'Faction', all: 'All', others: 'Other', addAs: 'Add as', custom: s => `Add “${s}” as a custom entry`, noHits: 'No unit matches.', more: n => `${n} more: type more of the name.`,
       states: ['Wishlist', 'To build', 'To paint', 'Painted'], filter: 'Filter the inventory', state: 'State', anyState: 'All', text: 'Name or note', backup: 'Backup', backupHelp: 'The inventory is stored only in this browser. Export a copy to keep it safe or move it to another device.',
       export: 'Export', import: 'Import', sureImport: (a, b) => `The copy has ${a} entries and will replace the current ${b}. Continue?`, badFile: 'The file is not a valid inventory copy.', imported: n => `Copy imported: ${n} entries.`, saveError: 'The browser could not save the changes. Export a copy before closing.',
-      added: (n, s, q) => `${n}: ${q} in “${s}”.`, owned: n => (n === 1 ? '1 unit owned' : `${n} units owned`), pct: p => `${p}% painted`, unit: 'Unit', edit: 'Edit', close: 'Close', note: 'Note', remove: 'Remove from inventory', sureRemove: n => `Remove ${n} from the inventory?`,
+      added: (n, s, q) => `${n}: ${q} in “${s}”.`, owned: n => (n === 1 ? '1 unit owned' : `${n} units owned`), pct: p => `${p}% painted`, pts: n => `${n} pts`, ptsDone: (n, d) => `${n} pts (${d} painted)`, unit: 'Unit', edit: 'Edit', close: 'Close', note: 'Note', remove: 'Remove from inventory', sureRemove: n => `Remove ${n} from the inventory?`,
       less: 'Subtract one', plus: 'Add one', move: (a, b) => `Move one from “${a}” to “${b}”`, empty: 'The inventory is empty. Search for a unit to add it.', noMatch: 'Nothing matches the filters.', clear: 'Clear filters' },
   };
   const facs = Object.fromEntries(D.factions.map(f => [f.id, f]));
   // Una misma unidad puede estar en varias facciones, pero en el inventario solo cuenta una vez.
   const catalog = new Map();
-  for (const f of D.factions) for (const u of f.units) { if (!catalog.has(u.id)) catalog.set(u.id, { id: u.id, n: u.n, f: [] }); catalog.get(u.id).f.push(f.id); }
+  for (const f of D.factions) for (const u of f.units) { if (!catalog.has(u.id)) catalog.set(u.id, { id: u.id, n: u.n, f: [], p: {} }); const c = catalog.get(u.id); c.f.push(f.id); c.p[f.id] = u.p; }
 
   /** Entradas válidas de unos datos guardados o importados; null si no son un inventario. */
   function clean(data) {
@@ -123,10 +123,16 @@ window.SHInventory = (() => {
 
   const bar = q => el('div', { className: 'iBar', ariaHidden: 'true' }, ...q.map((n, i) => { const s = el('span', { className: STATES[i] }); s.style.flexGrow = n; return n ? s : null; }));
   const owned = q => q[1] + q[2] + q[3];
-  const progress = q => `${ui().owned(owned(q))}${owned(q) ? ` · ${ui().pct(Math.floor(q[3] * 100 / owned(q)))}` : ''}`;
+  /** Puntos de una unidad: pueden cambiar según la facción. Las entradas propias no tienen. */
+  const cost = (e, f) => catalog.get(e.id)?.p[f || e.f] || 0;
+  /** Resumen de unas entradas; los puntos solo salen dentro de una facción. */
+  function progress(es, f) {
+    const t = ui(), q = sum(es), n = owned(q), pts = es.reduce((a, e) => a + owned(e.q) * cost(e, f), 0), done = es.reduce((a, e) => a + e.q[3] * cost(e, f), 0);
+    return [t.owned(n), f && pts && t.ptsDone(pts, done), n && t.pct(Math.floor(q[3] * 100 / n))].filter(Boolean).join(' · ');
+  }
 
-  function row(e) {
-    const t = ui(), name = e.n[li()], isOpen = open === e.id;
+  function row(e, f) {
+    const t = ui(), name = e.n[li()], isOpen = open === e.id, p = cost(e, f), n = owned(e.q);
     const act = fn => () => { fn(); save(); renderList(); renderHits(); };
     const cells = STATES.map((s, i) => {
       const cell = el('div', { className: `iCell ${e.q[i] ? s : 'zero'}` }, el('small', { textContent: t.states[i] }), el('b', { textContent: e.q[i] }));
@@ -136,7 +142,7 @@ window.SHInventory = (() => {
     });
     const edit = button(`edit-${e.id}`, isOpen ? t.close : t.edit, `${isOpen ? t.close : t.edit}: ${name}`, () => { open = isOpen ? null : e.id; renderList(); });
     edit.setAttribute('aria-expanded', isOpen);
-    const kids = [el('div', { className: 'iName' }, el('span', { textContent: name }), e.note && !isOpen && el('small', { textContent: e.note })), ...cells, edit];
+    const kids = [el('div', { className: 'iName' }, el('span', { textContent: name }), p > 0 && el('small', { textContent: n > 1 ? `${n} × ${p} = ${t.pts(n * p)}` : t.pts(p) }), e.note && !isOpen && el('small', { textContent: e.note })), ...cells, edit];
     if (isOpen) {
       const note = el('input', { type: 'text', value: e.note, maxLength: 200 });
       on(note, 'input', () => { e.note = note.value; save(); });
@@ -146,7 +152,7 @@ window.SHInventory = (() => {
   }
   function renderList() {
     const t = ui(), focus = document.activeElement?.dataset?.key, total = sum(items);
-    $('iBar').replaceChildren(el('strong', { textContent: progress(total) }), el('div', { className: 'iTotals' }, ...STATES.map((s, i) => el('span', {}, el('i', { className: s }), `${t.states[i]}: `, el('b', { textContent: total[i] })))), bar(total));
+    $('iBar').replaceChildren(el('strong', { textContent: progress(items) }), el('div', { className: 'iTotals' }, ...STATES.map((s, i) => el('span', {}, el('i', { className: s }), `${t.states[i]}: `, el('b', { textContent: total[i] })))), bar(total));
     const shown = items.filter(e => (!filter.faction || belongs(e, filter.faction)) && (filter.state === '' || e.q[filter.state]) && matches(`${e.n.join(' ')} ${e.note}`, filter.text.trim()));
     const groups = {};
     for (const e of shown) (groups[filter.faction || e.f] ||= []).push(e);
@@ -155,7 +161,7 @@ window.SHInventory = (() => {
     if (items.length) none.append(button('clear', t.clear, t.clear, () => { Object.assign(filter, { text: '', faction: '', state: '' }); renderFilters(); renderList(); }));
     $('iList').replaceChildren(...(ids.length ? ids.map(id => {
       const q = sum(groups[id]);
-      return el('section', { className: 'reg' }, el('h2', { textContent: facName(id) }), el('p', { textContent: progress(q) }), bar(q), ...groups[id].sort((a, b) => byName(a.n[li()], b.n[li()])).map(row));
+      return el('section', { className: 'reg' }, el('h2', { textContent: facName(id) }), el('p', { textContent: progress(groups[id], id) }), bar(q), ...groups[id].sort((a, b) => byName(a.n[li()], b.n[li()])).map(e => row(e, id)));
     }) : [none]));
     refocus($('iList'), focus);
   }
