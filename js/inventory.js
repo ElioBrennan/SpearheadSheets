@@ -164,6 +164,8 @@ window.SHInventory = (() => {
   window.addEventListener('storage', e => { if (e.key === KEY || e.key === null) { items = load(); if (!$('inventory').hidden) { renderFilters(); renderHits(); renderList(); } } });
   return {
     tab: () => ui().title,
+    /** Cuántas hay en propiedad de una unidad, sin contar la wishlist. */
+    owned: id => { const e = items.find(x => x.id === id); return e ? owned(e.q) : 0; },
     show() { document.querySelector('h1').textContent = document.title = ui().title; SHApp.theme('#1b3f6b'); say(''); renderSetup(); renderList(); },
   };
 })();

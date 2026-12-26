@@ -4,7 +4,9 @@
   const UI = {
     es: { app: 'Hojas de ejército para Spearhead', mApp: 'Juego equilibrado', tab: 'Juego equilibrado', faction: 'Facción', limit: 'Límite de puntos', name: 'Nombre de tu ejército', options: 'Opciones del ejército', enh: 'Mejoras', none: 'Ninguna',
       picks: { formation: 'Formación de batalla', spell: 'Saber de hechizos', prayer: 'Saber de plegarias', manifestation: 'Saber de manifestaciones', terrain: 'Terreno de facción' },
-      content: 'Contenido del PDF', cards: 'Reglas y fichas de unidad', noCards: 'Las fichas de esta facción aún no están disponibles: el PDF lleva solo la lista.', colors: 'Colores', palette: ['Principal', 'Acento', 'Papel', 'Texto'], reset: 'Colores de la facción', clear: 'Vaciar lista', sure: '¿Vaciar la lista de esta facción?',
+      content: 'Contenido del PDF', cards: 'Reglas y fichas de unidad', noCards: 'Las fichas de esta facción aún no están disponibles: el PDF lleva solo la lista.', colors: 'Colores', palette: ['Principal', 'Acento', 'Papel', 'Texto'], reset: 'Colores de la facción', clear: 'Vaciar lista', sure: '¿Quitar todas las unidades y opciones de este ejército?',
+      home: 'Mis ejércitos', create: 'Crear ejército', newArmy: 'Nuevo ejército', open: 'Abrir', del: 'Eliminar', sureDel: n => `¿Eliminar «${n}»? No se puede deshacer.`, noArmies: 'Aún no tienes ningún ejército. Crea el primero.',
+      summary: (r, n) => `${r === 1 ? '1 regimiento' : `${r} regimientos`} · ${n === 1 ? '1 unidad' : `${n} unidades`}`, errors: n => (n === 1 ? '1 aviso' : `${n} avisos`), owned: 'Solo unidades de mi inventario', have: n => `tienes ${n}`, noOwned: 'Nada de tu inventario encaja aquí',
       regiment: 'Regimiento', general: 'General', makeGeneral: 'Es el general', addReg: 'Añadir regimiento', chooseHero: 'Elige un héroe…', addUnit: 'Añadir unidad…', full: 'Regimiento completo', noUnits: 'No quedan unidades que pueda llevar', heroes: 'Héroes', units: 'Unidades', aux: 'Unidades auxiliares', auxHelp: 'Unidades fuera de regimientos. A partir de la segunda, recargo de +20, +40, +60…',
       addAux: 'Añadir auxiliar…', surcharge: 'recargo', reinforce: 'Reforzar', remove: 'Quitar', models: n => (n === 1 ? '1 miniatura' : `${n} miniaturas`), pts: 'pts', can: 'Puede llevar: ', download: 'Descargar PDF', src: d => `Puntos: Perfiles de batalla, ${d}. Fichas: powered by Wahapedia.`,
       issue: { over: o => `Te pasas por ${o.n} puntos.`, noRegiment: () => 'Necesitas al menos un regimiento.', regiments: o => `Tienes ${o.n} regimientos y el máximo es 5.`, warmaster: o => `${o.name} es Señor de la guerra: tu general debe ser una unidad con esa clave.`,
@@ -14,7 +16,9 @@
         formation: () => 'Falta elegir la formación de batalla.', aux: () => 'Si tu oponente lleva menos auxiliares, recibirá 1 punto de mando extra en cada ronda.', under: o => `Te sobran ${o.n} puntos: recibes 1 punto de mando extra en la primera ronda.` } },
     en: { app: 'Spearhead army sheets', mApp: 'Matched play', tab: 'Matched play', faction: 'Faction', limit: 'Points limit', name: 'Your army’s name', options: 'Army options', enh: 'Enhancements', none: 'None',
       picks: { formation: 'Battle formation', spell: 'Spell lore', prayer: 'Prayer lore', manifestation: 'Manifestation lore', terrain: 'Faction terrain' },
-      content: 'PDF content', cards: 'Rules and warscrolls', noCards: 'Warscrolls for this faction are not available yet: the PDF has the roster only.', colors: 'Colours', palette: ['Main', 'Accent', 'Paper', 'Text'], reset: 'Faction colours', clear: 'Clear list', sure: 'Clear this faction’s list?',
+      content: 'PDF content', cards: 'Rules and warscrolls', noCards: 'Warscrolls for this faction are not available yet: the PDF has the roster only.', colors: 'Colours', palette: ['Main', 'Accent', 'Paper', 'Text'], reset: 'Faction colours', clear: 'Clear list', sure: 'Remove all units and options from this army?',
+      home: 'My armies', create: 'Create army', newArmy: 'New army', open: 'Open', del: 'Delete', sureDel: n => `Delete “${n}”? This cannot be undone.`, noArmies: 'You have no armies yet. Create the first one.',
+      summary: (r, n) => `${r === 1 ? '1 regiment' : `${r} regiments`} · ${n === 1 ? '1 unit' : `${n} units`}`, errors: n => (n === 1 ? '1 issue' : `${n} issues`), owned: 'Only units in my inventory', have: n => `you own ${n}`, noOwned: 'Nothing in your inventory fits here',
       regiment: 'Regiment', general: 'General', makeGeneral: 'Is the general', addReg: 'Add regiment', chooseHero: 'Pick a hero…', addUnit: 'Add unit…', full: 'Regiment full', noUnits: 'No more units it can take', heroes: 'Heroes', units: 'Units', aux: 'Auxiliary units', auxHelp: 'Units outside regiments. From the second one on, a surcharge of +20, +40, +60…',
       addAux: 'Add auxiliary…', surcharge: 'surcharge', reinforce: 'Reinforce', remove: 'Remove', models: n => (n === 1 ? '1 model' : `${n} models`), pts: 'pts', can: 'Can take: ', download: 'Download PDF', src: d => `Points: Battle Profiles, ${d}. Warscrolls: powered by Wahapedia.`,
       issue: { over: o => `You are ${o.n} points over.`, noRegiment: () => 'You need at least one regiment.', regiments: o => `You have ${o.n} regiments and the maximum is 5.`, warmaster: o => `${o.name} is a Warmaster: your general must be a unit with that keyword.`,
@@ -25,14 +29,23 @@
   };
   const byId = Object.fromEntries(D.factions.map(f => [f.id, f]));
   const palette = f => [...(Object.entries(SH_PALETTES).find(([k]) => k.toLowerCase() === f.n[0].toLowerCase()) || [0, SH_PALETTES['Orruk Warclans']])[1]];
-  let st = { mode: 'spearhead', faction: 'stormcast-eternals', cards: true, next: 1, lists: {} };
-  try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && byId[s.faction]) st = { ...st, ...s }; } catch { /* sin almacenamiento */ }
-  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch { /* sin almacenamiento */ } };
-  const faction = () => byId[st.faction];
-  const blank = () => ({ name: '', limit: 2000, general: 0, regs: [], aux: [], enh: {}, colors: palette(faction()) });
+  let st = { mode: 'spearhead', faction: 'stormcast-eternals', cards: true, owned: false, next: 1, armies: [] };
+  let open = null, quiet = false;  // id del ejército abierto (null: listado) y pintar sin guardar
+  function load() {
+    try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && byId[s.faction]) st = { ...st, ...s }; } catch { /* sin almacenamiento */ }
+    // Antes había una sola lista por facción: las que tienen algo pasan a ser ejércitos.
+    for (const [id, l] of Object.entries(st.lists || {})) if (l.name || l.regs.length || l.aux.length || R.PICKS.some(k => l[k])) st.armies.push({ ...l, id: `a${st.next++}`, faction: id });
+    delete st.lists;
+  }
+  load();
+  const save = () => { if (quiet) return; try { localStorage.setItem(KEY, JSON.stringify(st)); } catch { /* sin almacenamiento */ } };
+  const armies = () => st.armies.filter(l => byId[l.faction]);
+  const army = () => armies().find(l => l.id === open);
+  const faction = () => byId[army().faction];
+  const EMPTY = () => ({ general: 0, regs: [], aux: [], enh: {}, ...Object.fromEntries(R.PICKS.map(k => [k, ''])) });
   /** Los índices de unidad cambian al actualizar los datos: se guarda también su id y aquí se recuperan. */
-  function list() {
-    const f = faction(), l = (st.lists[st.faction] ||= blank());
+  function list(l = army()) {
+    const f = byId[l.faction];
     if (l.v !== D.date) {
       const find = id => f.units.findIndex(u => u.id === id);
       l.regs = l.regs.map(r => ({ ...r, hero: find(r.id), units: r.units.map(e => ({ ...e, u: find(e.id) })).filter(e => e.u >= 0) })).filter(r => r.hero >= 0);
@@ -55,11 +68,14 @@
 
   /** Desplegable para añadir unidades, con los puntos de cada una. */
   function adder(label, ids, fn) {
-    const f = faction(), u = ui(), opt = i => option(i, `${f.units[i].n[li()]} · ${f.units[i].p}`), hs = byName(ids.filter(i => f.units[i].h)), us = byName(ids.filter(i => !f.units[i].h));
+    const f = faction(), u = ui(), opt = i => option(i, `${f.units[i].n[li()]} · ${f.units[i].p}${st.owned ? ` · ${u.have(SHInventory.owned(f.units[i].id))}` : ''}`), hs = byName(ids.filter(i => f.units[i].h)), us = byName(ids.filter(i => !f.units[i].h));
     const s = select([option('', label), ...(hs.length && us.length ? [el('optgroup', { label: u.units }, ...us.map(opt)), el('optgroup', { label: u.heroes }, ...hs.map(opt))] : [...us, ...hs].map(opt))], '', change(v => v !== '' && fn(+v)));
     s.setAttribute('aria-label', label); s.disabled = !ids.length;
     return s;
   }
+  /** Con el filtro puesto, solo lo que hay en el inventario (la wishlist no cuenta). */
+  const mine = ids => (st.owned ? ids.filter(i => SHInventory.owned(faction().units[i].id)) : ids);
+  const label = (text, all, ids) => (all.length && !ids.length ? ui().noOwned : text);
   const forget = k => { const e = list().enh; for (const id in e) { e[id] = e[id].filter(x => x !== k); if (!e[id].length) delete e[id]; } };
 
   function unitRow(e, remove, extra = 0) {
@@ -70,7 +86,7 @@
     return el('div', { className: 'unit' }, el('span', { textContent: u.n[li()] }), el('span', { className: 'pts', textContent: R.cost(f, e) + extra }), del, el('small', { textContent: info }), u.r && el('label', { className: 'check' }, x2, t.reinforce));
   }
   function regCard(r, i) {
-    const f = faction(), l = list(), t = ui(), hero = f.units[r.hero], ids = f.units.map((_, j) => j).filter(j => R.canJoin(f, l, i, j));
+    const f = faction(), l = list(), t = ui(), hero = f.units[r.hero], fit = f.units.map((_, j) => j).filter(j => R.canJoin(f, l, i, j)), ids = mine(fit);
     const full = R.counted(f, r) >= R.capacity(l, i), keys = [r.k, ...r.units.map(e => e.k)];
     const sum = hero.p + r.units.reduce((n, e) => n + R.cost(f, e), 0) + R.enhancements(f, l).filter(o => keys.includes(o.entry.key)).reduce((n, o) => n + o.x.p, 0);
     const gen = on(el('input', { type: 'radio', name: 'general', checked: i === l.general }), 'change', change(() => { l.general = i; }));
@@ -78,13 +94,13 @@
     return el('section', { className: 'reg' }, el('h2', {}, el('span', { textContent: `${t.regiment} ${i + 1}` }), el('span', { textContent: `${sum} ${t.pts}` })),
       unitRow({ u: r.hero }, drop), el('label', { className: 'check' }, gen, t.makeGeneral), hero.o[li()] && el('p', { textContent: t.can + hero.o[li()] }),
       ...r.units.map((e, j) => unitRow(e, () => { forget(e.k); r.units.splice(j, 1); })),
-      adder(ids.length ? `${t.addUnit} (${R.counted(f, r)}/${R.capacity(l, i)})` : full ? t.full : t.noUnits, ids, v => r.units.push(entry(v))));
+      adder(ids.length ? `${t.addUnit} (${R.counted(f, r)}/${R.capacity(l, i)})` : full ? t.full : label(t.noUnits, fit, ids), ids, v => r.units.push(entry(v))));
   }
   function renderRegs() {
     const f = faction(), l = list(), t = ui(), all = f.units.map((_, i) => i);
-    const cards = l.regs.map(regCard);
-    if (l.regs.length < R.MAX_REGS) cards.push(el('section', { className: 'reg' }, el('h2', { textContent: t.addReg }), adder(t.chooseHero, all.filter(i => R.canLead(f, l, i)), v => { const e = entry(v); l.regs.push({ k: e.k, id: e.id, hero: v, units: [] }); })));
-    cards.push(el('section', { className: 'reg' }, el('h2', { textContent: t.aux }), el('p', { textContent: t.auxHelp }), ...l.aux.map((e, i) => unitRow(e, () => { forget(e.k); l.aux.splice(i, 1); }, R.surcharge(i))), adder(t.addAux, all.filter(i => R.canAux(f, l, i)), v => l.aux.push(entry(v)))));
+    const cards = l.regs.map(regCard), lead = all.filter(i => R.canLead(f, l, i)), aux = all.filter(i => R.canAux(f, l, i)), myLead = mine(lead), myAux = mine(aux);
+    if (l.regs.length < R.MAX_REGS) cards.push(el('section', { className: 'reg' }, el('h2', { textContent: t.addReg }), adder(label(t.chooseHero, lead, myLead), myLead, v => { const e = entry(v); l.regs.push({ k: e.k, id: e.id, hero: v, units: [] }); })));
+    cards.push(el('section', { className: 'reg' }, el('h2', { textContent: t.aux }), el('p', { textContent: t.auxHelp }), ...l.aux.map((e, i) => unitRow(e, () => { forget(e.k); l.aux.splice(i, 1); }, R.surcharge(i))), adder(label(t.addAux, aux, myAux), myAux, v => l.aux.push(entry(v)))));
     $('mRegs').replaceChildren(...cards);
   }
   function renderSetup() {
@@ -109,11 +125,11 @@
     });
     const cards = on(el('input', { type: 'checkbox', checked: st.cards && !!f.cards, disabled: !f.cards }), 'change', change(() => { st.cards = cards.checked; }));
     const reset = on(el('button', { type: 'button', textContent: t.reset }), 'click', change(() => { l.colors = palette(f); }));
-    const clear = on(el('button', { type: 'button', textContent: t.clear }), 'click', () => { if (confirm(t.sure)) { delete st.lists[st.faction]; render(); } });
-    const facs = [...D.factions].sort((a, b) => a.n[n].localeCompare(b.n[n], lang()));
+    const clear = on(el('button', { type: 'button', textContent: t.clear }), 'click', () => { if (confirm(t.sure)) { Object.assign(l, EMPTY()); render(); } });
+    const back = on(el('button', { type: 'button', textContent: `← ${t.home}` }), 'click', goHome);
     const colors = el('div', { id: 'mColors', className: 'row' }, ...l.colors.map((c, i) => { const inp = on(el('input', { type: 'color', value: c }), 'input', () => { l.colors[i] = inp.value; renderOutput(); }); return el('label', {}, t.palette[i], ' ', inp); }));
     const set = (legend, ...kids) => el('fieldset', {}, el('legend', { textContent: legend }), ...kids);
-    $('mSetup').replaceChildren(field(t.faction, select(facs.map(x => option(x.id, x.n[n])), st.faction, change(v => { st.faction = v; }))), field(t.limit, limit), el('datalist', { id: 'mLimits' }, option(1000, ''), option(2000, '')), field(t.name, name),
+    $('mSetup').replaceChildren(back, el('div', { className: 'field' }, el('span', { textContent: t.faction }), f.n[n]), field(t.name, name), field(t.limit, limit),
       set(t.options, ...picks), set(t.enh, ...enh), set(t.content, el('label', { className: 'check' }, cards, t.cards), !f.cards && el('small', { textContent: t.noCards })),
       set(t.colors, colors, el('div', { className: 'row' }, reset, clear)), el('small', { textContent: t.src(D.date) }));
   }
@@ -127,27 +143,63 @@
     document.head.append(on(el('script', { src: `data/cards/${f.id}.js` }), 'load', renderOutput));
   }
   function renderOutput() {
+    if ($('matched').hidden) return;  // las fichas pueden llegar después de salir del ejército
     const f = faction(), l = list(), t = ui(), pts = R.total(f, D.lores, l), is = issues(), title = l.name.trim() || f.n[li()];
     loadCards(f); SHApp.theme(l.colors[0]);
     const cards = st.cards && f.cards && window.SH_CARDS && SH_CARDS[f.id];
     pages = SHMatchedSheet.build({ faction: f, lores: D.lores, list: l, cards, lang: lang(), colors: l.colors, name: l.name.trim(), date: D.date, issues: is.filter(i => i.level === 'error').map(i => i.text) });
     const btn = on(el('button', { type: 'button', textContent: t.download }), 'click', () => S.toPDF(pages, title).save(title.replace(/[\\/:*?"<>|]+/g, '').trim() + '.pdf'));
-    $('mBar').replaceChildren(el('strong', { className: pts > l.limit ? 'over' : '', textContent: `${pts} / ${l.limit} ${t.pts}` }), btn);
+    const owned = on(el('input', { type: 'checkbox', checked: st.owned }), 'change', change(() => { st.owned = owned.checked; }));
+    $('mBar').replaceChildren(el('strong', { className: pts > l.limit ? 'over' : '', textContent: `${pts} / ${l.limit} ${t.pts}` }), el('label', { className: 'check' }, owned, t.owned), btn);
     btn.disabled = !l.regs.length && !l.aux.length;
     $('mIssues').replaceChildren(el('ul', {}, ...is.map(i => el('li', { className: i.level, textContent: i.text }))));
     $('mPages').replaceChildren(...(btn.disabled ? [] : pages.map((p, i) => el('div', { innerHTML: S.toSVG(p, `${title} ${i + 1}`) }))));
     save();
   }
   function render() { renderSetup(); renderRegs(); renderOutput(); }
+  const goHome = () => { open = null; show(); scrollTo(0, 0); };
+  const enter = id => { open = id; show(); scrollTo(0, 0); };
+  /** Portada: los ejércitos guardados y el formulario para crear otro. */
+  function renderHome() {
+    const t = ui(), n = li(), facs = [...D.factions].sort((a, b) => a.n[n].localeCompare(b.n[n], lang()));
+    const name = el('input', { type: 'text', maxLength: 60 }), limit = el('input', { type: 'number', min: 100, step: 50, value: 2000 });
+    limit.setAttribute('list', 'mLimits');
+    const fac = select(facs.map(x => option(x.id, x.n[n])), st.faction, v => { st.faction = v; save(); });
+    $('mNew').onsubmit = e => {
+      e.preventDefault();
+      const l = { id: `a${st.next++}`, faction: fac.value, name: name.value.trim(), limit: Math.max(100, +limit.value || 2000), ...EMPTY(), colors: palette(byId[fac.value]), v: D.date };
+      st.armies.unshift(l); enter(l.id);
+    };
+    $('mNew').replaceChildren(el('fieldset', {}, el('legend', { textContent: t.newArmy }), field(t.faction, fac), field(t.name, name), field(t.limit, limit), el('button', { type: 'submit', className: 'primary', textContent: t.create })));
+    const cards = armies().map(a => {
+      const l = list(a), f = byId[l.faction], title = l.name.trim() || f.n[n], pts = R.total(f, D.lores, l), bad = R.check(f, D.lores, l).filter(o => o.level === 'error').length;
+      const go = on(el('button', { type: 'button', className: 'primary', textContent: t.open }), 'click', () => enter(l.id));
+      const del = on(el('button', { type: 'button', textContent: t.del }), 'click', () => { if (confirm(t.sureDel(title))) { st.armies = st.armies.filter(x => x.id !== l.id); save(); renderHome(); } });
+      go.setAttribute('aria-label', `${t.open}: ${title}`); del.setAttribute('aria-label', `${t.del}: ${title}`);
+      const card = el('section', { className: 'reg army' }, el('h2', {}, el('span', { textContent: title }), el('span', { textContent: `${pts} / ${l.limit} ${t.pts}` })),
+        el('p', { textContent: f.n[n] }), el('p', { textContent: [t.summary(l.regs.length, R.entries(l).length), bad && t.errors(bad)].filter(Boolean).join(' · ') }), el('div', { className: 'row' }, go, del));
+      card.style.borderLeftColor = l.colors[0];
+      return card;
+    });
+    $('mArmies').replaceChildren(...(cards.length ? cards : [el('section', { className: 'reg' }, el('p', { textContent: t.noArmies }))]));
+  }
   function show() {
+    if (open && !army()) open = null;
     const m = st.mode === 'matched', inv = st.mode === 'inventory';
-    $('spearhead').hidden = m || inv; $('matched').hidden = !m; $('inventory').hidden = !inv;
+    $('spearhead').hidden = m || inv; $('matched').hidden = !m || !open; $('mHome').hidden = !m || !!open; $('inventory').hidden = !inv;
     document.querySelectorAll('[data-mode]').forEach(b => { b.setAttribute('aria-pressed', b.dataset.mode === st.mode); if (b.dataset.mode === 'matched') b.textContent = ui().tab; if (b.dataset.mode === 'inventory') b.textContent = SHInventory.tab(); });
     if (inv) SHInventory.show();
-    if (m) { document.querySelector('h1').textContent = document.title = ui().mApp; render(); }
+    if (m) { document.querySelector('h1').textContent = document.title = ui().mApp; if (open) render(); else { SHApp.theme('#1b3f6b'); renderHome(); save(); } }
   }
   $('mSetup').addEventListener('submit', e => e.preventDefault());
-  document.querySelectorAll('[data-mode]').forEach(b => b.addEventListener('click', () => { st.mode = b.dataset.mode; save(); if (st.mode === 'spearhead') { show(); SHApp.redraw(); } else show(); }));
+  document.querySelectorAll('[data-mode]').forEach(b => b.addEventListener('click', () => { st.mode = b.dataset.mode; open = null; save(); if (st.mode === 'spearhead') { show(); SHApp.redraw(); } else show(); }));
   document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', show));
+  // Otra pestaña ha cambiado los ejércitos: se recargan para no pisarlos. Sin guardar, para que no se respondan entre ellas.
+  window.addEventListener('storage', e => {
+    if (e.key !== KEY || !e.newValue) return;
+    const { mode } = st;
+    load(); st.mode = mode;
+    if (mode === 'matched') { quiet = true; try { show(); } finally { quiet = false; } }
+  });
   SHApp.ready.then(show);
 })();

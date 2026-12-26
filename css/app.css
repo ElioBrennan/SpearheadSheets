@@ -37,13 +37,17 @@ legend { padding: 0 8px 0 0; }
 #mBar { position: sticky; top: 0; z-index: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 10px 14px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; }
 #mBar strong { font: 24px sh-bold, sans-serif; }
 #mBar .over { color: #a11f24; }
-#mBar button { margin-left: auto; background: var(--p); color: var(--on); border-color: var(--p); font-family: sh-bold, sans-serif; }
-#mBar button:hover { filter: brightness(1.12); }
+#mBar button { margin-left: auto; }
+#mBar button, .primary { background: var(--p); color: var(--on); border-color: var(--p); font-family: sh-bold, sans-serif; }
+#mBar button:hover, .primary:hover { filter: brightness(1.12); }
 #mIssues ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; }
 #mIssues li { padding: 5px 10px; border-left: 4px solid #5b6067; background: var(--card); }
 #mIssues li.error { border-color: #a11f24; color: #8c1a1f; }
-#mRegs { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 400px), 1fr)); align-items: start; }
+#mRegs, #mArmies { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 400px), 1fr)); align-items: start; }
 .reg { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; display: grid; gap: 8px; min-width: 0; }
+.army { border-left-width: 6px; }
+.army h2 span { min-width: 0; overflow-wrap: anywhere; }
+.army h2 span:last-child { flex: none; }
 .reg h2 { margin: 0; font: 20px sh-title, serif; display: flex; justify-content: space-between; gap: 10px; }
 .reg p { margin: 0; color: var(--mut); font-size: 15px; }
 .unit { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 2px 10px; align-items: center; border-top: 1px solid var(--line); padding-top: 7px; }
@@ -53,6 +57,7 @@ legend { padding: 0 8px 0 0; }
 #mPages { display: grid; gap: 20px; }
 @media (max-width: 820px) {
   main { grid-template-columns: minmax(0, 1fr); padding: 14px; }
+  #mNew { order: 1; }
 }
 #iSetup, #iFilters, #iWork, #iList { display: grid; gap: 14px; min-width: 0; }
 #iFilters { gap: 8px; }
