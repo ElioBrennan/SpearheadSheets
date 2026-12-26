@@ -13,6 +13,7 @@
   <nav class="modes" aria-label="Modo de juego / Game mode">
     <button type="button" data-mode="spearhead">Spearhead</button>
     <button type="button" data-mode="matched"></button>
+    <button type="button" data-mode="inventory"></button>
   </nav>
   <div class="lang" role="group" aria-label="Idioma / Language">
     <button type="button" data-lang="es" lang="es">Español</button>
@@ -69,6 +70,15 @@
   </div>
 </main>
 
+<main id="inventory" hidden>
+  <form id="iSetup" autocomplete="off"></form>
+  <div id="iWork">
+    <div id="iBar"></div>
+    <p id="iStatus" role="status"></p>
+    <div id="iList"></div>
+  </div>
+</main>
+
 <script src="vendor/jspdf.umd.min.js"></script>
 <script src="vendor/fonts.js"></script>
 <script src="data/generated.js"></script>
@@ -78,6 +88,7 @@
 <script src="data/matched.js"></script>
 <script src="js/roster.js"></script>
 <script src="js/matched-sheet.js"></script>
+<script src="js/inventory.js"></script>
 <script src="js/matched.js"></script>
 </body>
 </html>
