@@ -11,7 +11,7 @@ button:hover { border-color: var(--mut); }
 header button { background: transparent; color: var(--on); border-color: transparent; }
 header button:hover { border-color: currentColor; }
 header button[aria-pressed=true] { background: var(--on); color: var(--p); }
-header .modes { display: flex; gap: 4px; }
+header .modes { display: flex; flex-wrap: wrap; gap: 4px; }
 .lang { display: flex; gap: 4px; margin-left: auto; }
 main { display: grid; grid-template-columns: 320px minmax(0, 1fr); gap: 20px; padding: 20px; align-items: start; }
 #controls, #mSetup { display: grid; gap: 14px; }
@@ -59,24 +59,27 @@ legend { padding: 0 8px 0 0; }
   main { grid-template-columns: minmax(0, 1fr); padding: 14px; }
   #mNew { order: 1; }
 }
-#iSetup, #iFilters, #iWork, #iList { display: grid; gap: 14px; min-width: 0; }
+#iSetup, #iFilters, #iWork, #iList, #cSetup, #cWork, #cList { display: grid; gap: 14px; min-width: 0; }
 #iFilters { gap: 8px; }
 #iHits { display: grid; gap: 4px; max-height: 340px; overflow-y: auto; padding: 3px; }
 #iHits button { display: grid; grid-template-columns: minmax(0, 1fr) auto; text-align: left; line-height: 1.2; }
-#iHits small, #iSetup fieldset > small { grid-column: 1 / -1; color: var(--mut); font-size: 15px; }
-#iStatus { margin: 0; }
-#iStatus:empty { display: none; }
-#iBar { display: grid; gap: 8px; padding: 12px 14px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; }
-#iBar strong { font: 24px sh-bold, sans-serif; }
+#iHits small, #iSetup fieldset > small, #cSetup fieldset > small { grid-column: 1 / -1; color: var(--mut); font-size: 15px; }
+#iStatus, #cStatus { margin: 0; }
+#iStatus:empty, #cStatus:empty { display: none; }
+#iBar, #cBar { display: grid; gap: 8px; padding: 12px 14px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; }
+#iBar strong, #cBar strong { font: 24px sh-bold, sans-serif; }
 .iTotals { display: flex; flex-wrap: wrap; gap: 4px 20px; }
 .iTotals i { display: inline-block; width: 12px; height: 12px; margin-right: 6px; border-radius: 2px; }
 .iBar { display: flex; height: 10px; border-radius: 5px; overflow: hidden; background: var(--line); }
 .iBar span { flex: 0 1 0; }
-#inventory .wish { background: #5b6067; }
-#inventory .build { background: #a1322a; }
-#inventory .paint { background: #8f5600; }
-#inventory .done { background: #2b7235; }
+:is(#inventory, #collection) .wish { background: #5b6067; }
+:is(#inventory, #collection) .build { background: #a1322a; }
+:is(#inventory, #collection) .paint { background: #8f5600; }
+:is(#inventory, #collection) .done { background: #2b7235; }
 .iRow { display: grid; grid-template-columns: minmax(0, 1fr) repeat(4, 104px) 72px; gap: 6px; align-items: center; border-top: 1px solid var(--line); padding-top: 7px; }
+.cRow { grid-template-columns: minmax(0, 1fr) repeat(3, 118px); }
+#cList h2 button { flex: none; font: 16px sh-body, sans-serif; padding: 2px 10px; }
+.primary:disabled { opacity: .5; cursor: default; }
 .iName span, .iName small { display: block; overflow-wrap: anywhere; }
 .iName span { font-family: sh-semi, sans-serif; }
 .iName small { color: var(--mut); font-size: 15px; }
@@ -94,6 +97,8 @@ legend { padding: 0 8px 0 0; }
   .iRow { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .iName { grid-column: 1 / 4; }
   .iRow > button { grid-area: 1 / 4; }
+  .cRow { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .cRow .iName { grid-column: 1 / -1; }
 }
 @media (max-width: 480px) {
   .iCell { padding: 3px 5px; }

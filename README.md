@@ -4,7 +4,7 @@ Genera un PDF A4 de una sola página con todo lo que hace falta para jugar un ej
 
 Incluye también un modo de juego equilibrado: guardas en tu navegador tantos ejércitos como quieras, formas regimientos con las reglas de composición de ejército, la página suma los puntos y avisa de lo que no cumple, y el PDF lleva la lista más una ficha por cada unidad distinta. Puedes limitar los desplegables a las unidades de tu inventario. Están las 25 facciones con sus fichas, salvo tres unidades que Wahapedia no tiene (Azote de Aqshy Embelesadora Infernal, Rey Tumulario en Montura Esquelética y Mandamaloz Matamoztruz). No incluye Ejércitos ni Regimientos de Renombre, Leyendas, ni las fichas de manifestaciones y terreno.
 
-Y un inventario personal: apunta qué unidades tienes en la wishlist, por montar, por pintar o pintadas, y la página suma por facción los puntos de las que tienes. Se guarda solo en tu navegador, con copia de seguridad para exportar e importar.
+Y un inventario personal: apunta qué unidades tienes en la wishlist, por montar, por pintar o pintadas, y la página suma por facción los puntos de las que tienes. En «Mis Spearheads» añades las cajas que tienes, repetidas si hace falta, y ves qué porcentaje de sus unidades está pintado, por caja y en total; va aparte del inventario de unidades. Todo se guarda solo en tu navegador, con una copia de seguridad común para exportar e importar.
 
 ## Uso
 
@@ -18,7 +18,8 @@ La franja de color de cada habilidad indica cuándo se usa: dorado, héroe; gris
 - `js/app.js`: interfaz.
 - `js/roster.js`: reglas del juego equilibrado (qué cabe en cada regimiento, puntos y avisos), sin interfaz.
 - `js/matched.js` y `js/matched-sheet.js`: interfaz y maquetación del juego equilibrado.
-- `js/inventory.js`: inventario personal.
+- `js/inventory.js`: inventario personal y copia de seguridad.
+- `js/spearheads.js`: Spearheads en propiedad y su progreso de pintura.
 - `data/matched.js`: unidades, puntos y opciones de regimiento. Generado, no editar.
 - `data/cards/`: fichas de cada facción, que se cargan al elegirla. Generado, no editar.
 - `data/generated.js`: ejércitos en los dos idiomas. Generado, no editar.

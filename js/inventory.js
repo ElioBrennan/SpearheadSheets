@@ -4,13 +4,13 @@ window.SHInventory = (() => {
   const D = SH_MATCHED, $ = id => document.getElementById(id), KEY = 'sh-inventory', STATES = ['wish', 'build', 'paint', 'done'], MAX_HITS = 12;
   const UI = {
     es: { title: 'Inventario', add: 'Añadir unidades', search: 'Buscar unidad', faction: 'Facción', all: 'Todas', others: 'Otros', addAs: 'Añadir como', custom: s => `Añadir «${s}» como entrada propia`, noHits: 'Ninguna unidad coincide.', more: n => `Hay ${n} más: escribe algo más del nombre.`,
-      states: ['Wishlist', 'Por montar', 'Por pintar', 'Pintada'], filter: 'Filtrar el inventario', state: 'Estado', anyState: 'Todos', text: 'Nombre o nota', backup: 'Copia de seguridad', backupHelp: 'El inventario se guarda solo en este navegador. Exporta una copia para no perderlo o para llevarlo a otro dispositivo.',
-      export: 'Exportar', import: 'Importar', sureImport: (a, b) => `La copia tiene ${a} entradas y sustituirá a las ${b} actuales. ¿Continuar?`, badFile: 'El archivo no es una copia válida del inventario.', imported: n => `Copia importada: ${n} entradas.`, saveError: 'El navegador no ha podido guardar los cambios. Exporta una copia antes de cerrar.',
+      states: ['Wishlist', 'Por montar', 'Por pintar', 'Pintada'], filter: 'Filtrar el inventario', state: 'Estado', anyState: 'Todos', text: 'Nombre o nota', backup: 'Copia de seguridad', backupHelp: 'El inventario y tus Spearheads se guardan solo en este navegador. Exporta una copia de ambos para no perderlos o para llevarlos a otro dispositivo.',
+      export: 'Exportar', import: 'Importar', sureImport: (a, b, c, d) => `La copia sustituirá a lo que tienes ahora.\n\nUnidades del inventario: ${a} en la copia, ${b} ahora.\n${c === null ? 'Spearheads: la copia no los incluye y no cambian.' : `Spearheads: ${c} en la copia, ${d} ahora.`}\n\n¿Continuar?`, badFile: 'El archivo no es una copia válida del inventario.', imported: 'Copia importada.', saveError: 'El navegador no ha podido guardar los cambios. Exporta una copia antes de cerrar.',
       added: (n, s, q) => `${n}: ${q} en «${s}».`, owned: n => (n === 1 ? '1 unidad en propiedad' : `${n} unidades en propiedad`), pct: p => `${p} % pintado`, pts: n => `${n} pts`, ptsDone: (n, d) => `${n} pts (${d} pintados)`, unit: 'Unidad', edit: 'Editar', close: 'Cerrar', note: 'Nota', remove: 'Quitar del inventario', sureRemove: n => `¿Quitar ${n} del inventario?`,
       less: 'Restar una', plus: 'Sumar una', move: (a, b) => `Pasar una de «${a}» a «${b}»`, empty: 'Aún no hay nada en el inventario. Busca una unidad para añadirla.', noMatch: 'Nada coincide con los filtros.', clear: 'Quitar filtros' },
     en: { title: 'Inventory', add: 'Add units', search: 'Search unit', faction: 'Faction', all: 'All', others: 'Other', addAs: 'Add as', custom: s => `Add “${s}” as a custom entry`, noHits: 'No unit matches.', more: n => `${n} more: type more of the name.`,
-      states: ['Wishlist', 'To build', 'To paint', 'Painted'], filter: 'Filter the inventory', state: 'State', anyState: 'All', text: 'Name or note', backup: 'Backup', backupHelp: 'The inventory is stored only in this browser. Export a copy to keep it safe or move it to another device.',
-      export: 'Export', import: 'Import', sureImport: (a, b) => `The copy has ${a} entries and will replace the current ${b}. Continue?`, badFile: 'The file is not a valid inventory copy.', imported: n => `Copy imported: ${n} entries.`, saveError: 'The browser could not save the changes. Export a copy before closing.',
+      states: ['Wishlist', 'To build', 'To paint', 'Painted'], filter: 'Filter the inventory', state: 'State', anyState: 'All', text: 'Name or note', backup: 'Backup', backupHelp: 'The inventory and your Spearheads are stored only in this browser. Export a copy of both to keep them safe or move them to another device.',
+      export: 'Export', import: 'Import', sureImport: (a, b, c, d) => `The copy will replace what you have now.\n\nInventory units: ${a} in the copy, ${b} now.\n${c === null ? 'Spearheads: not in the copy, so they stay the same.' : `Spearheads: ${c} in the copy, ${d} now.`}\n\nContinue?`, badFile: 'The file is not a valid inventory copy.', imported: 'Copy imported.', saveError: 'The browser could not save the changes. Export a copy before closing.',
       added: (n, s, q) => `${n}: ${q} in “${s}”.`, owned: n => (n === 1 ? '1 unit owned' : `${n} units owned`), pct: p => `${p}% painted`, pts: n => `${n} pts`, ptsDone: (n, d) => `${n} pts (${d} painted)`, unit: 'Unit', edit: 'Edit', close: 'Close', note: 'Note', remove: 'Remove from inventory', sureRemove: n => `Remove ${n} from the inventory?`,
       less: 'Subtract one', plus: 'Add one', move: (a, b) => `Move one from “${a}” to “${b}”`, empty: 'The inventory is empty. Search for a unit to add it.', noMatch: 'Nothing matches the filters.', clear: 'Clear filters' },
   };
@@ -36,7 +36,8 @@ window.SHInventory = (() => {
   let items = load(), open = null;
   const add = { text: '', faction: '', state: 1 }, filter = { text: '', faction: '', state: '' };
   const ui = () => UI[SHApp.lang()], li = () => (SHApp.lang() === 'es' ? 1 : 0);
-  const say = text => { $('iStatus').textContent = text; };
+  /** Mensaje de estado, en esta página y en la de Spearheads. */
+  const say = text => { for (const id of ['iStatus', 'cStatus']) $(id).textContent = text; };
   function save() { try { localStorage.setItem(KEY, JSON.stringify({ items })); return true; } catch { say(ui().saveError); return false; } }
 
   const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids.filter(k => k !== null && k !== undefined && k !== false)); return e; };
@@ -91,34 +92,42 @@ window.SHInventory = (() => {
       field(t.state, select([option('', t.anyState), ...t.states.map((s, i) => option(i, s))], filter.state, v => { filter.state = v; renderList(); })),
       (() => { const i = el('input', { type: 'text', value: filter.text }); return field(t.text, on(i, 'input', () => { filter.text = i.value; renderList(); })); })());
   }
+  const set = (legend, ...kids) => el('fieldset', {}, el('legend', { textContent: legend }), ...kids);
+  /** Copia de seguridad común del inventario y los Spearheads. */
+  function backupSet() {
+    const t = ui(), file = el('input', { type: 'file', accept: '.json,application/json', hidden: true });
+    on(file, 'change', () => { if (file.files[0]) restore(file.files[0]); file.value = ''; });
+    return set(t.backup, el('small', { textContent: t.backupHelp }), el('div', { className: 'row' }, button('export', t.export, t.export, backup), button('import', t.import, t.import, () => file.click()), file));
+  }
   function renderSetup() {
-    const t = ui(), set = (legend, ...kids) => el('fieldset', {}, el('legend', { textContent: legend }), ...kids);
+    const t = ui();
     const search = el('input', { type: 'text', value: add.text, maxLength: 80 });
     on(search, 'input', () => { add.text = search.value; renderHits(); });
     const facsSorted = Object.keys(facs).sort((a, b) => byName(facName(a), facName(b)));
-    const file = el('input', { type: 'file', accept: '.json,application/json', hidden: true });
-    on(file, 'change', () => { if (file.files[0]) restore(file.files[0]); file.value = ''; });
     $('iSetup').replaceChildren(
       set(t.add, field(t.search, search), field(t.faction, select([option('', t.all), ...facsSorted.map(f => option(f, facName(f)))], add.faction, v => { add.faction = v; renderHits(); })),
         field(t.addAs, select(t.states.map((s, i) => option(i, s)), add.state, v => { add.state = +v; })), el('div', { id: 'iHits' })),
       set(t.filter, el('div', { id: 'iFilters' })),
-      set(t.backup, el('small', { textContent: t.backupHelp }), el('div', { className: 'row' }, button('export', t.export, t.export, backup), button('import', t.import, t.import, () => file.click()), file)));
+      backupSet());
     renderFilters(); renderHits();
   }
   function backup() {
-    const url = URL.createObjectURL(new Blob([JSON.stringify({ items }, null, 1)], { type: 'application/json' })), now = new Date();
+    const url = URL.createObjectURL(new Blob([JSON.stringify({ items, spearheads: SHSpearheads.data() }, null, 1)], { type: 'application/json' })), now = new Date();
     const date = [now.getFullYear(), now.getMonth() + 1, now.getDate()].map(x => String(x).padStart(2, '0')).join('-');
     el('a', { href: url, download: `inventario-${date}.json` }).click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
   async function restore(file) {
-    let data = null;
-    try { data = clean(JSON.parse(await file.text())); } catch { /* no es JSON */ }
+    let data = null, heads = null;
+    // Las copias antiguas no llevan Spearheads: entonces se dejan como están.
+    try { const json = JSON.parse(await file.text()); data = clean(json); heads = data && SHSpearheads.clean(json.spearheads); } catch { /* no es JSON */ }
     if (!data) return say(ui().badFile);
-    if (items.length && !confirm(ui().sureImport(data.length, items.length))) return;
+    const now = SHSpearheads.data().length;
+    if ((items.length || now) && !confirm(ui().sureImport(data.length, items.length, heads && heads.length, now))) return;
     items = data; open = null;
-    if (save()) say(ui().imported(items.length));
-    renderFilters(); renderHits(); renderList();
+    const ok = save(), okHeads = !heads || SHSpearheads.replace(heads);
+    if (ok && okHeads) say(ui().imported);
+    refresh();
   }
 
   const bar = q => el('div', { className: 'iBar', ariaHidden: 'true' }, ...q.map((n, i) => { const s = el('span', { className: STATES[i] }); s.style.flexGrow = n; return n ? s : null; }));
@@ -165,11 +174,14 @@ window.SHInventory = (() => {
     }) : [none]));
     refocus($('iList'), focus);
   }
+  const refresh = () => { if (!$('inventory').hidden) { renderFilters(); renderHits(); renderList(); } };
   $('iSetup').addEventListener('submit', e => e.preventDefault());
   // Otra pestaña ha cambiado el inventario: se recarga para no pisarlo.
-  window.addEventListener('storage', e => { if (e.key === KEY || e.key === null) { items = load(); if (!$('inventory').hidden) { renderFilters(); renderHits(); renderList(); } } });
+  window.addEventListener('storage', e => { if (e.key === KEY || e.key === null) { items = load(); refresh(); } });
   return {
     tab: () => ui().title,
+    /** Piezas de interfaz que comparte js/spearheads.js. */
+    kit: { el, on, option, field, select, button, bar, backupSet, say, saveError: () => say(ui().saveError) },
     /** Cuántas hay en propiedad de una unidad, sin contar la wishlist. */
     owned: id => { const e = items.find(x => x.id === id); return e ? owned(e.q) : 0; },
     show() { document.querySelector('h1').textContent = document.title = ui().title; SHApp.theme('#1b3f6b'); say(''); renderSetup(); renderList(); },

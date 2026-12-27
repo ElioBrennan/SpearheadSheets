@@ -185,10 +185,11 @@
   }
   function show() {
     if (open && !army()) open = null;
-    const m = st.mode === 'matched', inv = st.mode === 'inventory';
-    $('spearhead').hidden = m || inv; $('matched').hidden = !m || !open; $('mHome').hidden = !m || !!open; $('inventory').hidden = !inv;
-    document.querySelectorAll('[data-mode]').forEach(b => { b.setAttribute('aria-pressed', b.dataset.mode === st.mode); if (b.dataset.mode === 'matched') b.textContent = ui().tab; if (b.dataset.mode === 'inventory') b.textContent = SHInventory.tab(); });
+    const m = st.mode === 'matched', inv = st.mode === 'inventory', col = st.mode === 'spearheads';
+    $('spearhead').hidden = m || inv || col; $('matched').hidden = !m || !open; $('mHome').hidden = !m || !!open; $('inventory').hidden = !inv; $('collection').hidden = !col;
+    document.querySelectorAll('[data-mode]').forEach(b => { b.setAttribute('aria-pressed', b.dataset.mode === st.mode); if (b.dataset.mode === 'matched') b.textContent = ui().tab; if (b.dataset.mode === 'inventory') b.textContent = SHInventory.tab(); if (b.dataset.mode === 'spearheads') b.textContent = SHSpearheads.tab(); });
     if (inv) SHInventory.show();
+    if (col) SHSpearheads.show();
     if (m) { document.querySelector('h1').textContent = document.title = ui().mApp; if (open) render(); else { SHApp.theme('#1b3f6b'); renderHome(); save(); } }
   }
   $('mSetup').addEventListener('submit', e => e.preventDefault());
