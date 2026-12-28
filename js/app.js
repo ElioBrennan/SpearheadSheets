@@ -1,13 +1,13 @@
 (() => {
   const S = SHSheet, $ = id => document.getElementById(id), KEY = 'sh-sheets';
   const UI = {
-    es: { app: 'Hojas de ejército para Spearhead', army: 'Ejército', name: 'Nombre de tu ejército', download: 'Descargar PDF',
+    es: { app: 'Hojas de ejército para Spearhead', army: 'Ejército', name: 'Nombre de tu ejército', download: 'Descargar PDF', many: 'Exportar varias hojas…', error: 'No se ha podido crear el PDF: ',
       choices: 'Elección para la partida', regiment: 'Habilidad de regimiento', enh: 'Mejora', allPick: 'Mostrar todas',
       colors: 'Colores', reset: 'Colores de la facción', white: 'Papel blanco', borrow: 'Usar los colores de otra facción', choose: 'Elegir…', content: 'Contenido',
       showRules: 'Rasgos, regimiento y mejoras', showUnits: 'Habilidades de unidad', showGlossary: 'Glosario de habilidades de arma', showReminder: 'Recordatorio de partida',
       units: 'Unidades', palette: ['Principal', 'Acento', 'Papel', 'Texto'],
       saved: f => `Descargado: ${f}`, tight: 'El texto queda pequeño. Oculta contenido o unidades para agrandarlo.', nofit: 'No cabe en una página. Oculta contenido o algunas unidades.', none: 'Marca al menos una unidad.' },
-    en: { app: 'Spearhead army sheets', army: 'Army', name: 'Your army’s name', download: 'Download PDF',
+    en: { app: 'Spearhead army sheets', army: 'Army', name: 'Your army’s name', download: 'Download PDF', many: 'Export several sheets…', error: 'The PDF could not be created: ',
       choices: 'Choices for the battle', regiment: 'Regiment ability', enh: 'Enhancement', allPick: 'Show all',
       colors: 'Colours', reset: 'Faction colours', white: 'White paper', borrow: 'Use another faction’s colours', choose: 'Choose…', content: 'Content',
       showRules: 'Traits, regiment and enhancements', showUnits: 'Unit abilities', showGlossary: 'Weapon ability glossary', showReminder: 'Game reminder',
@@ -21,11 +21,19 @@
   try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && byId[s.army] && UI[s.lang]) st = { ...st, ...s }; } catch { /* sin almacenamiento */ }
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch { /* sin almacenamiento */ } };
   const palette = id => [...SH_PALETTES[byId[id].en.faction]];
+  const defaults = id => ({ name: '', colors: palette(id), hidden: [], regiment: '', enh: '' });
   const per = () => {
     const p = (st.per[st.army] ||= {});
-    p.name ??= ''; p.colors ??= palette(st.army); p.hidden ??= []; p.regiment ??= ''; p.enh ??= '';
+    for (const [k, v] of Object.entries(defaults(st.army))) p[k] ??= v;
     return p;
   };
+  /** Hoja de un ejército con lo que tenga guardado; null si no cabe en una página o no le quedan unidades. */
+  function sheet(id) {
+    const p = { ...defaults(id), ...st.per[id] };
+    if (p.hidden.length >= byId[id][st.lang].sheets.length) return null;
+    const res = S.build({ ...st, ...p, army: byId[id] });
+    return res.fits ? res : null;
+  }
   const army = () => byId[st.army][st.lang];
   const title = () => per().name.trim() || army().name;
   let result;
@@ -94,6 +102,7 @@
   $('reset').addEventListener('click', () => { per().colors = palette(st.army); renderArmy(); });
   $('white').addEventListener('click', () => { per().colors[2] = '#ffffff'; renderArmy(); });
   $('borrow').addEventListener('change', e => { if (e.target.value) { per().colors = [...SH_PALETTES[e.target.value]]; e.target.value = ''; renderArmy(); } });
+  $('many').addEventListener('click', () => SHExport.open([st.army], true));
   $('controls').addEventListener('submit', e => {
     e.preventDefault(); cancelAnimationFrame(frame); drawSheet();
     if ($('download').disabled) return;
@@ -103,5 +112,5 @@
 
   const fonts = S.FAMS.map(f => new FontFace('sh-' + f, `url(data:font/ttf;base64,${SH_FONTS[f]})`));
   // js/matched.js arranca después y comparte idioma, color y fuentes.
-  window.SHApp = { theme, lang: () => st.lang, redraw: renderText, ready: Promise.all(fonts.map(f => f.load().then(x => document.fonts.add(x)))).catch(() => {}).then(renderText) };
+  window.SHApp = { theme, lang: () => st.lang, sheet, redraw: renderText, ready: Promise.all(fonts.map(f => f.load().then(x => document.fonts.add(x)))).catch(() => {}).then(renderText) };
 })();

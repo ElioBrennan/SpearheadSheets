@@ -104,3 +104,16 @@ legend { padding: 0 8px 0 0; }
   .iCell { padding: 3px 5px; }
   .iCell button { padding: 0 6px; }
 }
+#export { width: min(720px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); padding: 18px 20px; border: 0; border-top: 6px solid var(--p); border-radius: 6px; color: var(--ink); background: var(--card); box-shadow: 0 8px 40px #0006; }
+#export[open] { display: flex; flex-direction: column; gap: 12px; }
+#export::backdrop { background: #000a; }
+#export h2 { margin: 0; font: 24px/1.1 sh-title, serif; }
+#export p { margin: 0; color: var(--mut); }
+#export button:disabled { opacity: .5; cursor: default; }
+.xBody { border: 0; padding: 0; gap: 12px; flex: none; }
+.xList { height: 42vh; min-height: 120px; overflow-y: auto; padding: 10px 12px; border: 1px solid var(--line); border-radius: 4px; }
+.xList > div { columns: 2 240px; column-gap: 24px; }
+.xList fieldset { border: 0; padding: 0 0 12px; gap: 3px; break-inside: avoid; }
+#export .xStatus { color: var(--ink); max-height: 7em; overflow-y: auto; flex: none; }
+.xStatus:empty { display: none; }
+.xEnd { justify-content: flex-end; flex: none; position: sticky; bottom: -18px; margin: 0 -20px -18px; padding: 10px 20px 18px; background: var(--card); }

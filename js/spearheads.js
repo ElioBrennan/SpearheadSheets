@@ -3,10 +3,10 @@
 window.SHSpearheads = (() => {
   const { el, on, option, field, select, button, backupSet, say, bar } = SHInventory.kit, $ = id => document.getElementById(id), KEY = 'sh-spearheads';
   const UI = {
-    es: { title: 'Mis Spearheads', add: 'Añadir un Spearhead', army: 'Ejército', choose: 'Elegir…', addAs: 'Sus unidades están', addBtn: 'Añadir', states: ['Por montar', 'Por pintar', 'Pintadas'], added: n => `Añadido: ${n}.`,
+    es: { title: 'Mis Spearheads', add: 'Añadir un Spearhead', army: 'Ejército', choose: 'Elegir…', addAs: 'Sus unidades están', addBtn: 'Añadir', pdf: 'Exportar sus hojas a PDF…', states: ['Por montar', 'Por pintar', 'Pintadas'], added: n => `Añadido: ${n}.`,
       total: n => (n === 1 ? '1 Spearhead' : `${n} Spearheads`), progress: (d, n) => `${d} de ${n} unidades pintadas · ${Math.floor(d * 100 / n)} %`, models: (s, one) => `${s} ${one ? 'miniatura' : 'miniaturas'}`,
       move: (a, b) => `Pasar una de «${a}» a «${b}»`, remove: 'Quitar', sureRemove: n => `¿Quitar ${n} de tus Spearheads? Se pierde su progreso de pintura.`, empty: 'Aún no has añadido ningún Spearhead. Elige uno de la lista.' },
-    en: { title: 'My Spearheads', add: 'Add a Spearhead', army: 'Army', choose: 'Choose…', addAs: 'Its units are', addBtn: 'Add', states: ['To build', 'To paint', 'Painted'], added: n => `Added: ${n}.`,
+    en: { title: 'My Spearheads', add: 'Add a Spearhead', army: 'Army', choose: 'Choose…', addAs: 'Its units are', addBtn: 'Add', pdf: 'Export their sheets to PDF…', states: ['To build', 'To paint', 'Painted'], added: n => `Added: ${n}.`,
       total: n => (n === 1 ? '1 Spearhead' : `${n} Spearheads`), progress: (d, n) => `${d} of ${n} units painted · ${Math.floor(d * 100 / n)}%`, models: (s, one) => `${s} ${one ? 'model' : 'models'}`,
       move: (a, b) => `Move one from “${a}” to “${b}”`, remove: 'Remove', sureRemove: n => `Remove ${n} from your Spearheads? Its painting progress will be lost.`, empty: 'You have not added any Spearhead yet. Pick one from the list.' },
   };
@@ -48,6 +48,7 @@ window.SHSpearheads = (() => {
     }, { disabled: !add.id, className: 'primary' });
     $('cSetup').replaceChildren(
       el('fieldset', {}, el('legend', { textContent: t.add }), field(t.army, armies), field(t.addAs, select(t.states.map((s, i) => option(i, s)), add.state, v => { add.state = +v; })), btn),
+      button('pdf', t.pdf, t.pdf, () => SHExport.open(items.map(e => e.id)), { disabled: !items.length }),
       backupSet());
   }
 

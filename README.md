@@ -1,6 +1,6 @@
 # Hojas de ejército para Spearhead
 
-Genera un PDF A4 de una sola página con todo lo que hace falta para jugar un ejército de Spearhead (Warhammer Age of Sigmar): unidades y armas, rasgos de batalla, habilidades de regimiento, mejoras, habilidades de unidad y glosario de habilidades de arma. Los 55 ejércitos, en español o en inglés y con colores personalizables.
+Genera un PDF A4 de una sola página con todo lo que hace falta para jugar un ejército de Spearhead (Warhammer Age of Sigmar): unidades y armas, rasgos de batalla, habilidades de regimiento, mejoras, habilidades de unidad y glosario de habilidades de arma. Los 55 ejércitos, en español o en inglés y con colores personalizables. Con «Exportar varias hojas» eliges varios ejércitos y salen todos en un solo PDF, una página por ejército.
 
 Incluye también un modo de juego equilibrado: guardas en tu navegador tantos ejércitos como quieras, formas regimientos con las reglas de composición de ejército, la página suma los puntos y avisa de lo que no cumple, y el PDF lleva la lista más una ficha por cada unidad distinta. Puedes limitar los desplegables a las unidades de tu inventario. Están las 25 facciones con sus fichas, salvo tres unidades que Wahapedia no tiene (Azote de Aqshy Embelesadora Infernal, Rey Tumulario en Montura Esquelética y Mandamaloz Matamoztruz). No incluye Ejércitos ni Regimientos de Renombre, Leyendas, ni las fichas de manifestaciones y terreno.
 
@@ -20,6 +20,7 @@ La franja de color de cada habilidad indica cuándo se usa: dorado, héroe; gris
 - `js/matched.js` y `js/matched-sheet.js`: interfaz y maquetación del juego equilibrado.
 - `js/inventory.js`: inventario personal y copia de seguridad.
 - `js/spearheads.js`: Spearheads en propiedad y su progreso de pintura.
+- `js/export.js`: ventana para exportar varias hojas de Spearhead a un solo PDF.
 - `data/matched.js`: unidades, puntos y opciones de regimiento. Generado, no editar.
 - `data/cards/`: fichas de cada facción, que se cargan al elegirla. Generado, no editar.
 - `data/generated.js`: ejércitos en los dos idiomas. Generado, no editar.

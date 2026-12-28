@@ -27,6 +27,7 @@
     <label class="field"><span data-t="army"></span><select id="army"></select></label>
     <label class="field"><span data-t="name"></span><input id="name" type="text" maxlength="60"></label>
     <button type="submit" id="download" data-t="download"></button>
+    <button type="button" id="many" data-t="many"></button>
     <p id="status" role="status"></p>
 
     <fieldset>
@@ -95,6 +96,8 @@
   </div>
 </main>
 
+<dialog id="export" aria-labelledby="xTitle"></dialog>
+
 <script src="vendor/jspdf.umd.min.js"></script>
 <script src="vendor/fonts.js"></script>
 <script src="data/generated.js"></script>
@@ -106,6 +109,7 @@
 <script src="js/matched-sheet.js"></script>
 <script src="js/inventory.js"></script>
 <script src="js/spearheads.js"></script>
+<script src="js/export.js"></script>
 <script src="js/matched.js"></script>
 </body>
 </html>
