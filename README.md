@@ -1,6 +1,6 @@
 # Hojas de ejército para Spearhead
 
-Genera un PDF A4 de una sola página con todo lo que hace falta para jugar un ejército de Spearhead (Warhammer Age of Sigmar): unidades y armas, rasgos de batalla, habilidades de regimiento, mejoras, habilidades de unidad y glosario de habilidades de arma. Los 43 ejércitos, en español o en inglés y con colores personalizables.
+Genera un PDF A4 de una sola página con todo lo que hace falta para jugar un ejército de Spearhead (Warhammer Age of Sigmar): unidades y armas, rasgos de batalla, habilidades de regimiento, mejoras, habilidades de unidad y glosario de habilidades de arma. Los 55 ejércitos, en español o en inglés y con colores personalizables.
 
 Incluye también un modo de juego equilibrado: guardas en tu navegador tantos ejércitos como quieras, formas regimientos con las reglas de composición de ejército, la página suma los puntos y avisa de lo que no cumple, y el PDF lleva la lista más una ficha por cada unidad distinta. Puedes limitar los desplegables a las unidades de tu inventario. Están las 25 facciones con sus fichas, salvo tres unidades que Wahapedia no tiene (Azote de Aqshy Embelesadora Infernal, Rey Tumulario en Montura Esquelética y Mandamaloz Matamoztruz). No incluye Ejércitos ni Regimientos de Renombre, Leyendas, ni las fichas de manifestaciones y terreno.
 
@@ -31,7 +31,7 @@ Cuando Games Workshop publique ejércitos o erratas (hace falta Python y `pip in
 
     python tools/build.py [carpeta de caché]
 
-Consulta el catálogo de descargas de Warhammer Community, baja los PDF de Spearhead en inglés y en español (cerca de 1 GB la primera vez; se guardan en la carpeta temporal si no se indica otra) y reescribe `data/generated.js`. Al terminar lista con `revisar` las diferencias entre los dos idiomas, y con `aviso` los textos que ha descartado. Una facción nueva necesita además sus colores en `data/glossary.js`.
+Consulta el catálogo de descargas de Warhammer Community, baja los PDF de Spearhead en inglés y en español (cerca de 1 GB la primera vez; se guardan en la carpeta temporal si no se indica otra) y reescribe `data/generated.js`. Al terminar lista con `revisar` las diferencias entre los dos idiomas, y con `aviso` los textos que ha descartado. Un ejército sin PDF en español (hoy, solo Starscale Warhost) usa la traducción no oficial de `tools/spearhead_es/` hasta que se publique. Una facción nueva necesita además sus colores en `data/glossary.js`.
 
 Cada idioma conserva lo que dice su PDF, aunque no coincidan: el Herrero de Batalla de Portahachas Buscasagas tiene 5 ataques en el inglés y 4 en el español.
 

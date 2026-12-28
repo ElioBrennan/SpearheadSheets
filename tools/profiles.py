@@ -8,17 +8,14 @@ from concurrent.futures import ProcessPoolExecutor
 import pymupdf
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from build import API, UA, download
+from build import download, search
 
 HEAD = {'HEROES', 'UNITS', 'TYPE', 'HÉROES', 'UNIDADES', 'TIPO', 'NAME', 'NOMBRE', 'REGIMENT OF RENOWN', 'REGIMIENTO DE RENOMBRE'}
 
 
 def documents():
     """Perfiles generales y los sueltos por facción: [(idioma, título, fichero)]."""
-    body = json.dumps(dict(index='downloads_v2', searchTerm='', gameSystem='warhammer-age-of-sigmar')).encode()
-    req = urllib.request.Request(API, body, {**UA, 'Content-Type': 'application/json'})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        hits = json.load(r)['hits']
+    hits = search('battle profiles', 'perfiles de batalla')
     lang = {'english': 'en', 'spanish': 'es'}
     return [(lang[h['download_languages']], h['id']['title'], h['id']['file'], h['id']['last_updated']) for h in hits
             if h.get('download_languages') in lang and re.match(r'Battle Profiles|Perfiles de batalla', h['id']['title'], re.I)]

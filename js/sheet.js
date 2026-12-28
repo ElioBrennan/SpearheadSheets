@@ -10,6 +10,7 @@ window.SHSheet = (() => {
       general: 'General', traits: 'Rasgos de batalla', regiment: 'Habilidad de regimiento', enh: 'Mejora del general', pick: 'elige 1', units: 'Habilidades de unidad', glossary: 'Habilidades de arma',
       reminder: 'Recordatorio de partida', notes: 'Notas', round: 'Ronda ', gear: 'Equipo', kw: 'Claves', passive: 'Pasiva',
       legend: 'Mov Movimiento   Sal Salud   Slv Salvación   Ctl Control   Sgd Salvaguarda   Alc Alcance   Atq Ataques   Imp Impactar   Her Herir   Per Perforar   Dañ Daño',
+      unofficial: 'Traducción no oficial: no hay PDF en español de este ejército. ',
       foot: 'Hoja de fans no oficial. Datos: PDF oficiales de Warhammer Community. Warhammer Age of Sigmar y Spearhead son marcas de Games Workshop Ltd.' },
     en: { qty: 'Mod.', unit: 'Unit', stats: ['Mv', 'Hth', 'Sv', 'Ctl', 'Wrd'], weapon: 'Weapon', cols: ['Rng', 'Atk', 'Hit', 'Wnd', 'Rnd', 'Dmg'], ability: 'Ability',
       general: 'General', traits: 'Battle Traits', regiment: 'Regiment Ability', enh: 'General’s Enhancement', pick: 'pick 1', units: 'Unit Abilities', glossary: 'Weapon Abilities',
@@ -239,7 +240,8 @@ window.SHSheet = (() => {
       const fh = 9.6;
       rect(0, H - fh, W, fh, primary); rect(0, H - fh, W, 0.8, accent);
       text(t.legend, W / 2, H - 5.2, fit(t.legend, 'semi', 8, IW), 'semi', onPrimary, 'c');
-      text(t.foot, W / 2, H - 2, fit(t.foot, 'body', 6.3, IW), 'body', onPrimary, 'c');
+      const foot = army.unofficial ? t.unofficial + t.foot : t.foot;
+      text(foot, W / 2, H - 2, fit(foot, 'body', 6.3, IW), 'body', onPrimary, 'c');
       return { ops, over: end - (H - fh - 1.5), end };
     }
 

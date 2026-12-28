@@ -20,13 +20,23 @@ SKIP = ('reference', 'referece', 'rules_module', 'doubles')
 # ---------- Descarga ----------
 
 
+def search(*terms):
+    """Documentos del catálogo. La API corta en 1000 y no deja pasar de página, así que se suman varias búsquedas."""
+    found = {}
+    for term in ('', *terms):
+        body = json.dumps(dict(index='downloads_v2', searchTerm=term, gameSystem='warhammer-age-of-sigmar')).encode()
+        req = urllib.request.Request(API, body, {**UA, 'Content-Type': 'application/json'})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            hits = json.load(r)['hits']
+        assert not term or 0 < len(hits) < 1000, f'búsqueda vacía o cortada: {term}'
+        found.update((h['id']['file'], h) for h in hits)
+    return list(found.values())
+
+
 def catalogue():
-    body = json.dumps(dict(index='downloads_v2', searchTerm='', gameSystem='warhammer-age-of-sigmar')).encode()
-    req = urllib.request.Request(API, body, {**UA, 'Content-Type': 'application/json'})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        hits = json.load(r)['hits']
     return [dict(lang=LANGS[h['download_languages']], file=h['id']['file'], date=h['id']['last_updated'])
-            for h in hits if 'spearhead' in (h.get('download_categories') or []) and h.get('download_languages') in LANGS
+            for h in search('spearhead', 'punta de lanza')
+            if 'spearhead' in (h.get('download_categories') or []) and h.get('download_languages') in LANGS
             and not any(s in h['id']['file'] for s in SKIP)]
 
 
@@ -399,6 +409,9 @@ def table(lines, hdrs, end):
                 v[v.index('', 1)] = see
             v[1:-1] = [x if x == see else re.sub("''|”", '"', x.replace(' ', '')) for x in v[1:-1]]
             v[-1] = re.sub(r'(?<=\w)- ', '-', v[-1])
+            glued = re.fullmatch(r'(.+?) (\d+")', v[0])
+            if ranged and not v[1] and glued:  # el alcance viene en el mismo renglón que el nombre
+                v[:2] = glued.groups()
             out['ranged' if ranged else 'melee'].append(v)
         h.used = [l for r in rows for c in r for l in c]
     return out
@@ -552,10 +565,27 @@ def check(en, es):
     return out
 
 
+def translate(army, file):
+    """Versión española no oficial de un ejército sin PDF en español, a partir de las frases de tools/spearhead_es/."""
+    texts, missing = json.loads(file.read_text('utf-8')), []
+
+    def walk(x):
+        if isinstance(x, dict):
+            return {k: walk(v) for k, v in x.items()}
+        if isinstance(x, list):
+            return [walk(v) for v in x]
+        if x not in texts and re.search('[A-Za-z]{2}|D\\d', x):
+            missing.append(x)
+        return texts.get(x, x)
+    out = walk(army)
+    assert not missing, (file.name, missing)
+    return {**out, 'unofficial': True}
+
+
 # ---------- Acabado ----------
 SMALL = set('of the and in to on with for from by a an at de del la las el los y e o en con por para al un una da'.split())
 # Rótulos que el PDF trae con los espacios mal.
-FIXES = {'ALTOSSEÑORESKHARADRON': 'ALTOS SEÑORES KHARADRON', 'KR AKEN': 'KRAKEN', 'GR AN ': 'GRAN '}
+FIXES = {'ALTOSSEÑORESKHARADRON': 'ALTOS SEÑORES KHARADRON', 'KR AKEN': 'KRAKEN', 'GR AN ': 'GRAN ', 'ARMADUR A ': 'ARMADURA '}
 WEAPON = [(r'Shoot|A?\s*bocajarro', 'shoot'), (r'Companion|Acompañante', 'companion'), (r'Charge|Carga', 'charge'), (r'Cr[ií]t.*2', 'crit-hits'),
           (r'Cr[ií]t.*(auto)', 'crit-wound'), (r'Cr[ií]t.*mortal', 'crit-mortal'), (r'Anti.*(charge|carga)', 'anti-charge'), (r'Anti.*(cavalry|caballer)', 'anti-cavalry'),
           (r'Anti.*(hero|héroe)', 'anti-hero'), (r'Anti.*infan', 'anti-infantry'), (r'Anti.*monst', 'anti-monster'), (r'Anti.*(priest|sacerdote)', 'anti-priest'),
@@ -614,6 +644,7 @@ ES_ENH = {'SKYHAMMER TASK FORCE': (0, 1, 3, 2), 'MORTISAN ELITE': (0, 1, 3, 2)}
 
 
 def finish(army):
+    army['general'] = [re.split(r'\s*(?:Designer’s Note|Nota de diseño)', g)[0] for g in army['general']]
     quantities(army)
     army['name'], army['faction'] = title(army['name']), title(army['faction'])
     caps = lambda t: re.sub(r"\*\*([^*a-záéíóúüñ\d]{4,}?)(:?)\*\*", lambda m: f'**{title(m[1])}{m[2]}**', t)
@@ -648,7 +679,10 @@ def main():
             print(f'aviso {d["lang"]} {key(d["file"])}: {w}')
     out = []
     for k, v in sorted(by.items()):
-        assert set(v) == {'en', 'es'}, (k, list(v))
+        assert 'en' in v, k
+        if 'es' not in v:
+            print(f'aviso {k}: sin PDF en español, se usa la traducción propia')
+            v['es'] = (None, [translate(a, ROOT / f'tools/spearhead_es/{slug(a["name"])}.json') for a in v['en'][1]])
         assert len(v['en'][1]) == len(v['es'][1]), k
         for en, es in zip(v['en'][1], v['es'][1]):
             es['enh'] = [es['enh'][i] for i in ES_ENH.get(en['name'], range(len(es['enh'])))]

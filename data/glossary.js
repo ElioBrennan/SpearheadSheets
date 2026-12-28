@@ -42,5 +42,6 @@ window.SH_PALETTES = {
   'Ossiarch Bonereapers': ['#3b3f4a', '#4fae9a', '#f3f0e6', '#1c1e24'], 'Skaven': ['#5b4a1e', '#7fb52a', '#f3f0e0', '#231f16'],
   'Slaves to Darkness': ['#2b2b33', '#b8862e', '#f2efe9', '#1b1b20'], 'Sons of Behemat': ['#7a5a2c', '#5b8a4a', '#f7f1e3', '#29211a'],
   'Soulblight Gravelords': ['#4a0d1c', '#b3202c', '#f3eeee', '#221619'], 'Stormcast Eternals': ['#1c3f86', '#d8a93a', '#f6f5ef', '#182036'],
-  'Sylvaneth': ['#2c5a2e', '#c0802b', '#f3f5e8', '#1b241b'],
+  'Sylvaneth': ['#2c5a2e', '#c0802b', '#f3f5e8', '#1b241b'], 'Seraphon': ['#12636b', '#e0a030', '#eef6f3', '#142428'],
+  'Disciples of Tzeentch': ['#1f3f9c', '#e06fa8', '#f2f3fa', '#171c33'],
 };
